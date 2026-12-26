@@ -1,0 +1,111 @@
+const CORS_HEADERS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type',
+  'Access-Control-Max-Age': '86400',
+};
+
+const SESSION_ID_RE = /^cs_(test|live)_[A-Za-z0-9]+$/;
+
+function jsonResponse(payload, status = 200) {
+  return new Response(JSON.stringify(payload), {
+    status,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': 'no-store',
+      ...CORS_HEADERS,
+    },
+  });
+}
+
+export async function onRequestOptions() {
+  return new Response(null, {
+    status: 204,
+    headers: CORS_HEADERS,
+  });
+}
+
+export async function onRequestGet(context) {
+  const url = new URL(context.request.url);
+  const rawSessionId = url.searchParams.get('session_id');
+  const sessionId = typeof rawSessionId === 'string' ? rawSessionId.trim() : '';
+
+  if (!sessionId || !SESSION_ID_RE.test(sessionId)) {
+    return jsonResponse(
+      { paid: false, error: 'Missing or invalid session_id.' },
+      400
+    );
+  }
+
+  const rawSecret = context.env?.STRIPE_SECRET_KEY;
+  const secretKey = typeof rawSecret === 'string' ? rawSecret.trim() : '';
+
+  if (!secretKey || secretKey.startsWith('pk_')) {
+    return jsonResponse(
+      { paid: false, error: 'Stripe is not configured on this server.' },
+      500
+    );
+  }
+
+  try {
+    const stripeResponse = await fetch(
+      `https://api.stripe.com/v1/checkout/sessions/${encodeURIComponent(sessionId)}`,
+      {
+        method: 'GET',
+        headers: {
+          Authorization: `Bearer ${secretKey}`,
+        },
+      }
+    );
+
+    const stripeData = await stripeResponse.json().catch(() => ({}));
+
+    if (
+      stripeResponse.status === 404 ||
+      stripeData?.error?.code === 'resource_missing'
+    ) {
+      return jsonResponse(
+        { paid: false, error: 'Checkout session not found.' },
+        404
+      );
+    }
+
+    if (!stripeResponse.ok) {
+      const safeError =
+        stripeData?.error?.message || 'Unable to verify checkout session.';
+      const status =
+        stripeResponse.status >= 400 && stripeResponse.status < 600
+          ? stripeResponse.status
+          : 502;
+      return jsonResponse({ paid: false, error: safeError }, status);
+    }
+
+    if (stripeData.payment_status === 'paid') {
+      return jsonResponse(
+        {
+          paid: true,
+          status: stripeData.status,
+          payment_status: stripeData.payment_status,
+          session_id: stripeData.id,
+        },
+        200
+      );
+    }
+
+    return jsonResponse(
+      {
+        paid: false,
+        status: stripeData.status,
+        payment_status: stripeData.payment_status,
+        session_id: stripeData.id,
+        error: 'Payment not completed.',
+      },
+      200
+    );
+  } catch {
+    return jsonResponse(
+      { paid: false, error: 'Failed to communicate with Stripe API.' },
+      502
+    );
+  }
+}

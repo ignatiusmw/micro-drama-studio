@@ -1,70 +1,76 @@
 {
-  "series_title": "Quantum Bell",
+  "series_title": "Silent Vault",
   "episode": "ep09",
-  "episode_title": "Episode 9",
+  "episode_title": "Mirror Protocol",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mira Patel",
-      "role": "Quantitative Risk Officer",
+      "name": "Mara Voss",
+      "role": "Cyber-forensics salvage diver fighting to stop her total erasure",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
+      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Mara Voss, athletic woman in her early 30s with sharp intense eyes, damp short dark bob hair, weathered matte-charcoal neoprene drysuit with glowing cyan chest-rig telemetry straps, rugged forearm dive slate, subtle scar across left eyebrow, hyper-realistic skin texture, cinematic cool key light, consistent proportions, 8k photorealistic."
     },
     "@char_b": {
-      "name": "Ethan Shaw",
-      "role": "Chief Security Analyst",
+      "name": "Julian Vance",
+      "role": "Presumed-dead tech billionaire entangled in Project Erasure",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Julian Vance, charismatic man in his mid-40s with silver temples, cold amber eyes, trimmed stubble, tailored midnight-navy waterproof trench coat over a black ribbed turtleneck, subtle metallic cybernetic suture behind left ear, leather gloves, sharp architectural lighting, hyper-realistic textures, consistent proportions, 8k photorealistic."
     },
     "@prop_1": {
-      "name": "Quantum Token",
-      "role": "Uncrackable Hardware Token",
+      "name": "The Chronos Cipher",
+      "role": "Encrypted titanium dive watch counting down to biometric erasure",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana hero prop turnaround sheet on dark matte studio background, macro front, side, angled top, and exploded-detail views of The Chronos Cipher: heavy brushed-titanium deep-sea dive watch fused with a glowing quantum micro-core, cracked sapphire crystal, salt corrosion in knurled bezel, projecting a razor-sharp crimson holographic countdown timer and wireframe eye-scan grid above the dial, photorealistic industrial cyber-thriller prop, dramatic rim lighting, 8k."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Lockdown",
+      "title": "Cracked Visor",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 dramatic portrait of @char_a and @char_b standing firm as @prop_1 pulses with a stabilization light.",
+      "prompt": "Vertical 9:16 poetic high-stakes shot underwater inside the rapidly darkening hull. @char_a angles @prop_1 straight against a jagged crack on her dive mask reflection, cyan telemetry sparks jumping between her forearm slate and the crimson watch core as water bubbles race past her face. Extreme macro light refractions, hypnotic pulsing red-and-cyan balance.",
       "dialogue_windows": [
         {
-          "speaker": "Mira Patel",
-          "start_sec": 0,
-          "end_sec": 8,
-          "line": "Hold the line. The algorithms are locking down."
+          "speaker": "Mara Voss",
+          "start_sec": 0.6,
+          "end_sec": 3.8,
+          "line": "Quantum mirror only needs one living biometric match."
+        },
+        {
+          "speaker": "Mara Voss",
+          "start_sec": 4.2,
+          "end_sec": 7.5,
+          "line": "Hope you didn't wipe your own backup, Julian."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Stabilizing Markets",
+      "title": "Hash Inversion",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
+        "@prop_1",
         "continuity/ep09_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 shot of @char_a watching green stabilization curves replace red drops on the trading floor screens.",
+      "prompt": "Vertical 9:16 explosive surge shot underwater. @char_a jams her thumb onto the glowing crown of @prop_1; the spinning holographic timer snaps instantaneously from crimson to blinding electric cyan before locking back onto crimson with a new silhouette profile. Shockwave bubbles blast outward as she kicks hard toward a jagged skylight above.",
       "dialogue_windows": [
         {
-          "speaker": "Mira Patel",
-          "start_sec": 0,
-          "end_sec": 8,
-          "line": "The panic selling is finally slowing down."
+          "speaker": "Mara Voss",
+          "start_sec": 1.2,
+          "end_sec": 6.2,
+          "line": "Rebinding target hash. Your turn to disappear."
         }
       ]
     }

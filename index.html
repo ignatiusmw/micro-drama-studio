@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Micro-Drama Studio — Silent Vault 3D Command Deck</title>
+  <link rel="icon" href="data:,">
   <style>
     :root {
       --bg-canvas: #070b14;
@@ -39,6 +40,10 @@
       box-sizing: border-box;
     }
 
+    [hidden] {
+      display: none !important;
+    }
+
     body {
       margin: 0;
       font-family: var(--font-sans);
@@ -61,6 +66,9 @@
     .photoreal-layer {
       position: absolute;
       inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
       background-size: cover;
       background-position: center;
       transform: scale(1.04);
@@ -76,7 +84,18 @@
         linear-gradient(180deg, rgba(7, 11, 20, 0.72) 0%, rgba(7, 11, 20, 0.86) 55%, rgba(7, 11, 20, 0.96) 100%);
     }
 
+    #seasonal-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
     .studio-shell {
+      position: relative;
+      z-index: 2;
       max-width: 1240px;
       margin: 0 auto;
       padding: 1.35rem 1.15rem 4rem;
@@ -990,6 +1009,160 @@
       color: var(--ink-secondary);
     }
 
+    /* Seasonal Accent Tokens */
+    body[data-season="winter"] { --season-glow: rgba(56, 189, 248, 0.24); }
+    body[data-season="spring"] { --season-glow: rgba(244, 114, 182, 0.22); }
+    body[data-season="summer"] { --season-glow: rgba(251, 191, 36, 0.22); }
+    body[data-season="autumn"] { --season-glow: rgba(249, 115, 22, 0.24); }
+    body[data-season="off"] { --season-glow: transparent; }
+
+    .ctrl-select {
+      appearance: none;
+      background: var(--bg-code);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 0.42rem 0.7rem;
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ctrl-select:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 2px;
+    }
+
+    /* Dialog scroll containment (Modern Web Guidance) */
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+    dialog::backdrop {
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    /* 9:16 Inline Video Player Dialog */
+    .video-stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+    }
+    .video-9x16 {
+      width: auto;
+      max-width: 100%;
+      max-height: 66vh;
+      aspect-ratio: 9 / 16;
+      border-radius: var(--radius-md);
+      background: #000000;
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Studio Flow 4-Stage Pipeline */
+    .flow-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .flow-stage-card {
+      background: var(--bg-surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem;
+      box-shadow: var(--shadow-md);
+    }
+    .flow-stage-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .flow-input, .flow-textarea {
+      width: 100%;
+      background: var(--bg-code);
+      color: var(--ink-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 0.55rem 0.75rem;
+      font-family: inherit;
+      font-size: 0.84rem;
+    }
+    .flow-textarea {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      min-height: 76px;
+      resize: vertical;
+    }
+    .beat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.85rem;
+    }
+    .beat-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .flow-assets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.9rem;
+    }
+    .flow-sequencer-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+    .flow-scene-editor {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .flow-row-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.6rem;
+    }
+    .flow-stage4-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+    @media (min-width: 900px) {
+      .flow-stage4-grid {
+        grid-template-columns: 280px 1fr;
+        align-items: start;
+      }
+    }
+    .cli-pre {
+      margin: 0;
+      padding: 0.75rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-code);
+      border: 1px solid var(--border-hairline);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: #a5f3fc;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .photoreal-layer,
       .card,
@@ -1000,422 +1173,20 @@
         transform: none !important;
       }
     }
-    /* Series Switcher & Storefront Glassmorphic Cinema UI */
-    .tabs-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .series-switcher-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding-bottom: 0.45rem;
-    }
-
-    .series-switcher-wrap[hidden] {
-      display: none;
-    }
-
-    .series-switcher-label {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
-    .series-select {
-      font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--ink-primary);
-      background: rgba(15, 23, 42, 0.78);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
-      padding: 0.42rem 0.75rem;
-      cursor: pointer;
-      min-width: 14rem;
-    }
-
-    .store-hero {
-      display: grid;
-      grid-template-columns: minmax(210px, 260px) 1fr;
-      gap: 2rem;
-      align-items: center;
-      background: rgba(11, 16, 30, 0.76);
-      backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: var(--radius-lg);
-      padding: 1.65rem;
-      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
-    }
-
-    @media (max-width: 720px) {
-      .store-hero {
-        grid-template-columns: 1fr;
-        gap: 1.25rem;
-        padding: 1.2rem;
-      }
-    }
-
-    .store-hero-poster {
-      aspect-ratio: 9 / 16;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5);
-    }
-
-    .store-hero-poster img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .store-kicker {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #fbbf24;
-      margin-bottom: 0.5rem;
-    }
-
-    .store-hero-title {
-      margin: 0 0 0.6rem;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(1.75rem, 3vw, 2.4rem);
-      font-weight: 700;
-      line-height: 1.12;
-      color: #f8fafc;
-    }
-
-    .store-hero-premise {
-      margin: 0 0 1.2rem;
-      font-size: 0.96rem;
-      line-height: 1.6;
-      color: var(--ink-secondary);
-      max-width: 56ch;
-    }
-
-    .store-meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 1.35rem;
-      font-size: 0.78rem;
-    }
-
-    .store-meta-chip {
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--ink-primary);
-    }
-
-    .store-cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      align-items: center;
-    }
-
-    .btn--amber {
-      background: linear-gradient(135deg, #f59e0b, #d97706);
-      color: #0b101e;
-      border: 1px solid rgba(251, 191, 36, 0.5);
-      font-weight: 700;
-    }
-
-    .btn--amber:hover {
-      filter: brightness(1.08);
-    }
-
-    .bundle-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 1.15rem 1.4rem;
-      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(99, 102, 241, 0.14));
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(251, 191, 36, 0.35);
-      border-radius: var(--radius-md);
-    }
-
-    .bundle-title {
-      margin: 0 0 0.2rem;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: #fef3c7;
-    }
-
-    .bundle-sub {
-      margin: 0;
-      font-size: 0.85rem;
-      color: var(--ink-secondary);
-    }
-
-    .bundle-price-group {
-      display: flex;
-      align-items: center;
-      gap: 0.85rem;
-      flex-wrap: wrap;
-    }
-
-    .price-strike {
-      font-size: 0.9rem;
-      color: var(--ink-muted);
-      text-decoration: line-through;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .price-now {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: #fbbf24;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .catalog-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.35rem;
-    }
-
-    .movie-card {
-      background: rgba(11, 16, 30, 0.72);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-
-    .movie-card:hover {
-      transform: translateY(-3px);
-      border-color: rgba(251, 191, 36, 0.45);
-    }
-
-    .movie-poster-wrap {
-      position: relative;
-      aspect-ratio: 9 / 16;
-      max-height: 410px;
-      width: 100%;
-      background: #070a12;
-      overflow: hidden;
-    }
-
-    .movie-poster-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .movie-poster-overlay {
-      position: absolute;
-      inset: auto 0 0 0;
-      padding: 2.2rem 1rem 0.9rem;
-      background: linear-gradient(180deg, transparent 0%, rgba(7, 10, 18, 0.92) 100%);
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 0.5rem;
-    }
-
-    .movie-badge {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 0.22rem 0.55rem;
-      border-radius: 6px;
-      background: rgba(7, 10, 18, 0.8);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      color: #fbbf24;
-    }
-
-    .movie-price-tag {
-      font-weight: 800;
-      font-size: 0.92rem;
-      color: #f8fafc;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .movie-body {
-      padding: 1.05rem 1.15rem 1.15rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      flex: 1;
-    }
-
-    .movie-title {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: #f8fafc;
-    }
-
-    .movie-premise {
-      margin: 0;
-      font-size: 0.85rem;
-      color: var(--ink-secondary);
-      line-height: 1.5;
-      flex: 1;
-    }
-
-    .movie-actions {
-      display: flex;
-      gap: 0.55rem;
-      flex-wrap: wrap;
-      padding-top: 0.45rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    /* Native Modal Episode Player */
-    dialog.player-dialog {
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: var(--radius-lg);
-      background: #0b101e;
-      color: #f8fafc;
-      padding: 0;
-      max-width: min(92vw, 760px);
-      width: 100%;
-      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.65);
-    }
-
-    dialog.player-dialog:modal {
-      overscroll-behavior: contain;
-    }
-
-    dialog.player-dialog::backdrop {
-      background: rgba(5, 8, 16, 0.78);
-      backdrop-filter: blur(6px);
-      overflow: hidden;
-      overscroll-behavior: contain;
-    }
-
-    .player-shell {
-      display: grid;
-      grid-template-columns: minmax(220px, 290px) 1fr;
-      gap: 1.25rem;
-      padding: 1.25rem;
-      align-items: start;
-    }
-
-    @media (max-width: 680px) {
-      .player-shell {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .player-stage {
-      position: relative;
-      aspect-ratio: 9 / 16;
-      background: #000000;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-    }
-
-    .player-stage img,
-    .player-stage video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .player-subtitle-bar {
-      position: absolute;
-      inset: auto 0.75rem 0.9rem;
-      padding: 0.55rem 0.75rem;
-      border-radius: 8px;
-      background: rgba(7, 10, 18, 0.86);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      font-size: 0.85rem;
-      color: #f8fafc;
-      text-align: center;
-    }
-
-    .player-info {
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-    }
-
-    .player-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 0.75rem;
-    }
-
-    .player-title {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.35rem;
-      color: #f8fafc;
-    }
-
-    .player-close {
-      background: rgba(255, 255, 255, 0.08);
-      color: #f8fafc;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      border-radius: 8px;
-      padding: 0.35rem 0.65rem;
-      font-size: 0.82rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .player-scene-pills {
-      display: flex;
-      gap: 0.45rem;
-      flex-wrap: wrap;
-    }
-
-    .player-dialogue-list {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-      display: grid;
-      gap: 0.45rem;
-      font-size: 0.84rem;
-      color: #cbd5e1;
-    }
-
-    .player-dialogue-list li {
-      padding: 0.5rem 0.65rem;
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
   </style>
 </head>
 <body>
-  <!-- Photoreal Cinematic Backdrop Stack -->
+  <!-- Photoreal Cinematic Video Backdrop Stack -->
   <div class="backdrop-stack" aria-hidden="true">
-    <div id="bg-penthouse" class="photoreal-layer" style="background-image: url('./assets/vault_penthouse_bg.jpg'); opacity: 0.38;"></div>
-    <div id="bg-ring" class="photoreal-layer" style="background-image: url('./assets/titanium_ring_macro.jpg'); opacity: 0;"></div>
+    <video id="bg-penthouse" class="photoreal-layer" autoplay muted loop playsinline poster="./assets/vault_penthouse_bg.jpg" style="opacity: 0.38;">
+      <source src="./assets/penthouse_loop.mp4" type="video/mp4">
+    </video>
+    <video id="bg-ring" class="photoreal-layer" autoplay muted loop playsinline poster="./assets/titanium_ring_macro.jpg" style="opacity: 0;">
+      <source src="./assets/ring_macro_loop.mp4" type="video/mp4">
+    </video>
     <div class="backdrop-scrim"></div>
   </div>
+  <canvas id="seasonal-canvas" aria-hidden="true"></canvas>
 
   <div class="studio-shell">
     <header class="studio-header">
@@ -1431,47 +1202,44 @@
         <span class="pill pill--accent" id="aspect-badge">9:16 Vertical</span>
         <span class="pill" id="validation-badge">Validating manifest…</span>
 
+        <select id="episode-select" class="ctrl-select" aria-label="Select active episode manifest">
+          <option value="ep01">EP01 — The Ring Arrives</option>
+        </select>
+
         <div class="seg-group" role="group" aria-label="Photoreal backdrop selector">
           <button type="button" class="seg-btn bg-btn" data-bg="penthouse" aria-pressed="true">Penthouse</button>
           <button type="button" class="seg-btn bg-btn" data-bg="ring" aria-pressed="false">Ring Macro</button>
           <button type="button" class="seg-btn bg-btn" data-bg="clean" aria-pressed="false">Clean</button>
         </div>
 
+        <select id="season-select" class="ctrl-select" aria-label="Seasonal adornment theme">
+          <option value="winter">❄️ Winter</option>
+          <option value="spring">🌸 Spring</option>
+          <option value="summer">✨ Summer</option>
+          <option value="autumn">🍁 Autumn</option>
+          <option value="off">Off</option>
+        </select>
+
+        <button type="button" id="sound-toggle-btn" class="btn btn--secondary" aria-pressed="false">🔇 Sound Off</button>
+        <button type="button" id="ambient-toggle-btn" class="btn btn--secondary" aria-pressed="false" hidden>✨ Ambient</button>
+        <button type="button" id="watch-trailer-btn" class="btn btn--primary">▶ Watch 9:16 Trailer</button>
+
         <button type="button" class="btn btn--secondary" command="show-modal" commandfor="lore-dialog">🗝️ Vault Lore</button>
-        <button type="button" class="btn btn--primary" command="show-modal" commandfor="help-dialog">🎬 Director's Guide</button>
+        <button type="button" class="btn btn--secondary" command="show-modal" commandfor="help-dialog">🎬 Director's Guide</button>
       </div>
     </header>
 
     <div class="tabs-bar">
       <div role="tablist" aria-label="Studio workspace views">
-        <button type="button" role="tab" id="tab-storefront" aria-selected="true">Storefront</button>
-        <button type="button" role="tab" id="tab-storyboard" aria-selected="false">3D Deck &amp; Storyboard</button>
-        <button type="button" role="tab" id="tab-series-hub" aria-selected="false">Series Hub (Ep 1–10)</button>
-      </div>
-      <div class="series-switcher-wrap" id="series-switcher-wrap" hidden>
-        <label for="series-switcher" class="series-switcher-label">Series</label>
-        <select id="series-switcher" name="series" class="series-select"></select>
+        <button type="button" role="tab" id="tab-storyboard" aria-controls="panel-storyboard" aria-selected="true">3D Deck &amp; Storyboard</button>
+        <button type="button" role="tab" id="tab-series-hub" aria-controls="panel-series-hub" aria-selected="false">Series Hub (Ep 1–10)</button>
+        <button type="button" role="tab" id="tab-studio-flow" aria-controls="panel-studio-flow" aria-selected="false">Studio Flow (4-Stage)</button>
       </div>
     </div>
 
     <main>
-      <!-- Storefront Panel -->
-      <section role="tabpanel" id="panel-storefront" aria-labelledby="tab-storefront" tabindex="0">
-        <div class="panel-inner">
-          <div id="store-hero-slot"></div>
-          <div id="store-bundle-slot"></div>
-          <section aria-labelledby="heading-catalog">
-            <div class="section-head">
-              <h2 class="section-title" id="heading-catalog">Now Streaming — Vertical Original Series</h2>
-              <p class="section-desc">Episodes 1–3 stream free. Unlock full 10-episode seasons or the All-Access Winter Bundle.</p>
-            </div>
-            <div class="catalog-grid" id="store-catalog-grid"></div>
-          </section>
-        </div>
-      </section>
-
       <!-- Storyboard & 3D Command Deck Panel -->
-      <section role="tabpanel" id="panel-storyboard" aria-labelledby="tab-storyboard" hidden="until-found" tabindex="0">
+      <section role="tabpanel" id="panel-storyboard" aria-labelledby="tab-storyboard" tabindex="0">
         <div class="panel-inner">
           <div id="manifest-error" class="empty-state" hidden></div>
 
@@ -1629,10 +1397,11 @@
       <!-- Series Hub Panel -->
       <section role="tabpanel" id="panel-series-hub" aria-labelledby="tab-series-hub" hidden="until-found">
         <div class="panel-inner">
+          <div id="hub-verify-status" class="empty-state" role="status" hidden style="margin-bottom:1rem;"></div>
           <div class="hub-banner">
             <div>
               <h2 class="section-title" id="hub-status-title">Season 1 — Episodes 1–3 Free Preview</h2>
-              <p class="section-desc" id="hub-status-desc">Unlock Episodes 4–10 via Stripe Payment Link (persisted in localStorage).</p>
+              <p class="section-desc" id="hub-status-desc">Unlock Episodes 4–10 via Stripe Checkout (persisted in localStorage after server verification).</p>
             </div>
             <div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;">
               <a id="stripe-unlock-link" class="btn btn--primary" href="https://buy.stripe.com/bJe3cuadZgrybhNaTa4sR0q" rel="noopener">Unlock Full Season (Ep 4–10)</a>
@@ -1641,7 +1410,7 @@
           </div>
 
           <details class="stripe-config">
-            <summary>Configure Stripe Payment Link (redirect with <code>?session_id={CHECKOUT_SESSION_ID}</code>)</summary>
+            <summary>Configure Fallback Stripe Payment Link (used if <code>/api/checkout</code> is offline)</summary>
             <div class="config-row">
               <input type="url" id="stripe-link-input" class="config-input" aria-label="Stripe Payment Link URL" placeholder="https://buy.stripe.com/...">
               <button type="button" id="save-stripe-link-btn" class="btn btn--secondary">Save Link</button>
@@ -1651,8 +1420,114 @@
           <div class="episodes-grid" id="episodes-grid"></div>
         </div>
       </section>
+
+      <!-- Studio Flow 4-Stage Pipeline Panel -->
+      <section role="tabpanel" id="panel-studio-flow" aria-labelledby="tab-studio-flow" hidden="until-found">
+        <div class="panel-inner flow-stack">
+          <!-- Stage 1: Story Arc Builder -->
+          <article class="flow-stage-card" aria-labelledby="flow-s1-title">
+            <div class="flow-stage-head">
+              <div>
+                <span class="eyebrow">Stage 1 · Story Arc</span>
+                <h2 class="section-title" id="flow-s1-title">10-Episode Cliffhanger Planner</h2>
+                <p class="section-desc">Ep 1–3 Free Hook · Ep 4–9 Escalation · Ep 10 Season Finale</p>
+              </div>
+              <button type="button" id="flow-generate-arc-btn" class="btn btn--primary">Generate 10-Episode Arc</button>
+            </div>
+            <label for="flow-premise-input" class="eyebrow" style="display:block;margin-bottom:0.35rem;">1-Line Series Premise</label>
+            <input id="flow-premise-input" type="text" class="flow-input" value="An incident responder finds a biometric titanium ring in her mailbox that unlocks a 44th-floor penthouse vault tied to her erased past.">
+            <div id="flow-arc-list" class="beat-grid"></div>
+          </article>
+
+          <!-- Stage 2: Asset Sheets (Nano Banana) -->
+          <article class="flow-stage-card" aria-labelledby="flow-s2-title">
+            <div class="flow-stage-head">
+              <div>
+                <span class="eyebrow">Stage 2 · Nano Banana Asset Sheets</span>
+                <h2 class="section-title" id="flow-s2-title">Character Turnarounds &amp; Chained Props</h2>
+                <p class="section-desc">Lock <code>@char_a</code>, <code>@char_b</code>, and <code>@prop_1</code> before authoring 9:16 video prompts.</p>
+              </div>
+            </div>
+            <div id="flow-assets-grid" class="flow-assets-grid"></div>
+          </article>
+
+          <!-- Stage 3: 9:16 Veo/Omni Scene Prompt Sequencer -->
+          <article class="flow-stage-card" aria-labelledby="flow-s3-title">
+            <div class="flow-stage-head">
+              <div>
+                <span class="eyebrow">Stage 3 · 9:16 Veo / Omni Prompt Sequencer</span>
+                <h2 class="section-title" id="flow-s3-title">Scene Prompts &amp; Dialogue Windows</h2>
+                <p class="section-desc">Live manifest validation: strict <code>9:16</code> aspect + all <code>@</code> tags defined in Stage 2 assets.</p>
+              </div>
+              <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+                <span id="flow-validation-badge" class="pill pill--ok">Manifest Valid</span>
+                <button type="button" id="flow-add-scene-btn" class="btn btn--secondary">+ Add Scene</button>
+              </div>
+            </div>
+            <div id="flow-validation-banner" class="empty-state" hidden style="margin-bottom:0.85rem;"></div>
+            <div id="flow-scenes-editor" class="flow-sequencer-list"></div>
+          </article>
+
+          <!-- Stage 4: Continuity & Render Flow -->
+          <article class="flow-stage-card" aria-labelledby="flow-s4-title">
+            <div class="flow-stage-head">
+              <div>
+                <span class="eyebrow">Stage 4 · Continuity &amp; GitHub Actions Assembly</span>
+                <h2 class="section-title" id="flow-s4-title">Preview, Export Manifest &amp; Dispatch Render</h2>
+                <p class="section-desc">Extract 9:16 keyframes + blank-video voice stems, then assemble final release MP4.</p>
+              </div>
+              <div style="display:flex;gap:0.5rem;align-items:center;flex-wrap:wrap;">
+                <select id="flow-ep-select" class="ctrl-select" aria-label="Target episode ID for export and workflow"></select>
+                <button type="button" id="flow-export-btn" class="btn btn--primary">Export Validated epXX.json</button>
+              </div>
+            </div>
+            <div class="flow-stage4-grid">
+              <div>
+                <video id="flow-preview-video" class="video-9x16" controls playsinline muted loop preload="metadata" poster="./assets/vault_penthouse_bg.jpg" src="./assets/series_trailer_9x16.mp4" style="max-height:420px;width:100%;"></video>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:0.85rem;min-width:0;">
+                <div>
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.35rem;">
+                    <span class="eyebrow">1. Extract Continuity (Keyframes + Voice Stem)</span>
+                    <button type="button" id="copy-cli-extract" class="btn btn--secondary" style="padding:0.25rem 0.6rem;font-size:0.74rem;">Copy CLI</button>
+                  </div>
+                  <pre id="flow-cli-extract" class="cli-pre"></pre>
+                </div>
+                <div>
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.35rem;">
+                    <span class="eyebrow">2. Assemble Final 9:16 Episode</span>
+                    <button type="button" id="copy-cli-assemble" class="btn btn--secondary" style="padding:0.25rem 0.6rem;font-size:0.74rem;">Copy CLI</button>
+                  </div>
+                  <pre id="flow-cli-assemble" class="cli-pre"></pre>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
   </div>
+
+  <!-- Native Accessible Modal 3: Inline 9:16 Video Player -->
+  <dialog id="video-player-dialog" closedby="any" aria-labelledby="video-player-title">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.75rem;padding:1rem 1.25rem;border-bottom:1px solid var(--border-hairline);">
+      <div>
+        <span class="eyebrow" id="video-player-eyebrow">9:16 Vertical Screening Room</span>
+        <h1 id="video-player-title" style="margin:0.15rem 0 0;font-size:1.1rem;">Silent Vault — Series Trailer</h1>
+      </div>
+      <form method="dialog">
+        <button value="close" autofocus class="btn btn--secondary">Close</button>
+      </form>
+    </div>
+    <div class="dialog-body video-stage">
+      <video id="inline-video-player" class="video-9x16" controls playsinline preload="metadata" poster="./assets/vault_penthouse_bg.jpg"></video>
+      <p id="video-player-subtitle" class="section-desc" style="margin:0;text-align:center;"></p>
+      <div style="display:flex;gap:0.6rem;flex-wrap:wrap;justify-content:center;">
+        <a id="video-fallback-link" class="btn btn--secondary" href="./assets/series_trailer_9x16.mp4" target="_blank" rel="noopener">Open Direct MP4</a>
+        <a id="video-yt-fallback-link" class="btn btn--secondary" href="#" target="_blank" rel="noopener" hidden>Watch on YouTube</a>
+      </div>
+    </div>
+  </dialog>
 
   <!-- Native Accessible Modal 1: Entertaining Lore Dossier -->
   <dialog id="lore-dialog" closedby="any" aria-labelledby="lore-title">
@@ -1724,32 +1599,37 @@
     </div>
   </dialog>
 
-  <dialog id="player-dialog" class="player-dialog" closedby="any" aria-labelledby="player-title">
-    <div class="player-shell">
-      <div class="player-stage" id="player-stage"></div>
-      <div class="player-info">
-        <div class="player-head">
-          <div>
-            <span class="store-kicker" id="player-kicker">EPISODE 01 · FREE PREVIEW</span>
-            <h1 class="player-title" id="player-title">Episode Title</h1>
-          </div>
-          <form method="dialog">
-            <button type="submit" class="player-close" autofocus aria-label="Close player">Close</button>
-          </form>
-        </div>
-        <p class="movie-premise" id="player-logline" style="flex:0;"></p>
-        <div class="player-scene-pills" id="player-scene-pills"></div>
-        <ul class="player-dialogue-list" id="player-dialogue-list"></ul>
-        <div class="store-cta-row" id="player-cta-row"></div>
-      </div>
-    </div>
-  </dialog>
-
   <script type="module">
     const STORAGE_UNLOCK_KEY = 'mds_series_unlocked_v1';
-    const STORAGE_UNLOCK_MAP_KEY = 'mds_unlocked_map_v1';
     const STORAGE_STRIPE_LINK_KEY = 'mds_stripe_payment_link_v1';
-    const DEFAULT_STRIPE_LINK = 'https://buy.stripe.com/dRmcN40Dpejq71xgdu4sR0s';
+    const DEFAULT_STRIPE_LINK = 'https://buy.stripe.com/bJe3cuadZgrybhNaTa4sR0q';
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function sanitizeUrl(url, allowRelative = true) {
+      if (typeof url !== 'string') return '';
+      const trimmed = url.trim();
+      if (!trimmed) return '';
+      if (allowRelative && trimmed.startsWith('./') && !trimmed.startsWith('.//')) {
+        return trimmed;
+      }
+      try {
+        const parsed = new URL(trimmed);
+        if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+          return parsed.href;
+        }
+      } catch {
+        // Invalid URL
+      }
+      return '';
+    }
 
     const SERIES_EPISODES = [
       { ep: 1, title: 'The Ring Arrives', free: true, tension: 68, logline: 'Maya receives a mysterious ring that triggers a silent alarm in the tower.', cliffhanger: 'The lobby lights flicker as a hidden door slides open.' },
@@ -1770,19 +1650,41 @@
       { id: 's02', title: 'Lucas confronts Maya', duration_sec: 8, dialogue_windows: [{ speaker: 'Lucas', start_sec: 2, end_sec: 4, line: 'That ring belongs to me.' }, { speaker: 'Maya', start_sec: 5, end_sec: 7, line: 'Then why is it in my mailbox?' }] }
     ];
 
-    // --- Photoreal Backdrop Switcher ---
+    // --- Reduced Motion Preference (Live Listener) ---
+    const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let prefersReduced = reducedMotionQuery.matches;
+
+    // --- Photoreal Video Backdrop Switcher ---
     const bgPenthouse = document.getElementById('bg-penthouse');
     const bgRing = document.getElementById('bg-ring');
+    let activeBgMode = 'penthouse';
+
+    function applyBackdropMode(mode) {
+      activeBgMode = mode;
+      document.querySelectorAll('.bg-btn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.bg === mode)));
+      bgPenthouse.style.opacity = mode === 'penthouse' ? '0.38' : '0';
+      bgRing.style.opacity = mode === 'ring' ? '0.40' : '0';
+
+      if (prefersReduced || mode === 'clean') {
+        bgPenthouse.pause?.();
+        bgRing.pause?.();
+      } else if (mode === 'penthouse') {
+        bgRing.pause?.();
+        bgPenthouse.play?.().catch(() => {});
+      } else if (mode === 'ring') {
+        bgPenthouse.pause?.();
+        bgRing.play?.().catch(() => {});
+      }
+    }
+
     document.querySelectorAll('.bg-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const mode = btn.dataset.bg;
-        document.querySelectorAll('.bg-btn').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-        bgPenthouse.style.opacity = mode === 'penthouse' ? '0.38' : '0';
-        bgRing.style.opacity = mode === 'ring' ? '0.40' : '0';
+        playUiClick();
+        applyBackdropMode(btn.dataset.bg);
       });
     });
 
-    // --- Accessible Tabs ---
+    // --- Accessible Tabs (3 Tabs with ArrowLeft/ArrowRight) ---
     const tabs = [...document.querySelectorAll('[role="tab"]')];
     const panels = [...document.querySelectorAll('[role="tabpanel"]')];
 
@@ -1803,7 +1705,10 @@
     }
 
     tabs.forEach((tab, idx) => {
-      tab.addEventListener('click', () => selectTab(tab));
+      tab.addEventListener('click', () => {
+        playUiClick();
+        selectTab(tab);
+      });
       tab.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowRight') {
           e.preventDefault();
@@ -1819,6 +1724,285 @@
       panel.addEventListener('beforematch', () => selectTab(tabs[idx]));
     });
 
+    // --- WebAudio API Procedural Sound Engine ---
+    const soundToggleBtn = document.getElementById('sound-toggle-btn');
+    const ambientToggleBtn = document.getElementById('ambient-toggle-btn');
+    let audioCtx = null;
+    let soundEnabled = false;
+    let ambientEnabled = false;
+    let ambientNodes = null;
+
+    function ensureAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    const SEASON_SCALES = {
+      winter: [523.25, 659.25, 783.99, 1046.5, 1318.5],
+      spring: [440.0, 523.25, 587.33, 659.25, 880.0],
+      summer: [392.0, 493.88, 587.33, 739.99, 880.0],
+      autumn: [329.63, 392.0, 440.0, 523.25, 659.25],
+      off: [440.0, 554.37, 659.25]
+    };
+
+    function playSeasonalChime(season = 'winter') {
+      if (!soundEnabled) return;
+      const ctx = ensureAudioCtx();
+      if (!ctx) return;
+      const scale = SEASON_SCALES[season] || SEASON_SCALES.winter;
+      const freq = scale[Math.floor(Math.random() * scale.length)];
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = season === 'winter' ? 'sine' : 'triangle';
+      osc.frequency.setValueAtTime(freq, now);
+      osc.frequency.exponentialRampToValueAtTime(freq * 1.015, now + 0.35);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.exponentialRampToValueAtTime(0.08, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.55);
+      osc.connect(gain).connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.58);
+    }
+
+    function playUiClick() {
+      if (!soundEnabled) return;
+      const ctx = ensureAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(880, now);
+      osc.frequency.exponentialRampToValueAtTime(1174, now + 0.045);
+      gain.gain.setValueAtTime(0.035, now);
+      gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.06);
+      osc.connect(gain).connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.07);
+    }
+
+    function setAmbientState(active) {
+      ambientEnabled = active && soundEnabled;
+      ambientToggleBtn.setAttribute('aria-pressed', String(ambientEnabled));
+      ambientToggleBtn.textContent = ambientEnabled ? '✨ Ambient On' : '✨ Ambient';
+      if (ambientEnabled) {
+        const ctx = ensureAudioCtx();
+        if (!ctx || ambientNodes) return;
+        const osc1 = ctx.createOscillator();
+        const osc2 = ctx.createOscillator();
+        const filter = ctx.createBiquadFilter();
+        const gain = ctx.createGain();
+        osc1.type = 'sine';
+        osc2.type = 'triangle';
+        osc1.frequency.value = 110;
+        osc2.frequency.value = 164.81;
+        filter.type = 'lowpass';
+        filter.frequency.value = 420;
+        gain.gain.value = 0.022;
+        osc1.connect(filter);
+        osc2.connect(filter);
+        filter.connect(gain).connect(ctx.destination);
+        osc1.start();
+        osc2.start();
+        ambientNodes = { osc1, osc2, gain };
+      } else if (ambientNodes) {
+        try {
+          ambientNodes.osc1.stop();
+          ambientNodes.osc2.stop();
+        } catch {}
+        ambientNodes = null;
+      }
+    }
+
+    soundToggleBtn.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      soundToggleBtn.setAttribute('aria-pressed', String(soundEnabled));
+      soundToggleBtn.textContent = soundEnabled ? '🔊 Sound On' : '🔇 Sound Off';
+      ambientToggleBtn.hidden = !soundEnabled;
+      if (soundEnabled) {
+        ensureAudioCtx();
+        playSeasonalChime(currentSeason);
+      } else {
+        setAmbientState(false);
+      }
+    });
+
+    ambientToggleBtn.addEventListener('click', () => {
+      setAmbientState(!ambientEnabled);
+    });
+
+    // --- Interactive Seasonal Adornments Canvas ---
+    const STORAGE_SEASON_KEY = 'mds_season_theme_v1';
+    const seasonSelect = document.getElementById('season-select');
+    const seasonalCanvas = document.getElementById('seasonal-canvas');
+    const sCtx = seasonalCanvas.getContext('2d');
+
+    function getDefaultSeason() {
+      const m = new Date().getMonth();
+      if (m === 11 || m <= 1) return 'winter';
+      if (m >= 2 && m <= 4) return 'spring';
+      if (m >= 5 && m <= 7) return 'summer';
+      return 'autumn';
+    }
+
+    let currentSeason = localStorage.getItem(STORAGE_SEASON_KEY) || getDefaultSeason();
+    seasonSelect.value = currentSeason;
+    document.body.dataset.season = currentSeason;
+
+    const particles = [];
+    const pointer = { x: -9999, y: -9999 };
+    let seasonRafId = null;
+
+    function createParticle(burstX = null, burstY = null) {
+      const w = window.innerWidth || 1280;
+      const h = window.innerHeight || 720;
+      const isBurst = burstX !== null && burstY !== null;
+      const angle = Math.random() * Math.PI * 2;
+      const speed = isBurst ? 1.5 + Math.random() * 3.5 : 0.4 + Math.random() * 1.1;
+      return {
+        x: isBurst ? burstX : Math.random() * w,
+        y: isBurst ? burstY : Math.random() * h,
+        vx: isBurst ? Math.cos(angle) * speed : (Math.random() - 0.5) * 0.6,
+        vy: isBurst ? Math.sin(angle) * speed : (currentSeason === 'summer' ? -speed : speed),
+        size: isBurst ? 3 + Math.random() * 4 : 2.2 + Math.random() * 4.2,
+        rot: Math.random() * Math.PI * 2,
+        vRot: (Math.random() - 0.5) * 0.04,
+        alpha: isBurst ? 0.95 : 0.3 + Math.random() * 0.45,
+        burst: isBurst
+      };
+    }
+
+    function seedSeasonalParticles() {
+      particles.length = 0;
+      if (currentSeason === 'off') return;
+      const count = prefersReduced ? 18 : 42;
+      for (let i = 0; i < count; i++) particles.push(createParticle());
+    }
+
+    function drawSeasonalFrame() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      if (seasonalCanvas.width !== w * dpr || seasonalCanvas.height !== h * dpr) {
+        seasonalCanvas.width = w * dpr;
+        seasonalCanvas.height = h * dpr;
+        sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      sCtx.clearRect(0, 0, w, h);
+      if (currentSeason === 'off') return;
+
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        if (!prefersReduced) {
+          const dx = p.x - pointer.x;
+          const dy = p.y - pointer.y;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 110 && dist > 1) {
+            const force = (110 - dist) / 110;
+            p.vx += (dx / dist) * force * 0.35 - (dy / dist) * force * 0.14;
+            p.vy += (dy / dist) * force * 0.35 + (dx / dist) * force * 0.14;
+          }
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += p.vRot;
+          p.vx *= 0.985;
+          if (p.burst) {
+            p.alpha -= 0.016;
+            if (p.alpha <= 0.02) {
+              particles.splice(i, 1);
+              continue;
+            }
+          } else {
+            if (p.y > h + 16) { p.y = -12; p.x = Math.random() * w; }
+            if (p.y < -16) { p.y = h + 12; p.x = Math.random() * w; }
+            if (p.x > w + 16) p.x = -12;
+            if (p.x < -16) p.x = w + 12;
+          }
+        }
+
+        sCtx.save();
+        sCtx.translate(p.x, p.y);
+        sCtx.rotate(p.rot);
+        sCtx.globalAlpha = p.alpha;
+        if (currentSeason === 'winter') {
+          sCtx.fillStyle = '#bae6fd';
+          sCtx.beginPath();
+          sCtx.arc(0, 0, p.size * 0.65, 0, Math.PI * 2);
+          sCtx.fill();
+        } else if (currentSeason === 'spring') {
+          sCtx.fillStyle = '#f9a8d4';
+          sCtx.beginPath();
+          sCtx.ellipse(0, 0, p.size, p.size * 0.55, 0, 0, Math.PI * 2);
+          sCtx.fill();
+        } else if (currentSeason === 'summer') {
+          sCtx.fillStyle = '#fde68a';
+          sCtx.beginPath();
+          sCtx.arc(0, 0, p.size * 0.6, 0, Math.PI * 2);
+          sCtx.fill();
+        } else {
+          sCtx.fillStyle = '#fb923c';
+          sCtx.beginPath();
+          sCtx.moveTo(0, -p.size);
+          sCtx.lineTo(p.size * 0.75, 0);
+          sCtx.lineTo(0, p.size);
+          sCtx.lineTo(-p.size * 0.75, 0);
+          sCtx.closePath();
+          sCtx.fill();
+        }
+        sCtx.restore();
+      }
+    }
+
+    function stepSeasonal() {
+      drawSeasonalFrame();
+      if (!prefersReduced && currentSeason !== 'off') {
+        seasonRafId = requestAnimationFrame(stepSeasonal);
+      } else {
+        seasonRafId = null;
+      }
+    }
+
+    function startSeasonalEngine() {
+      if (seasonRafId) cancelAnimationFrame(seasonRafId);
+      seedSeasonalParticles();
+      drawSeasonalFrame();
+      if (!prefersReduced && currentSeason !== 'off') {
+        seasonRafId = requestAnimationFrame(stepSeasonal);
+      }
+    }
+
+    seasonSelect.addEventListener('change', () => {
+      currentSeason = seasonSelect.value;
+      localStorage.setItem(STORAGE_SEASON_KEY, currentSeason);
+      document.body.dataset.season = currentSeason;
+      playSeasonalChime(currentSeason);
+      startSeasonalEngine();
+    });
+
+    document.addEventListener('pointermove', (e) => {
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
+    }, { passive: true });
+
+    document.addEventListener('click', (e) => {
+      if (currentSeason === 'off') return;
+      if (!prefersReduced) {
+        for (let i = 0; i < 10; i++) particles.push(createParticle(e.clientX, e.clientY));
+      }
+      if (!e.target.closest('button, a, select, input, textarea')) {
+        playSeasonalChime(currentSeason);
+      }
+    });
+
+    startSeasonalEngine();
+
     // --- Interactive 3D Titanium Biometric Ring & 9:16 Frustum ---
     const ringCanvas = document.getElementById('ring-3d-canvas');
     const rCtx = ringCanvas.getContext('2d');
@@ -1829,7 +2013,6 @@
     const speedVal = document.getElementById('speed-val');
     const ringTelemetry = document.getElementById('ring-telemetry');
 
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let autoOrbit = !prefersReduced;
     let rotY = 0.55;
     let rotX = 0.42;
@@ -1841,6 +2024,14 @@
     orbitBtn.addEventListener('click', () => {
       autoOrbit = !autoOrbit;
       orbitBtn.textContent = autoOrbit ? 'Pause Orbit' : 'Play Orbit';
+    });
+
+    reducedMotionQuery.addEventListener('change', (e) => {
+      prefersReduced = e.matches;
+      autoOrbit = !prefersReduced;
+      orbitBtn.textContent = autoOrbit ? 'Pause Orbit' : 'Play Orbit';
+      applyBackdropMode(activeBgMode);
+      startSeasonalEngine();
     });
 
     function triggerPulse() {
@@ -2023,7 +2214,7 @@
           const isSel = p.ep === selectedEp;
           const nodeColor = p.free ? '#10b981' : '#f59e0b';
           return `
-            <g class="ep-node" data-ep="${p.ep}" tabindex="0" role="button" style="cursor:pointer;" aria-label="Episode ${p.ep}: ${p.title}">
+            <g class="ep-node" data-ep="${escapeHtml(p.ep)}" tabindex="0" role="button" style="cursor:pointer;" aria-label="Episode ${escapeHtml(p.ep)}: ${escapeHtml(p.title)}">
               <circle cx="${p.x}" cy="${p.y}" r="${isSel ? 13 : 9}" fill="${nodeColor}" fill-opacity="0.2" />
               <circle cx="${p.x}" cy="${p.y}" r="${isSel ? 6.5 : 4.5}" fill="${nodeColor}" stroke="#0f172a" stroke-width="2" />
               <text x="${p.x}" y="${H - 10}" text-anchor="middle" fill="${isSel ? '#f1f5f9' : '#94a3b8'}" font-size="12" font-weight="${isSel ? '700' : '500'}" font-family="ui-monospace, monospace">E${String(p.ep).padStart(2, '0')}</text>
@@ -2037,6 +2228,8 @@
           selectedEp = Number(node.dataset.ep);
           updateEpisodeReadout();
           renderTensionChart();
+          const epId = `ep${String(selectedEp).padStart(2, '0')}`;
+          loadManifest(epId);
         };
         node.addEventListener('click', pick);
         node.addEventListener('keydown', (e) => {
@@ -2267,7 +2460,7 @@
       const wrap = document.createElement('span');
       wrap.className = 'copy';
       wrap.innerHTML = `
-        <button type="button" class="copy-button" command="--copy" commandfor="${targetId}" aria-label="${label}">
+        <button type="button" class="copy-button" command="--copy" commandfor="${escapeHtml(targetId)}" aria-label="${escapeHtml(label)}">
           <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <rect x="9" y="9" width="13" height="13" rx="2"></rect>
             <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
@@ -2287,7 +2480,7 @@
       if (data.aspect !== '9:16') errors.push(`Expected aspect "9:16", got "${data.aspect}"`);
       const definedAssets = new Set(Object.keys(data.assets || {}));
       (data.scenes || []).forEach((scene) => {
-        const refs = [...(scene.image_refs || [])];
+        const refs = [...(scene.image_refs || []), ...(scene.voice_refs || [])];
         const promptTags = scene.prompt?.match(/@[a-zA-Z0-9_]+/g) || [];
         [...refs, ...promptTags].forEach((ref) => {
           if (ref.startsWith('@') && !definedAssets.has(ref)) {
@@ -2320,14 +2513,14 @@
         const thumb = document.createElement('div');
         thumb.className = 'asset-thumb';
         const img = document.createElement('img');
-        img.src = `./${asset.sheet_path}`;
+        img.src = sanitizeUrl(`./${asset.sheet_path}`, true) || './assets/prop_1.png';
         img.alt = `${asset.name} sheet`;
         img.onerror = () => {
           if (key === '@prop_1') {
             img.onerror = null;
             img.src = './assets/titanium_ring_macro.jpg';
           } else {
-            thumb.innerHTML = `<span>Sheet slot: <code>${asset.sheet_path}</code><br>Generate via Nano Banana</span>`;
+            thumb.innerHTML = `<span>Sheet slot: <code>${escapeHtml(asset.sheet_path)}</code><br>Generate via Nano Banana</span>`;
           }
         };
         thumb.appendChild(img);
@@ -2343,9 +2536,9 @@
 
         card.innerHTML = `
           <div>
-            <span class="tag-chip">${key}</span>
-            <h3 class="asset-name">${asset.name}</h3>
-            <p class="asset-role">${asset.role} · ${asset.type}</p>
+            <span class="tag-chip">${escapeHtml(key)}</span>
+            <h3 class="asset-name">${escapeHtml(asset.name)}</h3>
+            <p class="asset-role">${escapeHtml(asset.role)} · ${escapeHtml(asset.type)}</p>
           </div>
         `;
         card.appendChild(thumb);
@@ -2367,10 +2560,10 @@
         top.className = 'scene-top';
         top.innerHTML = `
           <div style="display:flex;align-items:center;gap:0.6rem;">
-            <span class="scene-id">${scene.id}</span>
-            <h3 class="scene-title">${scene.title || `Scene ${scene.id}`}</h3>
+            <span class="scene-id">${escapeHtml(scene.id)}</span>
+            <h3 class="scene-title">${escapeHtml(scene.title || `Scene ${scene.id}`)}</h3>
           </div>
-          <span class="pill">${scene.duration_sec}s · 9:16</span>
+          <span class="pill">${escapeHtml(scene.duration_sec)}s · 9:16</span>
         `;
 
         const refsRow = document.createElement('div');
@@ -2403,9 +2596,9 @@
           const row = document.createElement('div');
           row.className = 'dialogue-item';
           row.innerHTML = `
-            <span class="dialogue-time">${dw.start_sec.toFixed(1)}s–${dw.end_sec.toFixed(1)}s</span>
-            <span class="tag-chip">${dw.speaker}</span>
-            <span>“${dw.line}”</span>
+            <span class="dialogue-time">${Number(dw.start_sec).toFixed(1)}s–${Number(dw.end_sec).toFixed(1)}s</span>
+            <span class="tag-chip">${escapeHtml(dw.speaker)}</span>
+            <span>“${escapeHtml(dw.line)}”</span>
           `;
           dialogueList.appendChild(row);
         });
@@ -2439,14 +2632,16 @@
 
         if (path.endsWith('.mp4')) {
           frame.innerHTML = `<span><strong>Blank 9:16 Voice Stem</strong><br>1080×1920 black video + isolated audio</span>`;
-        } else {
+        } else if (/_char_a_kf_001\.png$/.test(path)) {
           const img = document.createElement('img');
-          img.src = `./${path}`;
+          img.src = sanitizeUrl(`./${path}`, true);
           img.alt = `Continuity keyframe ${path}`;
           img.onerror = () => {
             frame.innerHTML = `<span><strong>9:16 Keyframe Slot</strong><br>Run <code>extract_continuity</code> workflow</span>`;
           };
           frame.appendChild(img);
+        } else {
+          frame.innerHTML = `<span><strong>Pending Stage 4 Extraction</strong><br><code>workflow_dispatch</code> required<br><span style="font-family:var(--font-mono);font-size:0.72rem;opacity:0.8;">${escapeHtml(path)}</span></span>`;
         }
 
         const label = document.createElement('div');
@@ -2458,22 +2653,46 @@
       });
     }
 
-    let activeSeriesBase = './manifests';
-    let seriesIndexData = null;
-    let activeSeriesSlug = 'midnight-express';
+    const episodeSelect = document.getElementById('episode-select');
+    let currentManifestData = null;
+
+    function populateEpisodeSelectors() {
+      const optionsHtml = activeEpisodes.map((ep) => {
+        const id = ep.episode || `ep${String(ep.ep).padStart(2, '0')}`;
+        return `<option value="${escapeHtml(id)}">${escapeHtml(id.toUpperCase())} — ${escapeHtml(ep.title)}</option>`;
+      }).join('');
+      episodeSelect.innerHTML = optionsHtml;
+      const flowEpSelect = document.getElementById('flow-ep-select');
+      if (flowEpSelect) flowEpSelect.innerHTML = optionsHtml;
+    }
+
+    episodeSelect.addEventListener('change', () => {
+      playUiClick();
+      loadManifest(episodeSelect.value);
+    });
 
     async function loadManifest(epId = 'ep01') {
       const errorEl = document.getElementById('manifest-error');
       const valBadge = document.getElementById('validation-badge');
-      errorEl.hidden = true;
+      const cleanEp = /^ep\d{2}$/.test(epId) ? epId : 'ep01';
       try {
-        const res = await fetch(`${activeSeriesBase}/${epId}.json`);
+        const res = await fetch(`./manifests/${cleanEp}.json`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
+        currentManifestData = data;
+        errorEl.hidden = true;
+
+        if (episodeSelect.value !== cleanEp) episodeSelect.value = cleanEp;
+        const epNum = Number(cleanEp.replace('ep', '')) || 1;
+        if (selectedEp !== epNum) {
+          selectedEp = epNum;
+          updateEpisodeReadout();
+          renderTensionChart();
+        }
 
         document.getElementById('series-title').textContent = `${data.series_title || 'Micro-Drama Studio'} — 3D Studio Deck`;
         document.getElementById('episode-subtitle').textContent =
-          `${data.episode?.toUpperCase() || 'EP01'} · ${data.episode_title || 'Storyboard'} · ${(data.scenes || []).length} scenes`;
+          `${data.episode?.toUpperCase() || cleanEp.toUpperCase()} · ${data.episode_title || 'Storyboard'} · ${(data.scenes || []).length} scenes`;
         document.getElementById('aspect-badge').textContent = `${data.aspect || '9:16'} Vertical`;
 
         const errors = validateManifest(data);
@@ -2489,6 +2708,7 @@
 
         if (Array.isArray(data.scenes) && data.scenes.length > 0) {
           timelineScenes = data.scenes;
+          tlTime = 0;
           document.getElementById('timeline-scenes-summary').textContent =
             timelineScenes.map((s) => `${s.id} (${s.duration_sec}s)`).join(' + ');
           drawTimeline();
@@ -2501,261 +2721,143 @@
         valBadge.className = 'pill pill--warn';
         valBadge.textContent = 'Manifest Load Error';
         errorEl.hidden = false;
-        errorEl.textContent = `Could not load ${activeSeriesBase}/${epId}.json (${err.message}). Serve via Cloudflare Pages or a local static server.`;
+        errorEl.textContent = `Could not load ./manifests/${cleanEp}.json (${err.message}). Serve via Cloudflare Pages or a local static server.`;
       }
     }
 
-    // --- Series Hub, Storefront & Stripe Payment Link Gating ---
-    function getUnlockMap() {
-      try {
-        return JSON.parse(localStorage.getItem(STORAGE_UNLOCK_MAP_KEY) || '{}');
-      } catch {
-        return {};
+    // --- Inline 9:16 Video Player Dialog ---
+    const videoDialog = document.getElementById('video-player-dialog');
+    const inlineVideo = document.getElementById('inline-video-player');
+    const videoTitleEl = document.getElementById('video-player-title');
+    const videoSubEl = document.getElementById('video-player-subtitle');
+    const videoFallbackLink = document.getElementById('video-fallback-link');
+    const videoYtLink = document.getElementById('video-yt-fallback-link');
+
+    function openVideoPlayer({ title, subtitle = '', src, youtubeUrl = '' }) {
+      const targetSrc = sanitizeUrl(src, true) || './assets/series_trailer_9x16.mp4';
+      const safeYoutube = sanitizeUrl(youtubeUrl, false);
+      videoTitleEl.textContent = title || 'Silent Vault — 9:16 Screening';
+      videoSubEl.textContent = subtitle;
+      videoFallbackLink.href = targetSrc;
+      if (safeYoutube) {
+        videoYtLink.href = safeYoutube;
+        videoYtLink.hidden = false;
+      } else {
+        videoYtLink.removeAttribute('href');
+        videoYtLink.hidden = true;
       }
-    }
 
-    function isSeriesUnlocked(slug) {
-      if (localStorage.getItem(STORAGE_UNLOCK_KEY) === 'true') return true;
-      const map = getUnlockMap();
-      return Boolean(map.all || (slug && map[slug]));
-    }
-
-    function getActiveStripeLink() {
-      const entry = seriesIndexData?.series?.find((s) => s.slug === activeSeriesSlug);
-      return entry?.stripe_link || localStorage.getItem(STORAGE_STRIPE_LINK_KEY) || DEFAULT_STRIPE_LINK;
-    }
-
-    function syncStripeUnlock() {
-      const params = new URLSearchParams(window.location.search);
-      const sessionId = params.get('session_id');
-      const unlockTarget = (params.get('unlock') || '').trim();
-      if (sessionId && sessionId.trim().length > 0) {
-        const map = getUnlockMap();
-        if (unlockTarget) {
-          map[unlockTarget] = true;
-        } else {
-          localStorage.setItem(STORAGE_UNLOCK_KEY, 'true');
-        }
-        localStorage.setItem(STORAGE_UNLOCK_MAP_KEY, JSON.stringify(map));
-        params.delete('session_id');
-        params.delete('unlock');
-        const cleanUrl = `${window.location.pathname}${params.toString() ? `?${params.toString()}` : ''}${window.location.hash}`;
-        window.history.replaceState({}, '', cleanUrl);
-      }
-    }
-
-    function renderPlayerScene(manifest, sceneIdx, fallbackPoster) {
-      const stage = document.getElementById('player-stage');
-      const dialogueList = document.getElementById('player-dialogue-list');
-      const pills = document.getElementById('player-scene-pills');
-      const scenes = manifest.scenes || [];
-      const scene = scenes[sceneIdx] || scenes[0];
-      if (!scene) return;
-
-      const epId = manifest.episode || 'ep01';
-      const sid = scene.id || 's01';
-      const stillSrc = `./assets/${epId}_${sid}.png`;
-      const clipSrc = `./clips/${epId}_${sid}.mp4`;
-      const firstLine = scene.dialogue_windows?.[0]?.line || scene.title || '';
-
-      stage.innerHTML = '';
-      const img = document.createElement('img');
-      img.src = stillSrc;
-      img.alt = `${manifest.episode_title} — ${scene.title}`;
-      img.onerror = () => {
-        if (fallbackPoster && !img.src.endsWith(fallbackPoster)) {
-          img.src = `./${fallbackPoster}`;
+      inlineVideo.onerror = () => {
+        if (!inlineVideo.src.endsWith('series_trailer_9x16.mp4')) {
+          inlineVideo.onerror = null;
+          inlineVideo.src = './assets/series_trailer_9x16.mp4';
+          videoSubEl.textContent = `${subtitle} (Playing local 9:16 studio trailer fallback)`;
         }
       };
-      stage.appendChild(img);
-
-      fetch(clipSrc, { method: 'HEAD' }).then((res) => {
-        if (res.ok) {
-          const vid = document.createElement('video');
-          vid.src = clipSrc;
-          vid.controls = true;
-          vid.autoplay = true;
-          vid.playsInline = true;
-          vid.poster = stillSrc;
-          stage.innerHTML = '';
-          stage.appendChild(vid);
-        }
-      }).catch(() => {});
-
-      if (firstLine) {
-        const subBar = document.createElement('div');
-        subBar.className = 'player-subtitle-bar';
-        subBar.textContent = firstLine;
-        stage.appendChild(subBar);
-      }
-
-      pills.innerHTML = '';
-      scenes.forEach((sc, idx) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = `btn ${idx === sceneIdx ? 'btn--amber' : 'btn--secondary'}`;
-        btn.textContent = `Scene ${idx + 1}: ${sc.title || sc.id}`;
-        btn.addEventListener('click', () => renderPlayerScene(manifest, idx, fallbackPoster));
-        pills.appendChild(btn);
-      });
-
-      dialogueList.innerHTML = '';
-      (scene.dialogue_windows || []).forEach((dw) => {
-        const li = document.createElement('li');
-        li.innerHTML = `<strong>${dw.speaker || 'Cast'}</strong> (${dw.start_sec}s–${dw.end_sec}s): "${dw.line}"`;
-        dialogueList.appendChild(li);
-      });
+      inlineVideo.src = targetSrc;
+      if (!videoDialog.open) videoDialog.showModal();
+      inlineVideo.play().catch(() => {});
     }
 
-    async function openEpisodePlayer(basePath, epId, entryMeta) {
-      const dialog = document.getElementById('player-dialog');
+    videoDialog.addEventListener('close', () => {
+      inlineVideo.pause();
+      videoDialog.returnValue = '';
+    });
+
+    document.getElementById('watch-trailer-btn').addEventListener('click', () => {
+      playUiClick();
+      openVideoPlayer({
+        title: 'Silent Vault — Official 9:16 Series Trailer',
+        subtitle: '9:16 Vertical Master Preview · ./assets/series_trailer_9x16.mp4',
+        src: './assets/series_trailer_9x16.mp4'
+      });
+    });
+
+    // --- Series Hub & Stripe API Client Integration ---
+    async function startStripeCheckout(episodeId = 'season1', triggerEl = null) {
+      const fallbackUrl = sanitizeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY), false) || DEFAULT_STRIPE_LINK;
+      const prevText = triggerEl ? triggerEl.textContent : '';
+      if (triggerEl) {
+        triggerEl.setAttribute('aria-disabled', 'true');
+        if ('disabled' in triggerEl) triggerEl.disabled = true;
+        triggerEl.textContent = 'Connecting Stripe…';
+      }
       try {
-        const res = await fetch(`./${basePath}/${epId}.json`);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const manifest = await res.json();
-        const epNum = Number(epId.replace('ep', '')) || 1;
-        const unlocked = epNum <= 3 || isSeriesUnlocked(entryMeta?.slug);
+        const res = await fetch('/api/checkout', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            episode: episodeId,
+            success_url: `${window.location.origin}/?session_id={CHECKOUT_SESSION_ID}`,
+            cancel_url: window.location.href
+          })
+        });
+        const data = await res.json().catch(() => ({}));
+        const safeRedirect = sanitizeUrl(data.url, false);
+        if (res.ok && safeRedirect) {
+          window.location.assign(safeRedirect);
+          return;
+        }
+        throw new Error(data.error || `HTTP ${res.status}`);
+      } catch {
+        const safeFallback = sanitizeUrl(fallbackUrl, false) || DEFAULT_STRIPE_LINK;
+        window.location.assign(safeFallback);
+      } finally {
+        if (triggerEl) {
+          triggerEl.removeAttribute('aria-disabled');
+          if ('disabled' in triggerEl) triggerEl.disabled = false;
+          triggerEl.textContent = prevText;
+        }
+      }
+    }
 
-        document.getElementById('player-kicker').textContent =
-          `${manifest.series_title} · EPISODE ${String(epNum).padStart(2, '0')} · ${epNum <= 3 ? 'FREE PREVIEW' : 'UNLOCKED'}`;
-        document.getElementById('player-title').textContent = manifest.episode_title || epId.toUpperCase();
-        const catEp = activeEpisodes.find((e) => e.episode === epId);
-        document.getElementById('player-logline').textContent =
-          catEp?.logline || manifest.scenes?.[0]?.prompt || '';
+    async function syncStripeUnlock() {
+      const params = new URLSearchParams(window.location.search);
+      const sessionId = params.get('session_id');
+      if (!sessionId || sessionId.trim().length === 0) return;
 
-        const ctaRow = document.getElementById('player-cta-row');
-        const buyLink = entryMeta?.stripe_link || getActiveStripeLink();
-        const priceLabel = entryMeta?.price_usd ? `$${entryMeta.price_usd.toFixed(2)}` : '$4.99';
-        ctaRow.innerHTML = unlocked && epNum > 3
-          ? `<span class="pill pill--ok">Season 1 Unlocked</span>`
-          : `<a class="btn btn--amber" href="${buyLink}" rel="noopener">Unlock Full Season (Ep 4–10) — ${priceLabel}</a>`;
+      params.delete('session_id');
+      const cleanUrl = `${window.location.pathname}${params.toString() ? `?${params.toString()}` : ''}${window.location.hash}`;
+      window.history.replaceState({}, '', cleanUrl);
 
-        renderPlayerScene(manifest, 0, entryMeta?.poster_path);
-        dialog.showModal();
+      const statusBanner = document.getElementById('hub-verify-status');
+      if (statusBanner) {
+        statusBanner.hidden = false;
+        statusBanner.textContent = 'Verifying Stripe Checkout session with server…';
+      }
+
+      try {
+        const res = await fetch(`/api/verify-session?session_id=${encodeURIComponent(sessionId.trim())}`);
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data.paid === true) {
+          localStorage.setItem(STORAGE_UNLOCK_KEY, 'true');
+          if (statusBanner) {
+            statusBanner.hidden = false;
+            statusBanner.textContent = 'Payment verified! Episodes 4–10 are now unlocked.';
+          }
+        } else {
+          if (statusBanner) {
+            statusBanner.hidden = false;
+            statusBanner.textContent = `Stripe verification failed: ${data.error || `HTTP ${res.status}`}. Episodes 4–10 remain locked.`;
+          }
+        }
       } catch (err) {
-        console.error('Player load failed:', err);
+        if (statusBanner) {
+          statusBanner.hidden = false;
+          statusBanner.textContent = `Could not reach /api/verify-session (${err.message}). Episodes 4–10 remain locked.`;
+        }
       }
+      renderSeriesHub();
     }
 
-    const playerDialog = document.getElementById('player-dialog');
-    if (playerDialog && !('closedBy' in HTMLDialogElement.prototype)) {
-      playerDialog.addEventListener('click', (event) => {
-        if (event.target !== playerDialog) return;
-        const rect = playerDialog.getBoundingClientRect();
-        const inside = rect.top <= event.clientY && event.clientY <= rect.bottom
-          && rect.left <= event.clientX && event.clientX <= rect.right;
-        if (!inside) playerDialog.close();
-      });
-    }
-
-    function renderStorefront() {
-      const heroSlot = document.getElementById('store-hero-slot');
-      const bundleSlot = document.getElementById('store-bundle-slot');
-      const grid = document.getElementById('store-catalog-grid');
-      if (!seriesIndexData || !Array.isArray(seriesIndexData.series)) return;
-
-      const list = seriesIndexData.series;
-      const featured = list.find((s) => s.slug === activeSeriesSlug) || list[0];
-      const featuredUnlocked = isSeriesUnlocked(featured.slug);
-      const featuredPrice = featured.price_usd ? `$${featured.price_usd.toFixed(2)}` : '$4.99';
-
-      heroSlot.innerHTML = `
-        <article class="store-hero">
-          <div class="store-hero-poster">
-            <img src="./${featured.poster_path || 'assets/ep01_s01.png'}" alt="${featured.series_title} 9:16 key art">
-          </div>
-          <div>
-            <span class="store-kicker">${featured.badge || 'Seasonal Original'} · ${featured.season_theme || '9:16 Vertical'}</span>
-            <h2 class="store-hero-title">${featured.series_title}</h2>
-            <p class="store-hero-premise">${featured.premise}</p>
-            <div class="store-meta-row">
-              <span class="store-meta-chip">${featured.runtime || `${featured.episode_count} Episodes`}</span>
-              <span class="store-meta-chip">9:16 Vertical Cinema</span>
-              <span class="store-meta-chip">Ep 1–3 Free · Instant Digital Unlock</span>
-            </div>
-            <div class="store-cta-row">
-              <button type="button" class="btn btn--primary" id="hero-watch-btn">Watch Ep 01 Free</button>
-              ${featuredUnlocked
-                ? `<span class="pill pill--ok">Full Season Unlocked</span>`
-                : `<a class="btn btn--amber" href="${featured.stripe_link || DEFAULT_STRIPE_LINK}" rel="noopener">Unlock Season 1 — ${featuredPrice}</a>`}
-              <button type="button" class="btn btn--secondary" id="hero-deck-btn">Inspect 3D Deck</button>
-            </div>
-          </div>
-        </article>
-      `;
-
-      document.getElementById('hero-watch-btn')?.addEventListener('click', () => {
-        openEpisodePlayer(featured.base_path, 'ep01', featured);
-      });
-      document.getElementById('hero-deck-btn')?.addEventListener('click', () => {
-        selectTab(document.getElementById('tab-storyboard'), true);
-      });
-
-      const bundle = seriesIndexData.bundle;
-      if (bundle) {
-        const allUnlocked = isSeriesUnlocked('all');
-        bundleSlot.innerHTML = `
-          <div class="bundle-strip">
-            <div>
-              <h3 class="bundle-title">${bundle.title}</h3>
-              <p class="bundle-sub">${bundle.subtitle}</p>
-            </div>
-            <div class="bundle-price-group">
-              <span class="price-strike">$${Number(bundle.compare_at_usd || 14.97).toFixed(2)}</span>
-              <span class="price-now">$${Number(bundle.price_usd || 9.99).toFixed(2)}</span>
-              ${allUnlocked
-                ? `<span class="pill pill--ok">All-Access Active</span>`
-                : `<a class="btn btn--amber" href="${bundle.stripe_link}" rel="noopener">Get All-Access Pass</a>`}
-            </div>
-          </div>
-        `;
-      }
-
-      grid.innerHTML = '';
-      list.forEach((entry) => {
-        const unlocked = isSeriesUnlocked(entry.slug);
-        const priceStr = entry.price_usd ? `$${entry.price_usd.toFixed(2)}` : '$4.99';
-        const card = document.createElement('article');
-        card.className = 'movie-card';
-        card.innerHTML = `
-          <div class="movie-poster-wrap">
-            <img src="./${entry.poster_path || 'assets/ep01_s01.png'}" alt="${entry.series_title} poster" loading="lazy">
-            <div class="movie-poster-overlay">
-              <span class="movie-badge">${entry.badge || entry.season_theme || 'Series'}</span>
-              <span class="movie-price-tag">${unlocked ? 'Unlocked' : priceStr}</span>
-            </div>
-          </div>
-          <div class="movie-body">
-            <h3 class="movie-title">${entry.series_title}</h3>
-            <p class="movie-premise">${entry.premise}</p>
-            <div class="movie-actions">
-              <button type="button" class="btn btn--secondary" data-watch="${entry.slug}">Watch Ep 01 Free</button>
-              ${unlocked
-                ? `<button type="button" class="btn btn--primary" data-open-hub="${entry.slug}">Stream All ${entry.episode_count}</button>`
-                : `<a class="btn btn--amber" href="${entry.stripe_link || DEFAULT_STRIPE_LINK}" rel="noopener">Buy ${priceStr}</a>`}
-            </div>
-          </div>
-        `;
-        card.querySelector('[data-watch]')?.addEventListener('click', () => {
-          openEpisodePlayer(entry.base_path, 'ep01', entry);
-        });
-        card.querySelector('[data-open-hub]')?.addEventListener('click', () => {
-          activeSeriesSlug = entry.slug;
-          activeSeriesBase = `./${entry.base_path}`;
-          const sel = document.getElementById('series-switcher');
-          if (sel) sel.value = entry.base_path;
-          loadSeriesCatalog();
-          loadManifest('ep01');
-          selectTab(document.getElementById('tab-series-hub'), true);
-        });
-        attach3DTilt(card);
-        grid.appendChild(card);
-      });
-    }
+    document.getElementById('stripe-unlock-link').addEventListener('click', (e) => {
+      e.preventDefault();
+      startStripeCheckout('season1', e.currentTarget);
+    });
 
     function renderSeriesHub() {
-      const isUnlocked = isSeriesUnlocked(activeSeriesSlug);
-      const configuredLink = getActiveStripeLink();
+      const isUnlocked = localStorage.getItem(STORAGE_UNLOCK_KEY) === 'true';
+      const configuredLink = sanitizeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY), false) || DEFAULT_STRIPE_LINK;
 
       const linkEl = document.getElementById('stripe-unlock-link');
       const inputEl = document.getElementById('stripe-link-input');
@@ -2770,53 +2872,77 @@
 
       if (isUnlocked) {
         statusTitle.textContent = 'Season 1 — All Episodes Unlocked';
-        statusDesc.textContent = 'Verified via Stripe Checkout session_id in app-scoped localStorage.';
+        statusDesc.textContent = 'Verified via /api/verify-session in app-scoped localStorage.';
       } else {
         statusTitle.textContent = 'Season 1 — Episodes 1–3 Free Preview';
-        statusDesc.textContent = 'Episodes 4–10 are gated behind Stripe Checkout (?session_id={CHECKOUT_SESSION_ID}).';
+        statusDesc.textContent = 'Episodes 4–10 require server-verified Stripe Checkout (POST /api/checkout → GET /api/verify-session).';
       }
 
       const grid = document.getElementById('episodes-grid');
       grid.innerHTML = '';
-      const activeEntry = seriesIndexData?.series?.find((s) => s.slug === activeSeriesSlug);
       activeEpisodes.forEach((item) => {
         const accessible = item.free || isUnlocked;
         const epId = item.episode || `ep${String(item.ep).padStart(2, '0')}`;
         const card = document.createElement('article');
         card.className = `ep-card ${accessible ? '' : 'ep-card--locked'}`;
-        const ytBtn = accessible && item.youtube_url
-          ? `<a class="btn btn--secondary" href="${item.youtube_url}" target="_blank" rel="noopener">Watch Short</a>`
-          : (accessible && item.release_url
-            ? `<a class="btn btn--secondary" href="${item.release_url}" target="_blank" rel="noopener">Watch MP4</a>`
+        const safeYoutube = sanitizeUrl(item.youtube_url, false);
+        const safeRelease = sanitizeUrl(item.release_url, true);
+        const extLink = accessible && safeYoutube
+          ? `<a class="btn btn--secondary" href="${escapeHtml(safeYoutube)}" target="_blank" rel="noopener">YouTube</a>`
+          : (accessible && safeRelease
+            ? `<a class="btn btn--secondary" href="${escapeHtml(safeRelease)}" target="_blank" rel="noopener">MP4 Link</a>`
             : '');
         card.innerHTML = `
           <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
-              <span class="ep-num">EPISODE ${String(item.ep).padStart(2, '0')}</span>
+              <span class="ep-num">EPISODE ${escapeHtml(String(item.ep).padStart(2, '0'))}</span>
               <span class="pill ${item.free ? 'pill--ok' : (accessible ? 'pill--accent' : '')}">
                 ${item.free ? 'Free Preview' : (accessible ? 'Unlocked' : 'Locked')}
               </span>
             </div>
-            <h3 class="ep-title">${item.title}</h3>
-            <p class="ep-logline">${accessible ? item.logline : 'Unlock Season 1 to reveal cliffhanger synopsis &amp; storyboard manifest.'}</p>
+            <h3 class="ep-title">${escapeHtml(item.title)}</h3>
+            <p class="ep-logline">${accessible ? escapeHtml(item.logline) : 'Unlock Season 1 to reveal cliffhanger synopsis &amp; storyboard manifest.'}</p>
           </div>
           <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;">
             ${accessible
-              ? `<button type="button" class="btn btn--primary" data-play-ep="${epId}">Play Episode</button>${ytBtn}`
-              : `<a class="btn btn--amber" href="${configuredLink}" rel="noopener">Unlock Season</a>`}
+              ? `<button type="button" class="btn btn--primary hub-watch-btn" data-ep="${escapeHtml(epId)}">▶ Watch Inline</button>
+                 <button type="button" class="btn btn--secondary hub-load-btn" data-ep="${escapeHtml(epId)}">Load Deck</button>
+                 ${extLink}`
+              : `<button type="button" class="btn btn--secondary hub-checkout-btn" data-ep="${escapeHtml(epId)}">Unlock via Stripe</button>`}
           </div>
         `;
-        card.querySelector('[data-play-ep]')?.addEventListener('click', () => {
-          openEpisodePlayer(activeEntry?.base_path || 'manifests', epId, activeEntry);
-        });
         attach3DTilt(card);
         grid.appendChild(card);
+      });
+
+      grid.querySelectorAll('.hub-watch-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const epId = btn.dataset.ep;
+          const item = activeEpisodes.find((e) => (e.episode || `ep${String(e.ep).padStart(2, '0')}`) === epId);
+          openVideoPlayer({
+            title: `${epId.toUpperCase()} — ${item?.title || 'Episode Screening'}`,
+            subtitle: item?.logline || '',
+            src: sanitizeUrl(item?.release_url, true) || './assets/series_trailer_9x16.mp4',
+            youtubeUrl: sanitizeUrl(item?.youtube_url, false)
+          });
+        });
+      });
+
+      grid.querySelectorAll('.hub-load-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          loadManifest(btn.dataset.ep);
+          selectTab(document.getElementById('tab-storyboard'), true);
+        });
+      });
+
+      grid.querySelectorAll('.hub-checkout-btn').forEach((btn) => {
+        btn.addEventListener('click', () => startStripeCheckout(btn.dataset.ep, btn));
       });
     }
 
     async function loadSeriesCatalog() {
       try {
-        const res = await fetch(`${activeSeriesBase}/series_catalog.json`);
+        const res = await fetch('./manifests/series_catalog.json');
         if (res.ok) {
           const catalog = await res.json();
           if (catalog.provider_used || catalog.model_used) {
@@ -2827,6 +2953,7 @@
           }
           if (Array.isArray(catalog.episodes) && catalog.episodes.length > 0) {
             activeEpisodes = catalog.episodes;
+            populateEpisodeSelectors();
             renderSeriesHub();
             renderTensionChart();
             updateEpisodeReadout();
@@ -2837,46 +2964,303 @@
       }
     }
 
-    async function loadSeriesIndex() {
-      try {
-        const res = await fetch('./manifests/series_index.json');
-        if (!res.ok) return;
-        const index = await res.json();
-        seriesIndexData = index;
-        const list = Array.isArray(index.series) ? index.series : [];
-        if (list.length === 0) return;
+    // --- 4-Stage Studio Flow Pipeline ---
+    const flowState = {
+      episode: 'ep01',
+      episode_title: 'The Ring Arrives',
+      aspect: '9:16',
+      arc: SERIES_EPISODES.map((e) => ({ ...e })),
+      assets: {
+        '@char_a': {
+          name: 'Maya Chen',
+          role: 'Protagonist',
+          type: 'character',
+          sheet_path: 'assets/char_a_sheet.png',
+          prompt: '3-view turnaround sheet (front, 3/4 profile, side) of Maya Chen, 28yo incident responder in charcoal trench coat, neutral studio backdrop, crisp rim lighting.'
+        },
+        '@char_b': {
+          name: 'Lucas Reed',
+          role: 'Antagonist / Vault Broker',
+          type: 'character',
+          sheet_path: 'assets/char_b_sheet.png',
+          prompt: '3-view turnaround sheet (front, 3/4 profile, side) of Lucas Reed, sharp tailored dark tuxedo, neutral studio backdrop, cool cyan key light.'
+        },
+        '@prop_1': {
+          name: 'Titanium Biometric Ring',
+          role: 'Signature Prop',
+          type: 'prop',
+          sheet_path: 'assets/prop_1.png',
+          prompt: 'Macro studio turnaround of brushed titanium biometric ring with glowing cyan micro-glyphs, matching penthouse 5600K rim lighting.'
+        }
+      },
+      scenes: [
+        {
+          id: 's01',
+          title: 'Lobby Glyph Awakening',
+          duration_sec: 8,
+          image_refs: ['@char_a', '@prop_1'],
+          voice_refs: ['continuity/ep01_char_a_voice.mp4'],
+          prompt: '9:16 vertical close-up, @char_a holds @prop_1 under neon penthouse lobby rain, cyan glyph pulses across brushed titanium.',
+          dialogue_windows: [{ speaker: '@char_a', start_sec: 1.0, end_sec: 3.5, line: 'What are you?' }]
+        },
+        {
+          id: 's02',
+          title: 'Penthouse Confrontation',
+          duration_sec: 8,
+          image_refs: ['@char_a', '@char_b', '@prop_1'],
+          voice_refs: ['continuity/ep01_char_a_voice.mp4'],
+          prompt: '9:16 vertical medium two-shot, @char_b steps from elevator shadow facing @char_a while @prop_1 hums.',
+          dialogue_windows: [{ speaker: '@char_b', start_sec: 1.5, end_sec: 4.5, line: 'That ring belongs to the vault.' }]
+        }
+      ]
+    };
 
-        const wrap = document.getElementById('series-switcher-wrap');
-        const select = document.getElementById('series-switcher');
-        list.forEach((entry) => {
-          const opt = document.createElement('option');
-          opt.value = entry.base_path;
-          opt.textContent = entry.season_theme
-            ? `${entry.series_title} (${entry.season_theme})`
-            : entry.series_title;
-          if (entry.slug === index.default_slug) {
-            opt.selected = true;
-            activeSeriesSlug = entry.slug;
-            activeSeriesBase = `./${entry.base_path}`;
-          }
-          select.appendChild(opt);
-        });
-
-        wrap.hidden = false;
-        select.addEventListener('change', () => {
-          const chosen = list.find((s) => s.base_path === select.value);
-          if (chosen) activeSeriesSlug = chosen.slug;
-          activeSeriesBase = `./${select.value}`;
-          loadSeriesCatalog();
-          loadManifest('ep01');
-          renderStorefront();
-        });
-
-        renderStorefront();
-      } catch {
-        // Optional series_index.json not present
-      }
+    function renderFlowStage1() {
+      const list = document.getElementById('flow-arc-list');
+      list.innerHTML = '';
+      flowState.arc.forEach((beat, idx) => {
+        const tier = beat.ep <= 3 ? 'Free Hook' : (beat.ep <= 9 ? 'Escalation' : 'Finale');
+        const card = document.createElement('div');
+        card.className = 'beat-card';
+        card.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;">
+            <span class="ep-num">EP${escapeHtml(String(beat.ep).padStart(2, '0'))}</span>
+            <span class="pill ${beat.ep <= 3 ? 'pill--ok' : (beat.ep === 10 ? 'pill--accent' : 'pill--vault')}">${escapeHtml(tier)}</span>
+          </div>
+          <input type="text" class="flow-input beat-title-in" data-idx="${idx}" value="${escapeHtml(beat.title)}" aria-label="Episode ${escapeHtml(beat.ep)} title">
+          <textarea class="flow-textarea beat-log-in" data-idx="${idx}" aria-label="Episode ${escapeHtml(beat.ep)} logline" style="min-height:54px;">${escapeHtml(beat.logline)}</textarea>
+          <input type="text" class="flow-input beat-cliff-in" data-idx="${idx}" value="${escapeHtml(beat.cliffhanger || '')}" placeholder="Cliffhanger beat…" aria-label="Episode ${escapeHtml(beat.ep)} cliffhanger">
+        `;
+        list.appendChild(card);
+      });
+      list.querySelectorAll('.beat-title-in').forEach((el) => {
+        el.addEventListener('input', () => { flowState.arc[Number(el.dataset.idx)].title = el.value; });
+      });
+      list.querySelectorAll('.beat-log-in').forEach((el) => {
+        el.addEventListener('input', () => { flowState.arc[Number(el.dataset.idx)].logline = el.value; });
+      });
+      list.querySelectorAll('.beat-cliff-in').forEach((el) => {
+        el.addEventListener('input', () => { flowState.arc[Number(el.dataset.idx)].cliffhanger = el.value; });
+      });
     }
+
+    document.getElementById('flow-generate-arc-btn').addEventListener('click', () => {
+      playUiClick();
+      const premise = document.getElementById('flow-premise-input').value.trim() || 'A hidden biometric artifact triggers a penthouse conspiracy.';
+      const shortPremise = premise.length > 72 ? `${premise.slice(0, 69)}…` : premise;
+      flowState.arc = flowState.arc.map((beat, idx) => ({
+        ...beat,
+        logline: idx === 0
+          ? `Hook: ${shortPremise}`
+          : (idx === 2
+            ? `Act 1 Reversal: ${beat.logline}`
+            : (idx === 9 ? `Finale Payoff: ${beat.logline}` : beat.logline))
+      }));
+      renderFlowStage1();
+    });
+
+    function renderFlowStage2() {
+      const grid = document.getElementById('flow-assets-grid');
+      grid.innerHTML = '';
+      Object.entries(flowState.assets).forEach(([key, asset]) => {
+        const card = document.createElement('div');
+        card.className = 'beat-card';
+        card.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="tag-chip">${escapeHtml(key)}</span>
+            <span class="pill">${escapeHtml(asset.type)}</span>
+          </div>
+          <div class="asset-thumb" style="margin:0.25rem 0;">
+            <img src="${escapeHtml(sanitizeUrl(`./${asset.sheet_path}`, true) || './assets/prop_1.png')}" alt="${escapeHtml(asset.name)} sheet">
+          </div>
+          <strong style="font-size:0.86rem;">${escapeHtml(asset.name)}</strong>
+          <textarea class="flow-textarea flow-asset-prompt" data-key="${escapeHtml(key)}" aria-label="Prompt for ${escapeHtml(key)}">${escapeHtml(asset.prompt)}</textarea>
+        `;
+        grid.appendChild(card);
+      });
+      grid.querySelectorAll('.flow-asset-prompt').forEach((el) => {
+        el.addEventListener('input', () => {
+          flowState.assets[el.dataset.key].prompt = el.value;
+          validateFlowManifest();
+        });
+      });
+    }
+
+    function buildFlowManifestObject() {
+      const epId = document.getElementById('flow-ep-select').value || flowState.episode;
+      const arcItem = flowState.arc.find((a) => `ep${String(a.ep).padStart(2, '0')}` === epId);
+      return {
+        series_title: 'Silent Vault',
+        episode: epId,
+        episode_title: arcItem ? arcItem.title : flowState.episode_title,
+        aspect: '9:16',
+        assets: flowState.assets,
+        scenes: flowState.scenes
+      };
+    }
+
+    function validateFlowManifest() {
+      const manifest = buildFlowManifestObject();
+      const errors = validateManifest(manifest);
+      (manifest.scenes || []).forEach((s) => {
+        if (!s.id || !s.duration_sec || !Array.isArray(s.image_refs) || !Array.isArray(s.voice_refs) || !s.prompt || !Array.isArray(s.dialogue_windows)) {
+          errors.push(`Scene ${s.id || '?'} is missing required fields.`);
+        }
+      });
+      const badge = document.getElementById('flow-validation-badge');
+      const banner = document.getElementById('flow-validation-banner');
+      if (errors.length === 0) {
+        badge.className = 'pill pill--ok';
+        badge.textContent = '9:16 Manifest Valid';
+        banner.hidden = true;
+      } else {
+        badge.className = 'pill pill--warn';
+        badge.textContent = `${errors.length} Issue(s)`;
+        banner.hidden = false;
+        banner.textContent = errors.join(' | ');
+      }
+      return { manifest, errors };
+    }
+
+    function renderFlowStage3() {
+      const container = document.getElementById('flow-scenes-editor');
+      container.innerHTML = '';
+      flowState.scenes.forEach((sc, idx) => {
+        const el = document.createElement('div');
+        el.className = 'flow-scene-editor';
+        el.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+            <div style="display:flex;align-items:center;gap:0.5rem;">
+              <span class="scene-id">${escapeHtml(sc.id)}</span>
+              <input type="text" class="flow-input sc-title-in" data-idx="${idx}" value="${escapeHtml(sc.title || '')}" style="width:210px;" aria-label="Scene ${escapeHtml(sc.id)} title">
+            </div>
+            <div style="display:flex;align-items:center;gap:0.45rem;">
+              <label style="font-size:0.76rem;color:var(--ink-muted);">Dur (s)
+                <input type="number" min="1" max="60" class="flow-input sc-dur-in" data-idx="${idx}" value="${escapeHtml(sc.duration_sec)}" style="width:68px;display:inline-block;">
+              </label>
+              <button type="button" class="btn btn--secondary sc-remove-btn" data-idx="${idx}" style="padding:0.3rem 0.6rem;font-size:0.74rem;">Remove</button>
+            </div>
+          </div>
+          <div class="flow-row-2">
+            <label style="font-size:0.76rem;color:var(--ink-muted);">image_refs (comma-separated)
+              <input type="text" class="flow-input sc-imgrefs-in" data-idx="${idx}" value="${escapeHtml((sc.image_refs || []).join(', '))}">
+            </label>
+            <label style="font-size:0.76rem;color:var(--ink-muted);">voice_refs (comma-separated)
+              <input type="text" class="flow-input sc-voicerefs-in" data-idx="${idx}" value="${escapeHtml((sc.voice_refs || []).join(', '))}">
+            </label>
+          </div>
+          <label style="font-size:0.76rem;color:var(--ink-muted);">9:16 Veo / Omni Prompt (use @char_a, @char_b, @prop_1)
+            <textarea class="flow-textarea sc-prompt-in" data-idx="${idx}">${escapeHtml(sc.prompt)}</textarea>
+          </label>
+          <div style="display:flex;flex-direction:column;gap:0.4rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span class="eyebrow">Dialogue Windows</span>
+              <button type="button" class="btn btn--secondary sc-add-dw-btn" data-idx="${idx}" style="padding:0.2rem 0.55rem;font-size:0.72rem;">+ Dialogue</button>
+            </div>
+            ${(sc.dialogue_windows || []).map((dw, dwIdx) => `
+              <div style="display:grid;grid-template-columns:100px 64px 64px 1fr;gap:0.4rem;align-items:center;">
+                <input type="text" class="flow-input dw-spk-in" data-idx="${idx}" data-dw="${dwIdx}" value="${escapeHtml(dw.speaker)}" aria-label="Speaker">
+                <input type="number" step="0.5" class="flow-input dw-start-in" data-idx="${idx}" data-dw="${dwIdx}" value="${escapeHtml(dw.start_sec)}" aria-label="Start sec">
+                <input type="number" step="0.5" class="flow-input dw-end-in" data-idx="${idx}" data-dw="${dwIdx}" value="${escapeHtml(dw.end_sec)}" aria-label="End sec">
+                <input type="text" class="flow-input dw-line-in" data-idx="${idx}" data-dw="${dwIdx}" value="${escapeHtml(dw.line)}" aria-label="Dialogue line">
+              </div>
+            `).join('')}
+          </div>
+        `;
+        container.appendChild(el);
+      });
+
+      container.querySelectorAll('.sc-title-in').forEach((el) => el.addEventListener('input', () => { flowState.scenes[Number(el.dataset.idx)].title = el.value; }));
+      container.querySelectorAll('.sc-dur-in').forEach((el) => el.addEventListener('input', () => { flowState.scenes[Number(el.dataset.idx)].duration_sec = Number(el.value) || 8; validateFlowManifest(); }));
+      container.querySelectorAll('.sc-imgrefs-in').forEach((el) => el.addEventListener('input', () => {
+        flowState.scenes[Number(el.dataset.idx)].image_refs = el.value.split(',').map((s) => s.trim()).filter(Boolean);
+        validateFlowManifest();
+      }));
+      container.querySelectorAll('.sc-voicerefs-in').forEach((el) => el.addEventListener('input', () => {
+        flowState.scenes[Number(el.dataset.idx)].voice_refs = el.value.split(',').map((s) => s.trim()).filter(Boolean);
+        validateFlowManifest();
+      }));
+      container.querySelectorAll('.sc-prompt-in').forEach((el) => el.addEventListener('input', () => {
+        flowState.scenes[Number(el.dataset.idx)].prompt = el.value;
+        validateFlowManifest();
+      }));
+      container.querySelectorAll('.sc-remove-btn').forEach((el) => el.addEventListener('click', () => {
+        if (flowState.scenes.length > 1) {
+          flowState.scenes.splice(Number(el.dataset.idx), 1);
+          renderFlowStage3();
+          validateFlowManifest();
+        }
+      }));
+      container.querySelectorAll('.sc-add-dw-btn').forEach((el) => el.addEventListener('click', () => {
+        flowState.scenes[Number(el.dataset.idx)].dialogue_windows.push({ speaker: '@char_a', start_sec: 0, end_sec: 3, line: 'New line…' });
+        renderFlowStage3();
+      }));
+      container.querySelectorAll('.dw-spk-in').forEach((el) => el.addEventListener('input', () => {
+        flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].speaker = el.value;
+      }));
+      container.querySelectorAll('.dw-start-in').forEach((el) => el.addEventListener('input', () => {
+        flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].start_sec = Number(el.value) || 0;
+      }));
+      container.querySelectorAll('.dw-end-in').forEach((el) => el.addEventListener('input', () => {
+        flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].end_sec = Number(el.value) || 0;
+      }));
+      container.querySelectorAll('.dw-line-in').forEach((el) => el.addEventListener('input', () => {
+        flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].line = el.value;
+      }));
+      validateFlowManifest();
+    }
+
+    document.getElementById('flow-add-scene-btn').addEventListener('click', () => {
+      playUiClick();
+      const nextNum = flowState.scenes.length + 1;
+      const epId = document.getElementById('flow-ep-select').value || 'ep01';
+      flowState.scenes.push({
+        id: `s${String(nextNum).padStart(2, '0')}`,
+        title: `Scene ${nextNum}`,
+        duration_sec: 8,
+        image_refs: ['@char_a', '@prop_1'],
+        voice_refs: [`continuity/${epId}_char_a_voice.mp4`],
+        prompt: '9:16 vertical tracking shot, @char_a inspects @prop_1 under dramatic penthouse rim lighting.',
+        dialogue_windows: [{ speaker: '@char_a', start_sec: 0.5, end_sec: 3.0, line: 'The signal is getting closer.' }]
+      });
+      renderFlowStage3();
+    });
+
+    function updateFlowCliCommands() {
+      const epId = document.getElementById('flow-ep-select').value || 'ep01';
+      document.getElementById('flow-cli-extract').textContent =
+        `gh workflow run render-episode.yml -f mode=extract_continuity -f episode=${epId} -f scene_file=clips/${epId}_s01.mp4 -f voice_start=0 -f voice_end=4 -f character=char_a`;
+      document.getElementById('flow-cli-assemble').textContent =
+        `gh workflow run render-episode.yml -f mode=assemble_final -f episode=${epId}`;
+    }
+
+    document.getElementById('flow-ep-select').addEventListener('change', () => {
+      updateFlowCliCommands();
+      validateFlowManifest();
+    });
+
+    document.getElementById('flow-export-btn').addEventListener('click', () => {
+      const { manifest, errors } = validateFlowManifest();
+      if (errors.length > 0) return;
+      const blob = new Blob([JSON.stringify(manifest, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${manifest.episode}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById('copy-cli-extract').addEventListener('click', (e) => {
+      navigator.clipboard?.writeText(document.getElementById('flow-cli-extract').textContent).catch(() => {});
+      e.currentTarget.textContent = 'Copied!';
+      setTimeout(() => { e.target && (document.getElementById('copy-cli-extract').textContent = 'Copy CLI'); }, 1500);
+    });
+    document.getElementById('copy-cli-assemble').addEventListener('click', (e) => {
+      navigator.clipboard?.writeText(document.getElementById('flow-cli-assemble').textContent).catch(() => {});
+      e.currentTarget.textContent = 'Copied!';
+      setTimeout(() => { e.target && (document.getElementById('copy-cli-assemble').textContent = 'Copy CLI'); }, 1500);
+    });
 
     // --- Lore Decryption Toggle ---
     const decryptBtn = document.getElementById('decrypt-lore-btn');
@@ -2892,32 +3276,39 @@
 
     document.getElementById('save-stripe-link-btn').addEventListener('click', () => {
       const val = document.getElementById('stripe-link-input').value.trim();
-      if (val) {
-        localStorage.setItem(STORAGE_STRIPE_LINK_KEY, val);
+      const sanitized = sanitizeUrl(val, false);
+      if (sanitized) {
+        localStorage.setItem(STORAGE_STRIPE_LINK_KEY, sanitized);
         renderSeriesHub();
+      } else {
+        document.getElementById('stripe-link-input').value = sanitizeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY), false) || DEFAULT_STRIPE_LINK;
       }
     });
 
     document.getElementById('reset-unlock-btn').addEventListener('click', () => {
       localStorage.removeItem(STORAGE_UNLOCK_KEY);
-      localStorage.removeItem(STORAGE_UNLOCK_MAP_KEY);
       renderSeriesHub();
-      renderStorefront();
     });
 
     window.addEventListener('resize', () => {
       draw3DRing();
       drawTimeline();
+      drawSeasonalFrame();
     });
 
+    populateEpisodeSelectors();
+    renderFlowStage1();
+    renderFlowStage2();
+    renderFlowStage3();
+    updateFlowCliCommands();
+    applyBackdropMode('penthouse');
     syncStripeUnlock();
     renderSeriesHub();
     renderTensionChart();
     updateEpisodeReadout();
     drawTimeline();
-    await loadSeriesIndex();
     loadSeriesCatalog();
-    loadManifest();
+    loadManifest('ep01');
   </script>
 </body>
 </html>

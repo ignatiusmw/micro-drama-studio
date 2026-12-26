@@ -1,101 +1,120 @@
 {
-  "series_title": "Quantum Bell",
-  "premise": "An AI sell\u2011off erupts as a risk officer discovers a fake quantum\u2011encryption audit.",
-  "generated_at": "2026-12-26T18:30:20Z",
+  "series_title": "Silent Vault",
+  "premise": "A biometric ring unlocks a conspiracy hidden within a skyscraper's elite art auction.",
+  "generated_at": "2026-12-26T17:27:00Z",
   "aspect": "9:16",
   "provider_used": "groq",
   "model_used": "openai/gpt-oss-120b",
-  "season_theme": "Current Events \u00b7 Quantum & Markets",
   "episodes": [
     {
       "ep": 1,
       "episode": "ep01",
-      "title": "Opening Bell Rush",
+      "title": "The Ring Arrives",
       "free": true,
-      "logline": "Minutes before the bell, Mira spots a flashing alert.",
-      "cliffhanger": "The token\u2019s screen flashes an unknown code.",
-      "youtube_url": ""
+      "logline": "Maya receives a mysterious ring that triggers a silent alarm in the tower.",
+      "cliffhanger": "The lobby lights flicker as a hidden door slides open.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep01/ep01_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 2,
       "episode": "ep02",
-      "title": "Encrypted Secrets",
+      "title": "Encrypted Echoes",
       "free": true,
-      "logline": "Mira examines the token, discovering a hidden quantum key.",
-      "cliffhanger": "The key matches the bank\u2019s supposedly secure server.",
-      "youtube_url": ""
+      "logline": "Maya decodes a pulse hidden in the ring, revealing an auction schedule.",
+      "cliffhanger": "A security drone hovers, scanning the pair.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep02/ep02_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 3,
       "episode": "ep03",
-      "title": "The Whisper",
+      "title": "Midnight Auction",
       "free": true,
-      "logline": "Ethan arrives, warning Mira the token is a trap.",
-      "cliffhanger": "A shadowy figure watches from the mezzanine.",
-      "youtube_url": ""
+      "logline": "The duo infiltrates the exclusive rooftop auction, where the ring is the key.",
+      "cliffhanger": "The vault door begins to seal shut.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep03/ep03_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 4,
       "episode": "ep04",
-      "title": "Decrypting Truth",
+      "title": "Locked Secrets",
       "free": false,
-      "logline": "Mira and Ethan break the token, revealing falsified audit logs.",
-      "cliffhanger": "The logs point to a senior executive.",
-      "youtube_url": ""
+      "logline": "Inside the vault, Maya discovers a data drive that could expose the city's elite.",
+      "cliffhanger": "Alarms blare as security seals the entrance.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep04/ep04_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 5,
       "episode": "ep05",
-      "title": "Market Collapse",
+      "title": "Echo Chamber",
       "free": false,
-      "logline": "The revelation hits the floor as the opening bell rings.",
-      "cliffhanger": "A massive sell\u2011off triggers a cascade.",
-      "youtube_url": ""
+      "logline": "Maya uses the ring to hack the vault\u2019s intercom, creating a diversion.",
+      "cliffhanger": "A masked figure appears on the surveillance feed.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep05/ep05_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 6,
       "episode": "ep06",
-      "title": "Episode 6",
+      "title": "Hidden Ally",
       "free": false,
-      "logline": "",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "logline": "A mysterious insider contacts Maya, offering a way out for a price.",
+      "cliffhanger": "The insider demands the drive in exchange for the code.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep06/ep06_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 7,
       "episode": "ep07",
-      "title": "Episode 7",
+      "title": "Code Exchange",
       "free": false,
-      "logline": "",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "logline": "Maya trades the data drive for the deactivation code, risking exposure.",
+      "cliffhanger": "The code triggers a secondary lockdown sequence.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep07/ep07_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 8,
       "episode": "ep08",
-      "title": "Episode 8",
+      "title": "Backstab at 40 Meters",
       "free": false,
-      "logline": "",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "logline": "Mara Voss retrieves an air-gapped drive inside a sunken yacht 40 meters down, only for Julian Vance to seal the hatch and leave her with red oxygen.",
+      "cliffhanger": "Julian seals the heavy steel hatch, leaving Mara trapped in the cabin with her oxygen strobing red.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep08/ep08_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 9,
       "episode": "ep09",
-      "title": "Episode 9",
+      "title": "Mirror Protocol",
       "free": false,
-      "logline": "",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "logline": "Trapped in the darkening hull, Mara uses a cracked dive mask reflection and The Chronos Cipher's quantum mirror to rebind the erasure target hash onto Julian.",
+      "cliffhanger": "The Chronos Cipher's countdown snaps from crimson to electric cyan and locks onto Julian's profile as Mara kicks toward the skylight.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep09/ep09_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 10,
       "episode": "ep10",
-      "title": "Episode 10",
+      "title": "Zero Hour",
       "free": false,
-      "logline": "",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "logline": "On a storm-swept harbor pier, Julian's identity and codes are wiped, but Mara's Chronos Cipher vibrates with one hour left—revealing Subject Two.",
+      "cliffhanger": "The Chronos Cipher projects a gold-and-crimson hologram reading '00:59:59 // SUBJECT 02' as the screen cuts to black.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep10/ep10_final.mp4",
+      "youtube_pending": true
     }
   ]
 }
