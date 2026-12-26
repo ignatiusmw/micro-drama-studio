@@ -714,6 +714,22 @@
             </div>
             <div class="continuity-grid" id="continuity-grid"></div>
           </section>
+
+          <section aria-labelledby="heading-compute">
+            <div class="section-head">
+              <h2 class="section-title" id="heading-compute">Inference &amp; Compute Stack</h2>
+              <p class="section-desc">Multi-provider fallback: Groq Free → Hugging Face Free → Gemini, plus Colab GPU rendering</p>
+            </div>
+            <div class="hub-banner" style="margin-bottom:0;">
+              <div>
+                <h3 class="ep-title" id="compute-provider-status" style="margin:0 0 0.25rem;">Active LLM: Auto (Groq → HF → Gemini)</h3>
+                <p class="section-desc" id="compute-provider-detail">Images: HF FLUX.1-schnell / Gemini · Video: FFmpeg Ken Burns / Colab GPU (LTX-Video) / Omni Flash</p>
+              </div>
+              <div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;">
+                <a class="btn btn--secondary" href="https://colab.research.google.com/github/ignatiusmw/micro-drama-studio/blob/main/colab/micro_drama_gpu_worker.ipynb" target="_blank" rel="noopener">Open Colab GPU Worker</a>
+              </div>
+            </div>
+          </section>
         </div>
       </section>
 
@@ -1137,6 +1153,12 @@
         const res = await fetch('./manifests/series_catalog.json');
         if (res.ok) {
           const catalog = await res.json();
+          if (catalog.provider_used || catalog.model_used) {
+            const statusEl = document.getElementById('compute-provider-status');
+            if (statusEl) {
+              statusEl.textContent = `Last Story Arc: ${catalog.provider_used || 'auto'} (${catalog.model_used || 'default'})`;
+            }
+          }
           if (Array.isArray(catalog.episodes) && catalog.episodes.length > 0) {
             activeEpisodes = catalog.episodes;
             renderSeriesHub();

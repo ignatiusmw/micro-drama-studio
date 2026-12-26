@@ -10,6 +10,25 @@ on:
         required: false
         default: ""
         type: string
+      llm_provider:
+        description: "Story Arc LLM provider"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - groq
+          - huggingface
+          - gemini
+      image_provider:
+        description: "Asset & still image provider"
+        required: true
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - huggingface
+          - gemini
       video_engine:
         description: "Video rendering engine"
         required: true
@@ -17,6 +36,7 @@ on:
         type: choice
         options:
           - ffmpeg_kenburns
+          - colab_gpu
           - omni_flash
       episodes_count:
         description: "Number of episodes to render (1-10)"
@@ -47,13 +67,22 @@ jobs:
 
       - name: Generate 10-episode series manifests
         env:
+          LLM_PROVIDER: ${{ inputs.llm_provider || 'auto' }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SERIES_PREMISE: ${{ inputs.premise || '' }}
         run: python3 .github/scripts/generate_series.py
 
       - name: Render, assemble, and upload episodes
         env:
+          IMAGE_PROVIDER: ${{ inputs.image_provider || 'auto' }}
+          TTS_PROVIDER: auto
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COLAB_GPU_URL: ${{ secrets.COLAB_GPU_URL }}
+          COLAB_WORKER_TOKEN: ${{ secrets.COLAB_WORKER_TOKEN }}
           VIDEO_ENGINE: ${{ inputs.video_engine || 'ffmpeg_kenburns' }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
