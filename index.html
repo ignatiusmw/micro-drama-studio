@@ -260,76 +260,6 @@
       margin-bottom: 1.4rem;
     }
 
-    .series-switcher-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding-bottom: 0.45rem;
-    }
-
-    .series-switcher-wrap[hidden] {
-      display: none;
-    }
-
-    .series-switcher-label {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--ink-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .series-select,
-    .series-select::picker(select) {
-      appearance: base-select;
-    }
-
-    .series-select {
-      font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--ink-primary);
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
-      padding: 0.42rem 0.7rem;
-      cursor: pointer;
-      min-width: 14rem;
-    }
-
-    .series-select:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
-
-    .series-select::picker(select) {
-      font-family: inherit;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-sm);
-      box-shadow: var(--shadow-md);
-      padding: 0.3rem;
-    }
-
-    .series-select::picker-icon {
-      color: var(--ink-secondary);
-    }
-
-    .series-select option {
-      padding: 0.45rem 0.6rem;
-      border-radius: 6px;
-      color: var(--ink-primary);
-      cursor: pointer;
-    }
-
-    .series-select option:hover {
-      background: var(--accent-soft);
-    }
-
-    .series-select option::checkmark {
-      color: var(--accent);
-    }
-
     [role="tablist"] {
       display: flex;
       gap: 0.25rem;
@@ -1060,62 +990,84 @@
       color: var(--ink-secondary);
     }
 
-    .config-row {
+    @media (prefers-reduced-motion: reduce) {
+      .photoreal-layer,
+      .card,
+      dialog {
+        transition: none !important;
+      }
+      .card {
+        transform: none !important;
+      }
+    }
+    /* Series Switcher & Storefront Glassmorphic Cinema UI */
+    .tabs-bar {
       display: flex;
+      align-items: center;
+      justify-content: space-between;
       flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 0.85rem;
+      gap: 1rem;
     }
 
-    .config-input {
-      flex: 1 1 280px;
-      padding: 0.55rem 0.75rem;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-strong);
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
+    .series-switcher-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding-bottom: 0.45rem;
+    }
+
+    .series-switcher-wrap[hidden] {
+      display: none;
+    }
+
+    .series-switcher-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .series-select {
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
       color: var(--ink-primary);
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 0.42rem 0.75rem;
+      cursor: pointer;
+      min-width: 14rem;
     }
 
-    .empty-state {
-      padding: 1.5rem;
-      border-radius: var(--radius-md);
-      background: var(--danger-soft);
-      border: 1px solid rgba(185, 28, 28, 0.25);
-      color: var(--danger);
-      font-size: 0.9rem;
-    }
-
-    /* Editorial Cinema Storefront */
     .store-hero {
       display: grid;
-      grid-template-columns: minmax(220px, 280px) 1fr;
+      grid-template-columns: minmax(210px, 260px) 1fr;
       gap: 2rem;
       align-items: center;
-      background: #111113;
-      color: #faf9f6;
+      background: rgba(11, 16, 30, 0.76);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: var(--radius-lg);
-      padding: 1.75rem;
-      box-shadow: 0 20px 40px -16px rgba(15, 23, 42, 0.28);
-      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 1.65rem;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
     }
 
     @media (max-width: 720px) {
       .store-hero {
         grid-template-columns: 1fr;
         gap: 1.25rem;
-        padding: 1.25rem;
+        padding: 1.2rem;
       }
     }
 
     .store-hero-poster {
-      position: relative;
       aspect-ratio: 9 / 16;
       border-radius: var(--radius-md);
       overflow: hidden;
-      background: #1c1c21;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5);
     }
 
     .store-hero-poster img {
@@ -1126,52 +1078,47 @@
     }
 
     .store-kicker {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
+      display: inline-block;
       font-family: var(--font-mono);
       font-size: 0.72rem;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: #fbbf24;
-      margin-bottom: 0.6rem;
+      margin-bottom: 0.5rem;
     }
 
     .store-hero-title {
-      margin: 0 0 0.65rem;
+      margin: 0 0 0.6rem;
       font-family: Georgia, "Times New Roman", serif;
       font-size: clamp(1.75rem, 3vw, 2.4rem);
       font-weight: 700;
-      letter-spacing: -0.02em;
       line-height: 1.12;
-      color: #faf9f6;
+      color: #f8fafc;
     }
 
     .store-hero-premise {
-      margin: 0 0 1.25rem;
-      font-size: 0.98rem;
+      margin: 0 0 1.2rem;
+      font-size: 0.96rem;
       line-height: 1.6;
-      color: #d4d4d8;
+      color: var(--ink-secondary);
       max-width: 56ch;
     }
 
     .store-meta-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-bottom: 1.4rem;
-      font-size: 0.8rem;
-      color: #a1a1aa;
-      font-variant-numeric: tabular-nums;
+      gap: 0.55rem;
+      margin-bottom: 1.35rem;
+      font-size: 0.78rem;
     }
 
     .store-meta-chip {
       padding: 0.25rem 0.65rem;
       border-radius: 999px;
       border: 1px solid rgba(255, 255, 255, 0.16);
-      background: rgba(255, 255, 255, 0.05);
-      color: #e4e4e7;
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--ink-primary);
     }
 
     .store-cta-row {
@@ -1181,34 +1128,15 @@
       align-items: center;
     }
 
-    .btn--cinema {
-      background: #faf9f6;
-      color: #111113;
-      border: 1px solid #faf9f6;
-    }
-
-    .btn--cinema:hover {
-      background: #f4f4f5;
-    }
-
     .btn--amber {
-      background: #d97706;
-      color: #ffffff;
-      border: 1px solid #d97706;
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #0b101e;
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      font-weight: 700;
     }
 
     .btn--amber:hover {
-      background: #b45309;
-    }
-
-    .btn--ghost-dark {
-      background: transparent;
-      color: #faf9f6;
-      border: 1px solid rgba(255, 255, 255, 0.28);
-    }
-
-    .btn--ghost-dark:hover {
-      background: rgba(255, 255, 255, 0.08);
+      filter: brightness(1.08);
     }
 
     .bundle-strip {
@@ -1218,10 +1146,10 @@
       justify-content: space-between;
       gap: 1rem;
       padding: 1.15rem 1.4rem;
-      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
-      border: 1px solid rgba(180, 83, 9, 0.25);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(99, 102, 241, 0.14));
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(251, 191, 36, 0.35);
       border-radius: var(--radius-md);
-      box-shadow: var(--shadow-sm);
     }
 
     .bundle-title {
@@ -1229,13 +1157,13 @@
       font-family: Georgia, "Times New Roman", serif;
       font-size: 1.1rem;
       font-weight: 700;
-      color: #111113;
+      color: #fef3c7;
     }
 
     .bundle-sub {
       margin: 0;
-      font-size: 0.86rem;
-      color: #57534e;
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
     }
 
     .bundle-price-group {
@@ -1247,7 +1175,7 @@
 
     .price-strike {
       font-size: 0.9rem;
-      color: #78716c;
+      color: var(--ink-muted);
       text-decoration: line-through;
       font-variant-numeric: tabular-nums;
     }
@@ -1255,7 +1183,7 @@
     .price-now {
       font-size: 1.35rem;
       font-weight: 800;
-      color: #111113;
+      color: #fbbf24;
       font-variant-numeric: tabular-nums;
     }
 
@@ -1266,19 +1194,19 @@
     }
 
     .movie-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
+      background: rgba(11, 16, 30, 0.72);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       border-radius: var(--radius-md);
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      transition: transform 0.18s ease, border-color 0.18s ease;
     }
 
     .movie-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
+      transform: translateY(-3px);
+      border-color: rgba(251, 191, 36, 0.45);
     }
 
     .movie-poster-wrap {
@@ -1286,7 +1214,7 @@
       aspect-ratio: 9 / 16;
       max-height: 410px;
       width: 100%;
-      background: #111113;
+      background: #070a12;
       overflow: hidden;
     }
 
@@ -1301,12 +1229,11 @@
       position: absolute;
       inset: auto 0 0 0;
       padding: 2.2rem 1rem 0.9rem;
-      background: linear-gradient(180deg, transparent 0%, rgba(17, 17, 19, 0.88) 100%);
+      background: linear-gradient(180deg, transparent 0%, rgba(7, 10, 18, 0.92) 100%);
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
       gap: 0.5rem;
-      color: #faf9f6;
     }
 
     .movie-badge {
@@ -1317,16 +1244,16 @@
       text-transform: uppercase;
       padding: 0.22rem 0.55rem;
       border-radius: 6px;
-      background: rgba(17, 17, 19, 0.75);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(7, 10, 18, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.2);
       color: #fbbf24;
     }
 
     .movie-price-tag {
       font-weight: 800;
       font-size: 0.92rem;
+      color: #f8fafc;
       font-variant-numeric: tabular-nums;
-      color: #faf9f6;
     }
 
     .movie-body {
@@ -1342,12 +1269,12 @@
       font-family: Georgia, "Times New Roman", serif;
       font-size: 1.2rem;
       font-weight: 700;
-      color: var(--ink-primary);
+      color: #f8fafc;
     }
 
     .movie-premise {
       margin: 0;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       color: var(--ink-secondary);
       line-height: 1.5;
       flex: 1;
@@ -1357,20 +1284,20 @@
       display: flex;
       gap: 0.55rem;
       flex-wrap: wrap;
-      padding-top: 0.35rem;
-      border-top: 1px solid var(--border-hairline);
+      padding-top: 0.45rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
     }
 
     /* Native Modal Episode Player */
     dialog.player-dialog {
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: var(--radius-lg);
-      background: #111113;
-      color: #faf9f6;
+      background: #0b101e;
+      color: #f8fafc;
       padding: 0;
       max-width: min(92vw, 760px);
       width: 100%;
-      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.65);
     }
 
     dialog.player-dialog:modal {
@@ -1378,8 +1305,8 @@
     }
 
     dialog.player-dialog::backdrop {
-      background: rgba(9, 9, 11, 0.72);
-      backdrop-filter: blur(4px);
+      background: rgba(5, 8, 16, 0.78);
+      backdrop-filter: blur(6px);
       overflow: hidden;
       overscroll-behavior: contain;
     }
@@ -1420,10 +1347,10 @@
       inset: auto 0.75rem 0.9rem;
       padding: 0.55rem 0.75rem;
       border-radius: 8px;
-      background: rgba(17, 17, 19, 0.84);
+      background: rgba(7, 10, 18, 0.86);
       border: 1px solid rgba(255, 255, 255, 0.14);
-      font-size: 0.86rem;
-      color: #faf9f6;
+      font-size: 0.85rem;
+      color: #f8fafc;
       text-align: center;
     }
 
@@ -1444,12 +1371,12 @@
       margin: 0;
       font-family: Georgia, "Times New Roman", serif;
       font-size: 1.35rem;
-      color: #faf9f6;
+      color: #f8fafc;
     }
 
     .player-close {
       background: rgba(255, 255, 255, 0.08);
-      color: #faf9f6;
+      color: #f8fafc;
       border: 1px solid rgba(255, 255, 255, 0.2);
       border-radius: 8px;
       padding: 0.35rem 0.65rem;
@@ -1470,8 +1397,8 @@
       list-style: none;
       display: grid;
       gap: 0.45rem;
-      font-size: 0.85rem;
-      color: #d4d4d8;
+      font-size: 0.84rem;
+      color: #cbd5e1;
     }
 
     .player-dialogue-list li {
@@ -1479,17 +1406,6 @@
       border-radius: 8px;
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .photoreal-layer,
-      .card,
-      dialog {
-        transition: none !important;
-      }
-      .card {
-        transform: none !important;
-      }
     }
   </style>
 </head>
@@ -1529,14 +1445,12 @@
     <div class="tabs-bar">
       <div role="tablist" aria-label="Studio workspace views">
         <button type="button" role="tab" id="tab-storefront" aria-selected="true">Storefront</button>
-        <button type="button" role="tab" id="tab-series-hub" aria-selected="false">Episodes (1–10)</button>
-        <button type="button" role="tab" id="tab-storyboard" aria-selected="false">Storyboard &amp; Studio</button>
+        <button type="button" role="tab" id="tab-storyboard" aria-selected="false">3D Deck &amp; Storyboard</button>
+        <button type="button" role="tab" id="tab-series-hub" aria-selected="false">Series Hub (Ep 1–10)</button>
       </div>
       <div class="series-switcher-wrap" id="series-switcher-wrap" hidden>
         <label for="series-switcher" class="series-switcher-label">Series</label>
-        <select id="series-switcher" name="series" class="series-select">
-          <button type="button"><selectedcontent></selectedcontent></button>
-        </select>
+        <select id="series-switcher" name="series" class="series-select"></select>
       </div>
     </div>
 
@@ -1556,7 +1470,7 @@
         </div>
       </section>
 
-      <!-- Storyboard Panel -->
+      <!-- Storyboard & 3D Command Deck Panel -->
       <section role="tabpanel" id="panel-storyboard" aria-labelledby="tab-storyboard" hidden="until-found" tabindex="0">
         <div class="panel-inner">
           <div id="manifest-error" class="empty-state" hidden></div>
@@ -1740,6 +1654,76 @@
     </main>
   </div>
 
+  <!-- Native Accessible Modal 1: Entertaining Lore Dossier -->
+  <dialog id="lore-dialog" closedby="any" aria-labelledby="lore-title">
+    <div class="dialog-hero">
+      <div class="dialog-hero-inner">
+        <div>
+          <span class="eyebrow">Classified Production Bible</span>
+          <h1 id="lore-title" style="margin:0.15rem 0 0;font-size:1.15rem;">Silent Vault — Lore &amp; Dossiers</h1>
+        </div>
+        <form method="dialog">
+          <button value="close" autofocus class="btn btn--secondary">Close</button>
+        </form>
+      </div>
+    </div>
+    <div class="dialog-body">
+      <p style="margin:0;color:var(--ink-secondary);">
+        Welcome to the 44th floor. Every frame of <strong style="color:var(--ink-primary);">Silent Vault</strong> is shot in razor-sharp 9:16 verticality—because conspiracies look taller when you can't see what's lurking to the left or right.
+      </p>
+      <div class="lore-grid">
+        <div class="lore-card">
+          <h2>Maya Chen (@char_a)</h2>
+          <p>Ex-incident responder who found a titanium ring in her mailbox. Rule #1: never put unidentified hardware on your finger. She did it anyway. Classic Episode 1 energy.</p>
+        </div>
+        <div class="lore-card">
+          <h2>Lucas Reed (@char_b)</h2>
+          <p>Sells museum-grade forged provenance by day, guards a penthouse vault by night. Claims the ring is his. Also claims his tuxedo is "bullet-resistant."</p>
+        </div>
+      </div>
+      <div class="lore-card" style="border-color:rgba(99,102,241,0.4);background:var(--accent-soft);">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.4rem;">
+          <strong style="color:#a5b4fc;">🔒 Intercepted Ring Telemetry (Spoilers!)</strong>
+          <button type="button" id="decrypt-lore-btn" class="btn btn--primary" style="padding:0.25rem 0.6rem;font-size:0.75rem;">Decrypt Note</button>
+        </div>
+        <p id="encrypted-lore-text" style="font-family:var(--font-mono);font-size:0.76rem;color:var(--ink-secondary);">
+          0x4B 0x45 0x59 :: [ENCRYPTED — CLICK DECRYPT TO REVEAL EPISODE 7 TWIST]
+        </p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Accessible Modal 2: Director's Field Guide (Help) -->
+  <dialog id="help-dialog" closedby="any" aria-labelledby="help-title">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.75rem;padding:1.1rem 1.25rem;border-bottom:1px solid var(--border-hairline);">
+      <div>
+        <span class="eyebrow">Zero-Build Survival Manual</span>
+        <h1 id="help-title" style="margin:0.15rem 0 0;font-size:1.15rem;">Director's Field Guide</h1>
+      </div>
+      <form method="dialog">
+        <button value="close" autofocus class="btn btn--secondary">Got It</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <div class="lore-card">
+        <h2>1. Story Arc (10 Episodes, Zero Filler)</h2>
+        <p>Episodes 1–3 hook the viewer for free. Episodes 4–9 resolve the prior cliffhanger in under 5 seconds and immediately drop a worse problem on Maya's head.</p>
+      </div>
+      <div class="lore-card">
+        <h2>2. Nano Banana Asset Sheets</h2>
+        <p>Lock <code>@char_a</code>, <code>@char_b</code>, and <code>@prop_1</code> before rolling cameras. Otherwise Maya's jacket changes color mid-elevator ride and continuity nerds riot.</p>
+      </div>
+      <div class="lore-card">
+        <h2>3. Veo 9:16 Prompts &amp; Voice Stems</h2>
+        <p>Every manifest MUST stay strictly <code>"9:16"</code>. Blank-video <code>.mp4</code> stems in <code>continuity/</code> keep Lucas sounding like Lucas even when vault alarms blare.</p>
+      </div>
+      <div class="lore-card">
+        <h2>4. Controls Cheat-Sheet</h2>
+        <p><strong>3D Ring:</strong> Drag to orbit, click <em>Pulse Ring</em> to trigger the silent alarm. <strong>Tension Chart:</strong> Click any episode node. <strong>Timeline:</strong> Click or press <em>Play Preview</em> to scrub dialogue.</p>
+      </div>
+    </div>
+  </dialog>
+
   <dialog id="player-dialog" class="player-dialog" closedby="any" aria-labelledby="player-title">
     <div class="player-shell">
       <div class="player-stage" id="player-stage"></div>
@@ -1753,7 +1737,7 @@
             <button type="submit" class="player-close" autofocus aria-label="Close player">Close</button>
           </form>
         </div>
-        <p class="movie-premise" id="player-logline" style="color:#d4d4d8;flex:0;"></p>
+        <p class="movie-premise" id="player-logline" style="flex:0;"></p>
         <div class="player-scene-pills" id="player-scene-pills"></div>
         <ul class="player-dialogue-list" id="player-dialogue-list"></ul>
         <div class="store-cta-row" id="player-cta-row"></div>
@@ -2475,6 +2459,8 @@
     }
 
     let activeSeriesBase = './manifests';
+    let seriesIndexData = null;
+    let activeSeriesSlug = 'midnight-express';
 
     async function loadManifest(epId = 'ep01') {
       const errorEl = document.getElementById('manifest-error');
@@ -2520,9 +2506,6 @@
     }
 
     // --- Series Hub, Storefront & Stripe Payment Link Gating ---
-    let seriesIndexData = null;
-    let activeSeriesSlug = 'midnight-express';
-
     function getUnlockMap() {
       try {
         return JSON.parse(localStorage.getItem(STORAGE_UNLOCK_MAP_KEY) || '{}');
@@ -2561,8 +2544,6 @@
       }
     }
 
-    let activeEpisodes = [...SERIES_EPISODES];
-
     function renderPlayerScene(manifest, sceneIdx, fallbackPoster) {
       const stage = document.getElementById('player-stage');
       const dialogueList = document.getElementById('player-dialogue-list');
@@ -2588,7 +2569,6 @@
       };
       stage.appendChild(img);
 
-      // Probe local clip asynchronously; upgrade stage to live video if present
       fetch(clipSrc, { method: 'HEAD' }).then((res) => {
         if (res.ok) {
           const vid = document.createElement('video');
@@ -2613,7 +2593,7 @@
       scenes.forEach((sc, idx) => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = `btn ${idx === sceneIdx ? 'btn--amber' : 'btn--ghost-dark'}`;
+        btn.className = `btn ${idx === sceneIdx ? 'btn--amber' : 'btn--secondary'}`;
         btn.textContent = `Scene ${idx + 1}: ${sc.title || sc.id}`;
         btn.addEventListener('click', () => renderPlayerScene(manifest, idx, fallbackPoster));
         pills.appendChild(btn);
@@ -2657,7 +2637,6 @@
       }
     }
 
-    // Light-dismiss fallback for browsers without <dialog closedby="any">
     const playerDialog = document.getElementById('player-dialog');
     if (playerDialog && !('closedBy' in HTMLDialogElement.prototype)) {
       playerDialog.addEventListener('click', (event) => {
@@ -2695,11 +2674,11 @@
               <span class="store-meta-chip">Ep 1–3 Free · Instant Digital Unlock</span>
             </div>
             <div class="store-cta-row">
-              <button type="button" class="btn btn--cinema" id="hero-watch-btn">Watch Ep 01 Free</button>
+              <button type="button" class="btn btn--primary" id="hero-watch-btn">Watch Ep 01 Free</button>
               ${featuredUnlocked
                 ? `<span class="pill pill--ok">Full Season Unlocked</span>`
                 : `<a class="btn btn--amber" href="${featured.stripe_link || DEFAULT_STRIPE_LINK}" rel="noopener">Unlock Season 1 — ${featuredPrice}</a>`}
-              <button type="button" class="btn btn--ghost-dark" id="hero-episodes-btn">Browse All Episodes</button>
+              <button type="button" class="btn btn--secondary" id="hero-deck-btn">Inspect 3D Deck</button>
             </div>
           </div>
         </article>
@@ -2708,8 +2687,8 @@
       document.getElementById('hero-watch-btn')?.addEventListener('click', () => {
         openEpisodePlayer(featured.base_path, 'ep01', featured);
       });
-      document.getElementById('hero-episodes-btn')?.addEventListener('click', () => {
-        selectTab(document.getElementById('tab-series-hub'), true);
+      document.getElementById('hero-deck-btn')?.addEventListener('click', () => {
+        selectTab(document.getElementById('tab-storyboard'), true);
       });
 
       const bundle = seriesIndexData.bundle;
@@ -2726,7 +2705,7 @@
               <span class="price-now">$${Number(bundle.price_usd || 9.99).toFixed(2)}</span>
               ${allUnlocked
                 ? `<span class="pill pill--ok">All-Access Active</span>`
-                : `<a class="btn btn--primary" href="${bundle.stripe_link}" rel="noopener">Get All-Access Pass</a>`}
+                : `<a class="btn btn--amber" href="${bundle.stripe_link}" rel="noopener">Get All-Access Pass</a>`}
             </div>
           </div>
         `;
@@ -2769,6 +2748,7 @@
           loadManifest('ep01');
           selectTab(document.getElementById('tab-series-hub'), true);
         });
+        attach3DTilt(card);
         grid.appendChild(card);
       });
     }
@@ -2829,6 +2809,7 @@
         card.querySelector('[data-play-ep]')?.addEventListener('click', () => {
           openEpisodePlayer(activeEntry?.base_path || 'manifests', epId, activeEntry);
         });
+        attach3DTilt(card);
         grid.appendChild(card);
       });
     }
@@ -2897,6 +2878,18 @@
       }
     }
 
+    // --- Lore Decryption Toggle ---
+    const decryptBtn = document.getElementById('decrypt-lore-btn');
+    const loreText = document.getElementById('encrypted-lore-text');
+    let decrypted = false;
+    decryptBtn.addEventListener('click', () => {
+      decrypted = !decrypted;
+      decryptBtn.textContent = decrypted ? 'Re-Encrypt' : 'Decrypt Note';
+      loreText.textContent = decrypted
+        ? 'DECODED: The Titanium Ring wasn’t mailed by Lucas—it was keyed to Maya’s pulse three years before she was hired. The vault isn’t protecting art; it’s protecting her erased memory.'
+        : '0x4B 0x45 0x59 :: [ENCRYPTED — CLICK DECRYPT TO REVEAL EPISODE 7 TWIST]';
+    });
+
     document.getElementById('save-stripe-link-btn').addEventListener('click', () => {
       const val = document.getElementById('stripe-link-input').value.trim();
       if (val) {
@@ -2919,6 +2912,9 @@
 
     syncStripeUnlock();
     renderSeriesHub();
+    renderTensionChart();
+    updateEpisodeReadout();
+    drawTimeline();
     await loadSeriesIndex();
     loadSeriesCatalog();
     loadManifest();
