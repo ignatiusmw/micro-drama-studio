@@ -1,97 +1,97 @@
 {
-  "series_title": "The Deadman Key",
-  "premise": "Trapped inside a sealed 88th-floor sky-vault during a blackout, a forensic authenticator and a ruthless security director race to unlock a ticking cipher vial holding a billionaire's murder ledger.",
-  "generated_at": "2026-12-26T15:25:50Z",
+  "series_title": "The Sunken Zero",
+  "premise": "A cyber-forensics diver recovers a drowned billionaire's encrypted watch that counts down to her own erasure.",
+  "generated_at": "2026-12-26T15:45:36Z",
   "aspect": "9:16",
   "episodes": [
     {
       "ep": 1,
       "episode": "ep01",
-      "title": "Lockdown Protocol",
+      "title": "Cold Recovery",
       "free": true,
-      "logline": "A citywide blackout seals the 88th-floor sky-vault around Elena and Julian just as she pulls the glowing cipher vial from a shattered plinth.",
-      "cliffhanger": "The vial flips from amber to pulsing crimson as an unseen ten-minute countdown begins.",
-      "youtube_url": "https://youtube.com/shorts/ND96mcs0U-c"
+      "logline": "Deep in a wrecked yacht, Mara pulls an encrypted watch off a billionaire's corpse\u2014and it locks onto her retina.",
+      "cliffhanger": "The watch flashes a ten-hour crimson countdown beside Mara's own freshly timestamped death certificate.",
+      "youtube_url": ""
     },
     {
       "ep": 2,
       "episode": "ep02",
-      "title": "Blood On Glass",
+      "title": "Identity Drift",
       "free": true,
-      "logline": "Elena deciphers a familiar serial ring etched into the vial while Julian reveals what it takes to open the blast doors.",
-      "cliffhanger": "The vault glass monitor flickers back to life showing a fresh body slumped in the express elevator.",
-      "youtube_url": "https://youtube.com/shorts/NYX61wIJfIU"
+      "logline": "Back in her dockside lab, Mara watches every digital trace of her life erase in real time as a dead man calls her.",
+      "cliffhanger": "The drowned billionaire speaks live on her encrypted screen and tells her to look behind her.",
+      "youtube_url": ""
     },
     {
       "ep": 3,
       "episode": "ep03",
-      "title": "False Witness",
+      "title": "Ghost on the Pier",
       "free": true,
-      "logline": "A struggle for the vial exposes Julian's hidden second keycard, until the vial projects a terrifying accusation.",
-      "cliffhanger": "The glowing quartz core projects Elena's own face labeled as the vault's primary intruder.",
+      "logline": "Julian Vance steps out of the harbor fog alive, demanding the watch before claiming Mara is already inside its code.",
+      "cliffhanger": "Julian reveals Mara's own DNA locked the countdown hours before she ever entered the water.",
       "youtube_url": ""
     },
     {
       "ep": 4,
       "episode": "ep04",
-      "title": "The Mirror Code",
+      "title": "Blood in the Firmware",
       "free": false,
-      "logline": "Elena proves the incriminating hologram was forged from her archive login while Julian uncovers a live rooftop comms link.",
-      "cliffhanger": "A distorted voice crackles through the terminal warning that only one keycard walks out alive.",
+      "logline": "Inside an abandoned harbor server cage, Mara cracks layer one of the watch and uncovers her dead father's encryption key.",
+      "cliffhanger": "Mara's personal clearance stamp sits directly on the sabotage order that sank Julian's yacht.",
       "youtube_url": ""
     },
     {
       "ep": 5,
       "episode": "ep05",
-      "title": "Zero Oxygen",
+      "title": "Deepfake Warrant",
       "free": false,
-      "logline": "Breath turns to mist as vault temperature plunges, letting Elena expose a hidden thermal ledger across the glass.",
-      "cliffhanger": "Julian's own name glows at the very top of the billionaire's elimination list.",
+      "logline": "Autonomous harbor drones lock onto Mara after the watch spoofs her biometrics onto the yacht bombing.",
+      "cliffhanger": "Trapped on a steel gantry, Mara threatens to shatter the quantum core if Julian plays her.",
       "youtube_url": ""
     },
     {
       "ep": 6,
       "episode": "ep06",
-      "title": "Two Keycards",
+      "title": "The Vault Key",
       "free": false,
-      "logline": "Julian confesses he was hired to erase the vault before midnight and hands over his override chip to stabilize the core.",
-      "cliffhanger": "Syncing the chip wakes a silent armed alarm blinking across the penthouse ceiling.",
+      "logline": "Hiding inside a sealed decompression chamber, they decrypt layer two and realize erasure isn't only digital.",
+      "cliffhanger": "The watch links directly to Mara's neural dive-link implant, set to fry her cortex at zero.",
       "youtube_url": ""
     },
     {
       "ep": 7,
       "episode": "ep07",
-      "title": "Amber Fracture",
+      "title": "Blackmail Tide",
       "free": false,
-      "logline": "Overheated from the override surge, the cipher vial starts cracking open while leaking luminescent vapor.",
-      "cliffhanger": "Wedged inside the fractured steel ring lies a platinum micro-blade still wet with dark ink.",
+      "logline": "Mara pulls a buried ledger proving Julian funded Project Erasure to wipe inconvenient whistleblowers.",
+      "cliffhanger": "She finds Julian's personal thumbprint on the very order that erased her father.",
       "youtube_url": ""
     },
     {
       "ep": 8,
       "episode": "ep08",
-      "title": "Architect's Voice",
+      "title": "Backstab at 40 Meters",
       "free": false,
-      "logline": "The micro-blade unlocks a final voice recording from the dead billionaire explaining why both of them were sealed inside.",
-      "cliffhanger": "His last recorded words warn that the true killer is listening through the overhead vent.",
+      "logline": "Returning to the sunken yacht for the physical drive, Mara retrieves the key\u2014and Julian seals her inside.",
+      "cliffhanger": "Flooding fast with red-line oxygen, Mara watches Julian kick off into the dark holding the drive.",
       "youtube_url": ""
     },
     {
       "ep": 9,
       "episode": "ep09",
-      "title": "Shatter Point",
+      "title": "Mirror Protocol",
       "free": false,
-      "logline": "Tactical red lasers pierce the rainy skyline glass as exterior drones lock straight onto the fractured vial.",
-      "cliffhanger": "Elena raises the glowing vial against the cracked window threatening to wipe the ledger into the storm.",
+      "logline": "With minutes before suffocation and neural wipe, Mara hacks the watch's quantum key using a cached biometric fragment.",
+      "cliffhanger": "She flips the erasure target hash from her own identity straight onto Julian Vance.",
       "youtube_url": ""
     },
     {
       "ep": 10,
       "episode": "ep10",
-      "title": "Dawn Override",
+      "title": "Zero Hour",
       "free": false,
-      "logline": "As sunrise breaks through the storm, Elena leaks the ledger live, hands Julian an empty decoy, and crosses the skybridge.",
-      "cliffhanger": "Minutes after federal sirens flood the vault, her phone pings that an identical second vial just activated across the harbor.",
+      "logline": "Mara breaches the stormy pier as Julian's entire empire vanishes\u2014only for the watch to trigger a terrifying second clock.",
+      "cliffhanger": "The watch reboots to 00:59:59 with a blinking label reading 'SUBJECT TWO.'",
       "youtube_url": ""
     }
   ]

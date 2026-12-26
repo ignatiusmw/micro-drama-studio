@@ -1,5 +1,5 @@
 [Script Info]
-Title: The Deadman Key - ep02
+Title: The Sunken Zero - ep02
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
@@ -10,6 +10,6 @@ Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:01.80,0:00:06.00,Default,@char_a,0,0,0,,That serial number matches my missing sister's biometric clearance.
-Dialogue: 0,0:00:08.20,0:00:11.30,Default,@char_b,0,0,0,,Only the owner's thumbprint releases these vault doors.
-Dialogue: 0,0:00:11.90,0:00:14.80,Default,@char_a,0,0,0,,Then we're dead. He's lying inside that elevator.
+Dialogue: 0,0:00:00.60,0:00:04.00,Default,Mara Voss,0,0,0,,My accounts, passport, birth record—all wiping live.
+Dialogue: 0,0:00:04.50,0:00:07.50,Default,Mara Voss,0,0,0,,Who's routing through Vance's dead satellite?
+Dialogue: 0,0:00:08.70,0:00:13.90,Default,Julian Vance,0,0,0,,Stop fighting the wipe, Mara. Look behind you.

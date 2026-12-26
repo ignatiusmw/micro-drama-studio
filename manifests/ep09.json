@@ -1,61 +1,60 @@
 {
-  "series_title": "The Deadman Key",
+  "series_title": "The Sunken Zero",
   "episode": "ep09",
-  "episode_title": "Shatter Point",
+  "episode_title": "Mirror Protocol",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Elena Vance",
-      "role": "Lead Forensic Authenticator",
+      "name": "Mara Voss",
+      "role": "Cyber-forensics salvage diver fighting to stop her total erasure",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus sharp headshot of a poised 32-year-old female forensic authenticator, sleek dark chin-length bob, sharp hazel eyes, subtle obsidian ear cuff, tailored charcoal silk blazer over a black mock-neck top, slim tapered trousers, minimalist dark leather ankle boots, photorealistic editorial lighting, consistent facial structure and wardrobe across all angles, 8k detail."
+      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Mara Voss, athletic woman in her early 30s with sharp intense eyes, damp short dark bob hair, weathered matte-charcoal neoprene drysuit with glowing cyan chest-rig telemetry straps, rugged forearm dive slate, subtle scar across left eyebrow, hyper-realistic skin texture, cinematic cool key light, consistent proportions, 8k photorealistic."
     },
     "@char_b": {
-      "name": "Julian Mercer",
-      "role": "Vault Security Director",
+      "name": "Julian Vance",
+      "role": "Presumed-dead tech billionaire entangled in Project Erasure",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus crisp headshot of a composed 38-year-old male security director, short tousled dark hair, light silver-flecked stubble, calm intense steel-gray eyes, tailored midnight-navy cashmere turtleneck under an architectural black wool overcoat, sleek titanium dress watch, slim dark trousers and polished derby shoes, photorealistic cinematic studio lighting, identical likeness across all angles, 8k detail."
+      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Julian Vance, charismatic man in his mid-40s with silver temples, cold amber eyes, trimmed stubble, tailored midnight-navy waterproof trench coat over a black ribbed turtleneck, subtle metallic cybernetic suture behind left ear, leather gloves, sharp architectural lighting, hyper-realistic textures, consistent proportions, 8k photorealistic."
     },
     "@prop_1": {
-      "name": "The Obsidian Cipher Vial",
-      "role": "Signature Encrypted Microfluidic Key & Ledger",
+      "name": "The Chronos Cipher",
+      "role": "Encrypted titanium dive watch counting down to biometric erasure",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana technical prop reference sheet, matte dark graphite studio surface, multi-angle ortho views (upright front, 45-degree hero, top-down cap, exploded twist-open detail) of a sleek handheld hexagonal cryovial crafted from brushed dark titanium and smoked quartz glass, laser-etched micro-serial ring around the base, glowing amber microfluidic filament core pulsing softly inside, subtle cyan micro-LED timer readout on the collar, photorealistic macro product photography, specular rim highlights, ultra-sharp 8k."
+      "prompt": "Nano Banana hero prop turnaround sheet on dark matte studio background, macro front, side, angled top, and exploded-detail views of The Chronos Cipher: heavy brushed-titanium deep-sea dive watch fused with a glowing quantum micro-core, cracked sapphire crystal, salt corrosion in knurled bezel, projecting a razor-sharp crimson holographic countdown timer and wireframe eye-scan grid above the dial, photorealistic industrial cyber-thriller prop, dramatic rim lighting, 8k."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Laser Sweep",
+      "title": "Cracked Visor",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b",
         "@char_a",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 Veo high-adrenaline thriller shot. Sharp crimson laser beams stab straight through the rain-pelted 88th-floor curtain wall as silhouette rotors pulse dimly outside in the storm fog. @char_b slams @char_a down into cover behind the reinforced obsidian plinth, shielding @prop_1 beneath his wool coat as glass pings and fractures overhead.",
+      "prompt": "Vertical 9:16 poetic high-stakes shot underwater inside the rapidly darkening hull. @char_a angles @prop_1 straight against a jagged crack on her dive mask reflection, cyan telemetry sparks jumping between her forearm slate and the crimson watch core as water bubbles race past her face. Extreme macro light refractions, hypnotic pulsing red-and-cyan balance.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
+          "speaker": "Mara Voss",
           "start_sec": 0.6,
-          "end_sec": 3.3,
-          "line": "Get down! Extraction drones just locked onto the vial."
+          "end_sec": 3.8,
+          "line": "Quantum mirror only needs one living biometric match."
         },
         {
-          "speaker": "@char_a",
-          "start_sec": 4.0,
-          "end_sec": 6.9,
-          "line": "The drop hatch beneath this plinth. Help me lift."
+          "speaker": "Mara Voss",
+          "start_sec": 4.2,
+          "end_sec": 7.5,
+          "line": "Hope you didn't wipe your own backup, Julian."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Leverage",
+      "title": "Hash Inversion",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -65,13 +64,13 @@
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 Veo breathtaking heroic silhouette shot. Standing upright directly in the crossfire of glowing red laser beams cutting through floating glass dust, @char_a holds @prop_1 high beside the spiderwebbed panoramic window. Her face is stark amber and slate steel, unflinching and commanding against towering storm clouds.",
+      "prompt": "Vertical 9:16 explosive surge shot underwater. @char_a jams her thumb onto the glowing crown of @prop_1; the spinning holographic timer snaps instantaneously from crimson to blinding electric cyan before locking back onto crimson with a new silhouette profile. Shockwave bubbles blast outward as she kicks hard toward a jagged skylight above.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 1.8,
-          "end_sec": 6.1,
-          "line": "Drop the weapon or I shatter eighty million secrets right now."
+          "speaker": "Mara Voss",
+          "start_sec": 1.2,
+          "end_sec": 6.2,
+          "line": "Rebinding target hash. Your turn to disappear."
         }
       ]
     }

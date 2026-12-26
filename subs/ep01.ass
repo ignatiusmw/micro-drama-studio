@@ -1,5 +1,5 @@
 [Script Info]
-Title: The Deadman Key - ep01
+Title: The Sunken Zero - ep01
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
@@ -10,6 +10,6 @@ Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:02.40,0:00:05.80,Default,@char_a,0,0,0,,Power just died. That means someone triggered the deadman vault.
-Dialogue: 0,0:00:08.10,0:00:11.00,Default,@char_b,0,0,0,,Drop the vial, Elena. Air scrubbers just went offline.
-Dialogue: 0,0:00:11.70,0:00:14.60,Default,@char_a,0,0,0,,Look closer. It just started a ten-minute countdown.
+Dialogue: 0,0:00:00.80,0:00:03.80,Default,Mara Voss,0,0,0,,Corpse is cold, but his watch is still broadcasting.
+Dialogue: 0,0:00:04.40,0:00:07.40,Default,Mara Voss,0,0,0,,Wait—that's my retina. Why's it counting down?
+Dialogue: 0,0:00:09.00,0:00:13.70,Default,Mara Voss,0,0,0,,Ten hours until Mara Voss never existed.
