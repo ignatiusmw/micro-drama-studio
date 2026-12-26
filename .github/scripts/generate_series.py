@@ -42,7 +42,7 @@ def main() -> None:
         print("Error: GEMINI_API_KEY is required.", file=sys.stderr)
         sys.exit(1)
 
-    client = genai.Client(api_key=api_key)
+    import urllib.request
 
     prompt = f"""
 You are a vertical 9:16 micro-drama showrunner.
@@ -61,11 +61,23 @@ Create a complete 10-episode Season 1 micro-drama JSON object with:
 Return ONLY valid JSON. No markdown fences.
 """
 
-    resp = client.interactions.create(
-        model="gemini-helium",
-        input=prompt,
+    payload = json.dumps({"model": "gemini-helium", "input": prompt}).encode("utf-8")
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1/interactions?key={api_key}",
+        data=payload,
+        headers={"Content-Type": "application/json"},
+        method="POST",
     )
-    raw = resp.output_text.strip()
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        res_json = json.loads(resp.read().decode("utf-8"))
+
+    raw = ""
+    for step in res_json.get("steps", []):
+        if step.get("type") == "model_output":
+            for item in step.get("content", []):
+                if item.get("type") == "text" and item.get("text"):
+                    raw += item["text"]
+    raw = raw.strip()
     if raw.startswith("```"):
         raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.DOTALL).strip()
     data = json.loads(raw)
