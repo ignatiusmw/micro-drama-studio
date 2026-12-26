@@ -285,6 +285,18 @@ def _camera_filter(scene_idx: int, frames: int) -> str:
     return f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{zp},eq=contrast=1.06:saturation=1.08,vignette=PI/4,format=yuv420p"
 
 
+def _resolve_speaker_key(speaker: str, assets: dict | None) -> str:
+    if speaker in VOICE_MAP:
+        return speaker
+    s_low = (speaker or "").strip().lower()
+    if assets:
+        for key, meta in assets.items():
+            name = (meta.get("name") or "").strip().lower()
+            if name and (name == s_low or s_low in name or name in s_low):
+                return key if key in VOICE_MAP else "@char_a"
+    return "@char_b" if any(w in s_low for w in ("kade", "julian", "agent", "he", "mr.")) else "@char_a"
+
+
 def render_kenburns_scene(
     ep_id: str,
     scene: dict,
@@ -293,6 +305,7 @@ def render_kenburns_scene(
     tts_provider: str = "auto",
     series_slug: str = "",
     scene_idx: int = 0,
+    assets: dict | None = None,
 ) -> None:
     sid = scene["id"]
     dur = int(scene.get("duration_sec", 8))
@@ -328,7 +341,7 @@ def render_kenburns_scene(
         line = (dw.get("line") or "").strip()
         if not line:
             continue
-        speaker = dw.get("speaker") or "@char_a"
+        speaker = _resolve_speaker_key(dw.get("speaker") or "@char_a", assets)
         start_sec = max(0.0, float(dw.get("start_sec", 0.0)))
         wav_path = Path(f"/tmp/{ep_id}_{sid}_w{w_idx}.audio")
         if generate_tts(line, wav_path, provider_mode=tts_provider, speaker=speaker) and wav_path.exists():
@@ -522,6 +535,7 @@ def main() -> None:
                 ep_id, scene, out_mp4,
                 image_provider=image_provider, tts_provider=tts_provider,
                 series_slug=series_slug, scene_idx=scene_idx,
+                assets=manifest.get("assets"),
             )
         print(f"Rendered {out_mp4} using {engine} (image={image_provider}, tts={tts_provider})", flush=True)
 

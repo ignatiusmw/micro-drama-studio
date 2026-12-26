@@ -1186,35 +1186,65 @@
     .series-switcher-wrap {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      padding-bottom: 0.45rem;
+      gap: 0.55rem;
+      padding: 0.28rem 0.4rem 0.28rem 0.45rem;
+      margin-bottom: 0.35rem;
       max-width: 100%;
-      flex-wrap: wrap;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(241, 245, 255, 0.82));
+      backdrop-filter: blur(18px) saturate(180%);
+      -webkit-backdrop-filter: blur(18px) saturate(180%);
+      border: 1px solid rgba(99, 102, 241, 0.22);
+      border-radius: 999px;
+      box-shadow: 0 8px 24px -8px rgba(15, 23, 42, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .series-switcher-wrap:hover,
+    .series-switcher-wrap:focus-within {
+      border-color: rgba(79, 70, 229, 0.48);
+      box-shadow: 0 10px 28px -8px rgba(79, 70, 229, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.95);
     }
     .series-switcher-wrap[hidden] {
       display: none;
     }
+    .series-switcher-thumb {
+      width: 24px;
+      height: 34px;
+      border-radius: 6px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.18);
+      background: #0f172a;
+    }
     .series-switcher-label {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--ink-muted);
+      font-size: 0.68rem;
+      font-weight: 800;
+      color: #4f46e5;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.08em;
+      padding-left: 0.15rem;
     }
     .series-select {
+      appearance: none;
+      -webkit-appearance: none;
       font-family: inherit;
       font-size: 0.84rem;
       font-weight: 600;
       color: var(--ink-primary);
-      background: rgba(255, 255, 255, 0.82);
-      border: 1px solid rgba(148, 163, 184, 0.42);
-      border-radius: var(--radius-sm);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 2px 6px rgba(15, 23, 42, 0.06);
-      padding: 0.42rem 0.75rem;
+      background-color: transparent;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%234f46e5' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 0.65rem center;
+      background-size: 14px 14px;
+      border: none;
+      border-radius: 999px;
+      padding: 0.36rem 2.1rem 0.36rem 0.45rem;
       cursor: pointer;
       min-width: 0;
       max-width: 100%;
-      width: min(22rem, 100%);
+      width: min(21rem, 64vw);
+      text-overflow: ellipsis;
+      outline: none;
     }
     .store-hero {
       position: relative;
@@ -1703,6 +1733,7 @@
         <button type="button" role="tab" id="tab-studio-flow" aria-controls="panel-studio-flow" aria-selected="false">Studio Flow (4-Stage)</button>
       </div>
       <div class="series-switcher-wrap" id="series-switcher-wrap" hidden>
+        <img id="series-switcher-thumb" class="series-switcher-thumb" src="./assets/posters/quantum-breach.webp" alt="">
         <label for="series-switcher" class="series-switcher-label">Series</label>
         <select id="series-switcher" name="series" class="series-select"></select>
       </div>
@@ -2017,6 +2048,7 @@
     </div>
     <div class="dialog-body video-stage">
       <video id="inline-video-player" class="video-9x16" controls playsinline preload="metadata" poster="./assets/vault_penthouse_bg.jpg"></video>
+      <canvas id="storyboard-video-canvas" class="video-9x16" width="540" height="960" hidden></canvas>
       <div id="video-caption-bar" class="video-caption-bar" hidden></div>
       <p id="video-player-subtitle" class="section-desc" style="margin:0;text-align:center;"></p>
       <div style="display:flex;gap:0.6rem;flex-wrap:wrap;justify-content:center;">
@@ -3465,12 +3497,186 @@
     // --- Inline 9:16 Video Player Dialog ---
     const videoDialog = document.getElementById('video-player-dialog');
     const inlineVideo = document.getElementById('inline-video-player');
+    const storyboardCanvas = document.getElementById('storyboard-video-canvas');
     const videoCaptionBar = document.getElementById('video-caption-bar');
     const videoTitleEl = document.getElementById('video-player-title');
     const videoSubEl = document.getElementById('video-player-subtitle');
     const videoFallbackLink = document.getElementById('video-fallback-link');
     const videoYtLink = document.getElementById('video-yt-fallback-link');
     let captionTimer = null;
+    let canvasRafId = null;
+
+    function stopCanvasScreening() {
+      if (canvasRafId) {
+        cancelAnimationFrame(canvasRafId);
+        canvasRafId = null;
+      }
+      if ('speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch {}
+      }
+    }
+
+    videoDialog.addEventListener('close', () => {
+      stopCanvasScreening();
+      if (captionTimer) {
+        clearInterval(captionTimer);
+        captionTimer = null;
+      }
+      inlineVideo.pause();
+    });
+
+    function startCanvasScreening({ title, posterSrc, basePath }) {
+      stopCanvasScreening();
+      if (!storyboardCanvas) return;
+      const ctx = storyboardCanvas.getContext('2d');
+      const W = storyboardCanvas.width;
+      const H = storyboardCanvas.height;
+      inlineVideo.hidden = true;
+      inlineVideo.pause();
+      storyboardCanvas.hidden = false;
+
+      const coverImg = new Image();
+      coverImg.crossOrigin = 'anonymous';
+      coverImg.src = posterSrc;
+
+      fetch(`./${basePath}/ep01.json`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((ep) => {
+          const scenes = Array.isArray(ep?.scenes) && ep.scenes.length
+            ? ep.scenes
+            : [{ id: 's01', title: title || 'Episode 1', duration_sec: 8, dialogue_windows: [] }];
+          const totalDur = scenes.reduce((acc, s) => acc + Number(s.duration_sec || 8), 0) + 1.8;
+          const startTs = performance.now();
+          let lastSpokenKey = '';
+
+          const drawFrame = (now) => {
+            if (!videoDialog.open || storyboardCanvas.hidden) {
+              stopCanvasScreening();
+              return;
+            }
+            const elapsed = ((now - startTs) / 1000) % totalDur;
+            let acc = 0;
+            let activeScene = scenes[scenes.length - 1];
+            let sceneIdx = scenes.length - 1;
+            let sceneTime = 0;
+            let isCliffhanger = false;
+
+            for (let i = 0; i < scenes.length; i++) {
+              const d = Number(scenes[i].duration_sec || 8);
+              if (elapsed < acc + d) {
+                activeScene = scenes[i];
+                sceneIdx = i;
+                sceneTime = elapsed - acc;
+                break;
+              }
+              acc += d;
+            }
+            if (elapsed >= acc + Number(activeScene.duration_sec || 8)) {
+              isCliffhanger = true;
+              sceneTime = elapsed - (acc + Number(activeScene.duration_sec || 8));
+            }
+
+            ctx.fillStyle = '#070a12';
+            ctx.fillRect(0, 0, W, H);
+
+            if (coverImg.complete && coverImg.naturalWidth > 0) {
+              ctx.save();
+              const progress = Math.min(1, sceneTime / 8);
+              const zoom = isCliffhanger
+                ? 1.12 + Math.min(0.12, sceneTime * 0.08)
+                : (sceneIdx % 2 === 0 ? 1.02 + progress * 0.1 : 1.12 - progress * 0.08);
+              const panX = sceneIdx % 2 === 0 ? -progress * 18 : (progress - 0.5) * 20;
+              const imgRatio = coverImg.naturalWidth / coverImg.naturalHeight;
+              const drawH = H * zoom;
+              const drawW = drawH * imgRatio;
+              if (isCliffhanger) ctx.filter = 'grayscale(100%) contrast(125%)';
+              ctx.drawImage(coverImg, (W - drawW) / 2 + panX, (H - drawH) / 2, drawW, drawH);
+              ctx.restore();
+            }
+
+            // White flash at cliffhanger entry
+            if (isCliffhanger && sceneTime < 0.16) {
+              ctx.fillStyle = `rgba(255,255,255,${1 - sceneTime / 0.16})`;
+              ctx.fillRect(0, 0, W, H);
+            }
+
+            // Cinematic gradient & vignette
+            const grad = ctx.createLinearGradient(0, 0, 0, H);
+            grad.addColorStop(0, 'rgba(7,10,18,0.68)');
+            grad.addColorStop(0.28, 'rgba(7,10,18,0.12)');
+            grad.addColorStop(0.65, 'rgba(7,10,18,0.22)');
+            grad.addColorStop(1, 'rgba(7,10,18,0.92)');
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, W, H);
+
+            // Top HUD
+            ctx.fillStyle = 'rgba(251,191,36,0.92)';
+            ctx.font = '700 16px ui-monospace, monospace';
+            ctx.textAlign = 'left';
+            ctx.fillText(
+              isCliffhanger ? 'NEXT EPISODE CLIFFHANGER' : `EP01 · SCENE ${sceneIdx + 1}/${scenes.length}`,
+              28,
+              46
+            );
+            ctx.fillStyle = '#f8fafc';
+            ctx.font = '700 22px Georgia, serif';
+            ctx.fillText(activeScene.title || ep?.episode_title || 'Opening Scene', 28, 76);
+
+            // Dialogue window
+            const activeDw = (activeScene.dialogue_windows || []).find(
+              (dw) => sceneTime >= Number(dw.start_sec || 0) && sceneTime <= Number(dw.end_sec || 4)
+            ) || (activeScene.dialogue_windows || [])[0];
+
+            if (activeDw && activeDw.line && !isCliffhanger) {
+              const spokenKey = `${sceneIdx}:${activeDw.line}`;
+              if (spokenKey !== lastSpokenKey) {
+                lastSpokenKey = spokenKey;
+                if (videoCaptionBar) {
+                  videoCaptionBar.textContent = `${activeDw.speaker || ''}: "${activeDw.line}"`;
+                  videoCaptionBar.hidden = false;
+                }
+                if (soundEnabled && 'speechSynthesis' in window) {
+                  try {
+                    window.speechSynthesis.cancel();
+                    const u = new SpeechSynthesisUtterance(activeDw.line);
+                    u.rate = 1.02;
+                    u.pitch = (activeDw.speaker || '').toLowerCase().includes('kade') ? 0.88 : 1.08;
+                    window.speechSynthesis.speak(u);
+                  } catch {}
+                }
+              }
+
+              // Burned-in 9:16 subtitle pill
+              ctx.fillStyle = 'rgba(15,23,42,0.82)';
+              ctx.fillRect(24, H - 175, W - 48, 118);
+              ctx.strokeStyle = 'rgba(251,191,36,0.45)';
+              ctx.strokeRect(24, H - 175, W - 48, 118);
+              ctx.fillStyle = '#fbbf24';
+              ctx.font = '700 15px ui-monospace, monospace';
+              ctx.textAlign = 'center';
+              ctx.fillText((activeDw.speaker || 'CAST').toUpperCase(), W / 2, H - 144);
+              ctx.fillStyle = '#ffffff';
+              ctx.font = '600 22px system-ui, sans-serif';
+              ctx.fillText(`"${activeDw.line}"`, W / 2, H - 104, W - 80);
+            } else if (isCliffhanger) {
+              ctx.fillStyle = '#f8fafc';
+              ctx.font = '700 24px Georgia, serif';
+              ctx.textAlign = 'center';
+              ctx.fillText(ep?.episode_title || 'TO BE CONTINUED...', W / 2, H - 110, W - 64);
+            }
+
+            // Progress bar
+            ctx.fillStyle = 'rgba(255,255,255,0.22)';
+            ctx.fillRect(24, H - 24, W - 48, 4);
+            ctx.fillStyle = '#fbbf24';
+            ctx.fillRect(24, H - 24, (W - 48) * (elapsed / totalDur), 4);
+
+            canvasRafId = requestAnimationFrame(drawFrame);
+          };
+          canvasRafId = requestAnimationFrame(drawFrame);
+        })
+        .catch(() => {});
+    }
 
     function openVideoPlayer({ title, subtitle = '', src, youtubeUrl = '', poster = '', basePath = '' }) {
       const targetSrc = sanitizeUrl(src, true) || './assets/series_trailer_9x16.mp4';
@@ -3480,6 +3686,7 @@
       videoSubEl.textContent = subtitle;
       videoFallbackLink.href = targetSrc;
       inlineVideo.poster = safePoster;
+      stopCanvasScreening();
       if (captionTimer) {
         clearInterval(captionTimer);
         captionTimer = null;
@@ -3503,16 +3710,29 @@
         }
       }
 
+      const isGenericTrailerFallback = targetSrc.endsWith('series_trailer_9x16.mp4') && Boolean(basePath);
+      videoDialog.style.transform = '';
+      if (!videoDialog.open) videoDialog.showModal();
+
+      if (isGenericTrailerFallback) {
+        videoFallbackLink.hidden = true;
+        startCanvasScreening({ title, posterSrc: safePoster, basePath });
+        return;
+      }
+
+      videoFallbackLink.hidden = false;
+      if (storyboardCanvas) storyboardCanvas.hidden = true;
+      inlineVideo.hidden = false;
       inlineVideo.onerror = () => {
-        if (!inlineVideo.src.endsWith('series_trailer_9x16.mp4')) {
+        if (basePath) {
+          startCanvasScreening({ title, posterSrc: safePoster, basePath });
+        } else if (!inlineVideo.src.endsWith('series_trailer_9x16.mp4')) {
           inlineVideo.onerror = null;
           inlineVideo.src = './assets/series_trailer_9x16.mp4';
           videoSubEl.textContent = `${subtitle} (Playing local 9:16 studio trailer fallback)`;
         }
       };
       inlineVideo.src = targetSrc;
-      videoDialog.style.transform = '';
-      if (!videoDialog.open) videoDialog.showModal();
       inlineVideo.play().catch(() => {});
 
       if (basePath && videoCaptionBar) {
@@ -4021,21 +4241,34 @@
 
         const wrap = document.getElementById('series-switcher-wrap');
         const select = document.getElementById('series-switcher');
+        const thumb = document.getElementById('series-switcher-thumb');
+        const syncThumb = (entry) => {
+          if (thumb && entry?.poster_path) {
+            thumb.src = sanitizeUrl(`./${entry.poster_path}`, true) || './assets/posters/quantum-breach.webp';
+            thumb.alt = `${entry.series_title || 'Series'} poster`;
+          }
+        };
         select.innerHTML = '';
         list.forEach((entry) => {
           const opt = document.createElement('option');
           opt.value = entry.base_path;
           opt.textContent = entry.season_theme
-            ? `${entry.series_title} (${entry.season_theme})`
+            ? `${entry.series_title} · ${entry.season_theme}`
             : entry.series_title;
-          if (entry.slug === activeSeriesSlug) opt.selected = true;
+          if (entry.slug === activeSeriesSlug) {
+            opt.selected = true;
+            syncThumb(entry);
+          }
           select.appendChild(opt);
         });
 
         wrap.hidden = false;
         select.addEventListener('change', () => {
           const chosen = list.find((s) => s.base_path === select.value);
-          if (chosen) activeSeriesSlug = chosen.slug;
+          if (chosen) {
+            activeSeriesSlug = chosen.slug;
+            syncThumb(chosen);
+          }
           activeSeriesBase = `./${select.value}`;
           loadSeriesCatalog();
           loadManifest('ep01');
