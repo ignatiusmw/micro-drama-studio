@@ -112,12 +112,18 @@ def render_kenburns_scene(client: genai.Client, ep_id: str, scene: dict, out_mp4
         video_in = ["-i", str(still_path)]
         vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,zoompan=z='min(zoom+0.0012,1.10)':d={dur * 30}:s=1080x1920:fps=30,format=yuv420p"
     else:
-        video_in = ["-f", "lavfi", "-i", f"color=c=#0f172a:s=1080x1920:r=30:d={dur}"]
-        vf = "format=yuv420p"
+        scene_title = (scene.get("title") or sid).replace("'", "").replace(":", " -")
+        video_in = ["-f", "lavfi", "-i", f"color=c=#0b1220:s=1080x1920:r=30:d={dur}"]
+        vf = (
+            "vignette=PI/3,"
+            "drawbox=x=54:y=96:w=972:h=1728:color=white@0.12:t=2,"
+            f"drawtext=text='{scene_title}':fontcolor=white@0.9:fontsize=48:x=(w-text_w)/2:y=220,"
+            "format=yuv420p"
+        )
 
     if has_audio and wav_path.exists():
         audio_in = ["-i", str(wav_path)]
-        af = "apad,atrim=0:" + str(dur)
+        af = f"apad=whole_dur={dur},atrim=0:{dur}"
     else:
         audio_in = ["-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}"]
         af = "anull"
