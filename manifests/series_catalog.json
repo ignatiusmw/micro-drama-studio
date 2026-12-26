@@ -1,98 +1,87 @@
 {
-  "series_title": "The Sunken Zero",
-  "premise": "A cyber-forensics diver recovers a drowned billionaire's encrypted watch that counts down to her own erasure.",
-  "generated_at": "2026-12-26T15:45:36Z",
+  "series_title": "Silent Vault",
+  "premise": "A biometric ring unlocks a conspiracy hidden within a skyscraper's elite art auction.",
+  "generated_at": "2026-12-26T16:21:59Z",
   "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
   "episodes": [
     {
       "ep": 1,
       "episode": "ep01",
-      "title": "Cold Recovery",
+      "title": "The Ring Arrives",
       "free": true,
-      "logline": "Deep in a wrecked yacht, Mara pulls an encrypted watch off a billionaire's corpse\u2014and it locks onto her retina.",
-      "cliffhanger": "The watch flashes a ten-hour crimson countdown beside Mara's own freshly timestamped death certificate.",
-      "youtube_url": ""
+      "logline": "Maya receives a mysterious ring that triggers a silent alarm in the tower.",
+      "cliffhanger": "The lobby lights flicker as a hidden door slides open.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep01/ep01_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 2,
       "episode": "ep02",
-      "title": "Identity Drift",
+      "title": "Encrypted Echoes",
       "free": true,
-      "logline": "Back in her dockside lab, Mara watches every digital trace of her life erase in real time as a dead man calls her.",
-      "cliffhanger": "The drowned billionaire speaks live on her encrypted screen and tells her to look behind her.",
-      "youtube_url": ""
+      "logline": "Maya decodes a pulse hidden in the ring, revealing an auction schedule.",
+      "cliffhanger": "A security drone hovers, scanning the pair.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep02/ep02_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 3,
       "episode": "ep03",
-      "title": "Ghost on the Pier",
+      "title": "Midnight Auction",
       "free": true,
-      "logline": "Julian Vance steps out of the harbor fog alive, demanding the watch before claiming Mara is already inside its code.",
-      "cliffhanger": "Julian reveals Mara's own DNA locked the countdown hours before she ever entered the water.",
-      "youtube_url": ""
+      "logline": "The duo infiltrates the exclusive rooftop auction, where the ring is the key.",
+      "cliffhanger": "The vault door begins to seal shut.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep03/ep03_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 4,
       "episode": "ep04",
-      "title": "Blood in the Firmware",
+      "title": "Locked Secrets",
       "free": false,
-      "logline": "Inside an abandoned harbor server cage, Mara cracks layer one of the watch and uncovers her dead father's encryption key.",
-      "cliffhanger": "Mara's personal clearance stamp sits directly on the sabotage order that sank Julian's yacht.",
-      "youtube_url": ""
+      "logline": "Inside the vault, Maya discovers a data drive that could expose the city's elite.",
+      "cliffhanger": "Alarms blare as security seals the entrance.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep04/ep04_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 5,
       "episode": "ep05",
-      "title": "Deepfake Warrant",
+      "title": "Echo Chamber",
       "free": false,
-      "logline": "Autonomous harbor drones lock onto Mara after the watch spoofs her biometrics onto the yacht bombing.",
-      "cliffhanger": "Trapped on a steel gantry, Mara threatens to shatter the quantum core if Julian plays her.",
-      "youtube_url": ""
+      "logline": "Maya uses the ring to hack the vault\u2019s intercom, creating a diversion.",
+      "cliffhanger": "A masked figure appears on the surveillance feed.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep05/ep05_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 6,
       "episode": "ep06",
-      "title": "The Vault Key",
+      "title": "Hidden Ally",
       "free": false,
-      "logline": "Hiding inside a sealed decompression chamber, they decrypt layer two and realize erasure isn't only digital.",
-      "cliffhanger": "The watch links directly to Mara's neural dive-link implant, set to fry her cortex at zero.",
-      "youtube_url": ""
+      "logline": "A mysterious insider contacts Maya, offering a way out for a price.",
+      "cliffhanger": "The insider demands the drive in exchange for the code.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep06/ep06_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 7,
       "episode": "ep07",
-      "title": "Blackmail Tide",
+      "title": "Code Exchange",
       "free": false,
-      "logline": "Mara pulls a buried ledger proving Julian funded Project Erasure to wipe inconvenient whistleblowers.",
-      "cliffhanger": "She finds Julian's personal thumbprint on the very order that erased her father.",
-      "youtube_url": ""
-    },
-    {
-      "ep": 8,
-      "episode": "ep08",
-      "title": "Backstab at 40 Meters",
-      "free": false,
-      "logline": "Returning to the sunken yacht for the physical drive, Mara retrieves the key\u2014and Julian seals her inside.",
-      "cliffhanger": "Flooding fast with red-line oxygen, Mara watches Julian kick off into the dark holding the drive.",
-      "youtube_url": ""
-    },
-    {
-      "ep": 9,
-      "episode": "ep09",
-      "title": "Mirror Protocol",
-      "free": false,
-      "logline": "With minutes before suffocation and neural wipe, Mara hacks the watch's quantum key using a cached biometric fragment.",
-      "cliffhanger": "She flips the erasure target hash from her own identity straight onto Julian Vance.",
-      "youtube_url": ""
-    },
-    {
-      "ep": 10,
-      "episode": "ep10",
-      "title": "Zero Hour",
-      "free": false,
-      "logline": "Mara breaches the stormy pier as Julian's entire empire vanishes\u2014only for the watch to trigger a terrifying second clock.",
-      "cliffhanger": "The watch reboots to 00:59:59 with a blinking label reading 'SUBJECT TWO.'",
-      "youtube_url": ""
+      "logline": "Maya trades the data drive for the deactivation code, risking exposure.",
+      "cliffhanger": "The code triggers a secondary lockdown sequence.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep07/ep07_final.mp4",
+      "youtube_pending": true
     }
   ]
 }

@@ -1,78 +1,75 @@
 {
-  "series_title": "The Sunken Zero",
+  "series_title": "Silent Vault",
   "episode": "ep06",
-  "episode_title": "The Vault Key",
+  "episode_title": "Hidden Ally",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mara Voss",
-      "role": "Cyber-forensics salvage diver fighting to stop her total erasure",
+      "name": "Maya Chen",
+      "role": "cybersecurity analyst",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Mara Voss, athletic woman in her early 30s with sharp intense eyes, damp short dark bob hair, weathered matte-charcoal neoprene drysuit with glowing cyan chest-rig telemetry straps, rugged forearm dive slate, subtle scar across left eyebrow, hyper-realistic skin texture, cinematic cool key light, consistent proportions, 8k photorealistic."
+      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
     },
     "@char_b": {
-      "name": "Julian Vance",
-      "role": "Presumed-dead tech billionaire entangled in Project Erasure",
+      "name": "Lucas Reed",
+      "role": "art dealer",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Julian Vance, charismatic man in his mid-40s with silver temples, cold amber eyes, trimmed stubble, tailored midnight-navy waterproof trench coat over a black ribbed turtleneck, subtle metallic cybernetic suture behind left ear, leather gloves, sharp architectural lighting, hyper-realistic textures, consistent proportions, 8k photorealistic."
+      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
     },
     "@prop_1": {
-      "name": "The Chronos Cipher",
-      "role": "Encrypted titanium dive watch counting down to biometric erasure",
+      "name": "Titanium Ring",
+      "role": "biometric safe key",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet on dark matte studio background, macro front, side, angled top, and exploded-detail views of The Chronos Cipher: heavy brushed-titanium deep-sea dive watch fused with a glowing quantum micro-core, cracked sapphire crystal, salt corrosion in knurled bezel, projecting a razor-sharp crimson holographic countdown timer and wireframe eye-scan grid above the dial, photorealistic industrial cyber-thriller prop, dramatic rim lighting, 8k."
+      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Pressure Lock",
+      "title": "Encrypted message",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "@prop_1"
+        "continuity/ep06_msg_kf_001.png"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 ultra-claustrophobic interior of a round riveted steel decompression chamber lit by one dim amber bulkhead bulb. @char_b braces one gloved hand above @char_a's shoulder as they stare down at @prop_1 resting between them on a brass pressure valve. A sudden high-pitched crimson hologram flares, projecting a tiny glowing pulse diagram matching the base of @char_a's neck.",
+      "prompt": "9:16 dim lighting, @char_a reads a holographic note projected from @prop_1",
       "dialogue_windows": [
         {
-          "speaker": "Julian Vance",
-          "start_sec": 0.6,
-          "end_sec": 3.7,
-          "line": "Layer two isn't records. It's a live killswitch."
-        },
-        {
-          "speaker": "Mara Voss",
-          "start_sec": 4.2,
-          "end_sec": 7.4,
-          "line": "My dive-link implant... it's syncing to zero."
+          "speaker": "Maya",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Who are you?"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Pulse Sync",
+      "title": "Deal proposal",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
         "@char_b",
-        "@prop_1",
-        "continuity/ep06_char_a_kf_001.png"
+        "continuity/ep06_deal_kf_001.png"
       ],
       "voice_refs": [
-        "continuity/ep06_char_a_voice.mp4"
+        "continuity/ep06_char_b_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 macro-to-portrait pull inside the sweating metal chamber. Start extreme close on @char_a pressing shaking fingertips against a faint cyan pulse beneath the skin behind her ear, pulling back to frame @char_b watching in grim silence while @prop_1 ticks violently to 03:59:12 in the soft foreground. Shallow cinematic depth, tense stillness.",
+      "prompt": "9:16 close-up, @char_b holds his phone, static crackles, tension high",
       "dialogue_windows": [
         {
-          "speaker": "Julian Vance",
-          "start_sec": 1.4,
-          "end_sec": 6.4,
-          "line": "At zero, the watch fries your cortex cleanly."
+          "speaker": "Lucas",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We can\u2019t trust them."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "But we have no choice."
         }
       ]
     }
