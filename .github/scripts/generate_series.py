@@ -64,9 +64,11 @@ Return ONLY valid JSON. No markdown fences.
     resp = client.interactions.create(
         model="gemini-helium",
         input=prompt,
-        generation_config={"response_mime_type": "application/json"},
     )
-    data = json.loads(resp.output_text)
+    raw = resp.output_text.strip()
+    if raw.startswith("```"):
+        raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.DOTALL).strip()
+    data = json.loads(raw)
 
     MANIFESTS_DIR.mkdir(parents=True, exist_ok=True)
     catalog = {
