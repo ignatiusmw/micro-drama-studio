@@ -1,7 +1,7 @@
 {
   "series_title": "Silent Vault",
   "episode": "ep04",
-  "episode_title": "Decrypting Truth",
+  "episode_title": "Locked Secrets",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
@@ -9,7 +9,7 @@
       "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
     },
     "@char_b": {
       "name": "Ethan Shaw",
@@ -23,7 +23,7 @@
       "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
@@ -43,7 +43,7 @@
           "speaker": "@char_b",
           "start_sec": 0,
           "end_sec": 4,
-          "line": "There\u2019s a hidden file."
+          "line": "There’s a hidden file."
         }
       ]
     },
@@ -64,13 +64,13 @@
           "speaker": "@char_a",
           "start_sec": 0,
           "end_sec": 3,
-          "line": "It\u2019s the CFO."
+          "line": "It’s the CFO."
         },
         {
           "speaker": "@char_b",
           "start_sec": 4,
           "end_sec": 7,
-          "line": "We\u2019re in deep."
+          "line": "We’re in deep."
         }
       ]
     }

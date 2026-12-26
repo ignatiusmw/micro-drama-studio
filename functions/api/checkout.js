@@ -16,24 +16,40 @@ function jsonResponse(payload, status = 200) {
   });
 }
 
+function isLocalOrigin(origin) {
+  try {
+    const parsed = new URL(origin);
+    return parsed.hostname === 'localhost' || parsed.hostname === '127.0.0.1';
+  } catch {
+    return false;
+  }
+}
+
 function isAllowedRedirectUrl(candidate, requestOrigin) {
   if (typeof candidate !== 'string' || !candidate.trim()) {
     return false;
   }
   try {
     const parsed = new URL(candidate.trim());
+    if (parsed.username || parsed.password) {
+      return false;
+    }
     if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') {
       return false;
     }
-    const isLocalhost =
+    const targetIsLocal =
       parsed.hostname === 'localhost' || parsed.hostname === '127.0.0.1';
-    if (parsed.protocol === 'http:' && !isLocalhost && parsed.origin !== requestOrigin) {
+    const requestIsLocal = isLocalOrigin(requestOrigin);
+    if (targetIsLocal && !requestIsLocal) {
+      return false;
+    }
+    if (parsed.protocol === 'http:' && !targetIsLocal && parsed.origin !== requestOrigin) {
       return false;
     }
     return (
       parsed.origin === requestOrigin ||
       parsed.origin === 'https://micro-drama-studio.pages.dev' ||
-      isLocalhost
+      (targetIsLocal && requestIsLocal)
     );
   } catch {
     return false;
@@ -98,8 +114,14 @@ export async function onRequestPost(context) {
   params.set('metadata[series]', 'Silent Vault');
   params.set('metadata[unlock_scope]', 'ep04-ep10');
 
-  if (typeof body.episode === 'string' && body.episode.trim()) {
-    params.set('metadata[episode]', body.episode.trim().slice(0, 64));
+  if (body.episode !== undefined) {
+    if (
+      typeof body.episode !== 'string' ||
+      !/^(ep(0[1-9]|10)|series|season1)$/.test(body.episode.trim())
+    ) {
+      return jsonResponse({ error: 'Invalid episode parameter.' }, 400);
+    }
+    params.set('metadata[episode]', body.episode.trim());
   }
 
   try {
@@ -112,16 +134,36 @@ export async function onRequestPost(context) {
       body: params.toString(),
     });
 
-    const stripeData = await stripeResponse.json().catch(() => ({}));
+    let stripeData = {};
+    let jsonOk = true;
+    try {
+      stripeData = await stripeResponse.json();
+    } catch {
+      jsonOk = false;
+      stripeData = {};
+    }
 
     if (!stripeResponse.ok) {
       const safeError =
-        stripeData?.error?.message || 'Unable to create Stripe checkout session.';
+        (typeof stripeData?.error?.message === 'string' && stripeData.error.message) ||
+        'Unable to create Stripe checkout session.';
       const status =
         stripeResponse.status >= 400 && stripeResponse.status < 600
           ? stripeResponse.status
           : 502;
       return jsonResponse({ error: safeError }, status);
+    }
+
+    if (
+      !jsonOk ||
+      !stripeData ||
+      typeof stripeData !== 'object' ||
+      typeof stripeData.id !== 'string' ||
+      !stripeData.id ||
+      typeof stripeData.url !== 'string' ||
+      !stripeData.url
+    ) {
+      return jsonResponse({ error: 'Invalid response from Stripe API.' }, 502);
     }
 
     return jsonResponse(

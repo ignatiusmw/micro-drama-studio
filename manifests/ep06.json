@@ -1,7 +1,7 @@
 {
   "series_title": "Silent Vault",
   "episode": "ep06",
-  "episode_title": "Episode 6",
+  "episode_title": "Hidden Ally",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
@@ -9,7 +9,7 @@
       "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
     },
     "@char_b": {
       "name": "Ethan Shaw",
@@ -23,7 +23,7 @@
       "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [

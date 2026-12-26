@@ -204,6 +204,7 @@ def validate_episode_manifest(manifest: Any, label: str = "manifest") -> list[st
         return errors
 
     required_scene_fields = ("id", "duration_sec", "image_refs", "voice_refs", "prompt", "dialogue_windows")
+    seen_scene_ids: set[str] = set()
     for idx, scene in enumerate(scenes):
         s_label = f"{label}.scenes[{idx}]"
         if not isinstance(scene, dict):
@@ -212,6 +213,14 @@ def validate_episode_manifest(manifest: Any, label: str = "manifest") -> list[st
         for field in required_scene_fields:
             if field not in scene:
                 errors.append(f"{s_label}: missing required field '{field}'")
+
+        sid = scene.get("id")
+        if not isinstance(sid, str) or not sid.strip():
+            errors.append(f"{s_label}: id must be a non-empty string")
+        elif sid in seen_scene_ids:
+            errors.append(f"{s_label}: duplicate scene id {sid!r}")
+        else:
+            seen_scene_ids.add(sid)
 
         duration = scene.get("duration_sec")
         if isinstance(duration, bool) or not isinstance(duration, (int, float)) or duration <= 0:
@@ -250,13 +259,17 @@ def validate_episode_manifest(manifest: Any, label: str = "manifest") -> list[st
                 st = win.get("start_sec")
                 en = win.get("end_sec")
                 if (
-                    not isinstance(st, bool)
-                    and not isinstance(en, bool)
-                    and isinstance(st, (int, float))
-                    and isinstance(en, (int, float))
+                    isinstance(st, bool)
+                    or isinstance(en, bool)
+                    or not isinstance(st, (int, float))
+                    or not isinstance(en, (int, float))
                 ):
+                    errors.append(
+                        f"{s_label}.dialogue_windows[{w_idx}]: start_sec and end_sec must be numbers, got [{st!r}, {en!r}]"
+                    )
+                else:
                     valid_dur = not isinstance(duration, bool) and isinstance(duration, (int, float))
-                    if st < 0 or en < st or (valid_dur and en > duration):
+                    if st < 0 or en <= st or (valid_dur and en > duration):
                         errors.append(
                             f"{s_label}.dialogue_windows[{w_idx}]: invalid window [{st}, {en}] for duration {duration}"
                         )

@@ -28,6 +28,7 @@ TIER_MODULES = {
     "2": "tests.test_tier2_boundaries",
     "3": "tests.test_tier3_pairwise",
     "4": "tests.test_tier4_scenarios",
+    "5": "tests.test_tier5_adversarial",
 }
 
 FEATURE_NAMES = {
@@ -95,9 +96,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="micro-drama-studio E2E Test Runner")
     parser.add_argument(
         "--tier",
-        choices=["1", "2", "3", "4", "all"],
+        choices=["1", "2", "3", "4", "5", "all"],
         default="all",
-        help="Run a specific tier (1-4) or all tiers",
+        help="Run a specific tier (1-5) or all tiers",
     )
     parser.add_argument("--live", action="store_true", help="Enable live Cloudflare Pages checks (MDS_RUN_LIVE=1)")
     parser.add_argument("--json", action="store_true", help="Output machine-readable JSON report")
@@ -106,7 +107,7 @@ def main() -> int:
     if args.live:
         os.environ["MDS_RUN_LIVE"] = "1"
 
-    tiers_to_run = ["1", "2", "3", "4"] if args.tier == "all" else [args.tier]
+    tiers_to_run = ["1", "2", "3", "4", "5"] if args.tier == "all" else [args.tier]
     loader = unittest.TestLoader()
 
     tier_reports: dict[str, dict[str, object]] = {}

@@ -1618,11 +1618,37 @@
       const trimmed = url.trim();
       if (!trimmed) return '';
       if (allowRelative && trimmed.startsWith('./') && !trimmed.startsWith('.//')) {
+        if (
+          trimmed.includes('..') ||
+          trimmed === './' ||
+          trimmed === './undefined' ||
+          trimmed === './null'
+        ) {
+          return '';
+        }
         return trimmed;
       }
       try {
         const parsed = new URL(trimmed);
         if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+          return parsed.href;
+        }
+      } catch {
+        // Invalid URL
+      }
+      return '';
+    }
+
+    function sanitizeStripeUrl(url) {
+      const safe = sanitizeUrl(url, false);
+      if (!safe) return '';
+      try {
+        const parsed = new URL(safe);
+        if (
+          parsed.origin === 'https://buy.stripe.com' ||
+          parsed.origin === 'https://checkout.stripe.com' ||
+          parsed.origin === window.location.origin
+        ) {
           return parsed.href;
         }
       } catch {
@@ -1735,7 +1761,14 @@
     function ensureAudioCtx() {
       if (!audioCtx) {
         const Ctx = window.AudioContext || window.webkitAudioContext;
-        if (Ctx) audioCtx = new Ctx();
+        if (Ctx) {
+          try {
+            audioCtx = new Ctx();
+          } catch {
+            audioCtx = null;
+            return null;
+          }
+        }
       }
       if (audioCtx && audioCtx.state === 'suspended') {
         audioCtx.resume().catch(() => {});
@@ -1822,14 +1855,26 @@
     }
 
     soundToggleBtn.addEventListener('click', () => {
-      soundEnabled = !soundEnabled;
-      soundToggleBtn.setAttribute('aria-pressed', String(soundEnabled));
-      soundToggleBtn.textContent = soundEnabled ? '🔊 Sound On' : '🔇 Sound Off';
-      ambientToggleBtn.hidden = !soundEnabled;
-      if (soundEnabled) {
-        ensureAudioCtx();
+      if (!soundEnabled) {
+        const ctx = ensureAudioCtx();
+        if (!ctx) {
+          soundEnabled = false;
+          soundToggleBtn.setAttribute('aria-pressed', 'false');
+          soundToggleBtn.textContent = '🔇 Sound Off';
+          ambientToggleBtn.hidden = true;
+          setAmbientState(false);
+          return;
+        }
+        soundEnabled = true;
+        soundToggleBtn.setAttribute('aria-pressed', 'true');
+        soundToggleBtn.textContent = '🔊 Sound On';
+        ambientToggleBtn.hidden = false;
         playSeasonalChime(currentSeason);
       } else {
+        soundEnabled = false;
+        soundToggleBtn.setAttribute('aria-pressed', 'false');
+        soundToggleBtn.textContent = '🔇 Sound Off';
+        ambientToggleBtn.hidden = true;
         setAmbientState(false);
       }
     });
@@ -1852,7 +1897,9 @@
       return 'autumn';
     }
 
-    let currentSeason = localStorage.getItem(STORAGE_SEASON_KEY) || getDefaultSeason();
+    const VALID_SEASONS = new Set(['winter', 'spring', 'summer', 'autumn', 'off']);
+    const storedSeason = localStorage.getItem(STORAGE_SEASON_KEY);
+    let currentSeason = VALID_SEASONS.has(storedSeason) ? storedSeason : getDefaultSeason();
     seasonSelect.value = currentSeason;
     document.body.dataset.season = currentSeason;
 
@@ -1890,9 +1937,11 @@
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const w = window.innerWidth;
       const h = window.innerHeight;
-      if (seasonalCanvas.width !== w * dpr || seasonalCanvas.height !== h * dpr) {
-        seasonalCanvas.width = w * dpr;
-        seasonalCanvas.height = h * dpr;
+      const targetW = Math.max(1, Math.round(w * dpr));
+      const targetH = Math.max(1, Math.round(h * dpr));
+      if (seasonalCanvas.width !== targetW || seasonalCanvas.height !== targetH) {
+        seasonalCanvas.width = targetW;
+        seasonalCanvas.height = targetH;
         sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
       }
       sCtx.clearRect(0, 0, w, h);
@@ -1979,7 +2028,7 @@
     }
 
     seasonSelect.addEventListener('change', () => {
-      currentSeason = seasonSelect.value;
+      currentSeason = VALID_SEASONS.has(seasonSelect.value) ? seasonSelect.value : getDefaultSeason();
       localStorage.setItem(STORAGE_SEASON_KEY, currentSeason);
       document.body.dataset.season = currentSeason;
       playSeasonalChime(currentSeason);
@@ -2076,8 +2125,12 @@
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const rect = ringCanvas.getBoundingClientRect();
       if (rect.width === 0) return;
-      ringCanvas.width = rect.width * dpr;
-      ringCanvas.height = rect.height * dpr;
+      const targetW = Math.max(1, Math.round(rect.width * dpr));
+      const targetH = Math.max(1, Math.round(rect.height * dpr));
+      if (ringCanvas.width !== targetW || ringCanvas.height !== targetH) {
+        ringCanvas.width = targetW;
+        ringCanvas.height = targetH;
+      }
       rCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
       const w = rect.width, h = rect.height;
@@ -2166,11 +2219,14 @@
     let selectedEp = 1;
 
     function getTensionData() {
-      return activeEpisodes.map((ep, idx) => ({
-        ...ep,
-        tension: ep.tension || Math.min(100, 66 + idx * 4 + (ep.ep % 2 === 0 ? -2 : 4)),
-        cliffhanger: ep.cliffhanger || 'The vault perimeter locks down as the next clue emerges.'
-      }));
+      return activeEpisodes.map((ep, idx) => {
+        const numTension = Number(ep.tension);
+        return {
+          ...ep,
+          tension: Number.isFinite(numTension) ? numTension : Math.min(100, 66 + idx * 4 + (ep.ep % 2 === 0 ? -2 : 4)),
+          cliffhanger: ep.cliffhanger || 'The vault perimeter locks down as the next clue emerges.'
+        };
+      });
     }
 
     function renderTensionChart() {
@@ -2271,7 +2327,9 @@
 
     tlCanvas.addEventListener('click', (e) => {
       const rect = tlCanvas.getBoundingClientRect();
+      if (!rect.width || rect.width <= 0) return;
       const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      if (!Number.isFinite(ratio)) return;
       tlTime = ratio * getTotalDuration();
       drawTimeline();
     });
@@ -2280,8 +2338,12 @@
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       const rect = tlCanvas.getBoundingClientRect();
       if (rect.width === 0) return;
-      tlCanvas.width = rect.width * dpr;
-      tlCanvas.height = rect.height * dpr;
+      const targetW = Math.max(1, Math.round(rect.width * dpr));
+      const targetH = Math.max(1, Math.round(rect.height * dpr));
+      if (tlCanvas.width !== targetW || tlCanvas.height !== targetH) {
+        tlCanvas.width = targetW;
+        tlCanvas.height = targetH;
+      }
       tlCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
       const w = rect.width, h = rect.height;
@@ -2513,7 +2575,8 @@
         const thumb = document.createElement('div');
         thumb.className = 'asset-thumb';
         const img = document.createElement('img');
-        img.src = sanitizeUrl(`./${asset.sheet_path}`, true) || './assets/prop_1.png';
+        const rawSheet = typeof asset.sheet_path === 'string' ? asset.sheet_path.trim() : '';
+        img.src = (rawSheet ? sanitizeUrl(`./${rawSheet.replace(/^\.\//, '')}`, true) : '') || './assets/prop_1.png';
         img.alt = `${asset.name} sheet`;
         img.onerror = () => {
           if (key === '@prop_1') {
@@ -2774,10 +2837,14 @@
     });
 
     // --- Series Hub & Stripe API Client Integration ---
+    let checkoutInFlight = false;
     async function startStripeCheckout(episodeId = 'season1', triggerEl = null) {
-      const fallbackUrl = sanitizeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY), false) || DEFAULT_STRIPE_LINK;
+      if (checkoutInFlight || triggerEl?.dataset.busy === 'true') return;
+      checkoutInFlight = true;
+      const fallbackUrl = sanitizeStripeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY)) || DEFAULT_STRIPE_LINK;
       const prevText = triggerEl ? triggerEl.textContent : '';
       if (triggerEl) {
+        triggerEl.dataset.busy = 'true';
         triggerEl.setAttribute('aria-disabled', 'true');
         if ('disabled' in triggerEl) triggerEl.disabled = true;
         triggerEl.textContent = 'Connecting Stripe…';
@@ -2793,17 +2860,19 @@
           })
         });
         const data = await res.json().catch(() => ({}));
-        const safeRedirect = sanitizeUrl(data.url, false);
+        const safeRedirect = sanitizeStripeUrl(data.url);
         if (res.ok && safeRedirect) {
           window.location.assign(safeRedirect);
           return;
         }
         throw new Error(data.error || `HTTP ${res.status}`);
       } catch {
-        const safeFallback = sanitizeUrl(fallbackUrl, false) || DEFAULT_STRIPE_LINK;
+        const safeFallback = sanitizeStripeUrl(fallbackUrl) || DEFAULT_STRIPE_LINK;
         window.location.assign(safeFallback);
       } finally {
+        checkoutInFlight = false;
         if (triggerEl) {
+          delete triggerEl.dataset.busy;
           triggerEl.removeAttribute('aria-disabled');
           if ('disabled' in triggerEl) triggerEl.disabled = false;
           triggerEl.textContent = prevText;
@@ -2857,7 +2926,7 @@
 
     function renderSeriesHub() {
       const isUnlocked = localStorage.getItem(STORAGE_UNLOCK_KEY) === 'true';
-      const configuredLink = sanitizeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY), false) || DEFAULT_STRIPE_LINK;
+      const configuredLink = sanitizeStripeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY)) || DEFAULT_STRIPE_LINK;
 
       const linkEl = document.getElementById('stripe-unlock-link');
       const inputEl = document.getElementById('stripe-link-input');
@@ -3071,7 +3140,7 @@
             <span class="pill">${escapeHtml(asset.type)}</span>
           </div>
           <div class="asset-thumb" style="margin:0.25rem 0;">
-            <img src="${escapeHtml(sanitizeUrl(`./${asset.sheet_path}`, true) || './assets/prop_1.png')}" alt="${escapeHtml(asset.name)} sheet">
+            <img src="${escapeHtml((typeof asset.sheet_path === 'string' && asset.sheet_path.trim() ? sanitizeUrl(`./${asset.sheet_path.trim().replace(/^\.\//, '')}`, true) : '') || './assets/prop_1.png')}" alt="${escapeHtml(asset.name)} sheet">
           </div>
           <strong style="font-size:0.86rem;">${escapeHtml(asset.name)}</strong>
           <textarea class="flow-textarea flow-asset-prompt" data-key="${escapeHtml(key)}" aria-label="Prompt for ${escapeHtml(key)}">${escapeHtml(asset.prompt)}</textarea>
@@ -3102,9 +3171,39 @@
     function validateFlowManifest() {
       const manifest = buildFlowManifestObject();
       const errors = validateManifest(manifest);
-      (manifest.scenes || []).forEach((s) => {
-        if (!s.id || !s.duration_sec || !Array.isArray(s.image_refs) || !Array.isArray(s.voice_refs) || !s.prompt || !Array.isArray(s.dialogue_windows)) {
-          errors.push(`Scene ${s.id || '?'} is missing required fields.`);
+      const seenIds = new Set();
+      (manifest.scenes || []).forEach((s, idx) => {
+        if (!s.id || typeof s.id !== 'string' || !s.id.trim()) {
+          errors.push(`Scene #${idx + 1} is missing an id.`);
+        } else if (seenIds.has(s.id)) {
+          errors.push(`Duplicate scene id "${s.id}".`);
+        } else {
+          seenIds.add(s.id);
+        }
+        if (typeof s.duration_sec !== 'number' || !Number.isFinite(s.duration_sec) || s.duration_sec <= 0) {
+          errors.push(`Scene ${s.id || idx + 1} duration_sec must be > 0.`);
+        }
+        if (typeof s.prompt !== 'string' || !s.prompt.trim()) {
+          errors.push(`Scene ${s.id || idx + 1} prompt must be non-empty.`);
+        }
+        if (!Array.isArray(s.image_refs) || !Array.isArray(s.voice_refs) || !Array.isArray(s.dialogue_windows)) {
+          errors.push(`Scene ${s.id || idx + 1} is missing required array fields.`);
+        } else {
+          s.dialogue_windows.forEach((dw, wIdx) => {
+            const st = dw?.start_sec;
+            const en = dw?.end_sec;
+            if (
+              typeof st !== 'number' || !Number.isFinite(st) ||
+              typeof en !== 'number' || !Number.isFinite(en) ||
+              st < 0 || en <= st ||
+              (typeof s.duration_sec === 'number' && s.duration_sec > 0 && en > s.duration_sec)
+            ) {
+              errors.push(`Scene ${s.id || idx + 1} dialogue[${wIdx}] has invalid window [${st}, ${en}].`);
+            }
+            if (typeof dw?.speaker !== 'string' || !dw.speaker.trim() || typeof dw?.line !== 'string' || !dw.line.trim()) {
+              errors.push(`Scene ${s.id || idx + 1} dialogue[${wIdx}] must have speaker and line.`);
+            }
+          });
         }
       });
       const badge = document.getElementById('flow-validation-badge');
@@ -3171,7 +3270,11 @@
       });
 
       container.querySelectorAll('.sc-title-in').forEach((el) => el.addEventListener('input', () => { flowState.scenes[Number(el.dataset.idx)].title = el.value; }));
-      container.querySelectorAll('.sc-dur-in').forEach((el) => el.addEventListener('input', () => { flowState.scenes[Number(el.dataset.idx)].duration_sec = Number(el.value) || 8; validateFlowManifest(); }));
+      container.querySelectorAll('.sc-dur-in').forEach((el) => el.addEventListener('input', () => {
+        const raw = el.value.trim();
+        flowState.scenes[Number(el.dataset.idx)].duration_sec = raw === '' ? 0 : Number(raw);
+        validateFlowManifest();
+      }));
       container.querySelectorAll('.sc-imgrefs-in').forEach((el) => el.addEventListener('input', () => {
         flowState.scenes[Number(el.dataset.idx)].image_refs = el.value.split(',').map((s) => s.trim()).filter(Boolean);
         validateFlowManifest();
@@ -3197,22 +3300,32 @@
       }));
       container.querySelectorAll('.dw-spk-in').forEach((el) => el.addEventListener('input', () => {
         flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].speaker = el.value;
+        validateFlowManifest();
       }));
       container.querySelectorAll('.dw-start-in').forEach((el) => el.addEventListener('input', () => {
-        flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].start_sec = Number(el.value) || 0;
+        const raw = el.value.trim();
+        flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].start_sec = raw === '' ? NaN : Number(raw);
+        validateFlowManifest();
       }));
       container.querySelectorAll('.dw-end-in').forEach((el) => el.addEventListener('input', () => {
-        flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].end_sec = Number(el.value) || 0;
+        const raw = el.value.trim();
+        flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].end_sec = raw === '' ? NaN : Number(raw);
+        validateFlowManifest();
       }));
       container.querySelectorAll('.dw-line-in').forEach((el) => el.addEventListener('input', () => {
         flowState.scenes[Number(el.dataset.idx)].dialogue_windows[Number(el.dataset.dw)].line = el.value;
+        validateFlowManifest();
       }));
       validateFlowManifest();
     }
 
     document.getElementById('flow-add-scene-btn').addEventListener('click', () => {
       playUiClick();
-      const nextNum = flowState.scenes.length + 1;
+      const maxNum = flowState.scenes.reduce((max, s) => {
+        const m = String(s.id || '').match(/^s(\d+)$/);
+        return m ? Math.max(max, Number(m[1])) : max;
+      }, 0);
+      const nextNum = maxNum + 1;
       const epId = document.getElementById('flow-ep-select').value || 'ep01';
       flowState.scenes.push({
         id: `s${String(nextNum).padStart(2, '0')}`,
@@ -3276,17 +3389,22 @@
 
     document.getElementById('save-stripe-link-btn').addEventListener('click', () => {
       const val = document.getElementById('stripe-link-input').value.trim();
-      const sanitized = sanitizeUrl(val, false);
+      const sanitized = sanitizeStripeUrl(val);
       if (sanitized) {
         localStorage.setItem(STORAGE_STRIPE_LINK_KEY, sanitized);
         renderSeriesHub();
       } else {
-        document.getElementById('stripe-link-input').value = sanitizeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY), false) || DEFAULT_STRIPE_LINK;
+        document.getElementById('stripe-link-input').value = sanitizeStripeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY)) || DEFAULT_STRIPE_LINK;
       }
     });
 
     document.getElementById('reset-unlock-btn').addEventListener('click', () => {
       localStorage.removeItem(STORAGE_UNLOCK_KEY);
+      const statusBanner = document.getElementById('hub-verify-status');
+      if (statusBanner) {
+        statusBanner.hidden = true;
+        statusBanner.textContent = '';
+      }
       renderSeriesHub();
     });
 

@@ -5,7 +5,7 @@ const CORS_HEADERS = {
   'Access-Control-Max-Age': '86400',
 };
 
-const SESSION_ID_RE = /^cs_(test|live)_[A-Za-z0-9]+$/;
+const SESSION_ID_RE = /^cs_(test|live)_[A-Za-z0-9]{6,200}$/;
 
 function jsonResponse(payload, status = 200) {
   return new Response(JSON.stringify(payload), {
@@ -27,7 +27,8 @@ export async function onRequestOptions() {
 
 export async function onRequestGet(context) {
   const url = new URL(context.request.url);
-  const rawSessionId = url.searchParams.get('session_id');
+  const allSessionIds = url.searchParams.getAll('session_id');
+  const rawSessionId = allSessionIds.length === 1 ? allSessionIds[0] : '';
   const sessionId = typeof rawSessionId === 'string' ? rawSessionId.trim() : '';
 
   if (!sessionId || !SESSION_ID_RE.test(sessionId)) {
@@ -58,7 +59,14 @@ export async function onRequestGet(context) {
       }
     );
 
-    const stripeData = await stripeResponse.json().catch(() => ({}));
+    let stripeData = {};
+    let jsonOk = true;
+    try {
+      stripeData = await stripeResponse.json();
+    } catch {
+      jsonOk = false;
+      stripeData = {};
+    }
 
     if (
       stripeResponse.status === 404 ||
@@ -72,7 +80,8 @@ export async function onRequestGet(context) {
 
     if (!stripeResponse.ok) {
       const safeError =
-        stripeData?.error?.message || 'Unable to verify checkout session.';
+        (typeof stripeData?.error?.message === 'string' && stripeData.error.message) ||
+        'Unable to verify checkout session.';
       const status =
         stripeResponse.status >= 400 && stripeResponse.status < 600
           ? stripeResponse.status
@@ -80,7 +89,14 @@ export async function onRequestGet(context) {
       return jsonResponse({ paid: false, error: safeError }, status);
     }
 
-    if (stripeData.payment_status === 'paid') {
+    if (!jsonOk || !stripeData || typeof stripeData !== 'object') {
+      return jsonResponse(
+        { paid: false, error: 'Invalid response from Stripe API.' },
+        502
+      );
+    }
+
+    if (stripeData.status === 'complete' && stripeData.payment_status === 'paid') {
       return jsonResponse(
         {
           paid: true,

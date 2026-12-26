@@ -537,3 +537,255 @@ test('GET /api/verify-session handles Stripe 5xx, non-JSON error body, and netwo
     }
   );
 });
+
+// --- Tier 5 Adversarial Contract Tests ---
+
+test('T5-CHK-01: POST /api/checkout rejects userinfo, subdomain confusion, HTTP downgrade, port mismatch, and non-HTTP schemes', async () => {
+  const mod = await loadHandlerModule(CHECKOUT_PATH);
+  const handler = getPostHandler(mod);
+
+  const badUrls = [
+    'https://user:pass@micro-drama-studio.pages.dev/',
+    'https://micro-drama-studio.pages.dev@evil.com/',
+    'https://micro-drama-studio.pages.dev.evil.com/',
+    'https://micro-drama-studio.pages.dev:8443/',
+    'http://micro-drama-studio.pages.dev/',
+    '//evil.com/phish',
+    'data:text/html,<script>alert(1)</script>',
+    'file:///etc/passwd',
+    'vbscript:msgbox(1)',
+  ];
+
+  for (const badUrl of badUrls) {
+    let calledBody = '';
+    await withMockFetch(
+      async (_url, init = {}) => {
+        calledBody = String(init.body || '');
+        return new Response(
+          JSON.stringify({ id: 'cs_test_t5_01', url: 'https://checkout.stripe.com/c/pay/cs_test_t5_01' }),
+          { status: 200, headers: { 'content-type': 'application/json' } }
+        );
+      },
+      async () => {
+        const request = new Request('https://micro-drama-studio.pages.dev/api/checkout', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            episode: 'ep04',
+            success_url: badUrl,
+            cancel_url: badUrl,
+          }),
+        });
+        const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+        assert.equal(res.status, 200);
+        const params = new URLSearchParams(calledBody);
+        assert.equal(
+          params.get('success_url'),
+          'https://micro-drama-studio.pages.dev/?session_id={CHECKOUT_SESSION_ID}',
+          `Bad success_url was not rejected: ${badUrl}`
+        );
+        assert.equal(
+          params.get('cancel_url'),
+          'https://micro-drama-studio.pages.dev/',
+          `Bad cancel_url was not rejected: ${badUrl}`
+        );
+      }
+    );
+  }
+});
+
+test('T5-CHK-02: POST /api/checkout blocks localhost redirect from prod origin but allows localhost from local origin', async () => {
+  const mod = await loadHandlerModule(CHECKOUT_PATH);
+  const handler = getPostHandler(mod);
+
+  // Prod origin must NOT allow http://localhost:9999
+  let prodBody = '';
+  await withMockFetch(
+    async (_url, init = {}) => {
+      prodBody = String(init.body || '');
+      return new Response(
+        JSON.stringify({ id: 'cs_test_t5_02', url: 'https://checkout.stripe.com/c/pay/cs_test_t5_02' }),
+        { status: 200, headers: { 'content-type': 'application/json' } }
+      );
+    },
+    async () => {
+      const request = new Request('https://micro-drama-studio.pages.dev/api/checkout', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          episode: 'ep04',
+          success_url: 'http://localhost:9999/steal',
+          cancel_url: 'http://127.0.0.1:8080/steal',
+        }),
+      });
+      const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+      assert.equal(res.status, 200);
+      const params = new URLSearchParams(prodBody);
+      assert.equal(params.get('success_url'), 'https://micro-drama-studio.pages.dev/?session_id={CHECKOUT_SESSION_ID}');
+      assert.equal(params.get('cancel_url'), 'https://micro-drama-studio.pages.dev/');
+    }
+  );
+
+  // Local origin allows localhost redirect
+  let localBody = '';
+  await withMockFetch(
+    async (_url, init = {}) => {
+      localBody = String(init.body || '');
+      return new Response(
+        JSON.stringify({ id: 'cs_test_t5_02b', url: 'https://checkout.stripe.com/c/pay/cs_test_t5_02b' }),
+        { status: 200, headers: { 'content-type': 'application/json' } }
+      );
+    },
+    async () => {
+      const request = new Request('http://127.0.0.1:8788/api/checkout', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          episode: 'ep04',
+          success_url: 'http://localhost:3000/?session_id={CHECKOUT_SESSION_ID}',
+          cancel_url: 'http://127.0.0.1:8788/',
+        }),
+      });
+      const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+      assert.equal(res.status, 200);
+      const params = new URLSearchParams(localBody);
+      assert.equal(params.get('success_url'), 'http://localhost:3000/?session_id={CHECKOUT_SESSION_ID}');
+      assert.equal(params.get('cancel_url'), 'http://127.0.0.1:8788/');
+    }
+  );
+});
+
+test('T5-CHK-03: POST /api/checkout validates episode parameter and rejects invalid/non-string values with 400', async () => {
+  const mod = await loadHandlerModule(CHECKOUT_PATH);
+  const handler = getPostHandler(mod);
+
+  let fetchCalled = false;
+  await withMockFetch(
+    async () => {
+      fetchCalled = true;
+      return new Response(
+        JSON.stringify({ id: 'cs_test_t5_03', url: 'https://checkout.stripe.com/c/pay/cs_test_t5_03' }),
+        { status: 200, headers: { 'content-type': 'application/json' } }
+      );
+    },
+    async () => {
+      for (const badEp of ['ep00', 'ep11', 'ep99', '../../etc/passwd', '<script>', '', 123, ['ep04'], {}]) {
+        const request = new Request('https://micro-drama-studio.pages.dev/api/checkout', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ episode: badEp }),
+        });
+        const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+        assert.equal(res.status, 400, `Expected 400 for episode=${JSON.stringify(badEp)}, got ${res.status}`);
+      }
+      assert.equal(fetchCalled, false, 'Invalid episode must be rejected before calling Stripe');
+
+      for (const goodEp of ['ep01', 'ep04', 'ep10', 'series']) {
+        const request = new Request('https://micro-drama-studio.pages.dev/api/checkout', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ episode: goodEp }),
+        });
+        const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+        assert.equal(res.status, 200, `Expected 200 for valid episode=${goodEp}`);
+      }
+    }
+  );
+});
+
+test('T5-CHK-04: POST /api/checkout returns 502 when Stripe 200 returns non-JSON or missing id/url', async () => {
+  const mod = await loadHandlerModule(CHECKOUT_PATH);
+  const handler = getPostHandler(mod);
+
+  for (const badPayload of ['<html>OK</html>', '{}', '{"id":"cs_test_1"}', '{"url":"https://checkout.stripe.com/x"}']) {
+    await withMockFetch(
+      async () => new Response(badPayload, { status: 200, headers: { 'content-type': 'application/json' } }),
+      async () => {
+        const request = new Request('https://micro-drama-studio.pages.dev/api/checkout', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ episode: 'ep04' }),
+        });
+        const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+        assert.equal(res.status, 502, `Expected 502 for Stripe 200 payload ${badPayload}, got ${res.status}`);
+      }
+    );
+  }
+});
+
+test('T5-VER-01: GET /api/verify-session requires BOTH status===complete and payment_status===paid', async () => {
+  const mod = await loadHandlerModule(VERIFY_PATH);
+  const handler = getGetHandler(mod);
+
+  const nonCompleteCases = [
+    { id: 'cs_test_exp123', status: 'expired', payment_status: 'paid' },
+    { id: 'cs_test_opn123', status: 'open', payment_status: 'paid' },
+    { id: 'cs_test_unp123', status: 'complete', payment_status: 'unpaid' },
+    { id: 'cs_test_nop123', status: 'complete', payment_status: 'no_payment_required' },
+  ];
+
+  for (const payload of nonCompleteCases) {
+    await withMockFetch(
+      async () => new Response(JSON.stringify(payload), { status: 200, headers: { 'content-type': 'application/json' } }),
+      async () => {
+        const request = new Request(
+          `https://micro-drama-studio.pages.dev/api/verify-session?session_id=${payload.id}`,
+          { method: 'GET' }
+        );
+        const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+        assert.equal(res.status, 200);
+        const data = await res.json();
+        assert.equal(data.paid, false, `Must NOT return paid:true for ${JSON.stringify(payload)}`);
+      }
+    );
+  }
+});
+
+test('T5-VER-02: GET /api/verify-session enforces session_id length bounds and rejects duplicate params', async () => {
+  const mod = await loadHandlerModule(VERIFY_PATH);
+  const handler = getGetHandler(mod);
+
+  let fetchCalled = false;
+  await withMockFetch(
+    async () => {
+      fetchCalled = true;
+      return new Response('{}', { status: 200 });
+    },
+    async () => {
+      const longId = `cs_test_${'a'.repeat(250)}`;
+      for (const query of [
+        'session_id=cs_test_a',
+        `session_id=${longId}`,
+        'session_id=cs_test_valid123&session_id=cs_test_valid456',
+      ]) {
+        const request = new Request(
+          `https://micro-drama-studio.pages.dev/api/verify-session?${query}`,
+          { method: 'GET' }
+        );
+        const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+        assert.equal(res.status, 400, `Expected 400 for query ${query}, got ${res.status}`);
+      }
+      assert.equal(fetchCalled, false, 'Out-of-bounds or duplicate session_id must not call Stripe');
+    }
+  );
+});
+
+test('T5-VER-03: GET /api/verify-session returns 502 when Stripe 200 returns non-JSON body', async () => {
+  const mod = await loadHandlerModule(VERIFY_PATH);
+  const handler = getGetHandler(mod);
+
+  await withMockFetch(
+    async () => new Response('<html>Bad Upstream</html>', { status: 200, headers: { 'content-type': 'text/html' } }),
+    async () => {
+      const request = new Request(
+        'https://micro-drama-studio.pages.dev/api/verify-session?session_id=cs_test_valid123',
+        { method: 'GET' }
+      );
+      const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+      assert.equal(res.status, 502);
+      const data = await res.json();
+      assert.equal(data.paid, false);
+    }
+  );
+});
+

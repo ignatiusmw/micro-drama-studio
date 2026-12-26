@@ -1,7 +1,7 @@
 {
   "series_title": "Silent Vault",
   "episode": "ep02",
-  "episode_title": "Encrypted Secrets",
+  "episode_title": "Encrypted Echoes",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
@@ -9,7 +9,7 @@
       "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
     },
     "@char_b": {
       "name": "Ethan Shaw",
@@ -23,7 +23,7 @@
       "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
@@ -57,19 +57,19 @@
       "voice_refs": [
         "continuity/ep02_char_a_voice.mp4"
       ],
-      "prompt": "9:16 close-up of console displaying server fingerprint, @char_a\u2019s eyes widen",
+      "prompt": "9:16 close-up of console displaying server fingerprint, @char_a’s eyes widen",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
           "start_sec": 0,
           "end_sec": 3,
-          "line": "It\u2019s the flagship bank\u2019s code!"
+          "line": "It’s the flagship bank’s code!"
         },
         {
           "speaker": "@char_a",
           "start_sec": 4,
           "end_sec": 7,
-          "line": "Impossible\u2026"
+          "line": "Impossible…"
         }
       ]
     }
