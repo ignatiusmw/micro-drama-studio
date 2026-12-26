@@ -1,84 +1,70 @@
 {
-  "series_title": "Storm Cipher",
+  "series_title": "Quantum Bell",
   "episode": "ep08",
-  "episode_title": "Counterweight",
+  "episode_title": "Episode 8",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Mira Patel",
-      "role": "Grid Dispatch Engineer",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
     },
     "@char_b": {
-      "name": "Captain Jonah Reed",
-      "role": "Harbor Master",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Encrypted Transponder Key",
-      "role": "Critical Evidence",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Mirrored Cipher",
+      "title": "Countermeasures",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "@prop_1"
+        "@prop_1",
+        "continuity/ep08_char_a_kf_001.png"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 intense split-depth shot inside a roaring, frost-covered harbor generator shed lit by flickering amber beacons and electric blue arcs. In the foreground, @char_a drives @prop_1 deep into an auxiliary port on a steel breaker console, fingers flying across wet keys while glowing mirrored code streams pulse outward from @prop_1. Deep in the background, @char_b braces both boots against the grated floor, veins straining as he drags down a massive ice-encrusted manual breaker lever. Handheld urgency, flying vapor clouds, metallic reflections, visceral vertical composition emphasizing tension between machine and human muscle.",
+      "prompt": "Vertical 9:16 vertical sweep of @char_a pressing @prop_1 into a master terminal to execute a circuit breaker protocol.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 0.5,
-          "end_sec": 3.9,
-          "line": "I can hold the manual breaker for maybe sixty seconds!"
-        },
-        {
-          "speaker": "@char_a",
-          "start_sec": 4.3,
-          "end_sec": 7.6,
-          "line": "Hold steady\u2014I am feeding it a mirrored storm cipher."
+          "speaker": "Mira Patel",
+          "start_sec": 0,
+          "end_sec": 8,
+          "line": "Initiating emergency network isolation right now."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Floodgate Retaliation",
+      "title": "The Counter-Attack",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "@prop_1",
-        "continuity/ep08_char_a_kf_001.png"
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep08_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 explosive close-action shot inside the trembling generator shed. Overhead, heavy steel floodgates slam violently shut in a plume of crushed ice and sparks. @char_a shields her face as the console flashes blinding scarlet, locking @prop_1 into its slot while violent cyan-to-red sparks crawl across its glowing metallic body. Whip-pan to @char_b clinging desperately to the vibrating breaker lever, soaked hair plastered across his brow, screaming over the deafening transformer hum swelling behind him. Rapid shutter clarity, gritty sparks streaking across the vertical lens, high-stakes storm thriller cinematography.",
+      "prompt": "Vertical 9:16 close-up of @char_b typing rapidly while @char_a shields the primary terminal from cyber intrusion.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0.6,
-          "end_sec": 3.6,
-          "line": "It locked the floodgates! It is fighting the wipe!"
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 4.1,
-          "end_sec": 7.6,
-          "line": "Then break the key before that transformer blows us apart!"
+          "speaker": "Ethan Shaw",
+          "start_sec": 0,
+          "end_sec": 8,
+          "line": "They are fighting back with automated algorithms."
         }
       ]
     }

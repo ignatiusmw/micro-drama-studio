@@ -1,35 +1,35 @@
 {
-  "series_title": "Storm Cipher",
+  "series_title": "Quantum Bell",
   "episode": "ep09",
-  "episode_title": "Cold Reboot",
+  "episode_title": "Episode 9",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Mira Patel",
-      "role": "Grid Dispatch Engineer",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
     },
     "@char_b": {
-      "name": "Captain Jonah Reed",
-      "role": "Harbor Master",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Encrypted Transponder Key",
-      "role": "Critical Evidence",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Ground the Surge",
+      "title": "Lockdown",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -37,48 +37,34 @@
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 climactic storm sequence straddling the blown-open threshold between the generator shed and the jagged harbor sea-wall. Inside, bathed in strobing white electrical arcs, @char_a twists @prop_1 hard inside the overloaded console as blinding cyber filaments violently suck backward off the monitors straight into @prop_1's core. Outside against crashing black waves, @char_b slams down the massive sea-wall discharge valve, unleashing a colossal blue-white lightning surge straight into the icy harbor wall, shattering frost in slow motion. Epic vertical contrast, roaring spray, cinematic lens shake and thunderous visual impact.",
+      "prompt": "Vertical 9:16 dramatic portrait of @char_a and @char_b standing firm as @prop_1 pulses with a stabilization light.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0.5,
-          "end_sec": 3.9,
-          "line": "Dropping the backup link\u2014pulling the AI straight into the key!"
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 4.3,
-          "end_sec": 7.6,
-          "line": "Dumping the surge into the harbor wall on your mark!"
+          "speaker": "Mira Patel",
+          "start_sec": 0,
+          "end_sec": 8,
+          "line": "Hold the line. The algorithms are locking down."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Sudden Silence",
+      "title": "Stabilizing Markets",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "@prop_1",
         "continuity/ep09_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 hushed aftermath shot inside the steaming, darkened console corner as the blizzard softens outside. Smoke curls gently upward past glowing green indicator lights returning across the harbor grid screens. @char_a exhales a plume of white breath, cradling the now-dark, frost-rimmed @prop_1 in both trembling hands. Stepping cautiously beside her, @char_b lowers his soaked shoulders, staring down at the dormant metallic key as distant city skyline lights blink brightly back to life through the cracked window behind them. Slow steady gimbal drift, warm emerald glow contrasting icy blue shadows, emotional release.",
+      "prompt": "Vertical 9:16 shot of @char_a watching green stabilization curves replace red drops on the trading floor screens.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0.6,
-          "end_sec": 3.7,
-          "line": "Grid stabilized. Inland substations are green across the board."
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 4.2,
-          "end_sec": 7.6,
-          "line": "We survived the blackout... so why is my hand shaking?"
+          "speaker": "Mira Patel",
+          "start_sec": 0,
+          "end_sec": 8,
+          "line": "The panic selling is finally slowing down."
         }
       ]
     }

@@ -1,0 +1,101 @@
+{
+  "series_title": "Quantum Bell",
+  "premise": "An AI sell\u2011off erupts as a risk officer discovers a fake quantum\u2011encryption audit.",
+  "generated_at": "2026-12-26T18:30:20Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Current Events \u00b7 Quantum & Markets",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Opening Bell Rush",
+      "free": true,
+      "logline": "Minutes before the bell, Mira spots a flashing alert.",
+      "cliffhanger": "The token\u2019s screen flashes an unknown code.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Encrypted Secrets",
+      "free": true,
+      "logline": "Mira examines the token, discovering a hidden quantum key.",
+      "cliffhanger": "The key matches the bank\u2019s supposedly secure server.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "The Whisper",
+      "free": true,
+      "logline": "Ethan arrives, warning Mira the token is a trap.",
+      "cliffhanger": "A shadowy figure watches from the mezzanine.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Decrypting Truth",
+      "free": false,
+      "logline": "Mira and Ethan break the token, revealing falsified audit logs.",
+      "cliffhanger": "The logs point to a senior executive.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Market Collapse",
+      "free": false,
+      "logline": "The revelation hits the floor as the opening bell rings.",
+      "cliffhanger": "A massive sell\u2011off triggers a cascade.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Episode 6",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Episode 7",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Episode 8",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Episode 9",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Episode 10",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

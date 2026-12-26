@@ -1,0 +1,85 @@
+{
+  "series_title": "Mojave Redline",
+  "episode": "ep01",
+  "episode_title": "Ghost Commit",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Vance",
+      "role": "Lead Propulsion Telemetry Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio grid showing front, three-quarter, side, and back views on neutral cool gray seamless background. Woman early 30s, sharp focused dark eyes, sleepless faint under-eye shadows, dark hair tied back in a loose low bun with stray strands, thin tortoiseshell glasses. Wearing a crisp white anti-static aerospace cleanroom smock unbuttoned at the collar over a charcoal mock-neck knit, black utility trousers, cleanroom booties, blue lanyard security badge clipped to chest pocket. Even diffused overhead studio lighting, photorealistic cinema skin texture, consistent proportions across all angles."
+    },
+    "@char_b": {
+      "name": "Marcus Hale",
+      "role": "Flight Program Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio grid showing front, three-quarter, side, and back views on neutral cool gray seamless background. Man late 40s, composed intimidating posture, silver-streaked dark hair neatly combed, clean-shaven jawline, cool slate-blue eyes. Wearing a tailored white aerospace cleanroom coat over a dark navy structured polo, slim charcoal slacks, titanium chronograph watch, executive red-stripe clearance lanyard. Even diffused overhead studio lighting, photorealistic skin pores and fabric weave, consistent facial structure across all angles."
+    },
+    "@prop_1": {
+      "name": "LV-4-OX Cold-Drive",
+      "role": "Air-gapped Encrypted Telemetry Drive",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana hero prop turnaround sheet showing front, angled three-quarter, top, and rear port views on neutral matte slate background. Compact ruggedized aerospace NVMe cold-storage drive machined from matte-black anodized aluminum with chamfered protective ribs, a tactile crimson-anodized thumb-latch slider, braided armored USB-C umbilical tail, crisp white laser-etched serial label 'LV-4-OX' on chassis edge, and a recessed pinhole LED emitting a warm amber pulse. Subtle handling micro-scratches, studio macro lighting, photorealistic PBR metallic finish."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The Missing Spike",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 photorealistic cinema shot inside a sterile Mojave mission-control cleanroom at night. Slow push-in past tall glowing telemetry columns toward @char_a framed waist-up, cyan waveform light reflecting off her glasses. In the lower foreground her hand plugs @prop_1 into a recessed console port as its amber LED blinks rhythmically. Tall glass window behind her reveals desert floodlights illuminating a shadowy rocket test gantry. Cool fluorescent overhead panels, shallow depth of field, subtle handheld breathing tension.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1.0,
+          "end_sec": 3.8,
+          "line": "Wait. Someone scrubbed fourteen milliseconds off the oxidizer valve."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.5,
+          "end_sec": 7.2,
+          "line": "It wasn't deleted. It was buried before flight review."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Airlock Shadow",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep01_char_a_kf_001.png",
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 claustrophobic over-the-shoulder shot inside the mission-control cleanroom. @char_a stands close to the console in the lower frame, smoothly slipping @prop_1 into her white cleanroom coat pocket out of sight. In the tall glass reflection behind her, the magnetic airlock slides shut and @char_b steps forward, silhouetted by cold white hallway light. Rack focus from @char_a's guarded eyes to @char_b's calm unreadable stare, stark teal-and-white contrast, crisp 24fps film grain.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.8,
+          "end_sec": 3.6,
+          "line": "Late night, analyst? Static fire locks at dawn."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.2,
+          "end_sec": 7.4,
+          "line": "Just running checksums. Nothing that should alarm the board."
+        }
+      ]
+    }
+  ]
+}

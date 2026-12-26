@@ -1,0 +1,71 @@
+{
+  "series_title": "Abyssal Code",
+  "episode": "ep05",
+  "episode_title": "Weight of Secrets",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Subsea Thermal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Mara Voss, determined, wetsuit, tech goggles"
+    },
+    "@char_b": {
+      "name": "Liu Chen",
+      "role": "Remote Ops Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Liu Chen, calm, command center, holographic interface"
+    },
+    "@prop_1": {
+      "name": "Thermal Server Pod",
+      "role": "Prototype Ocean\u2011Cooled Server",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a sleek titanium server pod with glowing coolant loops"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Data Dump",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 holographic readout floats above the flooded @prop_1, lines of code cascade, @char_a watches in disbelief.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "These are our nation\u2019s AI weights\u2026 stolen."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Contact",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 dimly lit bunker, encrypted message pings on @char_a\u2019s wrist console, a silhouette of an agency operative appears.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "Who are you, and what do you want?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "series_title": "Abyssal Code",
+  "episode": "ep02",
+  "episode_title": "Cold Wake",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Subsea Thermal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Mara Voss, determined, wetsuit, tech goggles"
+    },
+    "@char_b": {
+      "name": "Liu Chen",
+      "role": "Remote Ops Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Liu Chen, calm, command center, holographic interface"
+    },
+    "@prop_1": {
+      "name": "Thermal Server Pod",
+      "role": "Prototype Ocean\u2011Cooled Server",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a sleek titanium server pod with glowing coolant loops"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Inspection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 close\u2011up of @char_a examining the titanium @prop_1, coolant tubes shimmering, ambient ocean darkness framing the scene.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Temperature\u2019s spiking beyond design limits."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Discovery",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep02_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 macro view of a concealed fiber line wrapped around @prop_1, faint data pulses flicker, @char_a\u2019s flashlight glints.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "This cable isn\u2019t part of the spec\u2026"
+        }
+      ]
+    }
+  ]
+}

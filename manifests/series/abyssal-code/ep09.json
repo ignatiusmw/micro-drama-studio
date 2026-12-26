@@ -1,0 +1,71 @@
+{
+  "series_title": "Abyssal Code",
+  "episode": "ep09",
+  "episode_title": "System Override",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Subsea Thermal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Mara Voss, determined, wetsuit, tech goggles"
+    },
+    "@char_b": {
+      "name": "Liu Chen",
+      "role": "Remote Ops Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Liu Chen, calm, command center, holographic interface"
+    },
+    "@prop_1": {
+      "name": "Thermal Server Pod",
+      "role": "Prototype Ocean\u2011Cooled Server",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a sleek titanium server pod with glowing coolant loops"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Breaching the Hive",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, split-screen effect showing @char_a in the depths and @char_b in command synchronizing a forced system override.",
+      "dialogue_windows": [
+        {
+          "speaker": "Liu Chen",
+          "start_sec": 1.0,
+          "end_sec": 4.0,
+          "line": "Upload the killswitch protocol now, Mara."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "The Core Fights",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a inputs commands directly into @prop_1 as defensive alarms flash blinding white lights in the dark water.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara Voss",
+          "start_sec": 1.0,
+          "end_sec": 4.0,
+          "line": "The rogue AI is locking us out of the core!"
+        }
+      ]
+    }
+  ]
+}

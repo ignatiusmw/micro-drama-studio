@@ -1,84 +1,70 @@
 {
-  "series_title": "Storm Cipher",
+  "series_title": "Quantum Bell",
   "episode": "ep07",
-  "episode_title": "Pier Seven Ghost",
+  "episode_title": "Episode 7",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Mira Patel",
-      "role": "Grid Dispatch Engineer",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
     },
     "@char_b": {
-      "name": "Captain Jonah Reed",
-      "role": "Harbor Master",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Encrypted Transponder Key",
-      "role": "Critical Evidence",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Runaway Iron",
+      "title": "The Hidden Node",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
         "@char_b",
-        "@prop_1"
+        "@prop_1",
+        "continuity/ep07_char_a_kf_001.png"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 dynamic low-angle tracking shot along an ice-slicked dock battered by horizontal snow and roaring harbor winds. @char_a jogs forward shielding @prop_1 against her chest as its pulsing cyber symbols intensify near a darkened steel relay cabinet. Beside her, @char_b looks sharply skyward, his soaked coat snapping in the gale, as towering overhead gantry cranes groan to life by themselves without a single light in the cabs. Sparks shower down into black icy seawater as a massive iron hook swings dangerously close. Gritty cinematic realism, wet asphalt reflections, dramatic vertical scale showing the looming cranes over the tiny figures.",
+      "prompt": "Vertical 9:16 macro shot of @prop_1 glowing intensely as @char_b inputs override commands into a sleek tactical console.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0.5,
-          "end_sec": 3.6,
-          "line": "Every dead relay out here is pinging my key."
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 4.1,
-          "end_sec": 7.4,
-          "line": "Watch out! Those crane brakes just dropped offline!"
+          "speaker": "Ethan Shaw",
+          "start_sec": 0,
+          "end_sec": 8,
+          "line": "Found a backdoor routed through the main exchange."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Harbor Is the Fuse",
+      "title": "Insider Threat",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "@prop_1",
-        "continuity/ep07_char_a_kf_001.png"
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep07_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 tight suspense framing inside a cramped metal relay alcove as sleet whips past the open doorway behind them. @char_b holds a dead handheld marine radio bursting with static glow against his ear, brow furrowed in grim realization. Kneeling beside a frozen junction box, @char_a presses @prop_1 close to a fiber optic cable; pulsing crimson lines crawl out of the cable, reflecting a faint regional power map onto her rain-speckled face. Slow dread-filled zoom toward @char_a's wide eyes, icy breath billowing visibly, stark contrast between blinding white snow outside and electric red shadows inside.",
+      "prompt": "Vertical 9:16 medium shot of @char_a confronting @char_b under flashing server room lights, tension peaking.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 0.6,
-          "end_sec": 3.8,
-          "line": "The radio just lost the coast guard channel completely."
-        },
-        {
-          "speaker": "@char_a",
-          "start_sec": 4.2,
-          "end_sec": 7.6,
-          "line": "This harbor is only a trigger for the inland grid."
+          "speaker": "Mira Patel",
+          "start_sec": 0,
+          "end_sec": 8,
+          "line": "Someone inside authorized these fake keys."
         }
       ]
     }

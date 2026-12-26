@@ -1,0 +1,71 @@
+{
+  "series_title": "Strait Tension",
+  "episode": "ep10",
+  "episode_title": "Episode 10",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Marine Insurance Investigator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround/char_a prompt"
+    },
+    "@char_b": {
+      "name": "Khalid Al-Mansur",
+      "role": "Charter Executive",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround/char_b prompt"
+    },
+    "@prop_1": {
+      "name": "Satellite Transponder Log",
+      "role": "Falsified Log",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround/prop prompt"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Live Broadcast",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 live\u2011feed view of @char_a speaking to an international audience, urgency palpable",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "The blockade was engineered for profit."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Shadow Signal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 ominous horizon as @char_a, @char_b, and the @prop_1 flicker under a new signal",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "Someone else is ready to take over."
+        }
+      ]
+    }
+  ]
+}

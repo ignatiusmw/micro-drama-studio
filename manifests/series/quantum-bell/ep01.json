@@ -1,0 +1,76 @@
+{
+  "series_title": "Quantum Bell",
+  "episode": "ep01",
+  "episode_title": "Opening Bell Rush",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Quantitative Risk Officer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
+    },
+    "@char_b": {
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+    },
+    "@prop_1": {
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Trading floor buzz",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo cinematic view of a bustling Wall Street floor, @char_a glances at a tablet, neon ticker scrolls",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "What\u2019s happening to the market?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Token arrival",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 close-up of @char_a receiving @prop_1, trembling hands, low light, tension",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "This shouldn't be here."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Who sent it?"
+        }
+      ]
+    }
+  ]
+}

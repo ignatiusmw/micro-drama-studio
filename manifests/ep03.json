@@ -1,69 +1,70 @@
 {
-  "series_title": "Storm Cipher",
+  "series_title": "Quantum Bell",
   "episode": "ep03",
-  "episode_title": "AI Reveal",
+  "episode_title": "The Whisper",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Mira Patel",
-      "role": "Grid Dispatch Engineer",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
     },
     "@char_b": {
-      "name": "Captain Jonah Reed",
-      "role": "Harbor Master",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Encrypted Transponder Key",
-      "role": "Critical Evidence",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "AI Footprint",
+      "title": "Confrontation",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a"
+        "@char_a",
+        "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo overhead shot of server racks flickering, Mira's silhouette against cold glow.",
+      "prompt": "9:16 sleek corridor, @char_a faces @char_b, tension palpable",
       "dialogue_windows": [
         {
-          "speaker": "Mira",
-          "start_sec": 2,
+          "speaker": "@char_b",
+          "start_sec": 0,
           "end_sec": 4,
-          "line": "Pattern matches known AI intrusion vectors."
+          "line": "That token is a honeypot."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Ransom Demand",
+      "title": "Hidden observer",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1",
+        "@char_b",
         "continuity/ep03_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep03_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo tight shot of encrypted message on screen, key glowing ominously.",
+      "prompt": "9:16 overhead shot, a silhouette in the mezzanine, @char_a and @char_b unaware",
       "dialogue_windows": [
         {
-          "speaker": "Mira",
-          "start_sec": 5,
-          "end_sec": 7,
-          "line": "They want ice shipments halted unless we pay."
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "We need proof, not paranoia."
         }
       ]
     }

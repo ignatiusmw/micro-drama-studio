@@ -1,0 +1,79 @@
+{
+  "series_title": "Quantum Bell",
+  "episode": "ep06",
+  "episode_title": "Episode 6",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Quantitative Risk Officer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
+    },
+    "@char_b": {
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+    },
+    "@prop_1": {
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Panic Spread",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep06_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic close-up of @char_a holding @prop_1 while @char_b monitors crashing stock tickers on glass screens, neon emergency lights casting red hues.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "The whole portfolio is bleeding out."
+        },
+        {
+          "speaker": "Ethan Shaw",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "They are shorting every quantum asset."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Tracing the Source",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 shot of @char_b tracing digital data streams originating from @prop_1 as @char_a looks on with determination.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 0,
+          "end_sec": 8,
+          "line": "Trace the origin of the audit leak."
+        }
+      ]
+    }
+  ]
+}

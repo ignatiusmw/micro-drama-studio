@@ -1,0 +1,78 @@
+{
+  "series_title": "Abyssal Code",
+  "episode": "ep01",
+  "episode_title": "Depths of Decree",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Subsea Thermal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Mara Voss, determined, wetsuit, tech goggles"
+    },
+    "@char_b": {
+      "name": "Liu Chen",
+      "role": "Remote Ops Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Liu Chen, calm, command center, holographic interface"
+    },
+    "@prop_1": {
+      "name": "Thermal Server Pod",
+      "role": "Prototype Ocean\u2011Cooled Server",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a sleek titanium server pod with glowing coolant loops"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Briefing",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 vertical shot of a cramped command room, soft backlight, close\u2011ups of @char_a and @char_b discussing the AI moratorium, cinematic depth of field.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "The order\u2019s clear\u2014no more land megacenters."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Your dive is the only way forward."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Descent",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 underwater descent, shafts of blue bioluminescent light, @char_a in sleek wetsuit approaching the glowing @prop_1, tension mounting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "The pod\u2019s heat signature is stronger than expected."
+        }
+      ]
+    }
+  ]
+}

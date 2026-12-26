@@ -1,0 +1,101 @@
+{
+  "series_title": "Mojave Redline",
+  "premise": "Inside a Mojave desert cleanroom 48 hours before a lunar lander static-fire test, a propulsion telemetry analyst uncovers a deleted valve-sensor patch buried to keep the launch contract alive.",
+  "generated_at": "2026-12-26T18:29:54Z",
+  "aspect": "9:16",
+  "provider_used": "gemini",
+  "model_used": "gemini-helium",
+  "season_theme": "Current Events \u00b7 Spaceflight",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Ghost Commit",
+      "free": true,
+      "logline": "At T-minus 48 hours, a late-night checksum audit exposes a scrubbed oxidizer-valve telemetry patch.",
+      "cliffhanger": "As Maya pockets the drive, Marcus locks the cleanroom glass behind her.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Cleanroom Lockout",
+      "free": true,
+      "logline": "While standby amber lighting sweeps the facility, Maya verifies the patch was pushed after official certification.",
+      "cliffhanger": "Marcus demands the drive before security flags her badge, unaware she knows the timestamp.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Signed in Blood",
+      "free": true,
+      "logline": "The buried patch disables automated pressure-relief aborts, and Marcus drops a bombshell about who authored it.",
+      "cliffhanger": "The deletion commit carries Maya's own cryptographic token.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Phantom Credentials",
+      "free": false,
+      "logline": "Framed by her own keycard, Maya races to prove a relay clone while Marcus moves to lock her console.",
+      "cliffhanger": "Maya hides the cold-drive inside a live hardware rack just as its integrity tone beeps aloud.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "T-Minus Forty",
+      "free": false,
+      "logline": "Cryogenic chill-down begins ahead of schedule as Marcus offers Maya silence in exchange for survival.",
+      "cliffhanger": "Manual abort is locked out too\u2014and the fueling valves arm themselves.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Silent Override",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Data Echo",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Lockstep",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Redline Breach",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Ignition",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

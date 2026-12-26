@@ -1,0 +1,77 @@
+{
+  "series_title": "Mojave Redline",
+  "episode": "ep07",
+  "episode_title": "Data Echo",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Vance",
+      "role": "Lead Propulsion Telemetry Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio grid showing front, three-quarter, side, and back views on neutral cool gray seamless background. Woman early 30s, sharp focused dark eyes, sleepless faint under-eye shadows, dark hair tied back in a loose low bun with stray strands, thin tortoiseshell glasses. Wearing a crisp white anti-static aerospace cleanroom smock unbuttoned at the collar over a charcoal mock-neck knit, black utility trousers, cleanroom booties, blue lanyard security badge clipped to chest pocket. Even diffused overhead studio lighting, photorealistic cinema skin texture, consistent proportions across all angles."
+    },
+    "@char_b": {
+      "name": "Marcus Hale",
+      "role": "Flight Program Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio grid showing front, three-quarter, side, and back views on neutral cool gray seamless background. Man late 40s, composed intimidating posture, silver-streaked dark hair neatly combed, clean-shaven jawline, cool slate-blue eyes. Wearing a tailored white aerospace cleanroom coat over a dark navy structured polo, slim charcoal slacks, titanium chronograph watch, executive red-stripe clearance lanyard. Even diffused overhead studio lighting, photorealistic skin pores and fabric weave, consistent facial structure across all angles."
+    },
+    "@prop_1": {
+      "name": "LV-4-OX Cold-Drive",
+      "role": "Air-gapped Encrypted Telemetry Drive",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana hero prop turnaround sheet showing front, angled three-quarter, top, and rear port views on neutral matte slate background. Compact ruggedized aerospace NVMe cold-storage drive machined from matte-black anodized aluminum with chamfered protective ribs, a tactile crimson-anodized thumb-latch slider, braided armored USB-C umbilical tail, crisp white laser-etched serial label 'LV-4-OX' on chassis edge, and a recessed pinhole LED emitting a warm amber pulse. Subtle handling micro-scratches, studio macro lighting, photorealistic PBR metallic finish."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Diagnostic echo on the drive",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 Veo close\u2011up of Maya Vance\u2019s gloved hand connecting the LV-4-OX to a terminal, holographic data stream reflected in her glasses, cold\u2011blue glow.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Vance",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Signal patterns don\u2019t match the baseline."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Marcus reveals external pressure",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 Veo frame of Marcus Hale holding a tablet, LV-4-OX drive in foreground, his face lit by red\u2011alert icons, tension high.",
+      "dialogue_windows": [
+        {
+          "speaker": "Marcus Hale",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "The contractor is breathing down our necks."
+        },
+        {
+          "speaker": "Maya Vance",
+          "start_sec": 6,
+          "end_sec": 7,
+          "line": "We\u2019ll need a clean audit."
+        }
+      ]
+    }
+  ]
+}

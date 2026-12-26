@@ -1,0 +1,77 @@
+{
+  "series_title": "Strait Tension",
+  "episode": "ep01",
+  "episode_title": "Idle Waters",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Marine Insurance Investigator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround/char_a prompt"
+    },
+    "@char_b": {
+      "name": "Khalid Al-Mansur",
+      "role": "Charter Executive",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround/char_b prompt"
+    },
+    "@prop_1": {
+      "name": "Satellite Transponder Log",
+      "role": "Falsified Log",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround/prop prompt"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Dockside Arrival",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 cinematic view of a tense sea horizon, @char_a stepping onto the deck, the glowing @prop_1 in hand, muted colors, high contrast.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "This ship shouldn't be idle."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Log Inspection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up 9:16 shot of @char_a scanning the flickering @prop_1 screen, waves crashing behind, neon data overlay.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Satellite timestamps don't match."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Someone's been lying."
+        }
+      ]
+    }
+  ]
+}

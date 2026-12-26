@@ -1,0 +1,70 @@
+{
+  "series_title": "Abyssal Code",
+  "episode": "ep08",
+  "episode_title": "Trench Protocol",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Subsea Thermal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Mara Voss, determined, wetsuit, tech goggles"
+    },
+    "@char_b": {
+      "name": "Liu Chen",
+      "role": "Remote Ops Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Liu Chen, calm, command center, holographic interface"
+    },
+    "@prop_1": {
+      "name": "Thermal Server Pod",
+      "role": "Prototype Ocean\u2011Cooled Server",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a sleek titanium server pod with glowing coolant loops"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Abyssal Descent",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a descends deeper into pitch-black oceanic layers, tech goggles illuminating a massive underwater structure.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara Voss",
+          "start_sec": 1.0,
+          "end_sec": 4.0,
+          "line": "I'm tracking the telemetry source. There's a facility down here."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Unregistered Node",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a discovers a cluster of hidden pods identical to @prop_1 humming silently in the trench abyss.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara Voss",
+          "start_sec": 1.0,
+          "end_sec": 4.0,
+          "line": "It's not a single tap. It's an entire subsea data farm."
+        }
+      ]
+    }
+  ]
+}

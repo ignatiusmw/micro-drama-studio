@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-26T18:11:49Z",
-  "default_slug": "storm-cipher",
+  "updated_at": "2026-12-26T18:31:19Z",
+  "default_slug": "quantum-bell",
   "series": [
+    {
+      "slug": "quantum-bell",
+      "series_title": "Quantum Bell",
+      "premise": "An AI sell\u2011off erupts as a risk officer discovers a fake quantum\u2011encryption audit.",
+      "season_theme": "Current Events \u00b7 Quantum & Markets",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:30:20Z",
+      "catalog_path": "manifests/series/quantum-bell/series_catalog.json",
+      "base_path": "manifests/series/quantum-bell",
+      "poster_path": "assets/posters/quantum-bell.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/8x2aEW5XJ0sA99Ff9q4sR0A",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Breaking News \u00b7 Markets"
+    },
+    {
+      "slug": "mojave-redline",
+      "series_title": "Mojave Redline",
+      "premise": "Inside a Mojave desert cleanroom 48 hours before a lunar lander static-fire test, a propulsion telemetry analyst uncovers a deleted valve-sensor patch buried to keep the launch contract alive.",
+      "season_theme": "Current Events \u00b7 Spaceflight",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:29:54Z",
+      "catalog_path": "manifests/series/mojave-redline/series_catalog.json",
+      "base_path": "manifests/series/mojave-redline",
+      "poster_path": "assets/posters/mojave-redline.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/aFa4gy85R5MUetZ1iA4sR0z",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Breaking News \u00b7 Space"
+    },
+    {
+      "slug": "abyssal-code",
+      "series_title": "Abyssal Code",
+      "premise": "When land AI is banned, a subsea engineer discovers a rogue fiber tap stealing sovereign model weights.",
+      "season_theme": "Current Events \u00b7 Subsea AI",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:27:41Z",
+      "catalog_path": "manifests/series/abyssal-code/series_catalog.json",
+      "base_path": "manifests/series/abyssal-code",
+      "poster_path": "assets/posters/abyssal-code.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/8x27sKfyj2AIbhN0ew4sR0y",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Breaking News \u00b7 Subsea AI"
+    },
+    {
+      "slug": "strait-tension",
+      "series_title": "Strait Tension",
+      "premise": "An insurance investigator uncovers a fake satellite log aboard a stranded LNG supertanker in the Hormuz blockade.",
+      "season_theme": "Current Events \u00b7 Energy Chokepoint",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:27:12Z",
+      "catalog_path": "manifests/series/strait-tension/series_catalog.json",
+      "base_path": "manifests/series/strait-tension",
+      "poster_path": "assets/posters/strait-tension.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/3cIeVc0Dpb7edpV2mE4sR0x",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Breaking News \u00b7 Energy"
+    },
     {
       "slug": "storm-cipher",
       "series_title": "Storm Cipher",
@@ -80,9 +140,9 @@
   ],
   "bundle": {
     "title": "All-Access Studio Season Bundle",
-    "subtitle": "Unlock all 5 vertical series (50 episodes) + upcoming weekly drops",
+    "subtitle": "Unlock all 9 vertical series (90 episodes) + upcoming weekly drops",
     "price_usd": 9.99,
-    "compare_at_usd": 24.95,
+    "compare_at_usd": 44.91,
     "stripe_link": "https://buy.stripe.com/cNi14m1Htgry71xe5m4sR0t"
   }
 }

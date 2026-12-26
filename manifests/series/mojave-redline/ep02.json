@@ -1,0 +1,79 @@
+{
+  "series_title": "Mojave Redline",
+  "episode": "ep02",
+  "episode_title": "Cleanroom Lockout",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Vance",
+      "role": "Lead Propulsion Telemetry Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio grid showing front, three-quarter, side, and back views on neutral cool gray seamless background. Woman early 30s, sharp focused dark eyes, sleepless faint under-eye shadows, dark hair tied back in a loose low bun with stray strands, thin tortoiseshell glasses. Wearing a crisp white anti-static aerospace cleanroom smock unbuttoned at the collar over a charcoal mock-neck knit, black utility trousers, cleanroom booties, blue lanyard security badge clipped to chest pocket. Even diffused overhead studio lighting, photorealistic cinema skin texture, consistent proportions across all angles."
+    },
+    "@char_b": {
+      "name": "Marcus Hale",
+      "role": "Flight Program Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio grid showing front, three-quarter, side, and back views on neutral cool gray seamless background. Man late 40s, composed intimidating posture, silver-streaked dark hair neatly combed, clean-shaven jawline, cool slate-blue eyes. Wearing a tailored white aerospace cleanroom coat over a dark navy structured polo, slim charcoal slacks, titanium chronograph watch, executive red-stripe clearance lanyard. Even diffused overhead studio lighting, photorealistic skin pores and fabric weave, consistent facial structure across all angles."
+    },
+    "@prop_1": {
+      "name": "LV-4-OX Cold-Drive",
+      "role": "Air-gapped Encrypted Telemetry Drive",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana hero prop turnaround sheet showing front, angled three-quarter, top, and rear port views on neutral matte slate background. Compact ruggedized aerospace NVMe cold-storage drive machined from matte-black anodized aluminum with chamfered protective ribs, a tactile crimson-anodized thumb-latch slider, braided armored USB-C umbilical tail, crisp white laser-etched serial label 'LV-4-OX' on chassis edge, and a recessed pinhole LED emitting a warm amber pulse. Subtle handling micro-scratches, studio macro lighting, photorealistic PBR metallic finish."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Signature Verify",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 dramatic low-angle macro tilting upward from @prop_1 resting on a brushed steel diagnostic tray, its crimson thumb-latch gleaming as amber status light pulses rapidly. Tilt rises directly up to @char_a's face peering intensely through glass reflections while overhead cleanroom fixtures click down into dim amber standby mode. Vertical server rack LEDs cascade softly out of focus behind her, taut thriller pacing, crisp metallic reflections.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1.2,
+          "end_sec": 4.4,
+          "line": "Air-gapped signature matches production firmware. That's not test noise."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "After Sign-Off",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep02_char_a_kf_001.png",
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 stacked two-shot down a narrow cleanroom aisle flanked by glowing vertical telemetry walls. @char_b steps directly into the corridor blocking exit, open palm extended toward camera while cleanroom amber lights cut sharply across his jaw. @char_a holds her ground in the lower foreground, fingers clamped defensively around @prop_1 against her waist. Slow creeping dolly-in heightens vertical confrontation, anamorphic shallow bokeh, razor-sharp eyes.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "line": "Hand over that drive before security flags your clearance."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "line": "You patched this valve after NASA signed off."
+        }
+      ]
+    }
+  ]
+}

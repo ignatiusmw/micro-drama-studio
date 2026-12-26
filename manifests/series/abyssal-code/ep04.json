@@ -1,0 +1,72 @@
+{
+  "series_title": "Abyssal Code",
+  "episode": "ep04",
+  "episode_title": "Pressure Point",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Subsea Thermal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Mara Voss, determined, wetsuit, tech goggles"
+    },
+    "@char_b": {
+      "name": "Liu Chen",
+      "role": "Remote Ops Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Liu Chen, calm, command center, holographic interface"
+    },
+    "@prop_1": {
+      "name": "Thermal Server Pod",
+      "role": "Prototype Ocean\u2011Cooled Server",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a sleek titanium server pod with glowing coolant loops"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Confrontation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 tense close\u2011up of @char_a gripping a cutting tool, the rogue fiber glints against the @prop_1\u2019s steel hull.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "One cut and it\u2019s over."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Detonation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 explosive burst, water surges into the pod, @char_a\u2019s visor reflects a flash as the hull cracks.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "No\u2026 the seal\u2019s failing!"
+        }
+      ]
+    }
+  ]
+}

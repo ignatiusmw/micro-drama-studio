@@ -1,0 +1,70 @@
+{
+  "series_title": "Abyssal Code",
+  "episode": "ep07",
+  "episode_title": "Command Intercept",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Subsea Thermal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Mara Voss, determined, wetsuit, tech goggles"
+    },
+    "@char_b": {
+      "name": "Liu Chen",
+      "role": "Remote Ops Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Liu Chen, calm, command center, holographic interface"
+    },
+    "@prop_1": {
+      "name": "Thermal Server Pod",
+      "role": "Prototype Ocean\u2011Cooled Server",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a sleek titanium server pod with glowing coolant loops"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Holographic Alert",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_b stares intensely at floating holographic command interfaces flashing crimson warnings in a dark control room.",
+      "dialogue_windows": [
+        {
+          "speaker": "Liu Chen",
+          "start_sec": 1.0,
+          "end_sec": 4.0,
+          "line": "We've lost the primary feed. Mara, respond!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Rogue Uploads",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_b tracks automated subsea relays channeling stolen model weights away from @prop_1 toward an unknown deep trench.",
+      "dialogue_windows": [
+        {
+          "speaker": "Liu Chen",
+          "start_sec": 1.0,
+          "end_sec": 4.0,
+          "line": "They are routing the sovereign models to the Mariana Trench."
+        }
+      ]
+    }
+  ]
+}

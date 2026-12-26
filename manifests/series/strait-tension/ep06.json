@@ -1,0 +1,70 @@
+{
+  "series_title": "Strait Tension",
+  "episode": "ep06",
+  "episode_title": "Episode 6",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Marine Insurance Investigator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround/char_a prompt"
+    },
+    "@char_b": {
+      "name": "Khalid Al-Mansur",
+      "role": "Charter Executive",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround/char_b prompt"
+    },
+    "@prop_1": {
+      "name": "Satellite Transponder Log",
+      "role": "Falsified Log",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround/prop prompt"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Tip Received",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 cinematic close\u2011up of @char_a receiving a cryptic message, tension rising in dim cabin light",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Someone\u2019s warning me about the log."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Hidden Transmission",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 aerial view of @char_a examining the @prop_1, data flickering on screen",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "This log was altered after the blockade began."
+        }
+      ]
+    }
+  ]
+}

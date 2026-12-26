@@ -1,0 +1,71 @@
+{
+  "series_title": "Strait Tension",
+  "episode": "ep05",
+  "episode_title": "Final Breach",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Marine Insurance Investigator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround/char_a prompt"
+    },
+    "@char_b": {
+      "name": "Khalid Al-Mansur",
+      "role": "Charter Executive",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround/char_b prompt"
+    },
+    "@prop_1": {
+      "name": "Satellite Transponder Log",
+      "role": "Falsified Log",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround/prop prompt"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Broadcast Decision",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 dramatic shot of @char_a uploading the @prop_1 evidence to a live feed, sunrise over the strait.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 5,
+          "line": "The world will see the truth now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Approaching Threat",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Wide 9:16 view of the supertanker powering forward, a warship silhouette looming, @char_a watching from the bridge.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 3,
+          "end_sec": 7,
+          "line": "This ends here, whatever it takes."
+        }
+      ]
+    }
+  ]
+}

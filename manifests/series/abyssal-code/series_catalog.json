@@ -1,0 +1,101 @@
+{
+  "series_title": "Abyssal Code",
+  "premise": "When land AI is banned, a subsea engineer discovers a rogue fiber tap stealing sovereign model weights.",
+  "generated_at": "2026-12-26T18:27:41Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Current Events \u00b7 Subsea AI",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Depths of Decree",
+      "free": true,
+      "logline": "Mara receives the moratorium order and dives toward the hidden server pod.",
+      "cliffhanger": "She spots a faint glimmer of unauthorized cables.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Cold Wake",
+      "free": true,
+      "logline": "Mara inspects the pod\u2019s cooling system, noticing abnormal temperature spikes.",
+      "cliffhanger": "A hidden fiber optic line pulses with encrypted data.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Signal Echo",
+      "free": true,
+      "logline": "Liu remotely monitors the pod and picks up the unauthorized transmission.",
+      "cliffhanger": "The source traces back to a rival nation\u2019s submarine.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Pressure Point",
+      "free": false,
+      "logline": "Mara confronts the tap, risking hull breach to cut it.",
+      "cliffhanger": "The tap detonates, flooding the pod.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Weight of Secrets",
+      "free": false,
+      "logline": "Data recovered reveals stolen sovereign AI models, prompting a global showdown.",
+      "cliffhanger": "A secret agency contacts Mara with a dangerous proposition.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Subsurface Sever",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Command Intercept",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Trench Protocol",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "System Override",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Abyssal Awakening",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

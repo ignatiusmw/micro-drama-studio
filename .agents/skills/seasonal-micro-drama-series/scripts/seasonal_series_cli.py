@@ -404,7 +404,7 @@ Return ONLY valid JSON with key "episodes".
             "episode_title": ep_title,
             "aspect": "9:16",
             "assets": part1["assets"],
-            "scenes": ep["scenes"],
+            "scenes": ep.get("scenes") or ep.get("scene_list") or ep.get("clips") or [],
         }
         errs = validate_manifest(manifest)
         if errs:

@@ -1,0 +1,86 @@
+{
+  "series_title": "Mojave Redline",
+  "episode": "ep05",
+  "episode_title": "T-Minus Forty",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Vance",
+      "role": "Lead Propulsion Telemetry Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio grid showing front, three-quarter, side, and back views on neutral cool gray seamless background. Woman early 30s, sharp focused dark eyes, sleepless faint under-eye shadows, dark hair tied back in a loose low bun with stray strands, thin tortoiseshell glasses. Wearing a crisp white anti-static aerospace cleanroom smock unbuttoned at the collar over a charcoal mock-neck knit, black utility trousers, cleanroom booties, blue lanyard security badge clipped to chest pocket. Even diffused overhead studio lighting, photorealistic cinema skin texture, consistent proportions across all angles."
+    },
+    "@char_b": {
+      "name": "Marcus Hale",
+      "role": "Flight Program Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio grid showing front, three-quarter, side, and back views on neutral cool gray seamless background. Man late 40s, composed intimidating posture, silver-streaked dark hair neatly combed, clean-shaven jawline, cool slate-blue eyes. Wearing a tailored white aerospace cleanroom coat over a dark navy structured polo, slim charcoal slacks, titanium chronograph watch, executive red-stripe clearance lanyard. Even diffused overhead studio lighting, photorealistic skin pores and fabric weave, consistent facial structure across all angles."
+    },
+    "@prop_1": {
+      "name": "LV-4-OX Cold-Drive",
+      "role": "Air-gapped Encrypted Telemetry Drive",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana hero prop turnaround sheet showing front, angled three-quarter, top, and rear port views on neutral matte slate background. Compact ruggedized aerospace NVMe cold-storage drive machined from matte-black anodized aluminum with chamfered protective ribs, a tactile crimson-anodized thumb-latch slider, braided armored USB-C umbilical tail, crisp white laser-etched serial label 'LV-4-OX' on chassis edge, and a recessed pinhole LED emitting a warm amber pulse. Subtle handling micro-scratches, studio macro lighting, photorealistic PBR metallic finish."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Early Chill-Down",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 soaring atmospheric thriller shot against the floor-to-ceiling cleanroom observation window facing the distant Mojave static-fire stand. Thick white cryogenic vent plumes billow upward outside under harsh desert floodlights. Inside, @char_b corners @char_a inches apart near the steel rail, cold blue vapor light slicing vertically between their faces while @prop_1 gleams faintly tucked on the metallic ledge beside @char_a's knuckles. Slow vertical tilt tightening tension.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.6,
+          "end_sec": 3.9,
+          "line": "Chill-down starts early. Wipe the drive and walk free."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.4,
+          "end_sec": 7.4,
+          "line": "And let that engine detonate over Mojave? Never."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Valves Armed",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep05_char_a_kf_001.png",
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 high-stakes climax close-up alternating subtly along tight eye-lines. Crimson countdown reflection suddenly floods the entire cleanroom wall, painting @char_a and @char_b in stark shadow and ember-red light. @char_a snatches @prop_1 from the steel ledge as an audible metallic lock-in reverberates offscreen; behind them the vertical floodlit gantry erupts in billowing liquid-oxygen venting. Aggressive slow push-in onto @char_a's wide terrified eyes holding @char_b's frozen gaze.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.7,
+          "end_sec": 3.6,
+          "line": "Manual abort saves the stand. Don't burn the contract."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.3,
+          "end_sec": 7.5,
+          "line": "They locked manual abort too. The test just armed."
+        }
+      ]
+    }
+  ]
+}

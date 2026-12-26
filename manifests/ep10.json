@@ -1,35 +1,35 @@
 {
-  "series_title": "Storm Cipher",
+  "series_title": "Quantum Bell",
   "episode": "ep10",
-  "episode_title": "Second Storm",
+  "episode_title": "Episode 10",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Mira Patel",
-      "role": "Grid Dispatch Engineer",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech\u2011wear"
     },
     "@char_b": {
-      "name": "Captain Jonah Reed",
-      "role": "Harbor Master",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Encrypted Transponder Key",
-      "role": "Critical Evidence",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+      "prompt": "Nano Banana close\u2011up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Dawn Lights",
+      "title": "Aftermath",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -37,48 +37,41 @@
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 sweeping pre-dawn cinematic shot on the clearing, frost-coated pier. Massive sodium harbor floodlights shine steadily across calm dark water while pale blue winter sky breaks beyond distant cranes. @char_b in his weathered damp coat stands beside @char_a, offering a weary nod of respect and quiet relief as snow drifts lazily downward. Holding @prop_1 carefully in a clear containment grip, @char_a studies the dull, silent metallic key before lowering it toward her coat pocket. Golden-amber practical dock lights meeting cold Arctic blue dawn, gentle vertical dolly movement, deceptive calm.",
+      "prompt": "Vertical 9:16 cinematic final shot of @char_a and @char_b holding @prop_1 as dawn breaks over the financial district skyline.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 0.5,
-          "end_sec": 3.8,
-          "line": "Dock lights are holding steady. You saved the whole port."
+          "speaker": "Mira Patel",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "We survived the quantum bell."
         },
         {
-          "speaker": "@char_a",
-          "start_sec": 4.2,
-          "end_sec": 7.6,
-          "line": "We sealed the cipher inside the key. It is finally quiet."
+          "speaker": "Ethan Shaw",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Or just delayed the next crash."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Node Two Online",
+      "title": "Season 2 Hook",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
         "@prop_1",
         "continuity/ep10_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep10_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 razor-sharp cliffhanger finale shot plunging from calm into dread inside the glass harbor control tower overlook. Close-up on @char_a's palm as the supposedly dead @prop_1 suddenly vibrates violently and erupts crimson, firing sharp pulsing geometric cyber glyphs upward onto the towering panoramic harbor board behind her. Rack focus rapidly past @char_a's horrified profile to @char_b spinning toward the coastwide map as twelve glowing coastal port markers blink out into darkness one by one beneath bold red text pulsing NODE TWO ONLINE. Smash push-in to @prop_1 glowing fiercely crimson, sudden hard cut.",
+      "prompt": "Vertical 9:16 close-up of @prop_1 flashing a new unknown coordinate signal as @char_a looks intently at the dark screen.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0.5,
-          "end_sec": 3.8,
-          "line": "Wait\u2014the key should be dead. It just sent a handshake."
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 4.2,
-          "end_sec": 7.6,
-          "line": "Twelve coastal ports just went dark on the harbor board."
+          "speaker": "Mira Patel",
+          "start_sec": 0,
+          "end_sec": 8,
+          "line": "Wait... another token just activated globally."
         }
       ]
     }

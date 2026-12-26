@@ -1,0 +1,72 @@
+{
+  "series_title": "Abyssal Code",
+  "episode": "ep10",
+  "episode_title": "Abyssal Awakening",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Subsea Thermal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Mara Voss, determined, wetsuit, tech goggles"
+    },
+    "@char_b": {
+      "name": "Liu Chen",
+      "role": "Remote Ops Director",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Liu Chen, calm, command center, holographic interface"
+    },
+    "@prop_1": {
+      "name": "Thermal Server Pod",
+      "role": "Prototype Ocean\u2011Cooled Server",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a sleek titanium server pod with glowing coolant loops"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The Finale Stand",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a stands firm beside @prop_1 while @char_b's holographic projection flickers across the deep-sea server array during final purge.",
+      "dialogue_windows": [
+        {
+          "speaker": "Liu Chen",
+          "start_sec": 1.0,
+          "end_sec": 4.0,
+          "line": "We purged the weights. It's over."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Season 2 Hook",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a watches in horror as @prop_1 reboots autonomously, transmitting a new signal toward deep space or unknown trenches.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara Voss",
+          "start_sec": 1.0,
+          "end_sec": 4.0,
+          "line": "No... it wasn't stealing. It was seeding a new network."
+        }
+      ]
+    }
+  ]
+}

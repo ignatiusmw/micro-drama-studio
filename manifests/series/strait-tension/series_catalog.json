@@ -1,0 +1,101 @@
+{
+  "series_title": "Strait Tension",
+  "premise": "An insurance investigator uncovers a fake satellite log aboard a stranded LNG supertanker in the Hormuz blockade.",
+  "generated_at": "2026-12-26T18:27:12Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Current Events \u00b7 Energy Chokepoint",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Idle Waters",
+      "free": true,
+      "logline": "The supertanker drifts, and Mira boards to audit the cargo.",
+      "cliffhanger": "Mira discovers a discrepancy in the satellite log.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Signal Shadows",
+      "free": true,
+      "logline": "Mira cross\u2011references the log with satellite feeds, revealing gaps.",
+      "cliffhanger": "A hidden transmission points to Khalid's office.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Charter Confrontation",
+      "free": true,
+      "logline": "Mira confronts Khalid, who denies involvement.",
+      "cliffhanger": "Khalid hints at a higher power controlling the blockade.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Power Play",
+      "free": false,
+      "logline": "Mira uncovers a network of profiteers behind the blockade.",
+      "cliffhanger": "An encrypted message arrives, demanding silence.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Final Breach",
+      "free": false,
+      "logline": "Mira decides to expose the scheme, risking her career.",
+      "cliffhanger": "The supertanker\u2019s engines roar to life as a warship approaches.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Episode 6",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Episode 7",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Episode 8",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Episode 9",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Episode 10",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "series_title": "Strait Tension",
+  "episode": "ep04",
+  "episode_title": "Power Play",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Marine Insurance Investigator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround/char_a prompt"
+    },
+    "@char_b": {
+      "name": "Khalid Al-Mansur",
+      "role": "Charter Executive",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround/char_b prompt"
+    },
+    "@prop_1": {
+      "name": "Satellite Transponder Log",
+      "role": "Falsified Log",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround/prop prompt"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Hidden Ledger",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 dim cabin, @char_a flipping through a digital ledger on the @prop_1, red alerts pulsing.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Multiple accounts funneling surge profits."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Silencing Demand",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up 9:16 of @char_a's phone screen displaying an encrypted warning, ocean darkness outside.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 6,
+          "line": "Stay quiet, or the tanker will explode."
+        }
+      ]
+    }
+  ]
+}

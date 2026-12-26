@@ -1,0 +1,70 @@
+{
+  "series_title": "Strait Tension",
+  "episode": "ep08",
+  "episode_title": "Episode 8",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Marine Insurance Investigator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround/char_a prompt"
+    },
+    "@char_b": {
+      "name": "Khalid Al-Mansur",
+      "role": "Charter Executive",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround/char_b prompt"
+    },
+    "@prop_1": {
+      "name": "Satellite Transponder Log",
+      "role": "Falsified Log",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround/prop prompt"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Access Breach",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 kinetic shot of @char_a typing, code cascading across a holographic display",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "I\u2019m in. The ledger opens."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Revelation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 dramatic lighting on @char_a holding the @prop_1, truth exposed",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 5,
+          "line": "The fake log covers a smuggling route."
+        }
+      ]
+    }
+  ]
+}
