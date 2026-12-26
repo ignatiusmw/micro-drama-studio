@@ -123,7 +123,11 @@ def main() -> None:
                     item["youtube_url"] = yt_url
             catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
     except urllib.error.HTTPError as err:
-        print(f"YouTube upload failed ({err.code}): {err.read().decode('utf-8', errors='ignore')}", file=sys.stderr)
+        body = err.read().decode("utf-8", errors="ignore")
+        if "uploadLimitExceeded" in body or "quotaExceeded" in body:
+            print(f"YouTube upload limit reached for {ep_id}; skipping YouTube upload and continuing.", flush=True)
+            return
+        print(f"YouTube upload failed ({err.code}): {body}", file=sys.stderr)
         sys.exit(1)
 
 
