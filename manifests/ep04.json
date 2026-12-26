@@ -1,68 +1,76 @@
 {
-  "series_title": "Glucose Ghost",
+  "series_title": "Silent Vault",
   "episode": "ep04",
-  "episode_title": "The Real Fuel",
+  "episode_title": "Locked Secrets",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Sports-Metabolic Coach",
+      "name": "Mira Patel",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
     },
     "@char_b": {
-      "name": "Leo Vance",
-      "role": "Collapsed Marathoner",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Tampered CGM",
-      "role": "Modified Continuous Glucose Monitor",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
+      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Back to Basics",
+      "title": "Breakthrough",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b"
+        "@char_b",
+        "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 shot, @char_a guides @char_b through heavy kettlebell lifts in a raw, sunlit industrial gym space.",
+      "prompt": "9:16 intense lab, @char_a and @char_b pry open @prop_1, data streams cascade",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 1,
-          "end_sec": 7,
-          "line": "Drop the synthetic gels. Build mitochondrial density with real food and muscle."
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "There’s a hidden file."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "The True Walking Baseline",
+      "title": "Executive trail",
       "duration_sec": 8,
       "image_refs": [
+        "@char_a",
         "@char_b"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 shot, @char_b walking outdoors in morning sunlight, breathing deeply, looking naturally energized.",
+      "prompt": "9:16 close-up of screen, name of senior exec highlighted, @char_a looks shocked",
       "dialogue_windows": [
         {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "It’s the CFO."
+        },
+        {
           "speaker": "@char_b",
-          "start_sec": 1,
+          "start_sec": 4,
           "end_sec": 7,
-          "line": "For the first time in years, my body feels like it's actually working."
+          "line": "We’re in deep."
         }
       ]
     }

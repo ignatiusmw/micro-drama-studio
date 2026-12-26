@@ -1,68 +1,75 @@
 {
-  "series_title": "Glucose Ghost",
+  "series_title": "Silent Vault",
   "episode": "ep02",
-  "episode_title": "The Sponsor's Secret",
+  "episode_title": "Encrypted Echoes",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Sports-Metabolic Coach",
+      "name": "Mira Patel",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
     },
     "@char_b": {
-      "name": "Leo Vance",
-      "role": "Collapsed Marathoner",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Tampered CGM",
-      "role": "Modified Continuous Glucose Monitor",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
+      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Locker Room Confrontation",
+      "title": "Lab analysis",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b"
+        "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 shot, @char_a confronts @char_b in a high-end locker room, intense eye contact, dramatic side lighting.",
+      "prompt": "9:16 dim lab, @char_a connects @prop_1 to a console, screens flicker",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 1,
-          "end_sec": 7,
-          "line": "Your sponsor's algorithm is hiding a dangerous metabolic debt."
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Running decryption now."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Defending the Tech",
+      "title": "Unexpected match",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b"
+        "@char_a",
+        "@prop_1"
       ],
       "voice_refs": [
         "continuity/ep02_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 shot, @char_b touches his arm sensor defensively, neon branding reflected in his eyes, moody atmosphere.",
+      "prompt": "9:16 close-up of console displaying server fingerprint, @char_a’s eyes widen",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 1,
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "It’s the flagship bank’s code!"
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
           "end_sec": 7,
-          "line": "This sensor made me a champion. You don't understand the science."
+          "line": "Impossible…"
         }
       ]
     }

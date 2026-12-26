@@ -1,67 +1,74 @@
 {
-  "series_title": "Glucose Ghost",
+  "series_title": "Silent Vault",
   "episode": "ep01",
-  "episode_title": "The Golden Collapse",
+  "episode_title": "The Ring Arrives",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Sports-Metabolic Coach",
+      "name": "Mira Patel",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
     },
     "@char_b": {
-      "name": "Leo Vance",
-      "role": "Collapsed Marathoner",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Tampered CGM",
-      "role": "Modified Continuous Glucose Monitor",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
+      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Finish Line Emergency",
+      "title": "Trading floor buzz",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b"
+        "@char_a"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic shot, @char_b collapses on a gleaming stadium track, panicked crowd blurred in background, dramatic lens flare, photorealistic.",
+      "prompt": "9:16 Veo cinematic view of a bustling Wall Street floor, @char_a glances at a tablet, neon ticker scrolls",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 1,
-          "end_sec": 7,
-          "line": "My legs... they just completely vanished."
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "What’s happening to the market?"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Normal Labs Mystery",
+      "title": "Token arrival",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a"
+        "@char_a",
+        "@prop_1"
       ],
       "voice_refs": [
         "continuity/ep01_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 shot, @char_a stares at holographic medical readouts in a dimly lit clinic, furrowed brow, glowing blue screen reflections.",
+      "prompt": "9:16 close-up of @char_a receiving @prop_1, trembling hands, low light, tension",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 1,
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "This shouldn't be here."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
           "end_sec": 7,
-          "line": "His panels are pristine. So why is his cellular energy dead?"
+          "line": "Who sent it?"
         }
       ]
     }

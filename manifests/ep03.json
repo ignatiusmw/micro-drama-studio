@@ -1,68 +1,70 @@
 {
-  "series_title": "Glucose Ghost",
+  "series_title": "Silent Vault",
   "episode": "ep03",
-  "episode_title": "Inside the Chip",
+  "episode_title": "Midnight Auction",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Sports-Metabolic Coach",
+      "name": "Mira Patel",
+      "role": "Quantitative Risk Officer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
+      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
     },
     "@char_b": {
-      "name": "Leo Vance",
-      "role": "Collapsed Marathoner",
+      "name": "Ethan Shaw",
+      "role": "Chief Security Analyst",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
+      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
     },
     "@prop_1": {
-      "name": "Tampered CGM",
-      "role": "Modified Continuous Glucose Monitor",
+      "name": "Quantum Token",
+      "role": "Uncrackable Hardware Token",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
+      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Lab Workbench Discovery",
+      "title": "Confrontation",
       "duration_sec": 8,
       "image_refs": [
-        "@prop_1"
+        "@char_a",
+        "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 macro shot, @prop_1 under a digital microscope, glowing circuitry revealing a secondary hidden transmitter chip.",
+      "prompt": "9:16 sleek corridor, @char_a faces @char_b, tension palpable",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 1,
-          "end_sec": 7,
-          "line": "It's looping a pre-recorded flatline. A total counterfeit."
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "That token is a honeypot."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Exposing the Loop",
+      "title": "Hidden observer",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1"
+        "@char_b",
+        "continuity/ep03_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep03_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 shot, @char_a holds @prop_1 with tweezers, looking shocked as code streams across dual monitors.",
+      "prompt": "9:16 overhead shot, a silhouette in the mezzanine, @char_a and @char_b unaware",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 1,
-          "end_sec": 7,
-          "line": "They are faking metabolic stability to push synthetic gels."
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "We need proof, not paranoia."
         }
       ]
     }
