@@ -1,0 +1,77 @@
+{
+  "series_title": "Silent Vault",
+  "episode": "ep06",
+  "episode_title": "Hidden Ally",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Chen",
+      "role": "cybersecurity analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
+    },
+    "@char_b": {
+      "name": "Lucas Reed",
+      "role": "art dealer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
+    },
+    "@prop_1": {
+      "name": "Titanium Ring",
+      "role": "biometric safe key",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Encrypted message",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep06_msg_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 dim lighting, @char_a reads a holographic note projected from @prop_1",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Who are you?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Deal proposal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep06_deal_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_b_voice.mp4"
+      ],
+      "prompt": "9:16 close-up, @char_b holds his phone, static crackles, tension high",
+      "dialogue_windows": [
+        {
+          "speaker": "Lucas",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We can\u2019t trust them."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "But we have no choice."
+        }
+      ]
+    }
+  ]
+}

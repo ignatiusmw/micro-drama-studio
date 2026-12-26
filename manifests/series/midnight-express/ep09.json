@@ -1,0 +1,78 @@
+{
+  "series_title": "Midnight Express",
+  "episode": "ep09",
+  "episode_title": "Before the Last Chime",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Passenger",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The Heist Ledger",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 noir-lit Veo shot inside a brass-walled relay chamber humming with spinning pendulums and silver gears. @char_a presses @prop_1 into a glowing keyhole pedestal; heavy deadbolts retract with a burst of warm golden steam, revealing a leather-bound ledger beneath glass. Camera tilts smoothly from @prop_1's ticking escapement to stamped ink seals reflected in @char_a's widening eyes. Razor-sharp macro detail, warm tungsten rim light, atmospheric drifting haze.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0.7,
+          "end_sec": 3.9,
+          "line": "Your name is beside the missing royal bond."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Sealed Shut",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep09_char_a_kf_001.png",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 suspenseful Veo shot framed through the narrowing gap of a massive iron hatch. On the shadowed exterior, @char_b stands illuminated by cold blue stormlight and a single warm ember glint in his eyes as he pulls the heavy wheel bolt shut. Inside, @char_a lunges forward clutching @prop_1 while rotating countdown numerals blur faster than the eye can follow. Dramatic shadows slice across both faces, pounding steam vents, tense slow-zoom.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.6,
+          "end_sec": 3.5,
+          "line": "You were only meant to unlock the vault."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.1,
+          "end_sec": 7.2,
+          "line": "Victor, don't lock this hatch! Thirty seconds left!"
+        }
+      ]
+    }
+  ]
+}

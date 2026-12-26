@@ -1,0 +1,101 @@
+{
+  "series_title": "Midnight Express",
+  "premise": "A watchmaker's daughter uncovers a golden pocket watch that reveals a midnight heist on a snowbound train.",
+  "generated_at": "2026-12-26T16:57:34Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "groq/openai/gpt-oss-120b",
+  "season_theme": "New Year's Eve Midnight Countdown Thriller",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "The Arrival",
+      "free": true,
+      "logline": "The train departs, Lena spots a strange watch glinting in the luggage car.",
+      "cliffhanger": "The watch's hands tick backwards as midnight approaches.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "The Countdown",
+      "free": true,
+      "logline": "Lena deciphers the watch's countdown, realizing it aligns with the train's midnight arrival.",
+      "cliffhanger": "She hears a whispered plan about a vault switch.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "The Vault Blueprint",
+      "free": true,
+      "logline": "Victor slips a cryptic map to Lena, hinting at the hidden vault.",
+      "cliffhanger": "Lena spots a hidden door behind the dining car.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Midnight Heist",
+      "free": false,
+      "logline": "As the clock strikes twelve, the vault doors begin to shift.",
+      "cliffhanger": "A sudden shudder throws the train off its tracks.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Alpine Aftermath",
+      "free": false,
+      "logline": "The train crashes into the Alpine cliffs, secrets revealed in the wreckage.",
+      "cliffhanger": "Lena holds the watch, its hands now pointing to a new mystery.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Frostbite Reckoning",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "A crimson flare ignites across the glacier, and the watch ticks faster.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "The Watchmaker's Mark",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "Victor reaches for the watch as the floor begins sliding toward the cliff.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Signal on the Ridge",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "Inside the frozen tower, a massive clock face illuminates the secret vault door gear for gear.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Before the Last Chime",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "With seconds left before New Year's Eve midnight, Victor seals the outer iron hatch.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Zero Hour",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "The watch projects coordinates for Midnight Express Line Two departing in Venice.",
+      "youtube_url": ""
+    }
+  ]
+}

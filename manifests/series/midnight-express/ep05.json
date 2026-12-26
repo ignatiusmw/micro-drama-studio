@@ -1,0 +1,71 @@
+{
+  "series_title": "Midnight Express",
+  "episode": "ep05",
+  "episode_title": "Alpine Aftermath",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Passenger",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Crash Site",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo wide shot of twisted train cars against snow, @char_a clutches @prop_1 amid debris.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "The watch points somewhere new."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Survivors' Resolve",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep05_char_a_kf_001.png",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo close\u2011up, @char_a breathes heavily, holding @prop_1 as dawn breaks over the Alps.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We survived the crash."
+        }
+      ]
+    }
+  ]
+}

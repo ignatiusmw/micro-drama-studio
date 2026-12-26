@@ -82,6 +82,9 @@ def main() -> None:
     if not video_path.exists():
         print(f"Skipping YouTube upload: {video_path} not found.")
         return
+    if Path(f"clips/{ep_id}.no_image").exists() and os.environ.get("ALLOW_BLANK_YOUTUBE", "") != "1":
+        print(f"Skipping YouTube upload for {ep_id}: rendered without visual assets (clips/{ep_id}.no_image present).")
+        return
 
     client_id = os.environ.get("YT_CLIENT_ID", "").strip()
     client_secret = os.environ.get("YT_CLIENT_SECRET", "").strip()

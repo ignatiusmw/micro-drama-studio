@@ -1,0 +1,84 @@
+{
+  "series_title": "Midnight Express",
+  "episode": "ep10",
+  "episode_title": "Zero Hour",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Passenger",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Midnight Reversal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 climactic New Year's Eve Veo shot inside the towering clockwork belfry. Outside arched frosted windows, distant emerald and gold fireworks burst across the snowbound Alpine valley as midnight strikes. @char_a wrenches the crown of @prop_1 backwards inside the spinning bronze mechanism, triggering a dazzling ring of sparks that halts the colossal gears and drops steel security bars in front of @char_b. Dynamic circular camera rise, radiant golden backlight, flying embers, epic cinematic contrast.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0.6,
+          "end_sec": 3.6,
+          "line": "I reversed the spring. The heist stops here."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4.2,
+          "end_sec": 7.3,
+          "line": "Impossible. Midnight has already started across the valley."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "The Next Train",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep10_char_a_kf_001.png",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 lingering Season 2 hook Veo finale on the tower balcony overlooking the sparkling moonlit Alpine valley and drifting firework smoke. @char_a exhales frosty breath while gazing down at @prop_1 resting softly in her soot-streaked hand. Suddenly the golden lid snaps open by itself, projecting a delicate holographic map of canals and railway tracks glowing amber against the falling snow as new countdown numerals pulse to life. Smooth pull-back into starry night sky, hauntingly luminous bokeh.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0.9,
+          "end_sec": 4.0,
+          "line": "Wait. Why is a second countdown beginning?"
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.5,
+          "end_sec": 7.4,
+          "line": "Midnight Express line two... departs in Venice."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "series_title": "Midnight Express",
+  "episode": "ep01",
+  "episode_title": "The Arrival",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Passenger",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Platform Departure",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo cinematic of a snow\u2011covered platform, @char_a gazes up at the glittering locomotive, @char_b watches from a shadowed carriage, @prop_1 glints on a luggage rack.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "This train feels alive."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 3,
+          "end_sec": 5,
+          "line": "Tonight, everything changes."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "First Carriage",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep01_char_a_kf_001.png",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo shot inside the opulent carriage, @char_a discovers @prop_1 tucked in a velvet pouch, @char_b leans nearby, tension builds.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "What is this?"
+        }
+      ]
+    }
+  ]
+}

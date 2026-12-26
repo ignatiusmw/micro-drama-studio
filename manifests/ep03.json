@@ -1,77 +1,69 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Midnight Express",
   "episode": "ep03",
-  "episode_title": "Midnight Auction",
+  "episode_title": "The Vault Blueprint",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Maya Chen",
-      "role": "cybersecurity analyst",
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
     },
     "@char_b": {
-      "name": "Lucas Reed",
-      "role": "art dealer",
+      "name": "Victor",
+      "role": "Mysterious Passenger",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
     },
     "@prop_1": {
-      "name": "Titanium Ring",
-      "role": "biometric safe key",
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Rooftop entry",
+      "title": "Secret Exchange",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "continuity/ep03_rooftop_kf_001.png"
+        "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 wide shot, sleek rooftop, @char_a and @char_b in shadows, city lights below",
+      "prompt": "9:16 Veo dim lighting, @char_a receives a folded parchment from @char_b, eyes wide.",
       "dialogue_windows": [
         {
-          "speaker": "Lucas",
-          "start_sec": 1,
-          "end_sec": 3,
-          "line": "Follow my lead."
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Why give me this map?"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Vault activation",
+      "title": "Hidden Door",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@prop_1",
-        "continuity/ep03_vault_kf_001.png"
+        "continuity/ep03_char_a_kf_001.png",
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep03_char_a_voice.mp4"
       ],
-      "prompt": "9:16 tight frame, @char_a slides @prop_1 into slot, vault humming, red lights",
+      "prompt": "9:16 Veo slow pan, @char_a discovers a concealed panel behind the dining car, @char_b watches silently.",
       "dialogue_windows": [
         {
-          "speaker": "Maya",
-          "start_sec": 2,
-          "end_sec": 4,
-          "line": "It's working!"
-        },
-        {
-          "speaker": "Lucas",
-          "start_sec": 5,
-          "end_sec": 7,
-          "line": "Hurry!"
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "There's a hidden door."
         }
       ]
     }

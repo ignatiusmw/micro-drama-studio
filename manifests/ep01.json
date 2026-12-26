@@ -1,76 +1,77 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Midnight Express",
   "episode": "ep01",
-  "episode_title": "The Ring Arrives",
+  "episode_title": "The Arrival",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Maya Chen",
-      "role": "cybersecurity analyst",
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
     },
     "@char_b": {
-      "name": "Lucas Reed",
-      "role": "art dealer",
+      "name": "Victor",
+      "role": "Mysterious Passenger",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
     },
     "@prop_1": {
-      "name": "Titanium Ring",
-      "role": "biometric safe key",
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Maya examines the ring",
-      "duration_sec": 8,
-      "image_refs": [
-        "@char_a",
-        "@prop_1"
-      ],
-      "voice_refs": [],
-      "prompt": "9:16 vertical shot, neon lobby, close-up on @char_a's hand turning @prop_1, cinematic shadows",
-      "dialogue_windows": [
-        {
-          "speaker": "Maya",
-          "start_sec": 1,
-          "end_sec": 3,
-          "line": "What are you?"
-        }
-      ]
-    },
-    {
-      "id": "s02",
-      "title": "Lucas confronts Maya",
+      "title": "Platform Departure",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@char_b",
         "@prop_1"
       ],
-      "voice_refs": [
-        "continuity/ep01_char_b_voice.mp4"
-      ],
-      "prompt": "9:16 vertical frame, low angle, @char_b steps into light, eyeing @prop_1 on @char_a's finger",
+      "voice_refs": [],
+      "prompt": "9:16 Veo cinematic of a snow\u2011covered platform, @char_a gazes up at the glittering locomotive, @char_b watches from a shadowed carriage, @prop_1 glints on a luggage rack.",
       "dialogue_windows": [
         {
-          "speaker": "Lucas",
-          "start_sec": 2,
-          "end_sec": 4,
-          "line": "That ring belongs to me."
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "This train feels alive."
         },
         {
-          "speaker": "Maya",
-          "start_sec": 5,
-          "end_sec": 7,
-          "line": "Then why is it in my mailbox?"
+          "speaker": "@char_b",
+          "start_sec": 3,
+          "end_sec": 5,
+          "line": "Tonight, everything changes."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "First Carriage",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep01_char_a_kf_001.png",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo shot inside the opulent carriage, @char_a discovers @prop_1 tucked in a velvet pouch, @char_b leans nearby, tension builds.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "What is this?"
         }
       ]
     }

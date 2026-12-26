@@ -1,0 +1,78 @@
+{
+  "series_title": "Midnight Rails",
+  "episode": "ep04",
+  "episode_title": "The Heist Unveiled",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a young woman with delicate hands, Victorian attire, holding a pocket watch."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Gentleman",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a dapper man in a fur coat, glinting eyes, clutching a briefcase."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of an ornate gold pocket watch with ticking countdown numbers."
+    }
+  },
+  "scenes": [
+    {
+      "id": "ep04_s01",
+      "title": "Confrontation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 tense hallway, @char_a points @prop_1 at @char_b, snowstorm visible through windows, Veo high\u2011contrast style.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "Your plan ends now."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "It already began."
+        }
+      ]
+    },
+    {
+      "id": "ep04_s02",
+      "title": "Vault Opening",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 shot of the vault mechanism grinding, @prop_1 glows, the door cracks open, Veo dramatic lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "It\u2019s happening!"
+        }
+      ]
+    }
+  ]
+}

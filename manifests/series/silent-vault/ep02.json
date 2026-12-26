@@ -1,0 +1,78 @@
+{
+  "series_title": "Silent Vault",
+  "episode": "ep02",
+  "episode_title": "Encrypted Echoes",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Chen",
+      "role": "cybersecurity analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
+    },
+    "@char_b": {
+      "name": "Lucas Reed",
+      "role": "art dealer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
+    },
+    "@prop_1": {
+      "name": "Titanium Ring",
+      "role": "biometric safe key",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Decryption attempt",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close-up, @char_a's laptop screen reflecting @prop_1's glyphs, tense lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Signal's buried deep."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Drone intrusion",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep02_drone_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_b_voice.mp4"
+      ],
+      "prompt": "9:16 aerial shot, humming drone circles, @char_b glances nervously, ring glints",
+      "dialogue_windows": [
+        {
+          "speaker": "Lucas",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We need to move, now."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "The auction is tonight."
+        }
+      ]
+    }
+  ]
+}

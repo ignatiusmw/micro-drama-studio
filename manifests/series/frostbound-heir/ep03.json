@@ -1,0 +1,72 @@
+{
+  "series_title": "Midnight Rails",
+  "episode": "ep03",
+  "episode_title": "Countdown",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a young woman with delicate hands, Victorian attire, holding a pocket watch."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Gentleman",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a dapper man in a fur coat, glinting eyes, clutching a briefcase."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of an ornate gold pocket watch with ticking countdown numbers."
+    }
+  },
+  "scenes": [
+    {
+      "id": "ep03_s01",
+      "title": "Synchronizing",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 interior of the observation car, @char_a matches @prop_1 digits with the train's timetable, Veo sleek visual.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "It\u2019s counting down with the train."
+        }
+      ]
+    },
+    {
+      "id": "ep03_s02",
+      "title": "Map Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep03_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 dramatic close\u2011up, @prop_1 stops, a hidden compartment opens showing a faded map, @char_a gasps, Veo cinematic flare.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "A map to the vault!"
+        }
+      ]
+    }
+  ]
+}

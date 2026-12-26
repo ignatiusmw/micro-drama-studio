@@ -1,0 +1,78 @@
+{
+  "series_title": "Silent Vault",
+  "episode": "ep04",
+  "episode_title": "Locked Secrets",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Chen",
+      "role": "cybersecurity analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
+    },
+    "@char_b": {
+      "name": "Lucas Reed",
+      "role": "art dealer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
+    },
+    "@prop_1": {
+      "name": "Titanium Ring",
+      "role": "biometric safe key",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Data drive reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep04_drive_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close-up, @char_a lifts a black drive, neon reflection on her face",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "This is it."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Seal engages",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep04_seal_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_b_voice.mp4"
+      ],
+      "prompt": "9:16 dramatic angle, steel doors sliding, @char_b grips @prop_1 tightly",
+      "dialogue_windows": [
+        {
+          "speaker": "Lucas",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We\u2019re trapped!"
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Think, Lucas!"
+        }
+      ]
+    }
+  ]
+}

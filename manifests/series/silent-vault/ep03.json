@@ -1,0 +1,79 @@
+{
+  "series_title": "Silent Vault",
+  "episode": "ep03",
+  "episode_title": "Midnight Auction",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Chen",
+      "role": "cybersecurity analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
+    },
+    "@char_b": {
+      "name": "Lucas Reed",
+      "role": "art dealer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
+    },
+    "@prop_1": {
+      "name": "Titanium Ring",
+      "role": "biometric safe key",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Rooftop entry",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep03_rooftop_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 wide shot, sleek rooftop, @char_a and @char_b in shadows, city lights below",
+      "dialogue_windows": [
+        {
+          "speaker": "Lucas",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Follow my lead."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Vault activation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep03_vault_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 tight frame, @char_a slides @prop_1 into slot, vault humming, red lights",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "It's working!"
+        },
+        {
+          "speaker": "Lucas",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Hurry!"
+        }
+      ]
+    }
+  ]
+}

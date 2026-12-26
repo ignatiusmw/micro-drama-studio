@@ -1,0 +1,72 @@
+{
+  "series_title": "Frostbound Heir",
+  "episode": "ep09",
+  "episode_title": "Bloodlines Revealed",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Winter",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Elise Winter, icy blue eyes, elegant winter coat, poised yet curious."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor Hale, sharp jaw, dark wool scarf, calculating gaze."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011Locked Brass Locket",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a brass locket encased in frosted ice, intricate engraving."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Grandfather's Confession",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep09_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 intimate shot of @char_a and @char_b listening to a thawing grandfather\u2019s hologram beside @prop_1.",
+      "dialogue_windows": [
+        {
+          "speaker": "Grandfather (hologram)",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "The clause protects the true heir."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Gunpoint Standoff",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 tense angle on @char_a with shattered @prop_1, @char_b aiming a pistol.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor Hale",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Hand over the locket now!"
+        }
+      ]
+    }
+  ]
+}

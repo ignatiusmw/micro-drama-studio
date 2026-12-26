@@ -137,27 +137,33 @@ def generate_still(prompt: str, out_path: Path, provider_mode: str = "auto") -> 
                     print(f"[image] HF ({model}) fallback for {out_path}: {exc}", flush=True)
 
         elif provider == "gemini":
-            api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+            api_key = (os.environ.get("PAID_GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY") or "").strip()
             if not api_key:
                 continue
-            try:
-                resp = _v1beta_interaction(
-                    api_key,
-                    {
-                        "model": "gemini-3.1-flash-lite-image",
-                        "input": prompt,
-                        "response_modalities": ["image"],
-                        "response_format": {"type": "image", "aspect_ratio": "9:16", "image_size": "1K"},
-                    },
-                )
-                b64 = _extract_media_b64(resp, "image")
-                if b64:
-                    out_path.parent.mkdir(parents=True, exist_ok=True)
-                    out_path.write_bytes(base64.b64decode(b64))
-                    print(f"[image] Generated {out_path} via Gemini", flush=True)
-                    return True
-            except Exception as exc:
-                print(f"[image] Gemini fallback for {out_path}: {exc}", flush=True)
+            for model in ("gemini-3.1-flash-lite-image", "gemini-nano-banana-2.1", "gemini-nano-banana-3"):
+                for attempt in range(2):
+                    try:
+                        resp = _v1beta_interaction(
+                            api_key,
+                            {
+                                "model": model,
+                                "input": prompt,
+                                "response_modalities": ["image"],
+                                "response_format": {"type": "image", "aspect_ratio": "9:16", "image_size": "1K"},
+                            },
+                        )
+                        b64 = _extract_media_b64(resp, "image")
+                        if b64:
+                            out_path.parent.mkdir(parents=True, exist_ok=True)
+                            out_path.write_bytes(base64.b64decode(b64))
+                            print(f"[image] Generated {out_path} via Gemini ({model})", flush=True)
+                            return True
+                    except Exception as exc:
+                        print(f"[image] Gemini ({model}) attempt {attempt + 1} for {out_path}: {exc}", flush=True)
+                        if "429" in str(exc) and attempt == 0:
+                            time.sleep(5)
+                            continue
+                        break
 
     return False
 
@@ -212,7 +218,7 @@ def generate_tts(text: str, out_audio: Path, provider_mode: str = "auto") -> boo
                     print(f"[tts] HF ({model}) fallback for {out_audio}: {exc}", flush=True)
 
         elif provider == "gemini":
-            api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+            api_key = (os.environ.get("PAID_GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY") or "").strip()
             if not api_key:
                 continue
             try:
@@ -250,6 +256,14 @@ def render_kenburns_scene(
         still_path,
         provider_mode=image_provider,
     )
+    if not has_still:
+        for fallback_name in ("char_a_sheet.png", "char_b_sheet.png", "prop_1.png"):
+            candidate = ASSETS_DIR / fallback_name
+            if candidate.exists() and candidate.stat().st_size > 1024:
+                still_path = candidate
+                has_still = True
+                print(f"[image] Using asset sheet fallback {candidate} for {ep_id}_{sid}", flush=True)
+                break
 
     dialogue_text = " ".join(dw.get("line", "") for dw in scene.get("dialogue_windows", []))
     wav_path = Path(f"/tmp/{ep_id}_{sid}.audio")
@@ -259,12 +273,14 @@ def render_kenburns_scene(
         video_in = ["-i", str(still_path)]
         vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,zoompan=z='min(zoom+0.0012,1.10)':d={dur * 30}:s=1080x1920:fps=30,format=yuv420p"
     else:
+        print(f"[warn] No visual asset available for {ep_id}_{sid}; rendering placeholder card", file=sys.stderr, flush=True)
+        (CLIPS_DIR / f"{ep_id}.no_image").write_text("missing_still\n", encoding="utf-8")
         scene_title = (scene.get("title") or sid).replace("'", "").replace(":", " -")
-        video_in = ["-f", "lavfi", "-i", f"color=c=#0b1220:s=1080x1920:r=30:d={dur}"]
+        video_in = ["-f", "lavfi", "-i", f"color=c=#1e293b:s=1080x1920:r=30:d={dur}"]
         vf = (
             "vignette=PI/3,"
-            "drawbox=x=54:y=96:w=972:h=1728:color=white@0.12:t=2,"
-            f"drawtext=text='{scene_title}':fontcolor=white@0.9:fontsize=48:x=(w-text_w)/2:y=220,"
+            "drawbox=x=54:y=96:w=972:h=1728:color=white@0.18:t=3,"
+            f"drawtext=text='{scene_title}':fontcolor=white@0.95:fontsize=52:x=(w-text_w)/2:y=(h-text_h)/2,"
             "format=yuv420p"
         )
 

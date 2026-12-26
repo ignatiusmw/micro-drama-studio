@@ -1,0 +1,78 @@
+{
+  "series_title": "Midnight Express",
+  "episode": "ep07",
+  "episode_title": "The Watchmaker's Mark",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Passenger",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Inside the Vault",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 intimate Veo close-up inside a cramped steel-ribbed vault carriage buried in drifting Alpine snow. A single swaying amber sconce casts golden highlights across riveted walls while frost spiderwebs along the floor. @char_a kneels beneath a slanted iron hatch, prying open the inner brass bezel of @prop_1 with soot-streaked fingers to expose a tiny engraved gear emblem glinting in sharp macro focus. Subtle dolly-in, rich metallic textures, hushed suspenseful atmosphere.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0.7,
+          "end_sec": 3.8,
+          "line": "My father's hallmark. He built this watch."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Old Partners",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep07_char_a_kf_001.png",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 dynamic two-shot Veo cinematography inside the unstable vault car. @char_b emerges through billowing steam in his frost-dusted coat, extending a gloved hand toward @prop_1 clutched tightly against @char_a's chest. Suddenly riveted steel groans, sparks shower from the ceiling, and the slanted floor violently shifts downward. Fast Dutch-angle camera tilt tracks @char_a grabbing the brass rail as loose coins and snow cascade past them into the dark void.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.6,
+          "end_sec": 3.7,
+          "line": "We swore to hide it before midnight."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.2,
+          "end_sec": 7.1,
+          "line": "The floor's giving way! Hold the rail!"
+        }
+      ]
+    }
+  ]
+}

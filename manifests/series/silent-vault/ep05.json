@@ -1,0 +1,78 @@
+{
+  "series_title": "Silent Vault",
+  "episode": "ep05",
+  "episode_title": "Echo Chamber",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Chen",
+      "role": "cybersecurity analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
+    },
+    "@char_b": {
+      "name": "Lucas Reed",
+      "role": "art dealer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
+    },
+    "@prop_1": {
+      "name": "Titanium Ring",
+      "role": "biometric safe key",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Ring hack",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep05_hack_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 over-the-shoulder, @char_a\u2019s finger taps @prop_1, code streams on screen",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Override engaged."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Surveillance alert",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep05_mask_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_b_voice.mp4"
+      ],
+      "prompt": "9:16 split screen, monitor flashes, masked silhouette, @char_b watches tensely",
+      "dialogue_windows": [
+        {
+          "speaker": "Lucas",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Who\u2019s that?"
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Someone\u2019s watching us."
+        }
+      ]
+    }
+  ]
+}

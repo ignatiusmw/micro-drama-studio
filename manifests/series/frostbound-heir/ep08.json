@@ -1,0 +1,73 @@
+{
+  "series_title": "Frostbound Heir",
+  "episode": "ep08",
+  "episode_title": "The Map's Path",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Winter",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Elise Winter, icy blue eyes, elegant winter coat, poised yet curious."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor Hale, sharp jaw, dark wool scarf, calculating gaze."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011Locked Brass Locket",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a brass locket encased in frosted ice, intricate engraving."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Map Unfolded",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep08_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 frame of @char_a and @char_b studying @prop_1 laid on a snow\u2011covered table.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor Hale",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "We\u2019re close, but danger looms."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Vault Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 dramatic lighting on @char_a and @char_b as the vault door opens, ice cracking.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise Winter",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "What\u2026 is that a body?"
+        }
+      ]
+    }
+  ]
+}

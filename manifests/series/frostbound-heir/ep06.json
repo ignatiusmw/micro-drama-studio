@@ -1,0 +1,70 @@
+{
+  "series_title": "Frostbound Heir",
+  "episode": "ep06",
+  "episode_title": "Alpine Secrets",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Winter",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Elise Winter, icy blue eyes, elegant winter coat, poised yet curious."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor Hale, sharp jaw, dark wool scarf, calculating gaze."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011Locked Brass Locket",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a brass locket encased in frosted ice, intricate engraving."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Finding the Diary",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep06_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 shot of @char_a pulling a weathered diary from a hidden drawer beside @prop_1.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "What is this?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Reading the Name",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up 9:16 of @char_a's eyes widening as she reads the name 'Mara Lenz'.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Mara Lenz? I've never heard that."
+        }
+      ]
+    }
+  ]
+}

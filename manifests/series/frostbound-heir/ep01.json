@@ -1,0 +1,78 @@
+{
+  "series_title": "Midnight Rails",
+  "episode": "ep01",
+  "episode_title": "The Watch's Whisper",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a young woman with delicate hands, Victorian attire, holding a pocket watch."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Gentleman",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a dapper man in a fur coat, glinting eyes, clutching a briefcase."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of an ornate gold pocket watch with ticking countdown numbers."
+    }
+  },
+  "scenes": [
+    {
+      "id": "ep01_s01",
+      "title": "Discovery in the Cabin",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical shot, soft snow\u2011lit cabin, @char_a examines @prop_1, close\u2011up of ticking hands, Veo cinematic lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "What does this count down to?"
+        }
+      ]
+    },
+    {
+      "id": "ep01_s02",
+      "title": "Mysterious Glance",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 framing, train corridor, @char_b watches @char_a, @prop_1 glints, dramatic shadows, Veo style.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "You shouldn't be meddling with fate."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "I need to know."
+        }
+      ]
+    }
+  ]
+}

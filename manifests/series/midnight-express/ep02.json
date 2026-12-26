@@ -1,0 +1,71 @@
+{
+  "series_title": "Midnight Express",
+  "episode": "ep02",
+  "episode_title": "The Countdown",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Passenger",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Numbers Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo close\u2011up of @char_a turning @prop_1, the numerals glowing as they count down.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "The numbers are counting down."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Midnight Nears",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep02_char_a_kf_001.png",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo interior view, @char_a watches @prop_1's hands approach twelve, breath visible in cold air.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Midnight is almost here."
+        }
+      ]
+    }
+  ]
+}

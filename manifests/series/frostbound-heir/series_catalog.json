@@ -1,0 +1,100 @@
+{
+  "series_title": "Frostbound Heir",
+  "premise": "A blizzard\u2011trapped heiress uncovers a frost\u2011locked locket with her grandfather's will, while a rival guest plots its theft before Boxing Day.",
+  "generated_at": "2026-12-26T16:54:16Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Frozen Arrival",
+      "free": true,
+      "logline": "Elise arrives at the chalet as a blizzard traps all guests inside.",
+      "cliffhanger": "A glint of metal catches her eye in the dim hallway.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "The Locket's Secret",
+      "free": true,
+      "logline": "Elise opens the locket, revealing a hidden will, while Victor watches.",
+      "cliffhanger": "Victor's eyes narrow as he realizes its value.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Rival's Scheme",
+      "free": true,
+      "logline": "Victor plots to steal the locket before Boxing Day.",
+      "cliffhanger": "He slips a small key into his pocket, smirking.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Midnight Tension",
+      "free": false,
+      "logline": "Elise hears a noise and discovers Victor rummaging near the fireplace.",
+      "cliffhanger": "Victor freezes, caught in the act.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Hidden Clause",
+      "free": false,
+      "logline": "The will inside the locket contains a clause that could change ownership of the chalet.",
+      "cliffhanger": "Elise realizes the clause favors a mysterious third party.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Alpine Secrets",
+      "free": false,
+      "logline": "A storm\u2011worn diary reveals the identity of the mysterious beneficiary.",
+      "cliffhanger": "The diary mentions a name Elise never heard before: 'Mara Lenz'.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Echoes of Mara",
+      "free": false,
+      "logline": "Elise discovers the mysterious beneficiary Mara Lenz is her estranged aunt, unlocking a second locket with a hidden map.",
+      "cliffhanger": "A hidden safe clicks open, revealing a second frosted locket containing a cryptic map.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "The Map's Path",
+      "free": false,
+      "logline": "Elise and Victor reluctantly follow the icy map toward a hidden vault beneath the chalet.",
+      "cliffhanger": "The vault door creaks open, revealing a frozen body clutching a blood\u2011stained letter.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Bloodlines Revealed",
+      "free": false,
+      "logline": "The frozen grandfather confesses a hidden clause, while Victor draws a gun demanding the locket.",
+      "cliffhanger": "Victor points a pistol at Elise, the locket shatters, spilling icy shards across the floor.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Boxing Day Betrayal",
+      "free": false,
+      "logline": "Elise outwits Victor, secures the chalet, but a hidden tunnel reveals a new, unseen threat.",
+      "cliffhanger": "A silhouette steps from the tunnel, hinting at a secret society watching the estate.",
+      "youtube_url": ""
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "series_title": "Midnight Rails",
+  "episode": "ep02",
+  "episode_title": "Midnight Plans",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a young woman with delicate hands, Victorian attire, holding a pocket watch."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Gentleman",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a dapper man in a fur coat, glinting eyes, clutching a briefcase."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of an ornate gold pocket watch with ticking countdown numbers."
+    }
+  },
+  "scenes": [
+    {
+      "id": "ep02_s01",
+      "title": "Whispered Warning",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close\u2011up in the lounge, @char_b leans toward @char_a, @prop_1 reflected in dim light, Veo cinematic mood.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "The vault will switch at twelve."
+        }
+      ]
+    },
+    {
+      "id": "ep02_s02",
+      "title": "Hidden Click",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep02_char_a_kf_001.png",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 tight shot of @char_a's hand near a panel, @prop_1 ticking, a subtle click echoes, Veo atmospheric lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Someone's moving something now."
+        }
+      ]
+    }
+  ]
+}

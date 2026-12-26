@@ -1,0 +1,78 @@
+{
+  "series_title": "Midnight Express",
+  "episode": "ep08",
+  "episode_title": "Signal on the Ridge",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Passenger",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Blizzard Ascent",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 sweeping exterior Veo tracking shot ascending a jagged snow-buried Alpine ridge during a howling midnight blizzard. Far below, glowing amber sparks and white steam billow from the derailed train silhouette against dark pines. @char_b shields his eyes against whipping snow while @char_a climbs ahead, checking the luminous spinning dial of @prop_1 strapped in her palm. Dramatic cyan moonlight, volumetric blowing snow, heroic vertical framing, urgent handheld energy.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.8,
+          "end_sec": 3.9,
+          "line": "New Year's Eve leaves us ten minutes."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.4,
+          "end_sec": 7.3,
+          "line": "Then we stop running and climb faster."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "The Twin Dial",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep08_char_a_kf_001.png",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 awe-inspiring Veo reveal inside a towering stone Alpine signal station crusted in icicles. Camera glides behind @char_a as she raises @prop_1 toward a colossal backlit stained-glass clock face inlaid with a sealed iron vault door. Golden light beams ignite synchronously across both dials, projecting rotating clockwork shadows over falling dust and @char_a's amazed face. Symmetrical cathedral-like vertical composition, rich golden-blue contrast, slow cinematic push-in.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1.0,
+          "end_sec": 4.2,
+          "line": "The tower clock matches my watch gear for gear."
+        }
+      ]
+    }
+  ]
+}

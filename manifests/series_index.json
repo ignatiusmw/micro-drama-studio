@@ -1,0 +1,58 @@
+{
+  "updated_at": "2026-12-26T16:59:37Z",
+  "default_slug": "midnight-express",
+  "series": [
+    {
+      "slug": "midnight-express",
+      "series_title": "Midnight Express",
+      "premise": "A watchmaker's daughter uncovers a golden pocket watch that reveals a midnight heist on a snowbound train.",
+      "season_theme": "New Year's Eve Midnight Countdown Thriller",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T16:57:34Z",
+      "catalog_path": "manifests/series/midnight-express/series_catalog.json",
+      "base_path": "manifests/series/midnight-express",
+      "poster_path": "assets/posters/midnight-express.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/dRmcN40Dpejq71xgdu4sR0s",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "New Year Premiere"
+    },
+    {
+      "slug": "frostbound-heir",
+      "series_title": "Frostbound Heir",
+      "premise": "A blizzard\u2011trapped heiress uncovers a frost\u2011locked locket with her grandfather's will, while a rival guest plots its theft before Boxing Day.",
+      "season_theme": "Seasonal",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T16:54:16Z",
+      "catalog_path": "manifests/series/frostbound-heir/series_catalog.json",
+      "base_path": "manifests/series/frostbound-heir",
+      "poster_path": "assets/posters/frostbound-heir.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/6oUcN471Ncbi71x2mE4sR0r",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Winter Solstice"
+    },
+    {
+      "slug": "silent-vault",
+      "series_title": "Silent Vault",
+      "premise": "A biometric ring unlocks a conspiracy hidden within a skyscraper's elite art auction.",
+      "season_theme": "Seasonal",
+      "episode_count": 7,
+      "generated_at": "2026-12-26T16:21:59Z",
+      "catalog_path": "manifests/series/silent-vault/series_catalog.json",
+      "base_path": "manifests/series/silent-vault",
+      "poster_path": "assets/posters/silent-vault.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/eVq4gy0Dp2AIdpV8L24sR0u",
+      "runtime": "7 Episodes \u00b7 ~11 min",
+      "badge": "Archive Thriller"
+    }
+  ],
+  "bundle": {
+    "title": "All-Access Winter Season Bundle",
+    "subtitle": "Unlock all 3 vertical series (30 episodes) + upcoming weekly drops",
+    "price_usd": 9.99,
+    "compare_at_usd": 14.97,
+    "stripe_link": "https://buy.stripe.com/cNi14m1Htgry71xe5m4sR0t"
+  }
+}

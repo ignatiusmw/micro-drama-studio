@@ -1,0 +1,71 @@
+{
+  "series_title": "Midnight Rails",
+  "episode": "ep05",
+  "episode_title": "Midnight Showdown",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise",
+      "role": "Watchmaker's Daughter",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a young woman with delicate hands, Victorian attire, holding a pocket watch."
+    },
+    "@char_b": {
+      "name": "Victor",
+      "role": "Mysterious Gentleman",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a dapper man in a fur coat, glinting eyes, clutching a briefcase."
+    },
+    "@prop_1": {
+      "name": "Golden Countdown Pocket Watch",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of an ornate gold pocket watch with ticking countdown numbers."
+    }
+  },
+  "scenes": [
+    {
+      "id": "ep05_s01",
+      "title": "Race Through Carriages",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 fast\u2011paced pursuit across narrow carriages, @char_a and @char_b darting, flickering lanterns, Veo kinetic camera.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "You can\u2019t stop this!"
+        }
+      ]
+    },
+    {
+      "id": "ep05_s02",
+      "title": "Avalanche Threat",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 exterior view through train windows, massive avalanche descending, @prop_1 trembles, tension spikes, Veo epic scale.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "We have to survive!"
+        }
+      ]
+    }
+  ]
+}

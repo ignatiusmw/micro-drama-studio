@@ -1,0 +1,71 @@
+{
+  "series_title": "Frostbound Heir",
+  "episode": "ep10",
+  "episode_title": "Boxing Day Betrayal",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Winter",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Elise Winter, icy blue eyes, elegant winter coat, poised yet curious."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Victor Hale, sharp jaw, dark wool scarf, calculating gaze."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011Locked Brass Locket",
+      "role": "Key Prop",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop render of a brass locket encased in frosted ice, intricate engraving."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Elise's Countermove",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep10_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 sleek shot of @char_a slipping a concealed device into @char_b's coat.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise Winter",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "You won\u2019t get away with this."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Tunnel Revelation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 eerie lighting as @char_a discovers a tunnel behind @prop_1, a shadow emerging.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise Winter",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Who\u2019s there? Show yourself!"
+        }
+      ]
+    }
+  ]
+}
