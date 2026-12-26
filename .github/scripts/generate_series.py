@@ -68,7 +68,7 @@ Return ONLY valid JSON. No markdown fences.
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with urllib.request.urlopen(req, timeout=180) as resp:
         res_json = json.loads(resp.read().decode("utf-8"))
 
     raw = ""
