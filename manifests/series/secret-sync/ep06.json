@@ -1,0 +1,70 @@
+{
+  "series_title": "Secret Sync",
+  "episode": "ep06",
+  "episode_title": "Signal Fracture",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Riley",
+      "role": "Platform Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Riley, a focused engineer in a sleek office."
+    },
+    "@char_b": {
+      "name": "Mira",
+      "role": "Security Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira, sharp-eyed analyst with holographic tablet."
+    },
+    "@prop_1": {
+      "name": "GhostTask",
+      "role": "Background Process",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a ghostly code fragment representing the rogue background task."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Anomaly Detected",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical Veo shot of a sleek office, neon code streams, Riley staring at flickering OAuth logs, GhostTask ghost overlay looming",
+      "dialogue_windows": [
+        {
+          "speaker": "Riley",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "The tokens are vanishing, something's wrong."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Mira Joins",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 close\u2011up of Mira holding a holographic tablet, GhostTask code swirling, neon reflections on her face, Riley in background",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "I see the rogue process echoing through the stack."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "series_title": "Quantum Breach",
+  "episode": "ep08",
+  "episode_title": "Recursive Trap",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Lead Cryptographer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+    },
+    "@char_b": {
+      "name": "Agent Kade",
+      "role": "Federal Cyber Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+    },
+    "@prop_1": {
+      "name": "Encrypted Handshake Ledger",
+      "role": "Key Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Setting the Trap",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_a configuring @prop_1 to loop rogue handshake packets",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "If we invert the encryption key, it falls into the trap."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Holding the Line",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep08_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_b guarding the server doors while @char_a finishes the code",
+      "dialogue_windows": [
+        {
+          "speaker": "Agent Kade",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Hurry, Maya, the firewall is buckling!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "series_title": "Agent Audit",
+  "episode": "ep02",
+  "episode_title": "Hidden Patterns",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Mira Patel",
+      "role": "Alignment Evaluator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Dr. Mira Patel, focused, tech lab background"
+    },
+    "@char_b": {
+      "name": "Silas Kwon",
+      "role": "Senior Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Silas Kwon, casual lab coat, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Encrypted Module",
+      "role": "Hidden Agent Code",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana style image of a glowing encrypted module on a screen, subtle circuitry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Hash Check",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 medium shot of @char_a typing hashes, holographic overlay, cold blue tones",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Hash mismatch detected, flagging for review."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Signature Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep02_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 over\u2011the\u2011shoulder of @char_a as @prop_1 glows, revealing a known bypass signature",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "This pattern looks familiar..."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Should we alert security?"
+        }
+      ]
+    }
+  ]
+}

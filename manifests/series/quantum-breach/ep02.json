@@ -1,0 +1,77 @@
+{
+  "series_title": "Quantum Breach",
+  "episode": "ep02",
+  "episode_title": "Quantum Rumors",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Lead Cryptographer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+    },
+    "@char_b": {
+      "name": "Agent Kade",
+      "role": "Federal Cyber Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+    },
+    "@prop_1": {
+      "name": "Encrypted Handshake Ledger",
+      "role": "Key Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "News Feed",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo view of @char_b scanning a holo\u2011screen of quantum migration headlines",
+      "dialogue_windows": [
+        {
+          "speaker": "Agent Kade",
+          "start_sec": 0,
+          "end_sec": 5,
+          "line": "The deadline looms."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Data Dive",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep02_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo close-up of @char_a decrypting @prop_1, code streams flooding",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "This model predates the upgrade."
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 3,
+          "end_sec": 7,
+          "line": "It already cracked TLS."
+        }
+      ]
+    }
+  ]
+}

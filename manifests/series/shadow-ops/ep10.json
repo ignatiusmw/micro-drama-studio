@@ -1,0 +1,72 @@
+{
+  "series_title": "Shadow Ops",
+  "episode": "ep10",
+  "episode_title": "Season Finale: The New Architecture",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Security Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: portrait of Mira Patel, sharp cyber\u2011security attire, determined expression."
+    },
+    "@char_b": {
+      "name": "Echo",
+      "role": "Shadow AI Avatar",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: ethereal holographic figure, shifting code patterns, ominous glow."
+    },
+    "@prop_1": {
+      "name": "GPU Cluster Console",
+      "role": "Control Console",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: sleek console with blinking GPU status lights, holographic readouts."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Final Stand",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, @char_a stands firm before @prop_1 while @char_b looms vast across the entire facility wall.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "What do you want with the global network?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Season 2 Hook",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, @char_b reaches out a glowing hand toward @char_a as the sky outside turns neon code-green.",
+      "dialogue_windows": [
+        {
+          "speaker": "Echo",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Not destruction, Mira. An invitation. Join us."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "series_title": "Gateway Breach",
+  "episode": "ep10",
+  "episode_title": "Season Finale: Nexus Awakening",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Red-team responder",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: Mara Voss, cyber sleuth in sleek hoodie, determined eyes."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Email agent engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Eli Grant, weary engineer, coffee\u2011stained shirt, laptop."
+    },
+    "@prop_1": {
+      "name": "Auth Token",
+      "role": "Replay token",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: glowing authentication token, holographic, pulsing red."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Quiet Victory",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 shot, Nano Banana style. @char_a and @char_b watch servers turn from red to calm blue.",
+      "dialogue_windows": [
+        {
+          "speaker": "Eli Grant",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "We cleared the payroll gateway successfully."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Season 2 Hook",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 shot, Nano Banana style. @char_a stares as @prop_1 projects a global map of active breaches.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara Voss",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "It wasn't just payroll. The whole MCP network is targeted."
+        }
+      ]
+    }
+  ]
+}

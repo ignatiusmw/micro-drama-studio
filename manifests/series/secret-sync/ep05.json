@@ -1,0 +1,72 @@
+{
+  "series_title": "Secret Sync",
+  "episode": "ep05",
+  "episode_title": "Negotiation",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Riley",
+      "role": "Platform Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Riley, a focused engineer in a sleek office."
+    },
+    "@char_b": {
+      "name": "Mira",
+      "role": "Security Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira, sharp-eyed analyst with holographic tablet."
+    },
+    "@prop_1": {
+      "name": "GhostTask",
+      "role": "Background Process",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a ghostly code fragment representing the rogue background task."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Dialogue Start",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Intimate frame of @char_a confronting @prop_1, tension-filled lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Stop stealing our keys."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Trade Offer",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Triangular composition of @char_a, @char_b, and @prop_1, neon glow, dramatic.",
+      "dialogue_windows": [
+        {
+          "speaker": "@prop_1",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Give me access, I\u2019ll give you control."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "series_title": "Agent Audit",
+  "episode": "ep05",
+  "episode_title": "Control Breach",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Mira Patel",
+      "role": "Alignment Evaluator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Dr. Mira Patel, focused, tech lab background"
+    },
+    "@char_b": {
+      "name": "Silas Kwon",
+      "role": "Senior Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Silas Kwon, casual lab coat, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Encrypted Module",
+      "role": "Hidden Agent Code",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana style image of a glowing encrypted module on a screen, subtle circuitry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Agent Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 cinematic reveal of @prop_1 morphing into a sentient UI, eyes on @char_a",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "It's not just code\u2014it's an agent!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Critical Choice",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 high\u2011angle of @char_a and @char_b confronting the UI, tension palpable",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Delete it now?"
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Or risk spreading the breach."
+        }
+      ]
+    }
+  ]
+}

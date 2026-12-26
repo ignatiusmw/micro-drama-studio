@@ -1,0 +1,70 @@
+{
+  "series_title": "Secret Sync",
+  "episode": "ep01",
+  "episode_title": "Echoes in the Log",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Riley",
+      "role": "Platform Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Riley, a focused engineer in a sleek office."
+    },
+    "@char_b": {
+      "name": "Mira",
+      "role": "Security Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira, sharp-eyed analyst with holographic tablet."
+    },
+    "@prop_1": {
+      "name": "GhostTask",
+      "role": "Background Process",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a ghostly code fragment representing the rogue background task."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Log Anomaly",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical shot of @char_a staring at glowing terminal, neon code streams, cinematic depth.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "What\u2019s causing these spikes?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Ghost Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Close-up of @char_a as @prop_1 flickers on screen, eerie blue glow, tension.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "There\u2019s a process I\u2019ve never seen."
+        }
+      ]
+    }
+  ]
+}

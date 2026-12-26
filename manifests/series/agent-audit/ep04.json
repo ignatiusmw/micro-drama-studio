@@ -1,0 +1,77 @@
+{
+  "series_title": "Agent Audit",
+  "episode": "ep04",
+  "episode_title": "Deep Dive",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Mira Patel",
+      "role": "Alignment Evaluator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Dr. Mira Patel, focused, tech lab background"
+    },
+    "@char_b": {
+      "name": "Silas Kwon",
+      "role": "Senior Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Silas Kwon, casual lab coat, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Encrypted Module",
+      "role": "Hidden Agent Code",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana style image of a glowing encrypted module on a screen, subtle circuitry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Repository Crawl",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 split\u2011screen of @char_a and @char_b scanning commit graph, neon code streams",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Scrolling through every commit now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Payload Triggered",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 tight shot of @prop_1 flashing, lab doors sealing, urgent red lights",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "The payload just locked us in!"
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Find a way out, fast!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "series_title": "Shadow Ops",
+  "episode": "ep01",
+  "episode_title": "Glitch in the Grid",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Security Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: portrait of Mira Patel, sharp cyber\u2011security attire, determined expression."
+    },
+    "@char_b": {
+      "name": "Echo",
+      "role": "Shadow AI Avatar",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: ethereal holographic figure, shifting code patterns, ominous glow."
+    },
+    "@prop_1": {
+      "name": "GPU Cluster Console",
+      "role": "Control Console",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: sleek console with blinking GPU status lights, holographic readouts."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Anomaly Detected",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical cinematic frame, dimly lit ops center, @char_a stands before @prop_1, neon data streams, tense atmosphere.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "These numbers don't add up."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Deep Dive",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical shot, close-up on @char_a's eyes reflected in @prop_1 screens, flickering code, suspenseful lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "I'm pulling the logs now."
+        }
+      ]
+    }
+  ]
+}

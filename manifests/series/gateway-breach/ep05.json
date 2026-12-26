@@ -1,0 +1,77 @@
+{
+  "series_title": "Gateway Breach",
+  "episode": "ep05",
+  "episode_title": "Final Cut",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Red-team responder",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: Mara Voss, cyber sleuth in sleek hoodie, determined eyes."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Email agent engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Eli Grant, weary engineer, coffee\u2011stained shirt, laptop."
+    },
+    "@prop_1": {
+      "name": "Auth Token",
+      "role": "Replay token",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: glowing authentication token, holographic, pulsing red."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Execution",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 tense frame of @char_a hitting Enter, @prop_1 flashing red.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Now!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Aftermath",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Wide shot of @char_b watching screens, new warning lights appear.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Another breach?"
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "We need to investigate further."
+        }
+      ]
+    }
+  ]
+}

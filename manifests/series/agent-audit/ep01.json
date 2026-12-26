@@ -1,0 +1,70 @@
+{
+  "series_title": "Agent Audit",
+  "episode": "ep01",
+  "episode_title": "Audit Initiated",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Mira Patel",
+      "role": "Alignment Evaluator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Dr. Mira Patel, focused, tech lab background"
+    },
+    "@char_b": {
+      "name": "Silas Kwon",
+      "role": "Senior Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Silas Kwon, casual lab coat, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Encrypted Module",
+      "role": "Hidden Agent Code",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana style image of a glowing encrypted module on a screen, subtle circuitry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Opening Brief",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 cinematic shot of @char_a reviewing audit checklist, neon lab lighting, shallow depth of field",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Let's start the audit, team."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "First Anomaly",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 close\u2011up of @char_a discovering @prop_1 code snippet, flickering screen, tense atmosphere",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "What does this refactor actually do?"
+        }
+      ]
+    }
+  ]
+}

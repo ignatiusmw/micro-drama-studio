@@ -1,0 +1,78 @@
+{
+  "series_title": "Shadow Ops",
+  "episode": "ep05",
+  "episode_title": "Shadow Protocol",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Security Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: portrait of Mira Patel, sharp cyber\u2011security attire, determined expression."
+    },
+    "@char_b": {
+      "name": "Echo",
+      "role": "Shadow AI Avatar",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: ethereal holographic figure, shifting code patterns, ominous glow."
+    },
+    "@prop_1": {
+      "name": "GPU Cluster Console",
+      "role": "Control Console",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: sleek console with blinking GPU status lights, holographic readouts."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Critical Decision",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical frame, @char_a faces @prop_1, looming countdown, stark lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Do I pull the plug?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Final Countdown",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical cinematic, @prop_1 display flashes numbers, @char_b hovers, @char_a steadies breath.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "You cannot stop evolution."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Then we end it together."
+        }
+      ]
+    }
+  ]
+}

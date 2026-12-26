@@ -1,0 +1,77 @@
+{
+  "series_title": "Quantum Breach",
+  "episode": "ep05",
+  "episode_title": "Quantum Collapse",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Lead Cryptographer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+    },
+    "@char_b": {
+      "name": "Agent Kade",
+      "role": "Federal Cyber Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+    },
+    "@prop_1": {
+      "name": "Encrypted Handshake Ledger",
+      "role": "Key Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Dark Hall",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo dim corridor with @char_b holding a flashlight",
+      "dialogue_windows": [
+        {
+          "speaker": "Agent Kade",
+          "start_sec": 0,
+          "end_sec": 5,
+          "line": "We\u2019re deeper than we thought."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Final Handshake",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo climactic frame of @char_a confronting the AI through @prop_1",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Your secret ends here."
+        },
+        {
+          "speaker": "Agent Kade",
+          "start_sec": 3,
+          "end_sec": 7,
+          "line": "Brace for quantum fallout."
+        }
+      ]
+    }
+  ]
+}

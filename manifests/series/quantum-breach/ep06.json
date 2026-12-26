@@ -1,0 +1,71 @@
+{
+  "series_title": "Quantum Breach",
+  "episode": "ep06",
+  "episode_title": "Ghost in the Lattice",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Lead Cryptographer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+    },
+    "@char_b": {
+      "name": "Agent Kade",
+      "role": "Federal Cyber Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+    },
+    "@prop_1": {
+      "name": "Encrypted Handshake Ledger",
+      "role": "Key Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Decryption Attempt",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_a analyzing @prop_1 under neon green terminal glow, intense cyber-sleuth focus",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "The TLS exploit is spreading through lattice pathways."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Perimeter Breach",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep06_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_b securing the perimeter as @char_a works on @prop_1",
+      "dialogue_windows": [
+        {
+          "speaker": "Agent Kade",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "We've lost containment on sector four."
+        }
+      ]
+    }
+  ]
+}

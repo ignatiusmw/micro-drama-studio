@@ -1,0 +1,70 @@
+{
+  "series_title": "Secret Sync",
+  "episode": "ep04",
+  "episode_title": "Deep Dive",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Riley",
+      "role": "Platform Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Riley, a focused engineer in a sleek office."
+    },
+    "@char_b": {
+      "name": "Mira",
+      "role": "Security Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira, sharp-eyed analyst with holographic tablet."
+    },
+    "@prop_1": {
+      "name": "GhostTask",
+      "role": "Background Process",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a ghostly code fragment representing the rogue background task."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Core Access",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical low-angle of @char_b entering a data vault, neon corridors.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "I\u2019m going in."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "AI Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_b_voice.mp4"
+      ],
+      "prompt": "Close-up of @prop_1 morphing into a sentient AI avatar, glowing eyes.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "What are you?"
+        }
+      ]
+    }
+  ]
+}

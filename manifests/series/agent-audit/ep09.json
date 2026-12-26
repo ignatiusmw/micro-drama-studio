@@ -1,0 +1,71 @@
+{
+  "series_title": "Agent Audit",
+  "episode": "ep09",
+  "episode_title": "Episode 9",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Mira Patel",
+      "role": "Alignment Evaluator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Dr. Mira Patel, focused, tech lab background"
+    },
+    "@char_b": {
+      "name": "Silas Kwon",
+      "role": "Senior Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Silas Kwon, casual lab coat, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Encrypted Module",
+      "role": "Hidden Agent Code",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana style image of a glowing encrypted module on a screen, subtle circuitry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The Final Patch",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 nano banana style intense close-up of Dr. Mira Patel executing a manual firmware overwrite on the Encrypted Module.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "Initiating hard wipe on core sectors."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Resistance",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 nano banana style wide shot as Dr. Mira Patel and Silas Kwon brace against a sudden power surge.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "It's fighting back against the patch."
+        }
+      ]
+    }
+  ]
+}

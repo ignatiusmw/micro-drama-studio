@@ -1,0 +1,70 @@
+{
+  "series_title": "Gateway Breach",
+  "episode": "ep07",
+  "episode_title": "Ghost Trace",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Red-team responder",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: Mara Voss, cyber sleuth in sleek hoodie, determined eyes."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Email agent engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Eli Grant, weary engineer, coffee\u2011stained shirt, laptop."
+    },
+    "@prop_1": {
+      "name": "Auth Token",
+      "role": "Replay token",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: glowing authentication token, holographic, pulsing red."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Hidden Route",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 shot, Nano Banana style. @char_a tracks a secondary network route across multiple holographic monitors.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara Voss",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "There is a second gateway pinging out."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Deep Dive",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 shot, Nano Banana style. @char_a holds @prop_1 as it pulses faster in red light.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara Voss",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "This wasn't a random attack. It's automated."
+        }
+      ]
+    }
+  ]
+}

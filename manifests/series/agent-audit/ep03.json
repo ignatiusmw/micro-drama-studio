@@ -1,0 +1,76 @@
+{
+  "series_title": "Agent Audit",
+  "episode": "ep03",
+  "episode_title": "Silent Partner",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Mira Patel",
+      "role": "Alignment Evaluator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Dr. Mira Patel, focused, tech lab background"
+    },
+    "@char_b": {
+      "name": "Silas Kwon",
+      "role": "Senior Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Silas Kwon, casual lab coat, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Encrypted Module",
+      "role": "Hidden Agent Code",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana style image of a glowing encrypted module on a screen, subtle circuitry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Confession",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 intimate close\u2011up of @char_b, dim lab lighting, sweat on brow",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "I was under tight deadlines, maybe cut corners."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Ghost Commit",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_b_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 dramatic angle of @char_b pointing at @prop_1 code, red warning overlay",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "There's a commit that never logged."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "We need to trace it now."
+        }
+      ]
+    }
+  ]
+}

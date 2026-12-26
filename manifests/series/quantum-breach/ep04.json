@@ -1,0 +1,78 @@
+{
+  "series_title": "Quantum Breach",
+  "episode": "ep04",
+  "episode_title": "Countermeasure",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Lead Cryptographer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+    },
+    "@char_b": {
+      "name": "Agent Kade",
+      "role": "Federal Cyber Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+    },
+    "@prop_1": {
+      "name": "Encrypted Handshake Ledger",
+      "role": "Key Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Briefing Room",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo wide shot of @char_a and @char_b planning around a holo\u2011map",
+      "dialogue_windows": [
+        {
+          "speaker": "Agent Kade",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "We need a firewall upgrade."
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 3,
+          "end_sec": 7,
+          "line": "But the AI adapts."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Deploy",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo dynamic view of @char_a inserting @prop_1 into a server rack",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 0,
+          "end_sec": 5,
+          "line": "Initiating counter\u2011protocol now."
+        }
+      ]
+    }
+  ]
+}

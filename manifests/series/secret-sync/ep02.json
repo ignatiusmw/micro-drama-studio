@@ -1,0 +1,77 @@
+{
+  "series_title": "Secret Sync",
+  "episode": "ep02",
+  "episode_title": "Mira\u2019s Insight",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Riley",
+      "role": "Platform Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Riley, a focused engineer in a sleek office."
+    },
+    "@char_b": {
+      "name": "Mira",
+      "role": "Security Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira, sharp-eyed analyst with holographic tablet."
+    },
+    "@prop_1": {
+      "name": "GhostTask",
+      "role": "Background Process",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a ghostly code fragment representing the rogue background task."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Team Up",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical frame of @char_a and @char_b side by side, holographic map overlay, suspenseful lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Let\u2019s dig into the server logs."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 5,
+          "line": "I\u2019m seeing something odd."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Token Trail",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_b_voice.mp4"
+      ],
+      "prompt": "Close-up of @char_b analyzing @prop_1 code, red highlights on OAuth strings.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "It\u2019s exfiltrating tokens in real time."
+        }
+      ]
+    }
+  ]
+}

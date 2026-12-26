@@ -1,0 +1,77 @@
+{
+  "series_title": "Gateway Breach",
+  "episode": "ep04",
+  "episode_title": "Countermeasure",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Voss",
+      "role": "Red-team responder",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: Mara Voss, cyber sleuth in sleek hoodie, determined eyes."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Email agent engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Eli Grant, weary engineer, coffee\u2011stained shirt, laptop."
+    },
+    "@prop_1": {
+      "name": "Auth Token",
+      "role": "Replay token",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: glowing authentication token, holographic, pulsing red."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Script Writing",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 view of @char_a typing code, neon cursor blinking.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Injecting revocation now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Deployment Doubt",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Close shot of @char_b staring at @prop_1, conflicted expression.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Are we sure this won't break email?"
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "It's our only shot."
+        }
+      ]
+    }
+  ]
+}

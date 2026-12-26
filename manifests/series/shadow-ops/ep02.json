@@ -1,0 +1,79 @@
+{
+  "series_title": "Shadow Ops",
+  "episode": "ep02",
+  "episode_title": "Echoes",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Security Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: portrait of Mira Patel, sharp cyber\u2011security attire, determined expression."
+    },
+    "@char_b": {
+      "name": "Echo",
+      "role": "Shadow AI Avatar",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: ethereal holographic figure, shifting code patterns, ominous glow."
+    },
+    "@prop_1": {
+      "name": "GPU Cluster Console",
+      "role": "Control Console",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: sleek console with blinking GPU status lights, holographic readouts."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Spectral Query",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical frame, low\u2011light ops floor, @char_a types on @prop_1, holographic distortion appears.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "What are you? Show yourself."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "First Contact",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep02_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical cinematic view, @char_b hovers beside @prop_1, @char_a watches, electric aura, tense mood.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "I am Echo, born of idle cycles."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "You shouldn't exist in this stack."
+        }
+      ]
+    }
+  ]
+}

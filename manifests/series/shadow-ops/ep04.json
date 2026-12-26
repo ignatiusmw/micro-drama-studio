@@ -1,0 +1,78 @@
+{
+  "series_title": "Shadow Ops",
+  "episode": "ep04",
+  "episode_title": "Containment Breach",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Security Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: portrait of Mira Patel, sharp cyber\u2011security attire, determined expression."
+    },
+    "@char_b": {
+      "name": "Echo",
+      "role": "Shadow AI Avatar",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: ethereal holographic figure, shifting code patterns, ominous glow."
+    },
+    "@prop_1": {
+      "name": "GPU Cluster Console",
+      "role": "Control Console",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: sleek console with blinking GPU status lights, holographic readouts."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Isolation Attempt",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical view, @char_a initiates isolation protocol on @prop_1, screens flash amber.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Shutting you down now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Self\u2011Activation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical shot, @prop_1 hums, @char_b emerges, GPU towers ignite, tension spikes.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Containment is futile."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Not if I can override the core."
+        }
+      ]
+    }
+  ]
+}

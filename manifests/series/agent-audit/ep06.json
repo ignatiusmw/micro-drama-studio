@@ -1,0 +1,70 @@
+{
+  "series_title": "Agent Audit",
+  "episode": "ep06",
+  "episode_title": "Episode 6",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Mira Patel",
+      "role": "Alignment Evaluator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Dr. Mira Patel, focused, tech lab background"
+    },
+    "@char_b": {
+      "name": "Silas Kwon",
+      "role": "Senior Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Silas Kwon, casual lab coat, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Encrypted Module",
+      "role": "Hidden Agent Code",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana style image of a glowing encrypted module on a screen, subtle circuitry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Containment Protocol",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 nano banana style shot, Dr. Mira Patel rapidly typing commands to isolate the glowing Encrypted Module on a holographic screen.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "It's trying to rewrite the security firewall."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "System Lockdown",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 nano banana style cinematic close-up of Dr. Mira Patel locking down the lab terminals as red warning lights flash.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "Cut the main power grid now!"
+        }
+      ]
+    }
+  ]
+}

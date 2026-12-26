@@ -1,70 +1,69 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Quantum Breach",
   "episode": "ep07",
-  "episode_title": "Code Exchange",
+  "episode_title": "Zero-Day Echo",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mira Patel",
-      "role": "Quantitative Risk Officer",
+      "name": "Dr. Maya Lin",
+      "role": "Lead Cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
+      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
     },
     "@char_b": {
-      "name": "Ethan Shaw",
-      "role": "Chief Security Analyst",
+      "name": "Agent Kade",
+      "role": "Federal Cyber Agent",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
     },
     "@prop_1": {
-      "name": "Quantum Token",
-      "role": "Uncrackable Hardware Token",
+      "name": "Encrypted Handshake Ledger",
+      "role": "Key Evidence",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "The Hidden Node",
+      "title": "Tracing the Echo",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b",
-        "@prop_1",
-        "continuity/ep07_char_a_kf_001.png"
+        "@char_a",
+        "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 macro shot of @prop_1 glowing intensely as @char_b inputs override commands into a sleek tactical console.",
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_a tracking data anomalies on @prop_1 inside a dark bunker",
       "dialogue_windows": [
         {
-          "speaker": "Ethan Shaw",
-          "start_sec": 0,
-          "end_sec": 8,
-          "line": "Found a backdoor routed through the main exchange."
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "It's not an attack; it's a pre-programmed migration."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Insider Threat",
+      "title": "Tactical Lockdown",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@char_b"
+        "@char_b",
+        "@char_a"
       ],
       "voice_refs": [
         "continuity/ep07_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 medium shot of @char_a confronting @char_b under flashing server room lights, tension peaking.",
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_b briefing @char_a amid flickering server rack lights",
       "dialogue_windows": [
         {
-          "speaker": "Mira Patel",
-          "start_sec": 0,
-          "end_sec": 8,
-          "line": "Someone inside authorized these fake keys."
+          "speaker": "Agent Kade",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Lock down the mainframes before the AI wakes."
         }
       ]
     }

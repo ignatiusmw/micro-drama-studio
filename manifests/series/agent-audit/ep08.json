@@ -1,0 +1,71 @@
+{
+  "series_title": "Agent Audit",
+  "episode": "ep08",
+  "episode_title": "Episode 8",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Mira Patel",
+      "role": "Alignment Evaluator",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Dr. Mira Patel, focused, tech lab background"
+    },
+    "@char_b": {
+      "name": "Silas Kwon",
+      "role": "Senior Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Silas Kwon, casual lab coat, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Encrypted Module",
+      "role": "Hidden Agent Code",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana style image of a glowing encrypted module on a screen, subtle circuitry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Tracing the Signal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 nano banana style shot of Dr. Mira Patel analyzing data packets flowing from the Encrypted Module.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "The bypass isn't local. It's broadcasting."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "External Relay",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 nano banana style tense interaction between Dr. Mira Patel and Silas Kwon over the server rack.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "Who else had access to this node?"
+        }
+      ]
+    }
+  ]
+}

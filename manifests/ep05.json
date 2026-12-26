@@ -1,76 +1,75 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Quantum Breach",
   "episode": "ep05",
-  "episode_title": "Echo Chamber",
+  "episode_title": "Quantum Collapse",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mira Patel",
-      "role": "Quantitative Risk Officer",
+      "name": "Dr. Maya Lin",
+      "role": "Lead Cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
+      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
     },
     "@char_b": {
-      "name": "Ethan Shaw",
-      "role": "Chief Security Analyst",
+      "name": "Agent Kade",
+      "role": "Federal Cyber Agent",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
     },
     "@prop_1": {
-      "name": "Quantum Token",
-      "role": "Uncrackable Hardware Token",
+      "name": "Encrypted Handshake Ledger",
+      "role": "Key Evidence",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Bell rings",
+      "title": "Dark Hall",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
         "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 panoramic view of the opening bell, @char_a and @char_b in the crowd, screens flash red",
+      "prompt": "9:16 Veo dim corridor with @char_b holding a flashlight",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
+          "speaker": "Agent Kade",
           "start_sec": 0,
-          "end_sec": 4,
-          "line": "It’s too late."
+          "end_sec": 5,
+          "line": "We\u2019re deeper than we thought."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Chaos erupts",
+      "title": "Final Handshake",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "@prop_1"
+        "@prop_1",
+        "continuity/ep05_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep05_char_a_voice.mp4"
       ],
-      "prompt": "9:16 chaotic floor, @prop_1 drops, traders panic, @char_b shouts",
+      "prompt": "9:16 Veo climactic frame of @char_a confronting the AI through @prop_1",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
+          "speaker": "Dr. Maya Lin",
           "start_sec": 0,
           "end_sec": 3,
-          "line": "Sell everything now!"
+          "line": "Your secret ends here."
         },
         {
-          "speaker": "@char_a",
-          "start_sec": 4,
+          "speaker": "Agent Kade",
+          "start_sec": 3,
           "end_sec": 7,
-          "line": "We need to contain this."
+          "line": "Brace for quantum fallout."
         }
       ]
     }

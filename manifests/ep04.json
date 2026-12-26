@@ -1,35 +1,35 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Quantum Breach",
   "episode": "ep04",
-  "episode_title": "Locked Secrets",
+  "episode_title": "Countermeasure",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mira Patel",
-      "role": "Quantitative Risk Officer",
+      "name": "Dr. Maya Lin",
+      "role": "Lead Cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
+      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
     },
     "@char_b": {
-      "name": "Ethan Shaw",
-      "role": "Chief Security Analyst",
+      "name": "Agent Kade",
+      "role": "Federal Cyber Agent",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
     },
     "@prop_1": {
-      "name": "Quantum Token",
-      "role": "Uncrackable Hardware Token",
+      "name": "Encrypted Handshake Ledger",
+      "role": "Key Evidence",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Breakthrough",
+      "title": "Briefing Room",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -37,40 +37,41 @@
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "9:16 intense lab, @char_a and @char_b pry open @prop_1, data streams cascade",
+      "prompt": "9:16 Veo wide shot of @char_a and @char_b planning around a holo\u2011map",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
+          "speaker": "Agent Kade",
           "start_sec": 0,
-          "end_sec": 4,
-          "line": "There’s a hidden file."
+          "end_sec": 3,
+          "line": "We need a firewall upgrade."
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 3,
+          "end_sec": 7,
+          "line": "But the AI adapts."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Executive trail",
+      "title": "Deploy",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b"
+        "@prop_1",
+        "continuity/ep04_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "9:16 close-up of screen, name of senior exec highlighted, @char_a looks shocked",
+      "prompt": "9:16 Veo dynamic view of @char_a inserting @prop_1 into a server rack",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
+          "speaker": "Dr. Maya Lin",
           "start_sec": 0,
-          "end_sec": 3,
-          "line": "It’s the CFO."
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 4,
-          "end_sec": 7,
-          "line": "We’re in deep."
+          "end_sec": 5,
+          "line": "Initiating counter\u2011protocol now."
         }
       ]
     }

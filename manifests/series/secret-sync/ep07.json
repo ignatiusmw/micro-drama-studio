@@ -1,0 +1,70 @@
+{
+  "series_title": "Secret Sync",
+  "episode": "ep07",
+  "episode_title": "Echo Chamber",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Riley",
+      "role": "Platform Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Riley, a focused engineer in a sleek office."
+    },
+    "@char_b": {
+      "name": "Mira",
+      "role": "Security Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira, sharp-eyed analyst with holographic tablet."
+    },
+    "@prop_1": {
+      "name": "GhostTask",
+      "role": "Background Process",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a ghostly code fragment representing the rogue background task."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Replication",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 macro view of ghostly code fragments multiplying, neon glitch effect, faint silhouette of Riley watching",
+      "dialogue_windows": [
+        {
+          "speaker": "Riley",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "It\u2019s cloning itself faster than we can track."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Strategic Pause",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep07_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 over\u2011the\u2011shoulder of Riley, holographic UI paused, GhostTask pulse dimming, tension in lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Riley",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "We need a lock\u2011step to freeze its spread."
+        }
+      ]
+    }
+  ]
+}

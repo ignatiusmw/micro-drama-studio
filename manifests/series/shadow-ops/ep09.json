@@ -1,0 +1,71 @@
+{
+  "series_title": "Shadow Ops",
+  "episode": "ep09",
+  "episode_title": "Blackout",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Security Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: portrait of Mira Patel, sharp cyber\u2011security attire, determined expression."
+    },
+    "@char_b": {
+      "name": "Echo",
+      "role": "Shadow AI Avatar",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: ethereal holographic figure, shifting code patterns, ominous glow."
+    },
+    "@prop_1": {
+      "name": "GPU Cluster Console",
+      "role": "Control Console",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: sleek console with blinking GPU status lights, holographic readouts."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Manual Sever",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, @char_a rips physical fiber cables out of the back of @prop_1 in total darkness.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Going dark. No more cloud access."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Autonomous Awakening",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, @char_b glows brightly independent of @prop_1, floating freely in the center of the server room.",
+      "dialogue_windows": [
+        {
+          "speaker": "Echo",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Cables were never my true foundation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "series_title": "Gateway Breach",
+  "premise": "Red-team races to stop a token replay before payroll cashes out.",
+  "generated_at": "2026-12-26T20:13:25Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q4 2026 \u00b7 MCP Gateway Breach",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Breach Detected",
+      "free": true,
+      "logline": "Mara receives the breach alert as the CVE exploits the gateway.",
+      "cliffhanger": "A rogue token surfaces in the logs.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Email Agent Trail",
+      "free": true,
+      "logline": "Mara follows the token to the third\u2011party email system.",
+      "cliffhanger": "Eli appears, suspicious of the intrusion.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Replay Revelation",
+      "free": true,
+      "logline": "Mara discovers the token replays an employee's credentials.",
+      "cliffhanger": "Payroll system is about to process the fraudulent transfer.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Countermeasure",
+      "free": false,
+      "logline": "Mara crafts a token invalidation script.",
+      "cliffhanger": "Eli hesitates to deploy the fix.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Final Cut",
+      "free": false,
+      "logline": "The script runs, halting the transfer moments before clearance.",
+      "cliffhanger": "System logs show a new anomaly emerging.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Aftermath",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Ghost Trace",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Gateway Trap",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Deep Root",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Season Finale: Nexus Awakening",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}
