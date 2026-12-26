@@ -1,78 +1,77 @@
 {
-  "series_title": "Glass Floor 88",
+  "series_title": "The Deadman Key",
   "episode": "ep09",
-  "episode_title": "Double Blind",
+  "episode_title": "Shatter Point",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Elena Vance",
-      "role": "Lead Forensic Appraiser",
+      "role": "Lead Forensic Authenticator",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Elena Vance, sharp-featured woman in her early 30s with dark chestnut hair pulled into a sleek low knot, intense observant hazel eyes, tailored matte charcoal wool blazer over an ivory silk blouse, slim dark trousers, minimalist pointed ankle boots, crisp cool rim lighting, photorealistic cinema texture, zero text or labels."
+      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus sharp headshot of a poised 32-year-old female forensic authenticator, sleek dark chin-length bob, sharp hazel eyes, subtle obsidian ear cuff, tailored charcoal silk blazer over a black mock-neck top, slim tapered trousers, minimalist dark leather ankle boots, photorealistic editorial lighting, consistent facial structure and wardrobe across all angles, 8k detail."
     },
     "@char_b": {
-      "name": "Julian Cross",
-      "role": "Reclusive Tech Billionaire",
+      "name": "Julian Mercer",
+      "role": "Vault Security Director",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Julian Cross, poised man in his late 30s with short neatly swept salt-and-pepper dark hair, angular jaw, calm calculating slate-blue eyes, minimalist matte-black cashmere turtleneck, sharply tailored obsidian trousers, brushed titanium watch, cool moody rim lighting, photorealistic cinema texture, zero text or labels."
+      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus crisp headshot of a composed 38-year-old male security director, short tousled dark hair, light silver-flecked stubble, calm intense steel-gray eyes, tailored midnight-navy cashmere turtleneck under an architectural black wool overcoat, sleek titanium dress watch, slim dark trousers and polished derby shoes, photorealistic cinematic studio lighting, identical likeness across all angles, 8k detail."
     },
     "@prop_1": {
-      "name": "The Obsidian Cipher Drive",
-      "role": "Biometric Evidence Key-Drive",
+      "name": "The Obsidian Cipher Vial",
+      "role": "Signature Encrypted Microfluidic Key & Ledger",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet, isolated on pure matte dark graphite backdrop, multiple macro orthographic angles (top-down, isometric, edge profile, tilted close-up) of a palm-sized matte-black hexagonal titanium cipher key-drive with precision chamfered bevels, micro-machined surface grain, and a single razor-thin recessed glowing amber fiber-optic ring encircling the center, subtle amber light spill, photorealistic luxury industrial design, zero text or watermarks."
+      "prompt": "Nano Banana technical prop reference sheet, matte dark graphite studio surface, multi-angle ortho views (upright front, 45-degree hero, top-down cap, exploded twist-open detail) of a sleek handheld hexagonal cryovial crafted from brushed dark titanium and smoked quartz glass, laser-etched micro-serial ring around the base, glowing amber microfluidic filament core pulsing softly inside, subtle cyan micro-LED timer readout on the collar, photorealistic macro product photography, specular rim highlights, ultra-sharp 8k."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Her Name",
+      "title": "Laser Sweep",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
         "@char_b",
+        "@char_a",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 razor-sharp shot-reverse framing collapsed vertically into one dramatic glass mirror composition. @char_b stands close to the vertical pane on the shadowed left, calm face half-lit in amber, while @char_a stands directly facing him with fierce glistening anger, holding @prop_1 poised fiercely between them. Intense shallow focus pulls moisture in her eyes sharply against smooth slate-black architectural reflections.",
+      "prompt": "Vertical 9:16 Veo high-adrenaline thriller shot. Sharp crimson laser beams stab straight through the rain-pelted 88th-floor curtain wall as silhouette rotors pulse dimly outside in the storm fog. @char_b slams @char_a down into cover behind the reinforced obsidian plinth, shielding @prop_1 beneath his wool coat as glass pings and fractures overhead.",
       "dialogue_windows": [
         {
           "speaker": "@char_b",
           "start_sec": 0.6,
-          "end_sec": 3.5,
-          "line": "Your sister brought the same drive last spring."
+          "end_sec": 3.3,
+          "line": "Get down! Extraction drones just locked onto the vial."
         },
         {
           "speaker": "@char_a",
-          "start_sec": 4.2,
-          "end_sec": 7.0,
-          "line": "Say her name again. I dare you, Julian."
+          "start_sec": 4.0,
+          "end_sec": 6.9,
+          "line": "The drop hatch beneath this plinth. Help me lift."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "White Hot Ring",
+      "title": "Leverage",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
         "@prop_1",
         "continuity/ep09_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 explosive lighting crescendo centered on @prop_1 gripped between @char_a and @char_b's colliding hands above the obsidian marble edge. The matte-black titanium drive's recessed amber ring flares blindingly white-hot, throwing crisp harsh upward rays across their shocked eyes, billowing microscopic dust motes suspended in midair, slow-motion micro-camera rumble for peak climax momentum.",
+      "prompt": "Vertical 9:16 Veo breathtaking heroic silhouette shot. Standing upright directly in the crossfire of glowing red laser beams cutting through floating glass dust, @char_a holds @prop_1 high beside the spiderwebbed panoramic window. Her face is stark amber and slate steel, unflinching and commanding against towering storm clouds.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 2.2,
+          "start_sec": 1.8,
           "end_sec": 6.1,
-          "line": "Its core just armed white hot. Drop your hand."
+          "line": "Drop the weapon or I shatter eighty million secrets right now."
         }
       ]
     }

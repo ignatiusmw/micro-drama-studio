@@ -1,77 +1,79 @@
 {
-  "series_title": "Glass Floor 88",
+  "series_title": "The Deadman Key",
   "episode": "ep02",
-  "episode_title": "Dead Signal",
+  "episode_title": "Blood On Glass",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Elena Vance",
-      "role": "Lead Forensic Appraiser",
+      "role": "Lead Forensic Authenticator",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Elena Vance, sharp-featured woman in her early 30s with dark chestnut hair pulled into a sleek low knot, intense observant hazel eyes, tailored matte charcoal wool blazer over an ivory silk blouse, slim dark trousers, minimalist pointed ankle boots, crisp cool rim lighting, photorealistic cinema texture, zero text or labels."
+      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus sharp headshot of a poised 32-year-old female forensic authenticator, sleek dark chin-length bob, sharp hazel eyes, subtle obsidian ear cuff, tailored charcoal silk blazer over a black mock-neck top, slim tapered trousers, minimalist dark leather ankle boots, photorealistic editorial lighting, consistent facial structure and wardrobe across all angles, 8k detail."
     },
     "@char_b": {
-      "name": "Julian Cross",
-      "role": "Reclusive Tech Billionaire",
+      "name": "Julian Mercer",
+      "role": "Vault Security Director",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Julian Cross, poised man in his late 30s with short neatly swept salt-and-pepper dark hair, angular jaw, calm calculating slate-blue eyes, minimalist matte-black cashmere turtleneck, sharply tailored obsidian trousers, brushed titanium watch, cool moody rim lighting, photorealistic cinema texture, zero text or labels."
+      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus crisp headshot of a composed 38-year-old male security director, short tousled dark hair, light silver-flecked stubble, calm intense steel-gray eyes, tailored midnight-navy cashmere turtleneck under an architectural black wool overcoat, sleek titanium dress watch, slim dark trousers and polished derby shoes, photorealistic cinematic studio lighting, identical likeness across all angles, 8k detail."
     },
     "@prop_1": {
-      "name": "The Obsidian Cipher Drive",
-      "role": "Biometric Evidence Key-Drive",
+      "name": "The Obsidian Cipher Vial",
+      "role": "Signature Encrypted Microfluidic Key & Ledger",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet, isolated on pure matte dark graphite backdrop, multiple macro orthographic angles (top-down, isometric, edge profile, tilted close-up) of a palm-sized matte-black hexagonal titanium cipher key-drive with precision chamfered bevels, micro-machined surface grain, and a single razor-thin recessed glowing amber fiber-optic ring encircling the center, subtle amber light spill, photorealistic luxury industrial design, zero text or watermarks."
+      "prompt": "Nano Banana technical prop reference sheet, matte dark graphite studio surface, multi-angle ortho views (upright front, 45-degree hero, top-down cap, exploded twist-open detail) of a sleek handheld hexagonal cryovial crafted from brushed dark titanium and smoked quartz glass, laser-etched micro-serial ring around the base, glowing amber microfluidic filament core pulsing softly inside, subtle cyan micro-LED timer readout on the collar, photorealistic macro product photography, specular rim highlights, ultra-sharp 8k."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Killed Override",
+      "title": "The Serial Ring",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 Veo macro-to-close-up tilt shot. Rain streaks down towering dark windows behind @char_a as she tilts @prop_1 beneath a faint emergency beam. Camera rack-focuses onto the laser-etched serial ring spinning around the smoked quartz core, then tilts up sharply to @char_a widening eyes in stunned recognition, handheld micro-tension tremor, cool slate and pulsing red palette.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1.8,
+          "end_sec": 6.0,
+          "line": "That serial number matches my missing sister's biometric clearance."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Elevator Feed",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@char_b",
         "@prop_1"
       ],
-      "voice_refs": [],
-      "prompt": "Vertical 9:16 tight two-shot stacked vertically down a narrow corridor between sealed matte steel shutters and a dark glass partition. @char_b presses his palm against an unresponsive dark glass wall panel while @char_a stands closer to camera holding @prop_1 between two fingers, its thin amber fiber-optic ring illuminating her cheekbone and sleeve. Moody overhead linear strip lighting reflects vertically down the polished black floor, crisp sweat sheen, high-tension handheld drift.",
-      "dialogue_windows": [
-        {
-          "speaker": "@char_b",
-          "start_sec": 0.5,
-          "end_sec": 3.4,
-          "line": "Stop blaming me. My override code is completely dead."
-        },
-        {
-          "speaker": "@char_a",
-          "start_sec": 4.1,
-          "end_sec": 7.0,
-          "line": "Then why is your drive scanning my pulse?"
-        }
-      ]
-    },
-    {
-      "id": "s02",
-      "title": "Pulse Reflection",
-      "duration_sec": 8,
-      "image_refs": [
-        "@char_a",
-        "@prop_1",
-        "continuity/ep02_char_a_kf_001.png"
-      ],
       "voice_refs": [
         "continuity/ep02_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 extreme macro push-in starting on @prop_1 held in @char_a's steady palm, tilting smoothly upward to her narrowed hazel eyes reflected inside the dark obsidian window glass behind her. The drive's recessed fiber-optic ring beats steadily like a slow heartbeat in vivid amber against dark slate shadows. Microscopic rain droplets cling beyond the tiny exposed glass edge, shallow depth of field, sleek luxury neo-noir tone.",
+      "prompt": "Vertical 9:16 Veo over-the-shoulder vertical composition from behind @char_b looking toward a recessed smoked-glass wall console. @char_b taps a dead keypad with tense precision as @char_a steps up gripping @prop_1. The glass console sputters alive with grainy monochrome CCTV footage of the express elevator floor glowing dimly behind them, dramatic chiaroscuro reflections.",
       "dialogue_windows": [
         {
+          "speaker": "@char_b",
+          "start_sec": 0.7,
+          "end_sec": 3.8,
+          "line": "Only the owner's thumbprint releases these vault doors."
+        },
+        {
           "speaker": "@char_a",
-          "start_sec": 2.0,
-          "end_sec": 5.8,
-          "line": "That isn't a security scan. It's a witness log."
+          "start_sec": 4.4,
+          "end_sec": 7.3,
+          "line": "Then we're dead. He's lying inside that elevator."
         }
       ]
     }

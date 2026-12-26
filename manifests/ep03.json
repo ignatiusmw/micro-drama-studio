@@ -1,35 +1,35 @@
 {
-  "series_title": "Glass Floor 88",
+  "series_title": "The Deadman Key",
   "episode": "ep03",
-  "episode_title": "Blood Match",
+  "episode_title": "False Witness",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Elena Vance",
-      "role": "Lead Forensic Appraiser",
+      "role": "Lead Forensic Authenticator",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Elena Vance, sharp-featured woman in her early 30s with dark chestnut hair pulled into a sleek low knot, intense observant hazel eyes, tailored matte charcoal wool blazer over an ivory silk blouse, slim dark trousers, minimalist pointed ankle boots, crisp cool rim lighting, photorealistic cinema texture, zero text or labels."
+      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus sharp headshot of a poised 32-year-old female forensic authenticator, sleek dark chin-length bob, sharp hazel eyes, subtle obsidian ear cuff, tailored charcoal silk blazer over a black mock-neck top, slim tapered trousers, minimalist dark leather ankle boots, photorealistic editorial lighting, consistent facial structure and wardrobe across all angles, 8k detail."
     },
     "@char_b": {
-      "name": "Julian Cross",
-      "role": "Reclusive Tech Billionaire",
+      "name": "Julian Mercer",
+      "role": "Vault Security Director",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Julian Cross, poised man in his late 30s with short neatly swept salt-and-pepper dark hair, angular jaw, calm calculating slate-blue eyes, minimalist matte-black cashmere turtleneck, sharply tailored obsidian trousers, brushed titanium watch, cool moody rim lighting, photorealistic cinema texture, zero text or labels."
+      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus crisp headshot of a composed 38-year-old male security director, short tousled dark hair, light silver-flecked stubble, calm intense steel-gray eyes, tailored midnight-navy cashmere turtleneck under an architectural black wool overcoat, sleek titanium dress watch, slim dark trousers and polished derby shoes, photorealistic cinematic studio lighting, identical likeness across all angles, 8k detail."
     },
     "@prop_1": {
-      "name": "The Obsidian Cipher Drive",
-      "role": "Biometric Evidence Key-Drive",
+      "name": "The Obsidian Cipher Vial",
+      "role": "Signature Encrypted Microfluidic Key & Ledger",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet, isolated on pure matte dark graphite backdrop, multiple macro orthographic angles (top-down, isometric, edge profile, tilted close-up) of a palm-sized matte-black hexagonal titanium cipher key-drive with precision chamfered bevels, micro-machined surface grain, and a single razor-thin recessed glowing amber fiber-optic ring encircling the center, subtle amber light spill, photorealistic luxury industrial design, zero text or watermarks."
+      "prompt": "Nano Banana technical prop reference sheet, matte dark graphite studio surface, multi-angle ortho views (upright front, 45-degree hero, top-down cap, exploded twist-open detail) of a sleek handheld hexagonal cryovial crafted from brushed dark titanium and smoked quartz glass, laser-etched micro-serial ring around the base, glowing amber microfluidic filament core pulsing softly inside, subtle cyan micro-LED timer readout on the collar, photorealistic macro product photography, specular rim highlights, ultra-sharp 8k."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Thumbprint Test",
+      "title": "Reflection Tell",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -37,42 +37,41 @@
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 high-contrast over-the-shoulder vertical composition across the glossy black marble desk. @char_a slides @prop_1 squarely across the dark reflective surface directly toward @char_b's outstretched hand. Overhead spotlight casts tall crisp shadows between them, framing @char_b's calculating gaze above and the glowing amber hexagon dead center below. Slow creeping zoom tightening the psychological vise, cinematic color grade in deep charcoal, cold steel blue, and amber.",
+      "prompt": "Vertical 9:16 Veo kinetic whip-pan inside the minimalist glass vault. @char_b lunges forward gripping @char_a wrist to seize @prop_1, forcing her back against the rain-dark window. In the polished obsidian reflection behind him, a sleek silver override keycard slips half out of his dark coat pocket. @char_a eyes dart to the reflection with razor-sharp clarity.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0.6,
-          "end_sec": 3.5,
-          "line": "Press your thumb to the ring. Unlock it now."
+          "speaker": "@char_b",
+          "start_sec": 0.8,
+          "end_sec": 3.1,
+          "line": "Give me the cipher before you kill us both."
         },
         {
-          "speaker": "@char_b",
-          "start_sec": 4.2,
-          "end_sec": 6.9,
-          "line": "Careful, Elena. Some doors don't close gently."
+          "speaker": "@char_a",
+          "start_sec": 3.7,
+          "end_sec": 6.8,
+          "line": "You staged the blackout. I see your override card."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Crimson Echo",
+      "title": "Hologram Accusation",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
         "@prop_1",
         "continuity/ep03_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep03_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 rapid rack-focus thriller shot. @char_b's thumb lifts off @prop_1 as its amber ring flares sharply to saturated crimson, bathing the black marble tabletop and both characters' chins in red glow. Rack focus snaps violently from the crimson drive in the lower frame up to @char_a stumbling half a step backward, pupils dilated in shock as @char_b watches silently across the glowing barrier, moody glass reflections streaking vertically.",
+      "prompt": "Vertical 9:16 Veo low-angle dramatic reveal shot. Pulling free, @char_a twists the top collar of @prop_1. A crisp vertical beam of amber-red micro-holographic light shoots upward from the quartz cylinder between @char_a and the camera, projecting a rotating wireframe portrait of @char_a own face stamped with a flashing warning glyph in the misty vault air.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 2.3,
-          "end_sec": 6.2,
-          "line": "It flashed crimson. Why is that voice recording mine?"
+          "start_sec": 2.9,
+          "end_sec": 6.5,
+          "line": "Why is the ledger blaming me for his murder?"
         }
       ]
     }

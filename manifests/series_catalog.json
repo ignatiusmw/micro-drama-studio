@@ -1,97 +1,97 @@
 {
-  "series_title": "Glass Floor 88",
-  "premise": "Trapped inside a rain-lashed glass penthouse vault 88 stories up, a forensic appraiser and a reclusive billionaire discover the glowing cipher drive between them holds proof one of them staged a murder tonight.",
-  "generated_at": "2026-12-26T14:26:18Z",
+  "series_title": "The Deadman Key",
+  "premise": "Trapped inside a sealed 88th-floor sky-vault during a blackout, a forensic authenticator and a ruthless security director race to unlock a ticking cipher vial holding a billionaire's murder ledger.",
+  "generated_at": "2026-12-26T15:25:50Z",
   "aspect": "9:16",
   "episodes": [
     {
       "ep": 1,
       "episode": "ep01",
-      "title": "The Lockdown",
+      "title": "Lockdown Protocol",
       "free": true,
-      "logline": "A midnight appraisal handoff turns into a steel-sealed cage when the cipher drive activates.",
-      "cliffhanger": "Blast shutters drop across the skyline as the penthouse seals them in.",
-      "youtube_url": "https://youtube.com/shorts/MDf6n2Kp2pc"
+      "logline": "A citywide blackout seals the 88th-floor sky-vault around Elena and Julian just as she pulls the glowing cipher vial from a shattered plinth.",
+      "cliffhanger": "The vial flips from amber to pulsing crimson as an unseen ten-minute countdown begins.",
+      "youtube_url": "https://youtube.com/shorts/ND96mcs0U-c"
     },
     {
       "ep": 2,
       "episode": "ep02",
-      "title": "Dead Signal",
+      "title": "Blood On Glass",
       "free": true,
-      "logline": "With outside comms severed, Elena discovers the cipher drive is actively tracking heartbeats inside the room.",
-      "cliffhanger": "The glowing drive stops searching for a password and labels itself a witness log.",
-      "youtube_url": ""
+      "logline": "Elena deciphers a familiar serial ring etched into the vial while Julian reveals what it takes to open the blast doors.",
+      "cliffhanger": "The vault glass monitor flickers back to life showing a fresh body slumped in the express elevator.",
+      "youtube_url": "https://youtube.com/shorts/NYX61wIJfIU"
     },
     {
       "ep": 3,
       "episode": "ep03",
-      "title": "Blood Match",
+      "title": "False Witness",
       "free": true,
-      "logline": "Elena forces Julian to authenticate the drive, unlocking a chilling audio confession no one expects.",
-      "cliffhanger": "The drive flashes crimson and plays a confession recorded in Elena's own voice.",
+      "logline": "A struggle for the vial exposes Julian's hidden second keycard, until the vial projects a terrifying accusation.",
+      "cliffhanger": "The glowing quartz core projects Elena's own face labeled as the vault's primary intruder.",
       "youtube_url": ""
     },
     {
       "ep": 4,
       "episode": "ep04",
-      "title": "Phantom Voice",
+      "title": "The Mirror Code",
       "free": false,
-      "logline": "Accused by her own cloned audio, Elena searches the sleek desk console for Julian's setup.",
-      "cliffhanger": "Beneath the console glass lies a forged passport bearing Elena's photograph.",
+      "logline": "Elena proves the incriminating hologram was forged from her archive login while Julian uncovers a live rooftop comms link.",
+      "cliffhanger": "A distorted voice crackles through the terminal warning that only one keycard walks out alive.",
       "youtube_url": ""
     },
     {
       "ep": 5,
       "episode": "ep05",
-      "title": "Altered Identity",
+      "title": "Zero Oxygen",
       "free": false,
-      "logline": "The hidden identity document exposes Elena's secret tie to federal investigators as the penthouse air shifts.",
-      "cliffhanger": "Overhead lights drop to emergency amber and the air vents slam shut.",
+      "logline": "Breath turns to mist as vault temperature plunges, letting Elena expose a hidden thermal ledger across the glass.",
+      "cliffhanger": "Julian's own name glows at the very top of the billionaire's elimination list.",
       "youtube_url": ""
     },
     {
       "ep": 6,
       "episode": "ep06",
-      "title": "Thin Air",
+      "title": "Two Keycards",
       "free": false,
-      "logline": "Forced into breathless proximity inside the dimmed vault, Elena deciphers the true reason Julian invited her.",
-      "cliffhanger": "Julian confirms Elena wasn't brought to appraise the drive\u2014she was hired to build an alibi.",
+      "logline": "Julian confesses he was hired to erase the vault before midnight and hands over his override chip to stabilize the core.",
+      "cliffhanger": "Syncing the chip wakes a silent armed alarm blinking across the penthouse ceiling.",
       "youtube_url": ""
     },
     {
       "ep": 7,
       "episode": "ep07",
-      "title": "The Victim",
+      "title": "Amber Fracture",
       "free": false,
-      "logline": "The drive's thermal log reveals a murder occurred inside the penthouse just twenty minutes before arrival.",
-      "cliffhanger": "Julian reveals someone already swiped Elena's own keycard onto floor 88 earlier.",
+      "logline": "Overheated from the override surge, the cipher vial starts cracking open while leaking luminescent vapor.",
+      "cliffhanger": "Wedged inside the fractured steel ring lies a platinum micro-blade still wet with dark ink.",
       "youtube_url": ""
     },
     {
       "ep": 8,
       "episode": "ep08",
-      "title": "Twenty Minutes",
+      "title": "Architect's Voice",
       "free": false,
-      "logline": "At the edge of the glass elevator vestibule, Elena threatens to destroy the drive down the shaft.",
-      "cliffhanger": "Julian reveals the lockdown seal requires two living heartbeats to ever reopen.",
+      "logline": "The micro-blade unlocks a final voice recording from the dead billionaire explaining why both of them were sealed inside.",
+      "cliffhanger": "His last recorded words warn that the true killer is listening through the overhead vent.",
       "youtube_url": ""
     },
     {
       "ep": 9,
       "episode": "ep09",
-      "title": "Double Blind",
+      "title": "Shatter Point",
       "free": false,
-      "logline": "Old scars surface when Julian reveals he recognizes Elena's missing sister from last spring.",
-      "cliffhanger": "Triggered to white-hot intensity, the drive arms a live wipe sequence inside the room.",
+      "logline": "Tactical red lasers pierce the rainy skyline glass as exterior drones lock straight onto the fractured vial.",
+      "cliffhanger": "Elena raises the glowing vial against the cracked window threatening to wipe the ledger into the storm.",
       "youtube_url": ""
     },
     {
       "ep": 10,
       "episode": "ep10",
-      "title": "Floor 88",
+      "title": "Dawn Override",
       "free": false,
-      "logline": "Elena broadcasts the encrypted ledger straight through the glass shutter array as sirens light up the city below.",
-      "cliffhanger": "Just as freedom opens, the drive pulses twice with a chilling new target message.",
+      "logline": "As sunrise breaks through the storm, Elena leaks the ledger live, hands Julian an empty decoy, and crosses the skybridge.",
+      "cliffhanger": "Minutes after federal sirens flood the vault, her phone pings that an identical second vial just activated across the harbor.",
       "youtube_url": ""
     }
   ]

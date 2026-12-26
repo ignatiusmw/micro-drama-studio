@@ -1,61 +1,60 @@
 {
-  "series_title": "Glass Floor 88",
+  "series_title": "The Deadman Key",
   "episode": "ep06",
-  "episode_title": "Thin Air",
+  "episode_title": "Two Keycards",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
       "name": "Elena Vance",
-      "role": "Lead Forensic Appraiser",
+      "role": "Lead Forensic Authenticator",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Elena Vance, sharp-featured woman in her early 30s with dark chestnut hair pulled into a sleek low knot, intense observant hazel eyes, tailored matte charcoal wool blazer over an ivory silk blouse, slim dark trousers, minimalist pointed ankle boots, crisp cool rim lighting, photorealistic cinema texture, zero text or labels."
+      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus sharp headshot of a poised 32-year-old female forensic authenticator, sleek dark chin-length bob, sharp hazel eyes, subtle obsidian ear cuff, tailored charcoal silk blazer over a black mock-neck top, slim tapered trousers, minimalist dark leather ankle boots, photorealistic editorial lighting, consistent facial structure and wardrobe across all angles, 8k detail."
     },
     "@char_b": {
-      "name": "Julian Cross",
-      "role": "Reclusive Tech Billionaire",
+      "name": "Julian Mercer",
+      "role": "Vault Security Director",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Julian Cross, poised man in his late 30s with short neatly swept salt-and-pepper dark hair, angular jaw, calm calculating slate-blue eyes, minimalist matte-black cashmere turtleneck, sharply tailored obsidian trousers, brushed titanium watch, cool moody rim lighting, photorealistic cinema texture, zero text or labels."
+      "prompt": "Nano Banana character turnaround sheet, clean neutral charcoal studio backdrop, three full-body views (front, side profile, back) plus crisp headshot of a composed 38-year-old male security director, short tousled dark hair, light silver-flecked stubble, calm intense steel-gray eyes, tailored midnight-navy cashmere turtleneck under an architectural black wool overcoat, sleek titanium dress watch, slim dark trousers and polished derby shoes, photorealistic cinematic studio lighting, identical likeness across all angles, 8k detail."
     },
     "@prop_1": {
-      "name": "The Obsidian Cipher Drive",
-      "role": "Biometric Evidence Key-Drive",
+      "name": "The Obsidian Cipher Vial",
+      "role": "Signature Encrypted Microfluidic Key & Ledger",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet, isolated on pure matte dark graphite backdrop, multiple macro orthographic angles (top-down, isometric, edge profile, tilted close-up) of a palm-sized matte-black hexagonal titanium cipher key-drive with precision chamfered bevels, micro-machined surface grain, and a single razor-thin recessed glowing amber fiber-optic ring encircling the center, subtle amber light spill, photorealistic luxury industrial design, zero text or watermarks."
+      "prompt": "Nano Banana technical prop reference sheet, matte dark graphite studio surface, multi-angle ortho views (upright front, 45-degree hero, top-down cap, exploded twist-open detail) of a sleek handheld hexagonal cryovial crafted from brushed dark titanium and smoked quartz glass, laser-etched micro-serial ring around the base, glowing amber microfluidic filament core pulsing softly inside, subtle cyan micro-LED timer readout on the collar, photorealistic macro product photography, specular rim highlights, ultra-sharp 8k."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Stolen Breath",
+      "title": "The Confession",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
         "@char_b",
-        "@prop_1"
+        "@char_a"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 claustrophobic tight vertical two-shot inside the dimmed amber-lit vault corridor. Shadows dominate the tall upper frame while thin amber light pools between @char_a and @char_b standing barely a foot apart, chests rising and falling in measured tension. @char_a holds @prop_1 right between their collarbones, illuminating tiny glistening reflections on their eyes and jawlines, subtle breathing handheld sway.",
+      "prompt": "Vertical 9:16 Veo intimate medium close-up, high contrast rim lighting from the storm-soaked skyline. @char_b pulls the metallic silver override chip from his coat lining and extends it open-palmed toward @char_a in the foreground. Faint frost clings to the collar of his wool coat; vulnerability replaces his guarded poise.",
       "dialogue_windows": [
         {
           "speaker": "@char_b",
-          "start_sec": 0.6,
-          "end_sec": 3.4,
-          "line": "Breathing fast won't stretch our oxygen reserves."
+          "start_sec": 0.8,
+          "end_sec": 4.2,
+          "line": "They hired me to burn this vault before midnight."
         },
         {
-          "speaker": "@char_a",
-          "start_sec": 4.0,
+          "speaker": "@char_b",
+          "start_sec": 4.8,
           "end_sec": 7.1,
-          "line": "Then stop pacing and tell me who died here."
+          "line": "Take the chip. I'm done protecting dead men."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "The Alibi Trap",
+      "title": "Silent Alarm",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -66,13 +65,13 @@
       "voice_refs": [
         "continuity/ep06_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 razor-sharp close-up gliding smoothly around @char_a's profile as @char_b retreats silently into soft amber bokeh behind her. @prop_1 rests lifted near @char_a's fingertips, pulsing steadily in sync with the dim ceiling emergency strips. Moisture catches her temples under moody low-angle rim light, rich obsidian blacks, tense minimalist framing emphasizing isolation.",
+      "prompt": "Vertical 9:16 Veo upward-angled tension shot starting tightly on @char_a hands sliding the silver override chip into the base of @prop_1. A clean cyan chime sparks through the microfluidic core. Camera snaps sharply upward past @char_a and @char_b as recessed ceiling rings pulse silent tactical crimson overhead.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 2.0,
-          "end_sec": 5.9,
-          "line": "You didn't hire an appraiser. You staged an alibi."
+          "start_sec": 2.3,
+          "end_sec": 6.2,
+          "line": "Wait. That chip didn't unlock the door. It armed the roof."
         }
       ]
     }
