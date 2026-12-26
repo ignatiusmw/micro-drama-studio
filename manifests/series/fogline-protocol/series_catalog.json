@@ -1,0 +1,101 @@
+{
+  "series_title": "Fogline Protocol",
+  "premise": "A customs auditor uncovers a hidden GPU stash amid an AI chip crackdown.",
+  "generated_at": "2026-12-26T18:08:26Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Current Events \u00b7 AI Chip Crackdown",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Cold Arrival",
+      "free": true,
+      "logline": "Mira inspects the foggy terminal and spots a frosted crate.",
+      "cliffhanger": "The crate emits a faint hum\u2014what's inside?",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Audit Trigger",
+      "free": true,
+      "logline": "Mira flags the crate for deeper inspection, triggering a security alert.",
+      "cliffhanger": "A shadowy figure watches from the rafters.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Cold Reveal",
+      "free": true,
+      "logline": "Mira opens the crate, revealing a hidden array of frontier GPUs.",
+      "cliffhanger": "Jax appears, demanding the crate be sealed again.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Manifest Twist",
+      "free": false,
+      "logline": "Jax attempts to erase the export manifest while Mira records evidence.",
+      "cliffhanger": "The terminal's alarms blare\u2014security is arriving.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Final Export",
+      "free": false,
+      "logline": "Mira and Jax race to hide the GPUs before authorities seize the terminal.",
+      "cliffhanger": "A siren wails as the fog lifts, revealing an approaching convoy.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Signal Intercept",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Power Surge",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Stakeout",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Extraction Plan",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Terminal Collapse",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "series_title": "Fogline Protocol",
+  "episode": "ep06",
+  "episode_title": "Signal Intercept",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Customs Compliance Auditor",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: detailed portrait of Mira Patel, sharp eyes, utilitarian uniform."
+    },
+    "@char_b": {
+      "name": "Jax Ren",
+      "role": "Tech Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Jax Ren, charismatic, hoodie, cyberpunk vibe."
+    },
+    "@prop_1": {
+      "name": "Cryogenic Server Crate",
+      "role": "Mislabeled Cargo",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: heavy crate with frost vapor, official label 'Cold Storage', subtle GPU glow."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Signal Scan",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo cinematic, Mira Patel examines the frosted crate, neon glint on hidden GPUs, tension high.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Signal spike, unknown source detected."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Jax's Whisper",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo cinematic, Jax Ren leans into a handheld, encrypted data overlay, urgency in his eyes.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jax Ren",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Meet me at the cold aisle, now."
+        }
+      ]
+    }
+  ]
+}

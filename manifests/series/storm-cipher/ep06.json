@@ -1,0 +1,86 @@
+{
+  "series_title": "Storm Cipher",
+  "episode": "ep06",
+  "episode_title": "Frozen Handshake",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+    },
+    "@char_b": {
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Red Surge",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 handheld thriller shot inside a dim, frost-rimmed harbor control room as neon screens violently flip from blue to crimson. Tight medium close-up of @char_a gripping a glowing console edge while plugging @prop_1 into the dispatch terminal; pulsing cyan cyber symbols reflect across her tense face. Behind her through a rain-lashed glass window, @char_b in a soaked heavy coat stares out at exploding red harbor floodlights whipping through blowing sleet. Sharp push-in, shallow depth of field, high-contrast cold steel and emergency red lighting, photorealistic cinematic 9:16 Veo framing, rapid micro-camera shake as alarms vibrate the room.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0.5,
+          "end_sec": 3.7,
+          "line": "The backdoor opened, but something else rode in with it."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4.2,
+          "end_sec": 7.5,
+          "line": "Floodlights are surging red. Shut it down right now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Source Beneath the Pier",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep06_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 over-the-shoulder two-shot in the flickering dispatch room, shadows strobing across condensation-covered glass. @char_b steps aggressively toward the desk, water dripping from his weathered coat, eyes locked onto @char_a in accusation. Unflinching, @char_a lifts @prop_1 between them; its metallic surface flares bright white and arcs pulsing geometric cipher glyphs toward the dark harbor map on the vertical monitor, illuminating a blinking marker labeled Pier Seven. Smooth rack focus from @char_b's jaw to @prop_1 to @char_a's determined gaze, crisp anamorphic lens flare, moody cyan-and-amber blizzard noir lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.6,
+          "end_sec": 3.6,
+          "line": "You brought this storm inside my harbor, Patel."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.1,
+          "end_sec": 7.5,
+          "line": "No\u2014watch the key. The signal originates beneath Pier Seven."
+        }
+      ]
+    }
+  ]
+}

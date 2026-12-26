@@ -1,0 +1,71 @@
+{
+  "series_title": "Fogline Protocol",
+  "episode": "ep07",
+  "episode_title": "Power Surge",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Customs Compliance Auditor",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: detailed portrait of Mira Patel, sharp eyes, utilitarian uniform."
+    },
+    "@char_b": {
+      "name": "Jax Ren",
+      "role": "Tech Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Jax Ren, charismatic, hoodie, cyberpunk vibe."
+    },
+    "@prop_1": {
+      "name": "Cryogenic Server Crate",
+      "role": "Mislabeled Cargo",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: heavy crate with frost vapor, official label 'Cold Storage', subtle GPU glow."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Glitch Pulse",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo cinematic, Mira Patel watches the crate pulse, cold vapor swirling, GPUs humming dangerously.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "The GPUs are overloading the grid!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Jax Reacts",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo cinematic, Jax Ren rushes, neon reflections on his hoodie, eyes scanning alarms.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jax Ren",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We need a blackout, fast."
+        }
+      ]
+    }
+  ]
+}

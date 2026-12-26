@@ -1,0 +1,70 @@
+{
+  "series_title": "Fogline Protocol",
+  "episode": "ep04",
+  "episode_title": "Manifest Twist",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Customs Compliance Auditor",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: detailed portrait of Mira Patel, sharp eyes, utilitarian uniform."
+    },
+    "@char_b": {
+      "name": "Jax Ren",
+      "role": "Tech Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Jax Ren, charismatic, hoodie, cyberpunk vibe."
+    },
+    "@prop_1": {
+      "name": "Cryogenic Server Crate",
+      "role": "Mislabeled Cargo",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: heavy crate with frost vapor, official label 'Cold Storage', subtle GPU glow."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Data Scrub",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 over-the-shoulder of @char_b typing on a portable terminal, @prop_1 glowing ominously.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Delete, delete, delete."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Caught on Tape",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Tense 9:16 of @char_a holding a recorder, alarm lights flashing, @prop_1 pulsing.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "You're not getting away with this!"
+        }
+      ]
+    }
+  ]
+}

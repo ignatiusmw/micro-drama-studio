@@ -1,0 +1,71 @@
+{
+  "series_title": "Storm Cipher",
+  "episode": "ep03",
+  "episode_title": "AI Reveal",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+    },
+    "@char_b": {
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "AI Footprint",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo overhead shot of server racks flickering, Mira's silhouette against cold glow.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Pattern matches known AI intrusion vectors."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Ransom Demand",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep03_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo tight shot of encrypted message on screen, key glowing ominously.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "They want ice shipments halted unless we pay."
+        }
+      ]
+    }
+  ]
+}

@@ -1,69 +1,69 @@
 {
-  "series_title": "Midnight Express",
+  "series_title": "Storm Cipher",
   "episode": "ep03",
-  "episode_title": "The Vault Blueprint",
+  "episode_title": "AI Reveal",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena",
-      "role": "Watchmaker's Daughter",
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
     },
     "@char_b": {
-      "name": "Victor",
-      "role": "Mysterious Passenger",
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
     },
     "@prop_1": {
-      "name": "Golden Countdown Pocket Watch",
-      "role": "Key Prop",
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Secret Exchange",
+      "title": "AI Footprint",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@char_b"
+        "@char_a"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo dim lighting, @char_a receives a folded parchment from @char_b, eyes wide.",
+      "prompt": "9:16 Veo overhead shot of server racks flickering, Mira's silhouette against cold glow.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0,
-          "end_sec": 2,
-          "line": "Why give me this map?"
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Pattern matches known AI intrusion vectors."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Hidden Door",
+      "title": "Ransom Demand",
       "duration_sec": 8,
       "image_refs": [
-        "continuity/ep03_char_a_kf_001.png",
-        "@char_b"
+        "@char_a",
+        "@prop_1",
+        "continuity/ep03_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep03_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo slow pan, @char_a discovers a concealed panel behind the dining car, @char_b watches silently.",
+      "prompt": "9:16 Veo tight shot of encrypted message on screen, key glowing ominously.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 1,
-          "end_sec": 3,
-          "line": "There's a hidden door."
+          "speaker": "Mira",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "They want ice shipments halted unless we pay."
         }
       ]
     }

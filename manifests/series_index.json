@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-26T16:59:37Z",
-  "default_slug": "midnight-express",
+  "updated_at": "2026-12-26T18:11:49Z",
+  "default_slug": "storm-cipher",
   "series": [
+    {
+      "slug": "storm-cipher",
+      "series_title": "Storm Cipher",
+      "premise": "A grid engineer uncovers an AI cyberattack behind a winter blackout at a frozen harbor.",
+      "season_theme": "Current Events \u00b7 Grid & Cyber Crisis",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:11:09Z",
+      "catalog_path": "manifests/series/storm-cipher/series_catalog.json",
+      "base_path": "manifests/series/storm-cipher",
+      "poster_path": "assets/posters/storm-cipher.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/fZu8wObi3fnuclR9P64sR0w",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Breaking News \u00b7 Cyber"
+    },
+    {
+      "slug": "fogline-protocol",
+      "series_title": "Fogline Protocol",
+      "premise": "A customs auditor uncovers a hidden GPU stash amid an AI chip crackdown.",
+      "season_theme": "Current Events \u00b7 AI Chip Crackdown",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:08:26Z",
+      "catalog_path": "manifests/series/fogline-protocol/series_catalog.json",
+      "base_path": "manifests/series/fogline-protocol",
+      "poster_path": "assets/posters/fogline-protocol.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/28E00i71N0sA85BaTa4sR0v",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Breaking News \u00b7 AI Chips"
+    },
     {
       "slug": "midnight-express",
       "series_title": "Midnight Express",
@@ -44,15 +74,15 @@
       "poster_path": "assets/posters/silent-vault.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/eVq4gy0Dp2AIdpV8L24sR0u",
-      "runtime": "7 Episodes \u00b7 ~11 min",
+      "runtime": "10 Episodes \u00b7 ~15 min",
       "badge": "Archive Thriller"
     }
   ],
   "bundle": {
-    "title": "All-Access Winter Season Bundle",
-    "subtitle": "Unlock all 3 vertical series (30 episodes) + upcoming weekly drops",
+    "title": "All-Access Studio Season Bundle",
+    "subtitle": "Unlock all 5 vertical series (50 episodes) + upcoming weekly drops",
     "price_usd": 9.99,
-    "compare_at_usd": 14.97,
+    "compare_at_usd": 24.95,
     "stripe_link": "https://buy.stripe.com/cNi14m1Htgry71xe5m4sR0t"
   }
 }

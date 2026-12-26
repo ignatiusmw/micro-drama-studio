@@ -1,35 +1,35 @@
 {
-  "series_title": "Midnight Express",
+  "series_title": "Storm Cipher",
   "episode": "ep10",
-  "episode_title": "Zero Hour",
+  "episode_title": "Second Storm",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena",
-      "role": "Watchmaker's Daughter",
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
     },
     "@char_b": {
-      "name": "Victor",
-      "role": "Mysterious Passenger",
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
     },
     "@prop_1": {
-      "name": "Golden Countdown Pocket Watch",
-      "role": "Key Prop",
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Midnight Reversal",
+      "title": "Dawn Lights",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -37,46 +37,48 @@
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 climactic New Year's Eve Veo shot inside the towering clockwork belfry. Outside arched frosted windows, distant emerald and gold fireworks burst across the snowbound Alpine valley as midnight strikes. @char_a wrenches the crown of @prop_1 backwards inside the spinning bronze mechanism, triggering a dazzling ring of sparks that halts the colossal gears and drops steel security bars in front of @char_b. Dynamic circular camera rise, radiant golden backlight, flying embers, epic cinematic contrast.",
+      "prompt": "Vertical 9:16 sweeping pre-dawn cinematic shot on the clearing, frost-coated pier. Massive sodium harbor floodlights shine steadily across calm dark water while pale blue winter sky breaks beyond distant cranes. @char_b in his weathered damp coat stands beside @char_a, offering a weary nod of respect and quiet relief as snow drifts lazily downward. Holding @prop_1 carefully in a clear containment grip, @char_a studies the dull, silent metallic key before lowering it toward her coat pocket. Golden-amber practical dock lights meeting cold Arctic blue dawn, gentle vertical dolly movement, deceptive calm.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0.6,
-          "end_sec": 3.6,
-          "line": "I reversed the spring. The heist stops here."
+          "speaker": "@char_b",
+          "start_sec": 0.5,
+          "end_sec": 3.8,
+          "line": "Dock lights are holding steady. You saved the whole port."
         },
         {
-          "speaker": "@char_b",
+          "speaker": "@char_a",
           "start_sec": 4.2,
-          "end_sec": 7.3,
-          "line": "Impossible. Midnight has already started across the valley."
+          "end_sec": 7.6,
+          "line": "We sealed the cipher inside the key. It is finally quiet."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "The Next Train",
+      "title": "Node Two Online",
       "duration_sec": 8,
       "image_refs": [
-        "continuity/ep10_char_a_kf_001.png",
-        "@prop_1"
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep10_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep10_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 lingering Season 2 hook Veo finale on the tower balcony overlooking the sparkling moonlit Alpine valley and drifting firework smoke. @char_a exhales frosty breath while gazing down at @prop_1 resting softly in her soot-streaked hand. Suddenly the golden lid snaps open by itself, projecting a delicate holographic map of canals and railway tracks glowing amber against the falling snow as new countdown numerals pulse to life. Smooth pull-back into starry night sky, hauntingly luminous bokeh.",
+      "prompt": "Vertical 9:16 razor-sharp cliffhanger finale shot plunging from calm into dread inside the glass harbor control tower overlook. Close-up on @char_a's palm as the supposedly dead @prop_1 suddenly vibrates violently and erupts crimson, firing sharp pulsing geometric cyber glyphs upward onto the towering panoramic harbor board behind her. Rack focus rapidly past @char_a's horrified profile to @char_b spinning toward the coastwide map as twelve glowing coastal port markers blink out into darkness one by one beneath bold red text pulsing NODE TWO ONLINE. Smash push-in to @prop_1 glowing fiercely crimson, sudden hard cut.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 0.9,
-          "end_sec": 4.0,
-          "line": "Wait. Why is a second countdown beginning?"
+          "start_sec": 0.5,
+          "end_sec": 3.8,
+          "line": "Wait\u2014the key should be dead. It just sent a handshake."
         },
         {
-          "speaker": "@char_a",
-          "start_sec": 4.5,
-          "end_sec": 7.4,
-          "line": "Midnight Express line two... departs in Venice."
+          "speaker": "@char_b",
+          "start_sec": 4.2,
+          "end_sec": 7.6,
+          "line": "Twelve coastal ports just went dark on the harbor board."
         }
       ]
     }

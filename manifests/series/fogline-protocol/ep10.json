@@ -1,0 +1,71 @@
+{
+  "series_title": "Fogline Protocol",
+  "episode": "ep10",
+  "episode_title": "Terminal Collapse",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Customs Compliance Auditor",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: detailed portrait of Mira Patel, sharp eyes, utilitarian uniform."
+    },
+    "@char_b": {
+      "name": "Jax Ren",
+      "role": "Tech Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Jax Ren, charismatic, hoodie, cyberpunk vibe."
+    },
+    "@prop_1": {
+      "name": "Cryogenic Server Crate",
+      "role": "Mislabeled Cargo",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: heavy crate with frost vapor, official label 'Cold Storage', subtle GPU glow."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Lockdown",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo cinematic, terminal doors slam, red alarms blaze, Mira and Jax exchange a desperate glance.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "We\u2019re out of time!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Future Echo",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep10_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo cinematic, a distant skyline flickers with AI drones, hinting at a wider conflict to come.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jax Ren",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Season two: the AI uprising begins."
+        }
+      ]
+    }
+  ]
+}

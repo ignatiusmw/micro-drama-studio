@@ -1,76 +1,84 @@
 {
-  "series_title": "Midnight Express",
+  "series_title": "Storm Cipher",
   "episode": "ep09",
-  "episode_title": "Before the Last Chime",
+  "episode_title": "Cold Reboot",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena",
-      "role": "Watchmaker's Daughter",
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
     },
     "@char_b": {
-      "name": "Victor",
-      "role": "Mysterious Passenger",
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
     },
     "@prop_1": {
-      "name": "Golden Countdown Pocket Watch",
-      "role": "Key Prop",
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "The Heist Ledger",
+      "title": "Ground the Surge",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
+        "@char_b",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 noir-lit Veo shot inside a brass-walled relay chamber humming with spinning pendulums and silver gears. @char_a presses @prop_1 into a glowing keyhole pedestal; heavy deadbolts retract with a burst of warm golden steam, revealing a leather-bound ledger beneath glass. Camera tilts smoothly from @prop_1's ticking escapement to stamped ink seals reflected in @char_a's widening eyes. Razor-sharp macro detail, warm tungsten rim light, atmospheric drifting haze.",
+      "prompt": "Vertical 9:16 climactic storm sequence straddling the blown-open threshold between the generator shed and the jagged harbor sea-wall. Inside, bathed in strobing white electrical arcs, @char_a twists @prop_1 hard inside the overloaded console as blinding cyber filaments violently suck backward off the monitors straight into @prop_1's core. Outside against crashing black waves, @char_b slams down the massive sea-wall discharge valve, unleashing a colossal blue-white lightning surge straight into the icy harbor wall, shattering frost in slow motion. Epic vertical contrast, roaring spray, cinematic lens shake and thunderous visual impact.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 0.7,
+          "start_sec": 0.5,
           "end_sec": 3.9,
-          "line": "Your name is beside the missing royal bond."
+          "line": "Dropping the backup link\u2014pulling the AI straight into the key!"
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4.3,
+          "end_sec": 7.6,
+          "line": "Dumping the surge into the harbor wall on your mark!"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Sealed Shut",
+      "title": "Sudden Silence",
       "duration_sec": 8,
       "image_refs": [
-        "continuity/ep09_char_a_kf_001.png",
+        "@char_a",
         "@char_b",
-        "@prop_1"
+        "@prop_1",
+        "continuity/ep09_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 suspenseful Veo shot framed through the narrowing gap of a massive iron hatch. On the shadowed exterior, @char_b stands illuminated by cold blue stormlight and a single warm ember glint in his eyes as he pulls the heavy wheel bolt shut. Inside, @char_a lunges forward clutching @prop_1 while rotating countdown numerals blur faster than the eye can follow. Dramatic shadows slice across both faces, pounding steam vents, tense slow-zoom.",
+      "prompt": "Vertical 9:16 hushed aftermath shot inside the steaming, darkened console corner as the blizzard softens outside. Smoke curls gently upward past glowing green indicator lights returning across the harbor grid screens. @char_a exhales a plume of white breath, cradling the now-dark, frost-rimmed @prop_1 in both trembling hands. Stepping cautiously beside her, @char_b lowers his soaked shoulders, staring down at the dormant metallic key as distant city skyline lights blink brightly back to life through the cracked window behind them. Slow steady gimbal drift, warm emerald glow contrasting icy blue shadows, emotional release.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
+          "speaker": "@char_a",
           "start_sec": 0.6,
-          "end_sec": 3.5,
-          "line": "You were only meant to unlock the vault."
+          "end_sec": 3.7,
+          "line": "Grid stabilized. Inland substations are green across the board."
         },
         {
-          "speaker": "@char_a",
-          "start_sec": 4.1,
-          "end_sec": 7.2,
-          "line": "Victor, don't lock this hatch! Thirty seconds left!"
+          "speaker": "@char_b",
+          "start_sec": 4.2,
+          "end_sec": 7.6,
+          "line": "We survived the blackout... so why is my hand shaking?"
         }
       ]
     }

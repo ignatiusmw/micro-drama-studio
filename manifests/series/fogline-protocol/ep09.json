@@ -1,0 +1,70 @@
+{
+  "series_title": "Fogline Protocol",
+  "episode": "ep09",
+  "episode_title": "Extraction Plan",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Customs Compliance Auditor",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: detailed portrait of Mira Patel, sharp eyes, utilitarian uniform."
+    },
+    "@char_b": {
+      "name": "Jax Ren",
+      "role": "Tech Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Jax Ren, charismatic, hoodie, cyberpunk vibe."
+    },
+    "@prop_1": {
+      "name": "Cryogenic Server Crate",
+      "role": "Mislabeled Cargo",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround: heavy crate with frost vapor, official label 'Cold Storage', subtle GPU glow."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Drone Prep",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo cinematic, Mira Patel loads a compact drone onto the crate, frost vapor swirling around.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Drone ready, load the GPUs."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Launch Command",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo cinematic, Jax Ren initiates launch sequence, neon code streams across his visor.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jax Ren",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Now! Fly through the vent."
+        }
+      ]
+    }
+  ]
+}

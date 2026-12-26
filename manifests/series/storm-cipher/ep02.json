@@ -1,0 +1,77 @@
+{
+  "series_title": "Storm Cipher",
+  "episode": "ep02",
+  "episode_title": "Signal Hunt",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+    },
+    "@char_b": {
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Tracing the Signal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo dynamic split-screen of Mira at console and Jonah on dock, storm wind.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 1,
+          "end_sec": 2,
+          "line": "Signal source is offshore."
+        },
+        {
+          "speaker": "Jonah",
+          "start_sec": 3,
+          "end_sec": 4,
+          "line": "We\u2019re blind in the fog."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Decrypting the Key",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1",
+        "continuity/ep02_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo macro of glowing key interface, neon code cascade across screen.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "AI signature confirmed, intrusion active."
+        }
+      ]
+    }
+  ]
+}

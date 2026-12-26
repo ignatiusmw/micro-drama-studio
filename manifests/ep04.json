@@ -1,69 +1,68 @@
 {
-  "series_title": "Midnight Express",
+  "series_title": "Storm Cipher",
   "episode": "ep04",
-  "episode_title": "Midnight Heist",
+  "episode_title": "Harbor Under Siege",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena",
-      "role": "Watchmaker's Daughter",
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
     },
     "@char_b": {
-      "name": "Victor",
-      "role": "Mysterious Passenger",
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
     },
     "@prop_1": {
-      "name": "Golden Countdown Pocket Watch",
-      "role": "Key Prop",
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Vault Motion",
+      "title": "Crew Panic",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@prop_1"
+        "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo tense close\u2011up of @char_a watching @prop_1 as the vault mechanisms whir to life.",
+      "prompt": "9:16 Veo handheld view of Jonah rallying crew amid darkened docks, tension high.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0,
-          "end_sec": 2,
-          "line": "The vault is moving!"
+          "speaker": "Jonah",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Secure the cold rooms, no time to lose!"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Train Shudder",
+      "title": "Covert Call",
       "duration_sec": 8,
       "image_refs": [
-        "continuity/ep04_char_a_kf_001.png",
-        "@prop_1"
+        "@char_a",
+        "continuity/ep04_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo shaky frame, @char_a feels the train lurch, @prop_1's hands freeze at midnight.",
+      "prompt": "9:16 Veo close-up of Mira's phone lighting her face, cryptic voice on line.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 2,
-          "end_sec": 4,
-          "line": "The train shudders!"
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "A backdoor exists, but it\u2019s risky."
         }
       ]
     }

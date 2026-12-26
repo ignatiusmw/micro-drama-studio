@@ -1,0 +1,71 @@
+{
+  "series_title": "Storm Cipher",
+  "episode": "ep01",
+  "episode_title": "Blackout Beginnings",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
+    },
+    "@char_b": {
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Control Room Alarm",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo shot of a tense female engineer illuminated by red alerts, handheld camera sway.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Power's down, why now?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Data Spike",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo close-up of Mira's eyes reflecting a blinking encrypted key, low-angle.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "This signal isn\u2019t weather\u2011related."
+        }
+      ]
+    }
+  ]
+}

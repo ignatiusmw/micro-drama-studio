@@ -1,77 +1,69 @@
 {
-  "series_title": "Midnight Express",
+  "series_title": "Storm Cipher",
   "episode": "ep01",
-  "episode_title": "The Arrival",
+  "episode_title": "Blackout Beginnings",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena",
-      "role": "Watchmaker's Daughter",
+      "name": "Mira Patel",
+      "role": "Grid Dispatch Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Lena, a curious teen with soot\u2011streaked hands, wearing a vintage coat."
+      "prompt": "Nano Banana turnaround of a focused female engineer in a dim control room, neon screens flicker."
     },
     "@char_b": {
-      "name": "Victor",
-      "role": "Mysterious Passenger",
+      "name": "Captain Jonah Reed",
+      "role": "Harbor Master",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Victor, elegant suit, silver hair, glint of intrigue."
+      "prompt": "Nano Banana turnaround of a weathered sea captain in a soaked coat, stormy backdrop."
     },
     "@prop_1": {
-      "name": "Golden Countdown Pocket Watch",
-      "role": "Key Prop",
+      "name": "Encrypted Transponder Key",
+      "role": "Critical Evidence",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana prop render of a golden pocket watch with rotating countdown numerals."
+      "prompt": "Nano Banana turnaround of a glowing metallic key with pulsing cyber symbols."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Platform Departure",
+      "title": "Control Room Alarm",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@char_b",
-        "@prop_1"
+        "@char_a"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo cinematic of a snow\u2011covered platform, @char_a gazes up at the glittering locomotive, @char_b watches from a shadowed carriage, @prop_1 glints on a luggage rack.",
+      "prompt": "9:16 Veo shot of a tense female engineer illuminated by red alerts, handheld camera sway.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0,
-          "end_sec": 2,
-          "line": "This train feels alive."
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 3,
-          "end_sec": 5,
-          "line": "Tonight, everything changes."
+          "speaker": "Mira",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Power's down, why now?"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "First Carriage",
+      "title": "Data Spike",
       "duration_sec": 8,
       "image_refs": [
-        "continuity/ep01_char_a_kf_001.png",
-        "@char_b",
-        "@prop_1"
+        "@char_a",
+        "@prop_1",
+        "continuity/ep01_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep01_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo shot inside the opulent carriage, @char_a discovers @prop_1 tucked in a velvet pouch, @char_b leans nearby, tension builds.",
+      "prompt": "9:16 Veo close-up of Mira's eyes reflecting a blinking encrypted key, low-angle.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 1,
-          "end_sec": 3,
-          "line": "What is this?"
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "This signal isn\u2019t weather\u2011related."
         }
       ]
     }
