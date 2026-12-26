@@ -62,8 +62,8 @@ jobs:
         run: |
           set -euo pipefail
           COUNT="${{ inputs.episodes_count || '10' }}"
-          for i in $(seq -w 1 "$COUNT"); do
-            EP="ep${i}"
+          for i in $(seq 1 "$COUNT"); do
+            EP=$(printf "ep%02d" "$i")
             if [ ! -f "manifests/${EP}.json" ]; then
               continue
             fi
