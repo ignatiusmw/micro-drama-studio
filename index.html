@@ -1163,13 +1163,266 @@
       word-break: break-all;
     }
 
+    /* Series Switcher & Storefront Glassmorphic Cinema UI */
+    .series-switcher-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding-bottom: 0.45rem;
+      max-width: 100%;
+      flex-wrap: wrap;
+    }
+    .series-switcher-wrap[hidden] {
+      display: none;
+    }
+    .series-switcher-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .series-select {
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink-primary);
+      background: rgba(15, 23, 42, 0.82);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      padding: 0.42rem 0.75rem;
+      cursor: pointer;
+      min-width: 0;
+      max-width: 100%;
+      width: min(16rem, 100%);
+    }
+    .store-hero {
+      display: grid;
+      grid-template-columns: minmax(210px, 260px) 1fr;
+      gap: 2rem;
+      align-items: center;
+      background: rgba(11, 16, 30, 0.76);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+    }
+    @media (max-width: 720px) {
+      .store-hero {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        padding: 1.2rem;
+      }
+    }
+    .store-hero-poster {
+      aspect-ratio: 9 / 16;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5);
+    }
+    .store-hero-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .store-kicker {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      margin-bottom: 0.5rem;
+    }
+    .store-hero-title {
+      margin: 0 0 0.6rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      font-weight: 700;
+      line-height: 1.12;
+      color: #f8fafc;
+    }
+    .store-hero-premise {
+      margin: 0 0 1.2rem;
+      font-size: 0.96rem;
+      line-height: 1.6;
+      color: var(--ink-secondary);
+      max-width: 56ch;
+    }
+    .store-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.35rem;
+      font-size: 0.78rem;
+    }
+    .store-meta-chip {
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--ink-primary);
+    }
+    .store-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+    .btn--amber {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #0b101e;
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      font-weight: 700;
+    }
+    .btn--amber:hover {
+      filter: brightness(1.08);
+    }
+    .bundle-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 1.4rem;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(99, 102, 241, 0.14));
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-radius: var(--radius-md);
+    }
+    .bundle-title {
+      margin: 0 0 0.2rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fef3c7;
+    }
+    .bundle-sub {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+    }
+    .bundle-price-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+    }
+    .price-strike {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      text-decoration: line-through;
+      font-variant-numeric: tabular-nums;
+    }
+    .price-now {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #fbbf24;
+      font-variant-numeric: tabular-nums;
+    }
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.35rem;
+    }
+    .movie-card {
+      background: rgba(11, 16, 30, 0.72);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+    .movie-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+    .movie-poster-wrap {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      max-height: 410px;
+      width: 100%;
+      background: #070a12;
+      overflow: hidden;
+    }
+    .movie-poster-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .movie-poster-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 2.2rem 1rem 0.9rem;
+      background: linear-gradient(180deg, transparent 0%, rgba(7, 10, 18, 0.92) 100%);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 0.5rem;
+    }
+    .movie-badge {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.22rem 0.55rem;
+      border-radius: 6px;
+      background: rgba(7, 10, 18, 0.8);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fbbf24;
+    }
+    .movie-price-tag {
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: #f8fafc;
+      font-variant-numeric: tabular-nums;
+    }
+    .movie-body {
+      padding: 1.05rem 1.15rem 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      flex: 1;
+    }
+    .movie-title {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+    .movie-premise {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      flex: 1;
+    }
+    .movie-actions {
+      display: flex;
+      gap: 0.55rem;
+      flex-wrap: wrap;
+      padding-top: 0.45rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .photoreal-layer,
       .card,
+      .movie-card,
       dialog {
         transition: none !important;
       }
-      .card {
+      .card,
+      .movie-card {
         transform: none !important;
       }
     }
@@ -1234,6 +1487,11 @@
         <button type="button" role="tab" id="tab-storyboard" aria-controls="panel-storyboard" aria-selected="true">3D Deck &amp; Storyboard</button>
         <button type="button" role="tab" id="tab-series-hub" aria-controls="panel-series-hub" aria-selected="false">Series Hub (Ep 1–10)</button>
         <button type="button" role="tab" id="tab-studio-flow" aria-controls="panel-studio-flow" aria-selected="false">Studio Flow (4-Stage)</button>
+        <button type="button" role="tab" id="tab-storefront" aria-controls="panel-storefront" aria-selected="false">Storefront (9 Series)</button>
+      </div>
+      <div class="series-switcher-wrap" id="series-switcher-wrap" hidden>
+        <label for="series-switcher" class="series-switcher-label">Series</label>
+        <select id="series-switcher" name="series" class="series-select"></select>
       </div>
     </div>
 
@@ -1505,6 +1763,21 @@
           </article>
         </div>
       </section>
+
+      <!-- Storefront Panel (9 Series + Posters + Stripe Checkout) -->
+      <section role="tabpanel" id="panel-storefront" aria-labelledby="tab-storefront" hidden="until-found">
+        <div class="panel-inner">
+          <div id="store-hero-slot"></div>
+          <div id="store-bundle-slot"></div>
+          <section aria-labelledby="heading-catalog">
+            <div class="section-head">
+              <h2 class="section-title" id="heading-catalog">Now Streaming — 9 Vertical Original Series</h2>
+              <p class="section-desc">Episodes 1–3 stream free. Unlock full 10-episode seasons or the All-Access Winter Bundle.</p>
+            </div>
+            <div class="catalog-grid" id="store-catalog-grid"></div>
+          </section>
+        </div>
+      </section>
     </main>
   </div>
 
@@ -1601,8 +1874,34 @@
 
   <script type="module">
     const STORAGE_UNLOCK_KEY = 'mds_series_unlocked_v1';
+    const STORAGE_UNLOCK_MAP_KEY = 'mds_series_unlocked_map_v1';
     const STORAGE_STRIPE_LINK_KEY = 'mds_stripe_payment_link_v1';
     const DEFAULT_STRIPE_LINK = 'https://buy.stripe.com/bJe3cuadZgrybhNaTa4sR0q';
+
+    let activeSeriesSlug = 'silent-vault';
+    let activeSeriesBase = './manifests';
+    let seriesIndexData = null;
+
+    function getUnlockMap() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_UNLOCK_MAP_KEY) || '{}');
+      } catch {
+        return {};
+      }
+    }
+
+    function isSeriesUnlocked(slug = activeSeriesSlug) {
+      if (localStorage.getItem(STORAGE_UNLOCK_KEY) === 'true') return true;
+      const map = getUnlockMap();
+      return Boolean(map.all || map[slug]);
+    }
+
+    function getActiveStripeLink() {
+      const configured = sanitizeStripeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY));
+      if (configured) return configured;
+      const entry = seriesIndexData?.series?.find((s) => s.slug === activeSeriesSlug);
+      return sanitizeStripeUrl(entry?.stripe_link) || DEFAULT_STRIPE_LINK;
+    }
 
     function escapeHtml(str) {
       return String(str ?? '')
@@ -2621,13 +2920,25 @@
 
         const top = document.createElement('div');
         top.className = 'scene-top';
+        const hasClip = activeSeriesSlug === 'silent-vault' && currentManifestData?.episode === 'ep01' && (scene.id === 's01' || scene.id === 's02');
         top.innerHTML = `
           <div style="display:flex;align-items:center;gap:0.6rem;">
             <span class="scene-id">${escapeHtml(scene.id)}</span>
             <h3 class="scene-title">${escapeHtml(scene.title || `Scene ${scene.id}`)}</h3>
           </div>
-          <span class="pill">${escapeHtml(scene.duration_sec)}s · 9:16</span>
+          <div style="display:flex;align-items:center;gap:0.5rem;">
+            ${hasClip ? `<button type="button" class="btn btn--secondary scene-clip-btn" style="padding:0.25rem 0.6rem;font-size:0.75rem;">▶ Play Clip</button>` : ''}
+            <span class="pill">${escapeHtml(scene.duration_sec)}s · 9:16</span>
+          </div>
         `;
+        top.querySelector('.scene-clip-btn')?.addEventListener('click', () => {
+          playUiClick();
+          openVideoPlayer({
+            title: `EP01 ${scene.id.toUpperCase()} — ${scene.title || 'Scene Clip'}`,
+            subtitle: `9:16 Scene Clip · ./clips/ep01_${scene.id}.mp4`,
+            src: `./clips/ep01_${scene.id}.mp4`
+          });
+        });
 
         const refsRow = document.createElement('div');
         refsRow.className = 'refs-row';
@@ -2739,7 +3050,7 @@
       const valBadge = document.getElementById('validation-badge');
       const cleanEp = /^ep\d{2}$/.test(epId) ? epId : 'ep01';
       try {
-        const res = await fetch(`./manifests/${cleanEp}.json`);
+        const res = await fetch(`${activeSeriesBase}/${cleanEp}.json`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         currentManifestData = data;
@@ -2925,8 +3236,8 @@
     });
 
     function renderSeriesHub() {
-      const isUnlocked = localStorage.getItem(STORAGE_UNLOCK_KEY) === 'true';
-      const configuredLink = sanitizeStripeUrl(localStorage.getItem(STORAGE_STRIPE_LINK_KEY)) || DEFAULT_STRIPE_LINK;
+      const isUnlocked = isSeriesUnlocked(activeSeriesSlug);
+      const configuredLink = getActiveStripeLink();
 
       const linkEl = document.getElementById('stripe-unlock-link');
       const inputEl = document.getElementById('stripe-link-input');
@@ -3009,9 +3320,189 @@
       });
     }
 
+    function renderStorefront() {
+      const heroSlot = document.getElementById('store-hero-slot');
+      const bundleSlot = document.getElementById('store-bundle-slot');
+      const grid = document.getElementById('store-catalog-grid');
+      if (!heroSlot || !grid || !seriesIndexData || !Array.isArray(seriesIndexData.series)) return;
+
+      const list = seriesIndexData.series;
+      const featured = list.find((s) => s.slug === activeSeriesSlug) || list[0];
+      const featuredUnlocked = isSeriesUnlocked(featured.slug);
+      const featuredPrice = featured.price_usd ? `$${Number(featured.price_usd).toFixed(2)}` : '$4.99';
+      const featuredPoster = sanitizeUrl(`./${featured.poster_path || 'assets/ep01_s01.png'}`, true) || './assets/ep01_s01.png';
+      const featuredStripe = sanitizeStripeUrl(featured.stripe_link) || DEFAULT_STRIPE_LINK;
+
+      heroSlot.innerHTML = `
+        <article class="store-hero">
+          <div class="store-hero-poster">
+            <img src="${escapeHtml(featuredPoster)}" alt="${escapeHtml(featured.series_title)} 9:16 key art">
+          </div>
+          <div>
+            <span class="store-kicker">${escapeHtml(featured.badge || 'Seasonal Original')} · ${escapeHtml(featured.season_theme || '9:16 Vertical')}</span>
+            <h2 class="store-hero-title">${escapeHtml(featured.series_title)}</h2>
+            <p class="store-hero-premise">${escapeHtml(featured.premise)}</p>
+            <div class="store-meta-row">
+              <span class="store-meta-chip">${escapeHtml(featured.runtime || `${featured.episode_count} Episodes`)}</span>
+              <span class="store-meta-chip">9:16 Vertical Cinema</span>
+              <span class="store-meta-chip">Ep 1–3 Free · Instant Digital Unlock</span>
+            </div>
+            <div class="store-cta-row">
+              <button type="button" class="btn btn--primary" id="hero-watch-btn">▶ Watch Ep 01 Free</button>
+              ${featuredUnlocked
+                ? `<span class="pill pill--ok">Full Season Unlocked</span>`
+                : `<a class="btn btn--amber" href="${escapeHtml(featuredStripe)}" rel="noopener">Unlock Season 1 — ${escapeHtml(featuredPrice)}</a>`}
+              <button type="button" class="btn btn--secondary" id="hero-deck-btn">Inspect 3D Deck</button>
+            </div>
+          </div>
+        </article>
+      `;
+
+      document.getElementById('hero-watch-btn')?.addEventListener('click', async () => {
+        playUiClick();
+        let src = './assets/series_trailer_9x16.mp4';
+        try {
+          const r = await fetch(`./${featured.base_path}/series_catalog.json`);
+          if (r.ok) {
+            const cat = await r.json();
+            const ep1 = cat.episodes?.[0];
+            if (ep1?.release_url) src = sanitizeUrl(ep1.release_url, true) || src;
+          }
+        } catch {}
+        openVideoPlayer({
+          title: `${featured.series_title} — EP01 Free Screening`,
+          subtitle: featured.premise,
+          src
+        });
+      });
+      document.getElementById('hero-deck-btn')?.addEventListener('click', () => {
+        activeSeriesSlug = featured.slug;
+        activeSeriesBase = `./${featured.base_path}`;
+        loadSeriesCatalog();
+        loadManifest('ep01');
+        selectTab(document.getElementById('tab-storyboard'), true);
+      });
+
+      const bundle = seriesIndexData.bundle;
+      if (bundle && bundleSlot) {
+        const allUnlocked = isSeriesUnlocked('all');
+        const safeBundleStripe = sanitizeStripeUrl(bundle.stripe_link) || DEFAULT_STRIPE_LINK;
+        bundleSlot.innerHTML = `
+          <div class="bundle-strip">
+            <div>
+              <h3 class="bundle-title">${escapeHtml(bundle.title)}</h3>
+              <p class="bundle-sub">${escapeHtml(bundle.subtitle)}</p>
+            </div>
+            <div class="bundle-price-group">
+              <span class="price-strike">$${escapeHtml(Number(bundle.compare_at_usd || 14.97).toFixed(2))}</span>
+              <span class="price-now">$${escapeHtml(Number(bundle.price_usd || 9.99).toFixed(2))}</span>
+              ${allUnlocked
+                ? `<span class="pill pill--ok">All-Access Active</span>`
+                : `<a class="btn btn--amber" href="${escapeHtml(safeBundleStripe)}" rel="noopener">Get All-Access Pass</a>`}
+            </div>
+          </div>
+        `;
+      }
+
+      grid.innerHTML = '';
+      list.forEach((entry) => {
+        const unlocked = isSeriesUnlocked(entry.slug);
+        const priceStr = entry.price_usd ? `$${Number(entry.price_usd).toFixed(2)}` : '$4.99';
+        const posterUrl = sanitizeUrl(`./${entry.poster_path || 'assets/ep01_s01.png'}`, true) || './assets/ep01_s01.png';
+        const stripeUrl = sanitizeStripeUrl(entry.stripe_link) || DEFAULT_STRIPE_LINK;
+        const card = document.createElement('article');
+        card.className = 'movie-card';
+        card.innerHTML = `
+          <div class="movie-poster-wrap">
+            <img src="${escapeHtml(posterUrl)}" alt="${escapeHtml(entry.series_title)} poster" loading="lazy">
+            <div class="movie-poster-overlay">
+              <span class="movie-badge">${escapeHtml(entry.badge || entry.season_theme || 'Series')}</span>
+              <span class="movie-price-tag">${unlocked ? 'Unlocked' : escapeHtml(priceStr)}</span>
+            </div>
+          </div>
+          <div class="movie-body">
+            <h3 class="movie-title">${escapeHtml(entry.series_title)}</h3>
+            <p class="movie-premise">${escapeHtml(entry.premise)}</p>
+            <div class="movie-actions">
+              <button type="button" class="btn btn--secondary" data-watch="${escapeHtml(entry.slug)}">▶ Watch Ep 01</button>
+              <button type="button" class="btn btn--primary" data-open-hub="${escapeHtml(entry.slug)}">Inspect</button>
+              ${unlocked
+                ? `<span class="pill pill--ok">Owned</span>`
+                : `<a class="btn btn--amber" href="${escapeHtml(stripeUrl)}" rel="noopener">Buy ${escapeHtml(priceStr)}</a>`}
+            </div>
+          </div>
+        `;
+        card.querySelector('[data-watch]')?.addEventListener('click', async () => {
+          playUiClick();
+          let src = './assets/series_trailer_9x16.mp4';
+          try {
+            const r = await fetch(`./${entry.base_path}/series_catalog.json`);
+            if (r.ok) {
+              const cat = await r.json();
+              if (cat.episodes?.[0]?.release_url) src = sanitizeUrl(cat.episodes[0].release_url, true) || src;
+            }
+          } catch {}
+          openVideoPlayer({
+            title: `${entry.series_title} — EP01 Free Preview`,
+            subtitle: entry.premise,
+            src
+          });
+        });
+        card.querySelector('[data-open-hub]')?.addEventListener('click', () => {
+          activeSeriesSlug = entry.slug;
+          activeSeriesBase = `./${entry.base_path}`;
+          const sel = document.getElementById('series-switcher');
+          if (sel) sel.value = entry.base_path;
+          loadSeriesCatalog();
+          loadManifest('ep01');
+          selectTab(document.getElementById('tab-series-hub'), true);
+        });
+        attach3DTilt(card);
+        grid.appendChild(card);
+      });
+    }
+
+    async function loadSeriesIndex() {
+      try {
+        const res = await fetch('./manifests/series_index.json');
+        if (!res.ok) return;
+        const index = await res.json();
+        seriesIndexData = index;
+        const list = Array.isArray(index.series) ? index.series : [];
+        if (list.length === 0) return;
+
+        const wrap = document.getElementById('series-switcher-wrap');
+        const select = document.getElementById('series-switcher');
+        select.innerHTML = '';
+        list.forEach((entry) => {
+          const opt = document.createElement('option');
+          opt.value = entry.base_path;
+          opt.textContent = entry.season_theme
+            ? `${entry.series_title} (${entry.season_theme})`
+            : entry.series_title;
+          if (entry.slug === activeSeriesSlug) opt.selected = true;
+          select.appendChild(opt);
+        });
+
+        wrap.hidden = false;
+        select.addEventListener('change', () => {
+          const chosen = list.find((s) => s.base_path === select.value);
+          if (chosen) activeSeriesSlug = chosen.slug;
+          activeSeriesBase = `./${select.value}`;
+          loadSeriesCatalog();
+          loadManifest('ep01');
+          renderStorefront();
+        });
+
+        renderStorefront();
+      } catch {
+        // Optional series_index.json not present
+      }
+    }
+
     async function loadSeriesCatalog() {
       try {
-        const res = await fetch('./manifests/series_catalog.json');
+        const res = await fetch(`${activeSeriesBase}/series_catalog.json`);
         if (res.ok) {
           const catalog = await res.json();
           if (catalog.provider_used || catalog.model_used) {
@@ -3400,12 +3891,14 @@
 
     document.getElementById('reset-unlock-btn').addEventListener('click', () => {
       localStorage.removeItem(STORAGE_UNLOCK_KEY);
+      localStorage.removeItem(STORAGE_UNLOCK_MAP_KEY);
       const statusBanner = document.getElementById('hub-verify-status');
       if (statusBanner) {
         statusBanner.hidden = true;
         statusBanner.textContent = '';
       }
       renderSeriesHub();
+      renderStorefront();
     });
 
     window.addEventListener('resize', () => {
@@ -3425,6 +3918,7 @@
     renderTensionChart();
     updateEpisodeReadout();
     drawTimeline();
+    await loadSeriesIndex();
     loadSeriesCatalog();
     loadManifest('ep01');
   </script>
