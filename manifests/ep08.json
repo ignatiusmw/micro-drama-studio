@@ -1,0 +1,79 @@
+{
+  "series_title": "The Glass Keycard",
+  "episode": "ep08",
+  "episode_title": "Auto-Wipe",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Vance",
+      "role": "Lead vault architect and night auditor",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on clean neutral slate background, photorealistic East Asian woman in her early 30s named Maya Vance, sleek shoulder-length obsidian hair tucked behind one ear revealing a minimalist silver earpiece, sharp focused dark eyes, subtle determined expression. Wearing a tailored matte-charcoal mock-neck knit top, high-waisted structured black trousers, thin platinum watch, and sleek low-heeled leather boots. Full-body front view, three-quarter view, side profile, and close-up facial expression inset, crisp architectural rim lighting, ultra-detailed fabric textures, consistent proportions, 8k cinematic concept art."
+    },
+    "@char_b": {
+      "name": "Julian Mercer",
+      "role": "Crisis-response executive and corporate fixer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on clean neutral slate background, photorealistic man in his late 30s named Julian Mercer, angular jawline, neatly groomed short dark brown hair with faint silver at the temples, cool calculating steel-blue eyes, composed expression. Wearing a bespoke midnight-blue wool overcoat draped over an unbuttoned crisp black silk shirt, tailored slate trousers, brushed titanium cufflinks, and polished black dress shoes. Full-body front view, three-quarter view, side profile, and close-up facial expression inset, crisp architectural rim lighting, ultra-detailed wool and silk textures, consistent proportions, 8k cinematic concept art."
+    },
+    "@prop_1": {
+      "name": "The Obsidian Drive",
+      "role": "Biometric glass hardware key holding the erased master ledger",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana hero prop turnaround sheet on dark charcoal studio backdrop, photorealistic luxury tech artifact called The Obsidian Drive: a palm-sized hexagonal matte-black smoked glass hardware key with beveled brushed-titanium edges, a razor-thin internal amber LED vein pulsing along the center seam, and precision laser-etched serial code 09-V near the corner. Show top-down view, angled isometric view, edge profile showing biometric contact seam, and glowing crimson alert state inset. Razor-sharp specular reflections, subtle micro-scratches, cinematic macro lighting, 8k product design render."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Crimson Vein",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 Veo cinematography, frantic close-up as @prop_1 erupts from pulsing amber into violent strobing crimson inside @char_a's trembling palm, casting razor-sharp fractured red geometry across her cheekbones and neck. Tiny glass surface cracks shimmer under intense macro depth of field as rain pounds relentlessly overhead.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0.9,
+          "end_sec": 5.3,
+          "line": "The sweep triggered auto-wipe. Sixty seconds left."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Shielding The Glass",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep08_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 Veo cinematography, dynamic vertical whip-pan as @char_b swiftly shrugs off his midnight-blue overcoat and sweeps it wide to block the drone glare slicing across the terminal. Below his shielding arm, @char_a hovers both hands above @prop_1 resting on the pulsing red override pad, urgent sweat gleaming subtly along her temple.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0.5,
+          "end_sec": 3.8,
+          "line": "Block the glare. Enter the manual override now."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4.2,
+          "end_sec": 7.5,
+          "line": "It demands two palms and a blood match."
+        }
+      ]
+    }
+  ]
+}

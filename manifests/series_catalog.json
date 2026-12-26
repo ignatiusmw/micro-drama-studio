@@ -1,0 +1,98 @@
+{
+  "series_title": "The Glass Keycard",
+  "premise": "During a midnight lockdown inside a 68th-floor biometric bank vault, a sharp night auditor and a ruthless corporate fixer fight over a pulsing glass hardware drive that proves one of them erased billions\u2014until it reveals they were both set up as heirs.",
+  "generated_at": "2026-12-26T14:21:56Z",
+  "aspect": "9:16",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "The Midnight Breach",
+      "free": true,
+      "logline": "Caught unlocking Vault 09 during a sudden lockdown, Maya confronts Julian with a stolen hardware drive.",
+      "cliffhanger": "The drive's holographic log reveals Julian's own thumbprint erased the ledger hours earlier.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Two Fingerprints",
+      "free": true,
+      "logline": "Maya accuses Julian of wiping the vault, but he claims he was framed right before the CEO fell.",
+      "cliffhanger": "The vault elevator chimes\u2014armed security arrives on floor 68 in ninety seconds.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Sixty Seconds",
+      "free": true,
+      "logline": "With security closing in, Maya dangles the drive over the shredder chute to force Julian to open his hidden bay.",
+      "cliffhanger": "Inside the secret glass bay sits an identical obsidian drive\u2014cracked down the middle and bleeding blue light.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "The Decoy",
+      "free": false,
+      "logline": "Inside the secret server bay, Maya jacks the drive into a dark console and discovers the vault was rigged for a confession.",
+      "cliffhanger": "The distorted confession playing out of the glass speakers is unmistakably Maya's own voice.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Dead Voice",
+      "free": false,
+      "logline": "Julian traps Maya demanding answers until she proves the confession was synthesized from her hospitalized sister's calls.",
+      "cliffhanger": "Maya's phone lights up with a critical alert: her sister's clinic heart monitor just disconnected.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Hostage Signal",
+      "free": false,
+      "logline": "Turning hunter, Maya backs Julian toward the sheer glass wall and spots a flaw in his live clinic security feed.",
+      "cliffhanger": "The supposedly live corridor camera feed jumps subtly backward\u2014it is a looped recording.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Broken Loop",
+      "free": false,
+      "logline": "Realizing an unseen puppeteer framed them both, Maya and Julian catch an external laser locking onto the drive.",
+      "cliffhanger": "Through the rain-lashed glass drops a silent mirror drone scanning straight into their vault.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Auto-Wipe",
+      "free": false,
+      "logline": "The drone scan triggers an emergency crimson auto-wipe countdown inside the drive with sixty seconds to stop it.",
+      "cliffhanger": "Manual override demands two simultaneous palm prints\u2014and a matching blood verification.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Blood Match",
+      "free": false,
+      "logline": "Out of time, Maya and Julian seal their biometric identities together onto the vault's master key.",
+      "cliffhanger": "The timer freezes at 00:01 and the vault displays a chilling message: 'HEIR VERIFIED: MERCER & VANCE.'",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "The New Vault",
+      "free": false,
+      "logline": "Dawn clears the storm as the penthouse vault opens\u2014handing Maya and Julian the entire shadowed empire.",
+      "cliffhanger": "Maya pockets the golden drive beside Julian, unaware a hidden red status dot has just awakened behind them.",
+      "youtube_url": ""
+    }
+  ]
+}

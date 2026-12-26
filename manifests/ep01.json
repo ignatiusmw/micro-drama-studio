@@ -1,54 +1,54 @@
 {
-  "series_title": "The Glass Alibi",
+  "series_title": "The Glass Keycard",
   "episode": "ep01",
-  "episode_title": "The Unlisted Floor",
+  "episode_title": "The Midnight Breach",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Elena Vance",
-      "role": "Lead Forensic Auditor",
+      "name": "Maya Vance",
+      "role": "Lead vault architect and night auditor",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Multi-angle 3-view character turnaround sheet (front, 3/4 profile, side) on clean light-gray studio background. Elena Vance, 31, sharp tailored ivory blazer, dark espresso hair in a sleek low knot, subtle silver watch, composed intense expression, crisp daylight studio lighting, 8k photorealistic."
+      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on clean neutral slate background, photorealistic East Asian woman in her early 30s named Maya Vance, sleek shoulder-length obsidian hair tucked behind one ear revealing a minimalist silver earpiece, sharp focused dark eyes, subtle determined expression. Wearing a tailored matte-charcoal mock-neck knit top, high-waisted structured black trousers, thin platinum watch, and sleek low-heeled leather boots. Full-body front view, three-quarter view, side profile, and close-up facial expression inset, crisp architectural rim lighting, ultra-detailed fabric textures, consistent proportions, 8k cinematic concept art."
     },
     "@char_b": {
       "name": "Julian Mercer",
-      "role": "Penthouse Architect",
+      "role": "Crisis-response executive and corporate fixer",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Multi-angle 3-view character turnaround sheet (front, 3/4 profile, side) on clean light-gray studio background. Julian Mercer, 36, charcoal turtleneck under a structured slate overcoat, short-cropped salt-and-pepper hair, guarded smirk, crisp daylight studio lighting, 8k photorealistic."
+      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on clean neutral slate background, photorealistic man in his late 30s named Julian Mercer, angular jawline, neatly groomed short dark brown hair with faint silver at the temples, cool calculating steel-blue eyes, composed expression. Wearing a bespoke midnight-blue wool overcoat draped over an unbuttoned crisp black silk shirt, tailored slate trousers, brushed titanium cufflinks, and polished black dress shoes. Full-body front view, three-quarter view, side profile, and close-up facial expression inset, crisp architectural rim lighting, ultra-detailed wool and silk textures, consistent proportions, 8k cinematic concept art."
     },
     "@prop_1": {
-      "name": "Obsidian Keycard",
-      "role": "Unlisted Elevator Key",
+      "name": "The Obsidian Drive",
+      "role": "Biometric glass hardware key holding the erased master ledger",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Chained prop sheet matching @char_a studio daylight palette: matte black anodized titanium keycard with a hairline brushed-gold circuit inlay reading '44B', isolated on a clean neutral studio surface, macro product photography, shallow depth of field."
+      "prompt": "Nano Banana hero prop turnaround sheet on dark charcoal studio backdrop, photorealistic luxury tech artifact called The Obsidian Drive: a palm-sized hexagonal matte-black smoked glass hardware key with beveled brushed-titanium edges, a razor-thin internal amber LED vein pulsing along the center seam, and precision laser-etched serial code 09-V near the corner. Show top-down view, angled isometric view, edge profile showing biometric contact seam, and glowing crimson alert state inset. Razor-sharp specular reflections, subtle micro-scratches, cinematic macro lighting, 8k product design render."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "The Private Elevator",
+      "title": "Lockdown Trigger",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic shot, 35mm lens, cool daylight. Inside a minimalist glass-and-travertine penthouse lobby, @char_a steps toward a brushed-steel elevator panel and taps @prop_1 against the hidden sensor. Tight push-in on her eyes as the indicator skips floor 44 and illuminates '44B'.",
+      "prompt": "Vertical 9:16 Veo cinematography, rain-slicked 68th-floor obsidian bank vault at midnight, floor-to-ceiling glass overlooking blurred neon city towers. Tight low-angle push-in on @char_a lifting @prop_1 from a recessed titanium podium; @prop_1 emits a warm amber biometric vein against the cold cyan reflections. Overhead red lockdown strips snap on sequentially, casting sharp crimson streaks across her silver earpiece and tense face. Shallow depth of field, anamorphic lens glint, crisp atmospheric realism.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
           "start_sec": 1.2,
-          "end_sec": 4.4,
-          "line": "Fourteen audits, and nobody noticed an entire floor missing from the blueprint."
+          "end_sec": 5.8,
+          "line": "Vault zero-nine is locked. Good. Nobody sees this transfer."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "The Blueprint Confrontation",
+      "title": "Reflection Catch",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -59,19 +59,19 @@
       "voice_refs": [
         "continuity/ep01_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 two-shot, slow lateral dolly. Elevator doors part into a sunlit architectural studio. @char_b stands beside a glass drafting table, freezing as @char_a holds up @prop_1 between them. Crisp rim light, tense silence, micro-expression shift on @char_b.",
+      "prompt": "Vertical 9:16 Veo cinematography, seamless match cut from @char_a standing by the gleaming black glass wall. In the dark window reflection, @char_b glides into frame behind her in his midnight-blue overcoat and catches her wrist hovering over @prop_1. Quick rack focus from @char_b's steel-blue eyes to @prop_1 flashing an amber fingerprint projection onto the glass between their hands. High-contrast cyan-and-amber lighting, sleek modern thriller tension.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0.8,
-          "end_sec": 3.6,
-          "line": "You designed the vault, Julian. Why is my signature on the deed?"
+          "speaker": "@char_b",
+          "start_sec": 0.6,
+          "end_sec": 3.8,
+          "line": "Leaving early, Maya? That drive belongs to dead men."
         },
         {
-          "speaker": "@char_b",
-          "start_sec": 4.1,
-          "end_sec": 7.4,
-          "line": "Because you're the only one who forgot what happened on floor 44B."
+          "speaker": "@char_a",
+          "start_sec": 4.2,
+          "end_sec": 7.2,
+          "line": "Check the last print. It's yours, Julian."
         }
       ]
     }
