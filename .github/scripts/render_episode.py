@@ -62,51 +62,75 @@ def write_ass_subtitles(manifest: dict, ep_id: str) -> Path:
     return ass_path
 
 
-def generate_still(client: genai.Client, prompt: str, out_path: Path) -> bool:
+def _v1beta_interaction(api_key: str, payload: dict) -> dict:
+    import urllib.request
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/interactions?key={api_key}",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def _extract_media_b64(resp: dict, media_type: str) -> str | None:
+    for step in resp.get("steps", []):
+        if step.get("type") != "model_output":
+            continue
+        for item in step.get("content", []):
+            if item.get("type") == media_type and item.get("data"):
+                return item["data"]
+    return None
+
+
+def generate_still(api_key: str, prompt: str, out_path: Path) -> bool:
     if out_path.exists():
         return True
     try:
-        resp = client.interactions.create(
-            model="gemini-3.1-flash-lite-image",
-            input=prompt,
-            response_modalities=["image"],
-            response_format={"type": "image", "aspect_ratio": "9:16", "image_size": "1K"},
-        )
-        if resp.output_image and resp.output_image.data:
+        resp = _v1beta_interaction(api_key, {
+            "model": "gemini-3.1-flash-lite-image",
+            "input": prompt,
+            "response_modalities": ["image"],
+            "response_format": {"type": "image", "aspect_ratio": "9:16", "image_size": "1K"},
+        })
+        b64 = _extract_media_b64(resp, "image")
+        if b64:
             out_path.parent.mkdir(parents=True, exist_ok=True)
-            out_path.write_bytes(base64.b64decode(resp.output_image.data))
+            out_path.write_bytes(base64.b64decode(b64))
             return True
     except Exception as exc:
-        print(f"Image generation fallback for {out_path}: {exc}")
+        print(f"Image generation fallback for {out_path}: {exc}", flush=True)
     return False
 
 
-def generate_tts(client: genai.Client, text: str, out_wav: Path) -> bool:
+def generate_tts(api_key: str, text: str, out_wav: Path) -> bool:
     if not text.strip():
         return False
     try:
-        resp = client.interactions.create(
-            model="gemini-3.8-flash-lite-tts",
-            input=text,
-            response_modalities=["audio"],
-        )
-        if resp.output_audio and resp.output_audio.data:
-            out_wav.write_bytes(base64.b64decode(resp.output_audio.data))
+        resp = _v1beta_interaction(api_key, {
+            "model": "gemini-3.8-flash-lite-tts",
+            "input": text,
+            "response_modalities": ["audio"],
+        })
+        b64 = _extract_media_b64(resp, "audio")
+        if b64:
+            out_wav.write_bytes(base64.b64decode(b64))
             return True
     except Exception as exc:
-        print(f"TTS fallback for {out_wav}: {exc}")
+        print(f"TTS fallback for {out_wav}: {exc}", flush=True)
     return False
 
 
-def render_kenburns_scene(client: genai.Client, ep_id: str, scene: dict, out_mp4: Path) -> None:
+def render_kenburns_scene(api_key: str, ep_id: str, scene: dict, out_mp4: Path) -> None:
     sid = scene["id"]
     dur = int(scene.get("duration_sec", 8))
     still_path = ASSETS_DIR / f"{ep_id}_{sid}.png"
-    has_still = generate_still(client, f"9:16 vertical cinematic still frame: {scene['prompt']}", still_path)
+    has_still = generate_still(api_key, f"9:16 vertical cinematic still frame: {scene['prompt']}", still_path)
 
     dialogue_text = " ".join(dw.get("line", "") for dw in scene.get("dialogue_windows", []))
     wav_path = Path(f"/tmp/{ep_id}_{sid}.wav")
-    has_audio = generate_tts(client, dialogue_text, wav_path)
+    has_audio = generate_tts(api_key, dialogue_text, wav_path)
 
     if has_still:
         video_in = ["-i", str(still_path)]
@@ -144,7 +168,7 @@ def render_kenburns_scene(client: genai.Client, ep_id: str, scene: dict, out_mp4
     run(cmd)
 
 
-def render_omni_scene(client: genai.Client, ep_id: str, scene: dict, out_mp4: Path) -> None:
+def render_omni_scene(client: genai.Client, api_key: str, ep_id: str, scene: dict, out_mp4: Path) -> None:
     dur = min(15, max(3, int(scene.get("duration_sec", 8))))
     resp = client.interactions.create(
         model="gemini-omni-1.2-flash",
@@ -165,8 +189,8 @@ def render_omni_scene(client: genai.Client, ep_id: str, scene: dict, out_mp4: Pa
     if resp.status == "completed" and getattr(resp, "output_video", None) and resp.output_video.data:
         out_mp4.write_bytes(base64.b64decode(resp.output_video.data))
     else:
-        print(f"Omni Flash fallback to Ken Burns for {ep_id}_{scene['id']} (status={resp.status})")
-        render_kenburns_scene(client, ep_id, scene, out_mp4)
+        print(f"Omni Flash fallback to Ken Burns for {ep_id}_{scene['id']} (status={resp.status})", flush=True)
+        render_kenburns_scene(api_key, ep_id, scene, out_mp4)
 
 
 def main() -> None:
@@ -193,17 +217,17 @@ def main() -> None:
     # Generate character & prop sheets once if missing
     for key, asset in (manifest.get("assets") or {}).items():
         sheet = Path(asset.get("sheet_path", f"assets/{key.lstrip('@')}.png"))
-        generate_still(client, asset.get("prompt", ""), sheet)
+        generate_still(api_key, asset.get("prompt", ""), sheet)
 
     write_ass_subtitles(manifest, ep_id)
 
     for scene in manifest.get("scenes", [])[:2]:
         out_mp4 = CLIPS_DIR / f"{ep_id}_{scene['id']}.mp4"
         if engine == "omni_flash":
-            render_omni_scene(client, ep_id, scene, out_mp4)
+            render_omni_scene(client, api_key, ep_id, scene, out_mp4)
         else:
-            render_kenburns_scene(client, ep_id, scene, out_mp4)
-        print(f"Rendered {out_mp4} using {engine}")
+            render_kenburns_scene(api_key, ep_id, scene, out_mp4)
+        print(f"Rendered {out_mp4} using {engine}", flush=True)
 
 
 if __name__ == "__main__":
