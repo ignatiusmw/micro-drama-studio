@@ -473,10 +473,19 @@ def cmd_validate(args: argparse.Namespace) -> dict:
     if series_root.exists():
         for d in sorted(series_root.iterdir()):
             if d.is_dir():
-                count = len(list(d.glob("ep*.json")))
+                ep_files = sorted(d.glob("ep*.json"))
+                count = len(ep_files)
                 series_counts[d.name] = count
                 if args.require_ten and count != 10:
                     failures[str(d)] = [f"Expected 10 episodes, found {count}"]
+                titles = {
+                    json.loads(f.read_text(encoding="utf-8")).get("series_title", "")
+                    for f in ep_files
+                }
+                if len(titles) > 1:
+                    failures.setdefault(str(d), []).append(
+                        f"Inconsistent series_title across episodes: {sorted(titles)}"
+                    )
 
     report = {
         "validated_files": len(files),
@@ -493,31 +502,65 @@ def cmd_validate(args: argparse.Namespace) -> dict:
 def cmd_index(args: argparse.Namespace) -> dict:
     manifests_dir = Path(args.manifests_dir)
     series_root = manifests_dir / "series"
+    existing_path = Path(args.output)
+    existing_map: dict[str, dict] = {}
+    existing_bundle: dict | None = None
+    if existing_path.exists():
+        try:
+            old = json.loads(existing_path.read_text(encoding="utf-8"))
+            existing_map = {e["slug"]: e for e in old.get("series", []) if "slug" in e}
+            existing_bundle = old.get("bundle")
+        except (OSError, json.JSONDecodeError):
+            pass
+
     entries = []
     if series_root.exists():
         for d in sorted(series_root.iterdir()):
             cat_path = d / "series_catalog.json"
             if d.is_dir() and cat_path.exists():
                 cat = json.loads(cat_path.read_text(encoding="utf-8"))
-                entries.append(
-                    {
-                        "slug": d.name,
-                        "series_title": cat.get("series_title", d.name),
-                        "premise": cat.get("premise", ""),
-                        "season_theme": cat.get("season_theme", "Seasonal"),
-                        "episode_count": len(cat.get("episodes", [])),
-                        "generated_at": cat.get("generated_at", ""),
-                        "catalog_path": f"manifests/series/{d.name}/series_catalog.json",
-                        "base_path": f"manifests/series/{d.name}",
-                    }
+                prev = existing_map.get(d.name, {})
+                webp_poster = f"assets/posters/{d.name}.webp"
+                png_poster = f"assets/posters/{d.name}.png"
+                default_poster = (
+                    webp_poster
+                    if Path(webp_poster).exists()
+                    else (png_poster if Path(png_poster).exists() else prev.get("poster_path", "assets/ep01_s01.png"))
                 )
+                ep_count = len(cat.get("episodes", []))
+                entry = {
+                    "slug": d.name,
+                    "series_title": cat.get("series_title", d.name),
+                    "premise": cat.get("premise", ""),
+                    "season_theme": cat.get("season_theme", "Seasonal"),
+                    "episode_count": ep_count,
+                    "generated_at": cat.get("generated_at", ""),
+                    "catalog_path": f"manifests/series/{d.name}/series_catalog.json",
+                    "base_path": f"manifests/series/{d.name}",
+                    "poster_path": prev.get("poster_path") if prev.get("poster_path") and Path(prev["poster_path"]).exists() else default_poster,
+                    "price_usd": prev.get("price_usd", 4.99),
+                    "stripe_link": prev.get("stripe_link", ""),
+                    "runtime": prev.get("runtime", f"{ep_count} Episodes · ~15 min"),
+                    "badge": prev.get("badge", cat.get("season_theme", "9:16 Original")),
+                }
+                if not entry["stripe_link"]:
+                    entry.pop("stripe_link")
+                entries.append(entry)
     entries.sort(key=lambda e: e.get("generated_at", ""), reverse=True)
     default_slug = args.default_slug or (entries[0]["slug"] if entries else "")
-    return {
+    result = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "default_slug": default_slug,
         "series": entries,
     }
+    if existing_bundle:
+        total_eps = sum(e["episode_count"] for e in entries)
+        existing_bundle["subtitle"] = (
+            f"Unlock all {len(entries)} vertical series ({total_eps} episodes) + upcoming weekly drops"
+        )
+        existing_bundle["compare_at_usd"] = round(len(entries) * 4.99, 2)
+        result["bundle"] = existing_bundle
+    return result
 
 
 def write_output(data: dict, output_file: str) -> None:

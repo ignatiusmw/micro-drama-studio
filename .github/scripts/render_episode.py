@@ -168,10 +168,23 @@ def generate_still(prompt: str, out_path: Path, provider_mode: str = "auto") -> 
     return False
 
 
-def generate_tts(text: str, out_audio: Path, provider_mode: str = "auto") -> bool:
+def slugify(text: str) -> str:
+    import re
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "default"
+
+
+VOICE_MAP = {
+    "@char_a": {"groq": "tara", "gemini": "Kore"},
+    "@char_b": {"groq": "leo", "gemini": "Fenrir"},
+    "narrator": {"groq": "mia", "gemini": "Aoede"},
+}
+
+
+def generate_tts(text: str, out_audio: Path, provider_mode: str = "auto", speaker: str = "@char_a") -> bool:
     if not text.strip():
         return False
 
+    voice_cfg = VOICE_MAP.get(speaker, VOICE_MAP["narrator"])
     order = TTS_PROVIDER_ORDER.get(provider_mode, TTS_PROVIDER_ORDER["auto"])
     for provider in order:
         if provider == "groq":
@@ -183,7 +196,7 @@ def generate_tts(text: str, out_audio: Path, provider_mode: str = "auto") -> boo
                     "https://api.groq.com/openai/v1/audio/speech",
                     data=json.dumps({
                         "model": "canopylabs/orpheus-v1-english",
-                        "voice": "tara",
+                        "voice": voice_cfg["groq"],
                         "input": text,
                         "response_format": "wav",
                     }).encode("utf-8"),
@@ -198,7 +211,7 @@ def generate_tts(text: str, out_audio: Path, provider_mode: str = "auto") -> boo
                     raw = resp.read()
                 if raw and len(raw) > 256:
                     out_audio.write_bytes(raw)
-                    print(f"[tts] Generated {out_audio} via Groq (orpheus-v1-english)", flush=True)
+                    print(f"[tts] Generated {out_audio} via Groq ({voice_cfg['groq']})", flush=True)
                     return True
             except Exception as exc:
                 print(f"[tts] Groq fallback for {out_audio}: {exc}", flush=True)
@@ -241,37 +254,63 @@ def generate_tts(text: str, out_audio: Path, provider_mode: str = "auto") -> boo
     return False
 
 
+def _camera_filter(scene_idx: int, frames: int) -> str:
+    """Return varied cinematic Ken Burns motion + color grade per scene."""
+    moves = [
+        f"zoompan=z='min(zoom+0.0014,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30",
+        f"zoompan=z='if(lte(zoom,1.0),1.12,max(1.0,zoom-0.0012))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30",
+        f"zoompan=z='1.08':x='min(iw-iw/zoom,on*0.45)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30",
+        f"zoompan=z='1.08':x='iw/2-(iw/zoom/2)':y='max(0,(ih-ih/zoom)-on*0.55)':d={frames}:s=1080x1920:fps=30",
+    ]
+    zp = moves[scene_idx % len(moves)]
+    return f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{zp},eq=contrast=1.06:saturation=1.08,vignette=PI/4,format=yuv420p"
+
+
 def render_kenburns_scene(
     ep_id: str,
     scene: dict,
     out_mp4: Path,
     image_provider: str = "auto",
     tts_provider: str = "auto",
+    series_slug: str = "",
+    scene_idx: int = 0,
 ) -> None:
     sid = scene["id"]
     dur = int(scene.get("duration_sec", 8))
-    still_path = ASSETS_DIR / f"{ep_id}_{sid}.png"
+    series_assets = ASSETS_DIR / "series" / series_slug if series_slug else ASSETS_DIR
+    still_path = series_assets / f"{ep_id}_{sid}.png"
     has_still = generate_still(
         f"9:16 vertical cinematic still frame: {scene['prompt']}",
         still_path,
         provider_mode=image_provider,
     )
     if not has_still:
-        for fallback_name in ("char_a_sheet.png", "char_b_sheet.png", "prop_1.png"):
-            candidate = ASSETS_DIR / fallback_name
-            if candidate.exists() and candidate.stat().st_size > 1024:
-                still_path = candidate
-                has_still = True
-                print(f"[image] Using asset sheet fallback {candidate} for {ep_id}_{sid}", flush=True)
+        for base_dir in (series_assets, ASSETS_DIR):
+            for fallback_name in ("char_a_sheet.png", "char_b_sheet.png", "prop_1.png"):
+                candidate = base_dir / fallback_name
+                if candidate.exists() and candidate.stat().st_size > 1024:
+                    still_path = candidate
+                    has_still = True
+                    print(f"[image] Using asset sheet fallback {candidate} for {ep_id}_{sid}", flush=True)
+                    break
+            if has_still:
                 break
 
-    dialogue_text = " ".join(dw.get("line", "") for dw in scene.get("dialogue_windows", []))
-    wav_path = Path(f"/tmp/{ep_id}_{sid}.audio")
-    has_audio = generate_tts(dialogue_text, wav_path, provider_mode=tts_provider)
+    # Generate per-window timed multi-voice TTS clips
+    tts_clips: list[tuple[float, Path]] = []
+    for w_idx, dw in enumerate(scene.get("dialogue_windows", [])):
+        line = (dw.get("line") or "").strip()
+        if not line:
+            continue
+        speaker = dw.get("speaker") or "@char_a"
+        start_sec = max(0.0, float(dw.get("start_sec", 0.0)))
+        wav_path = Path(f"/tmp/{ep_id}_{sid}_w{w_idx}.audio")
+        if generate_tts(line, wav_path, provider_mode=tts_provider, speaker=speaker) and wav_path.exists():
+            tts_clips.append((start_sec, wav_path))
 
     if has_still:
         video_in = ["-i", str(still_path)]
-        vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,zoompan=z='min(zoom+0.0012,1.10)':d={dur * 30}:s=1080x1920:fps=30,format=yuv420p"
+        vf = _camera_filter(scene_idx, dur * 30)
     else:
         print(f"[warn] No visual asset available for {ep_id}_{sid}; rendering placeholder card", file=sys.stderr, flush=True)
         (CLIPS_DIR / f"{ep_id}.no_image").write_text("missing_still\n", encoding="utf-8")
@@ -284,26 +323,27 @@ def render_kenburns_scene(
             "format=yuv420p"
         )
 
-    if has_audio and wav_path.exists():
-        cmd = [
-            "ffmpeg", "-y", *video_in,
-            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
-            "-i", str(wav_path),
-            "-filter_complex", f"[0:v]{vf}[v];[1:a][2:a]amix=inputs=2:duration=first:normalize=0[a]",
-            "-map", "[v]", "-map", "[a]",
-            "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-ar", "48000", "-ac", "2",
-            str(out_mp4),
-        ]
-    else:
-        cmd = [
-            "ffmpeg", "-y", *video_in,
-            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
-            "-vf", vf,
-            "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-ar", "48000", "-ac", "2",
-            str(out_mp4),
-        ]
+    # Subtle thriller ambient drone bed + timed dialogue windows
+    ambient_in = ["-f", "lavfi", "-i", f"aevalsrc=0.025*sin(2*PI*55*t)+0.015*sin(2*PI*82.4*t):s=48000:c=stereo:d={dur}"]
+    extra_inputs: list[str] = []
+    audio_filters: list[str] = ["[1:a]volume=0.85[amb]"]
+    mix_labels = ["[amb]"]
+    for idx, (start_sec, wav_path) in enumerate(tts_clips):
+        extra_inputs.extend(["-i", str(wav_path)])
+        in_idx = 2 + idx
+        delay_ms = int(round(start_sec * 1000))
+        audio_filters.append(f"[{in_idx}:a]adelay={delay_ms}|{delay_ms},volume=1.15[d{idx}]")
+        mix_labels.append(f"[d{idx}]")
+
+    audio_chain = ";".join(audio_filters) + f";{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0[a]"
+    cmd = [
+        "ffmpeg", "-y", *video_in, *ambient_in, *extra_inputs,
+        "-filter_complex", f"[0:v]{vf}[v];{audio_chain}",
+        "-map", "[v]", "-map", "[a]",
+        "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-ar", "48000", "-ac", "2",
+        str(out_mp4),
+    ]
     run(cmd)
 
 
@@ -314,6 +354,8 @@ def render_colab_gpu_scene(
     out_mp4: Path,
     image_provider: str = "auto",
     tts_provider: str = "auto",
+    series_slug: str = "",
+    scene_idx: int = 0,
 ) -> None:
     if out_mp4.exists() and out_mp4.stat().st_size > 10240:
         print(f"[colab_gpu] Using pre-rendered clip {out_mp4}", flush=True)
@@ -342,29 +384,47 @@ def render_colab_gpu_scene(
         except Exception as exc:
             print(f"[colab_gpu] Worker unavailable ({exc}), falling back to Ken Burns", flush=True)
 
-    render_kenburns_scene(ep_id, scene, out_mp4, image_provider=image_provider, tts_provider=tts_provider)
+    render_kenburns_scene(
+        ep_id, scene, out_mp4,
+        image_provider=image_provider, tts_provider=tts_provider,
+        series_slug=series_slug, scene_idx=scene_idx,
+    )
 
 
 def render_omni_scene(
     ep_id: str,
+    manifest: dict,
     scene: dict,
     out_mp4: Path,
     image_provider: str = "auto",
     tts_provider: str = "auto",
+    series_slug: str = "",
+    scene_idx: int = 0,
 ) -> None:
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    api_key = (os.environ.get("PAID_GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY") or "").strip()
     if not api_key:
         print(f"[omni_flash] GEMINI_API_KEY unset, falling back to Ken Burns for {ep_id}_{scene['id']}", flush=True)
-        render_kenburns_scene(ep_id, scene, out_mp4, image_provider=image_provider, tts_provider=tts_provider)
+        render_kenburns_scene(
+            ep_id, scene, out_mp4,
+            image_provider=image_provider, tts_provider=tts_provider,
+            series_slug=series_slug, scene_idx=scene_idx,
+        )
         return
 
     try:
         from google import genai
         client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta", "timeout": 45_000})
         dur = min(15, max(3, int(scene.get("duration_sec", 8))))
+        assets = manifest.get("assets") or {}
+        ref_notes = "; ".join(
+            f"{k}: {assets[k].get('name', '')} ({assets[k].get('role', '')})"
+            for k in (scene.get("image_refs") or [])
+            if isinstance(k, str) and k in assets
+        )
+        enriched_prompt = f"{scene['prompt']} [Continuity refs: {ref_notes}]" if ref_notes else scene["prompt"]
         resp = client.interactions.create(
             model="gemini-omni-1.2-flash",
-            input=scene["prompt"],
+            input=enriched_prompt,
             generation_config={
                 "video_config": {
                     "aspect_ratio": "9:16",
@@ -385,7 +445,11 @@ def render_omni_scene(
     except Exception as exc:
         print(f"[omni_flash] Error ({exc}), falling back to Ken Burns", flush=True)
 
-    render_kenburns_scene(ep_id, scene, out_mp4, image_provider=image_provider, tts_provider=tts_provider)
+    render_kenburns_scene(
+        ep_id, scene, out_mp4,
+        image_provider=image_provider, tts_provider=tts_provider,
+        series_slug=series_slug, scene_idx=scene_idx,
+    )
 
 
 def main() -> None:
@@ -399,25 +463,40 @@ def main() -> None:
     tts_provider = os.environ.get("TTS_PROVIDER", "auto").strip().lower() or "auto"
 
     manifest = json.loads(Path(f"manifests/{ep_id}.json").read_text(encoding="utf-8"))
+    series_slug = slugify(manifest.get("series_title", "default"))
 
-    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
+    series_assets_dir = ASSETS_DIR / "series" / series_slug
+    series_assets_dir.mkdir(parents=True, exist_ok=True)
     CLIPS_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Generate character & prop sheets once if missing
+    # Generate per-series character & prop sheets once if missing
     for key, asset in (manifest.get("assets") or {}).items():
-        sheet = Path(asset.get("sheet_path", f"assets/{key.lstrip('@')}.png"))
+        sheet_name = Path(asset.get("sheet_path", f"{key.lstrip('@')}.png")).name
+        sheet = series_assets_dir / sheet_name
         generate_still(asset.get("prompt", ""), sheet, provider_mode=image_provider)
 
     write_ass_subtitles(manifest, ep_id)
 
-    for scene in manifest.get("scenes", [])[:2]:
+    for scene_idx, scene in enumerate(manifest.get("scenes", [])):
         out_mp4 = CLIPS_DIR / f"{ep_id}_{scene['id']}.mp4"
         if engine == "omni_flash":
-            render_omni_scene(ep_id, scene, out_mp4, image_provider=image_provider, tts_provider=tts_provider)
+            render_omni_scene(
+                ep_id, manifest, scene, out_mp4,
+                image_provider=image_provider, tts_provider=tts_provider,
+                series_slug=series_slug, scene_idx=scene_idx,
+            )
         elif engine == "colab_gpu":
-            render_colab_gpu_scene(ep_id, manifest, scene, out_mp4, image_provider=image_provider, tts_provider=tts_provider)
+            render_colab_gpu_scene(
+                ep_id, manifest, scene, out_mp4,
+                image_provider=image_provider, tts_provider=tts_provider,
+                series_slug=series_slug, scene_idx=scene_idx,
+            )
         else:
-            render_kenburns_scene(ep_id, scene, out_mp4, image_provider=image_provider, tts_provider=tts_provider)
+            render_kenburns_scene(
+                ep_id, scene, out_mp4,
+                image_provider=image_provider, tts_provider=tts_provider,
+                series_slug=series_slug, scene_idx=scene_idx,
+            )
         print(f"Rendered {out_mp4} using {engine} (image={image_provider}, tts={tts_provider})", flush=True)
 
 

@@ -1,7 +1,7 @@
 {
   "series_title": "Quantum Breach",
   "episode": "ep09",
-  "episode_title": "The Quantum Singularity",
+  "episode_title": "Quantum Echo",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
@@ -29,41 +29,48 @@
   "scenes": [
     {
       "id": "s01",
-      "title": "Singularity Surge",
+      "title": "Echo Pulse",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_a overwhelmed by bright energy pulsing from @prop_1",
+      "prompt": "9:16 Veo intense shot of @char_a watching @prop_1 pulse in sync with a quantum echo waveform",
       "dialogue_windows": [
         {
           "speaker": "Dr. Maya Lin",
           "start_sec": 1,
-          "end_sec": 7,
-          "line": "The AI is rewriting the core post-quantum protocol!"
+          "end_sec": 3,
+          "line": "The echo mirrors the exploit pattern."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Emergency Override",
+      "title": "Node Hunt",
       "duration_sec": 8,
       "image_refs": [
         "@char_b",
-        "@char_a"
+        "@prop_1",
+        "continuity/ep09_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_b pulling @char_a away as sparks fly from the console",
+      "prompt": "9:16 Veo cinematic view of @char_b leading Maya through a dim tunnel, @prop_1 projecting coordinates onto the wall",
       "dialogue_windows": [
         {
           "speaker": "Agent Kade",
-          "start_sec": 1,
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We\u2019re close, keep the ledger steady."
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 5,
           "end_sec": 7,
-          "line": "Cut the power! Now!"
+          "line": "Signal spikes\u2014prepare for a breach."
         }
       ]
     }

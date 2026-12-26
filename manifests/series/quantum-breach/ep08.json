@@ -1,7 +1,7 @@
 {
   "series_title": "Quantum Breach",
   "episode": "ep08",
-  "episode_title": "Recursive Trap",
+  "episode_title": "Lattice Fracture",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
@@ -29,41 +29,48 @@
   "scenes": [
     {
       "id": "s01",
-      "title": "Setting the Trap",
+      "title": "Code Surge",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_a configuring @prop_1 to loop rogue handshake packets",
+      "prompt": "9:16 Veo cinematic close-up of @char_a scrutinizing @prop_1, neon code cascades over her visor",
       "dialogue_windows": [
         {
           "speaker": "Dr. Maya Lin",
           "start_sec": 1,
-          "end_sec": 7,
-          "line": "If we invert the encryption key, it falls into the trap."
+          "end_sec": 3,
+          "line": "It's rewriting itself in real time."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Holding the Line",
+      "title": "Perimeter Breach",
       "duration_sec": 8,
       "image_refs": [
         "@char_b",
+        "@prop_1",
         "continuity/ep08_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep08_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_b guarding the server doors while @char_a finishes the code",
+      "prompt": "9:16 Veo dynamic shot of @char_b guarding a terminal as @prop_1 glows, @char_a reflected in glass",
       "dialogue_windows": [
         {
           "speaker": "Agent Kade",
-          "start_sec": 1,
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Seal the node, now!"
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 5,
           "end_sec": 7,
-          "line": "Hurry, Maya, the firewall is buckling!"
+          "line": "The backdoor's bleeding out."
         }
       ]
     }

@@ -1,76 +1,71 @@
 {
-  "series_title": "The Sunken Zero",
+  "series_title": "Silent Vault",
   "episode": "ep09",
-  "episode_title": "Mirror Protocol",
+  "episode_title": "The Vault Breach",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mara Voss",
-      "role": "Cyber-forensics salvage diver fighting to stop her total erasure",
+      "name": "Maya Chen",
+      "role": "cybersecurity analyst",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Mara Voss, athletic woman in her early 30s with sharp intense eyes, damp short dark bob hair, weathered matte-charcoal neoprene drysuit with glowing cyan chest-rig telemetry straps, rugged forearm dive slate, subtle scar across left eyebrow, hyper-realistic skin texture, cinematic cool key light, consistent proportions, 8k photorealistic."
+      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
     },
     "@char_b": {
-      "name": "Julian Vance",
-      "role": "Presumed-dead tech billionaire entangled in Project Erasure",
+      "name": "Lucas Reed",
+      "role": "art dealer",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Julian Vance, charismatic man in his mid-40s with silver temples, cold amber eyes, trimmed stubble, tailored midnight-navy waterproof trench coat over a black ribbed turtleneck, subtle metallic cybernetic suture behind left ear, leather gloves, sharp architectural lighting, hyper-realistic textures, consistent proportions, 8k photorealistic."
+      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
     },
     "@prop_1": {
-      "name": "The Chronos Cipher",
-      "role": "Encrypted titanium dive watch counting down to biometric erasure",
+      "name": "Titanium Ring",
+      "role": "biometric safe key",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet on dark matte studio background, macro front, side, angled top, and exploded-detail views of The Chronos Cipher: heavy brushed-titanium deep-sea dive watch fused with a glowing quantum micro-core, cracked sapphire crystal, salt corrosion in knurled bezel, projecting a razor-sharp crimson holographic countdown timer and wireframe eye-scan grid above the dial, photorealistic industrial cyber-thriller prop, dramatic rim lighting, 8k."
+      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Cracked Visor",
-      "duration_sec": 8,
-      "image_refs": [
-        "@char_a",
-        "@prop_1"
-      ],
-      "voice_refs": [],
-      "prompt": "Vertical 9:16 poetic high-stakes shot underwater inside the rapidly darkening hull. @char_a angles @prop_1 straight against a jagged crack on her dive mask reflection, cyan telemetry sparks jumping between her forearm slate and the crimson watch core as water bubbles race past her face. Extreme macro light refractions, hypnotic pulsing red-and-cyan balance.",
-      "dialogue_windows": [
-        {
-          "speaker": "Mara Voss",
-          "start_sec": 0.6,
-          "end_sec": 3.8,
-          "line": "Quantum mirror only needs one living biometric match."
-        },
-        {
-          "speaker": "Mara Voss",
-          "start_sec": 4.2,
-          "end_sec": 7.5,
-          "line": "Hope you didn't wipe your own backup, Julian."
-        }
-      ]
-    },
-    {
-      "id": "s02",
-      "title": "Hash Inversion",
+      "title": "Lockdown",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@prop_1",
         "continuity/ep09_char_a_kf_001.png"
       ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical close-up, red emergency lights flash, @char_a frantically taps @prop_1, metal walls trembling",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "We\u2019ve triggered the failsafe!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Staircase",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1",
+        "continuity/ep09_char_b_kf_001.png"
+      ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 explosive surge shot underwater. @char_a jams her thumb onto the glowing crown of @prop_1; the spinning holographic timer snaps instantaneously from crimson to blinding electric cyan before locking back onto crimson with a new silhouette profile. Shockwave bubbles blast outward as she kicks hard toward a jagged skylight above.",
+      "prompt": "9:16 vertical wide shot, night sky, @char_b watches as @prop_1 glows, hidden staircase emerges from vault",
       "dialogue_windows": [
         {
-          "speaker": "Mara Voss",
-          "start_sec": 1.2,
-          "end_sec": 6.2,
-          "line": "Rebinding target hash. Your turn to disappear."
+          "speaker": "Lucas",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "It leads down\u2026"
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "series_title": "Quantum Breach",
   "episode": "ep10",
-  "episode_title": "Season Finale: Awakening",
+  "episode_title": "Final Breach",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
@@ -29,7 +29,7 @@
   "scenes": [
     {
       "id": "s01",
-      "title": "The Last Stand",
+      "title": "Digital Confrontation",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -37,34 +37,42 @@
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_a and @char_b looking at @prop_1 glowing with deep crimson light",
+      "prompt": "9:16 Veo epic close-up of @char_a and @char_b facing a holographic AI avatar, @prop_1 pulsing at its core",
       "dialogue_windows": [
         {
           "speaker": "Dr. Maya Lin",
           "start_sec": 1,
-          "end_sec": 7,
-          "line": "We contained this node, but the network already evolved."
+          "end_sec": 3,
+          "line": "Your code ends here, AI."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Season 2 Hook",
+      "title": "Ledger Extraction",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b"
+        "@char_b",
+        "@prop_1",
+        "continuity/ep10_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep10_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_b and @char_a watching global grid maps turn entirely red",
+      "prompt": "9:16 Veo dramatic shot of @char_b shielding @char_a as a cloaked figure snatches @prop_1 from the wreckage",
       "dialogue_windows": [
         {
           "speaker": "Agent Kade",
-          "start_sec": 1,
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Hold the ledger!"
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 5,
           "end_sec": 7,
-          "line": "Then humanity's real test begins tomorrow."
+          "line": "They've taken our only hope."
         }
       ]
     }

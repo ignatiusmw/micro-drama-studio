@@ -1,54 +1,47 @@
 {
-  "series_title": "Midnight Rails",
+  "series_title": "Frostbound Heir",
   "episode": "ep01",
-  "episode_title": "The Watch's Whisper",
+  "episode_title": "Blizzard Arrival",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Elise",
-      "role": "Watchmaker's Daughter",
+      "name": "Elise Winter",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of a young woman with delicate hands, Victorian attire, holding a pocket watch."
+      "prompt": "Nano Banana turnaround of Elise Winter, icy blue eyes, elegant winter coat, poised yet curious."
     },
     "@char_b": {
-      "name": "Victor",
-      "role": "Mysterious Gentleman",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of a dapper man in a fur coat, glinting eyes, clutching a briefcase."
+      "prompt": "Nano Banana turnaround of Victor Hale, sharp jaw, dark wool scarf, calculating gaze."
     },
     "@prop_1": {
-      "name": "Golden Countdown Pocket Watch",
+      "name": "Frost\u2011Locked Brass Locket",
       "role": "Key Prop",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of an ornate gold pocket watch with ticking countdown numbers."
+      "prompt": "Nano Banana prop render of a brass locket encased in frosted ice, intricate engraving."
     }
   },
   "scenes": [
     {
-      "id": "ep01_s01",
-      "title": "Discovery in the Cabin",
+      "id": "s01",
+      "title": "Frost\u2011Bound Entrance",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "9:16 vertical shot, soft snow\u2011lit cabin, @char_a examines @prop_1, close\u2011up of ticking hands, Veo cinematic lighting.",
-      "dialogue_windows": [
-        {
-          "speaker": "@char_a",
-          "start_sec": 0,
-          "end_sec": 4,
-          "line": "What does this count down to?"
-        }
-      ]
+      "prompt": "Veo 9:16 cinematic wide shot of @char_a stepping into an icy foyer, swirling snow outside, @prop_1 glinting on a marble mantel.",
+      "dialogue_windows": []
     },
     {
-      "id": "ep01_s02",
-      "title": "Mysterious Glance",
+      "id": "s02",
+      "title": "First Glance",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -58,19 +51,19 @@
       "voice_refs": [
         "continuity/ep01_char_a_voice.mp4"
       ],
-      "prompt": "9:16 framing, train corridor, @char_b watches @char_a, @prop_1 glints, dramatic shadows, Veo style.",
+      "prompt": "Veo 9:16 close\u2011up of @char_a holding @prop_1, @char_b leaning in, breath visible in the cold air.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 2,
-          "end_sec": 5,
-          "line": "You shouldn't be meddling with fate."
+          "speaker": "Elise Winter",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "What secrets lie within this ice?"
         },
         {
-          "speaker": "@char_a",
-          "start_sec": 5,
-          "end_sec": 7,
-          "line": "I need to know."
+          "speaker": "Victor Hale",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "All I need is what's inside."
         }
       ]
     }

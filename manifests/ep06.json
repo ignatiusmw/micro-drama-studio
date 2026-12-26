@@ -33,8 +33,7 @@
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "continuity/ep06_char_a_kf_001.png"
+        "@prop_1"
       ],
       "voice_refs": [],
       "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_a analyzing @prop_1 under neon green terminal glow, intense cyber-sleuth focus",

@@ -33,8 +33,7 @@
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "@prop_1"
+        "@char_b"
       ],
       "voice_refs": [],
       "prompt": "9:16 Veo wide shot of @char_a and @char_b planning around a holo\u2011map",

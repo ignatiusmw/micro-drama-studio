@@ -99,11 +99,23 @@ def main() -> None:
     series_title = manifest.get("series_title", "Micro-Drama")
     ep_title = manifest.get("episode_title", ep_id.upper())
 
+    stripe_link = STRIPE_LINK
+    idx_path = Path("manifests/series_index.json")
+    if idx_path.exists():
+        try:
+            idx = json.loads(idx_path.read_text(encoding="utf-8"))
+            for entry in idx.get("series", []):
+                if entry.get("series_title") == series_title and entry.get("stripe_link"):
+                    stripe_link = entry["stripe_link"]
+                    break
+        except (OSError, json.JSONDecodeError):
+            pass
+
     title = f"{series_title} | Ep {ep_num}: {ep_title} #Shorts"
     description = (
         f"{series_title} — Episode {ep_num}: {ep_title}\n\n"
         f"Watch Episodes 1–3 free & explore the storyboard: {STUDIO_URL}\n"
-        f"Unlock Full Season (Episodes 4–10): {STRIPE_LINK}\n\n"
+        f"Unlock Full Season (Episodes 4–10): {stripe_link}\n\n"
         f"#Shorts #MicroDrama #VerticalDrama"
     )
 

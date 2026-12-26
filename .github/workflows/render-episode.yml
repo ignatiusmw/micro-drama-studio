@@ -103,27 +103,27 @@ jobs:
         run: |
           set -euo pipefail
           EP="${{ inputs.episode }}"
-          S01="clips/${EP}_s01.mp4"
-          S02="clips/${EP}_s02.mp4"
+          CLIPS=(clips/${EP}_s*.mp4)
           SUBS="subs/${EP}.ass"
           OUT="${EP}_final.mp4"
 
-          if [ ! -f "$S01" ] || [ ! -f "$S02" ]; then
-            echo "Error: expected '$S01' and '$S02' to exist."
+          if [ ${#CLIPS[@]} -lt 2 ] || [ ! -f "${CLIPS[0]}" ]; then
+            echo "Error: expected at least 2 clips matching 'clips/${EP}_s*.mp4'."
             exit 1
           fi
 
-          # Normalize clips to 1080x1920 @ 30fps, 48kHz stereo
-          ffmpeg -y -i "$S01" -vf "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p" -c:v libx264 -c:a aac -ar 48000 -ac 2 /tmp/s01_norm.mp4
-          ffmpeg -y -i "$S02" -vf "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p" -c:v libx264 -c:a aac -ar 48000 -ac 2 /tmp/s02_norm.mp4
+          # Normalize first clip to 1080x1920 @ 30fps, 48kHz stereo
+          ffmpeg -y -i "${CLIPS[0]}" -vf "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p" -c:v libx264 -c:a aac -ar 48000 -ac 2 /tmp/stitched.mp4
 
-          DUR1=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 /tmp/s01_norm.mp4)
-          OFFSET=$(echo "$DUR1 - 0.5" | bc -l)
-
-          # Stitch with xfade + acrossfade
-          ffmpeg -y -i /tmp/s01_norm.mp4 -i /tmp/s02_norm.mp4 \
-            -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.5:offset=${OFFSET}[v];[0:a][1:a]acrossfade=d=0.5[a]" \
-            -map "[v]" -map "[a]" -c:v libx264 -pix_fmt yuv420p -c:a aac -ar 48000 -ac 2 /tmp/stitched.mp4
+          for idx in $(seq 1 $((${#CLIPS[@]} - 1))); do
+            ffmpeg -y -i "${CLIPS[$idx]}" -vf "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p" -c:v libx264 -c:a aac -ar 48000 -ac 2 /tmp/next_norm.mp4
+            DUR=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 /tmp/stitched.mp4)
+            OFFSET=$(echo "$DUR - 0.5" | bc -l)
+            ffmpeg -y -i /tmp/stitched.mp4 -i /tmp/next_norm.mp4 \
+              -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.5:offset=${OFFSET}[v];[0:a][1:a]acrossfade=d=0.5[a]" \
+              -map "[v]" -map "[a]" -c:v libx264 -pix_fmt yuv420p -c:a aac -ar 48000 -ac 2 /tmp/stitched_next.mp4
+            mv /tmp/stitched_next.mp4 /tmp/stitched.mp4
+          done
 
           # Burn in ASS subtitles if present
           if [ -f "$SUBS" ]; then
@@ -139,8 +139,8 @@ jobs:
           ffmpeg -y -f lavfi -i "color=c=white:s=1080x1920:r=30:d=0.15" -f lavfi -i "anullsrc=r=48000:cl=stereo:d=0.15" \
             -c:v libx264 -pix_fmt yuv420p -c:a aac -shortest /tmp/flash.mp4
 
-          # 1.5s B&W zoom freeze-frame cliffhanger
-          ffmpeg -y -loop 1 -i /tmp/last_frame.png -f lavfi -i "anullsrc=r=48000:cl=stereo:d=1.5" \
+          # 1.5s B&W zoom freeze-frame cliffhanger with sub-bass sting
+          ffmpeg -y -loop 1 -i /tmp/last_frame.png -f lavfi -i "aevalsrc=0.12*sin(2*PI*55*t)*exp(-1.8*t):s=48000:c=stereo:d=1.5" \
             -filter_complex "[0:v]hue=s=0,zoompan=z='min(zoom+0.0025,1.12)':d=45:s=1080x1920:fps=30,format=yuv420p[v]" \
             -map "[v]" -map 1:a:0 -c:v libx264 -c:a aac -t 1.5 /tmp/cliffhanger.mp4
 

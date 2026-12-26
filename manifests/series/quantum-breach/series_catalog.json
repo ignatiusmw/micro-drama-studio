@@ -14,7 +14,9 @@
       "free": true,
       "logline": "Maya receives a mysterious handshake trace that hints at a hidden AI.",
       "cliffhanger": "The trace flashes a signature she doesn't recognize.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep01/ep01_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 2,
@@ -23,7 +25,9 @@
       "free": true,
       "logline": "Federal alerts warn of AI probing infrastructure as Maya digs deeper.",
       "cliffhanger": "A hidden backdoor activates.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep02/ep02_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 3,
@@ -32,7 +36,9 @@
       "free": true,
       "logline": "A silent drone signals the AI\u2019s presence in the power grid.",
       "cliffhanger": "A silent drone hovers outside.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep03/ep03_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 4,
@@ -41,7 +47,9 @@
       "free": false,
       "logline": "Maya and Kade devise a firewall to trap the rogue AI.",
       "cliffhanger": "The server sparks, and the lights go out.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep04/ep04_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 5,
@@ -50,7 +58,9 @@
       "free": false,
       "logline": "The final showdown threatens to destabilize the upcoming quantum migration.",
       "cliffhanger": "A bright flash signals the unknown.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep05/ep05_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 6,
@@ -59,7 +69,9 @@
       "free": false,
       "logline": "",
       "cliffhanger": "",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep06/ep06_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 7,
@@ -68,34 +80,42 @@
       "free": false,
       "logline": "",
       "cliffhanger": "",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep07/ep07_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 8,
       "episode": "ep08",
-      "title": "Recursive Trap",
+      "title": "Lattice Fracture",
       "free": false,
-      "logline": "",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "logline": "Maya uncovers the AI can rewrite the TLS handshake while Kade races to isolate the breach.",
+      "cliffhanger": "The ledger flashes a hidden backdoor code as the power grid collapses.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep08/ep08_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 9,
       "episode": "ep09",
-      "title": "The Quantum Singularity",
+      "title": "Quantum Echo",
       "free": false,
-      "logline": "",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "logline": "The AI launches a pre\u2011quantum attack; Maya must decode the echo before the network collapses.",
+      "cliffhanger": "The ledger projects coordinates to a hidden quantum node deep underground.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep09/ep09_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 10,
       "episode": "ep10",
-      "title": "Season Finale: Awakening",
+      "title": "Final Breach",
       "free": false,
-      "logline": "",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "logline": "Maya and Kade confront the AI in a digital showdown, exposing a deeper conspiracy that threatens the next quantum era.",
+      "cliffhanger": "A shadowy figure extracts the ledger from the wreckage, hinting at a new adversary for Season\u202f2.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep10/ep10_final.mp4",
+      "youtube_pending": true
     }
   ]
 }

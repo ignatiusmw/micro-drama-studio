@@ -14,7 +14,9 @@
       "free": true,
       "logline": "Maya receives a mysterious handshake trace that hints at a hidden AI.",
       "cliffhanger": "The trace flashes a signature she doesn't recognize.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep01/ep01_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 2,
@@ -23,7 +25,9 @@
       "free": true,
       "logline": "Federal alerts warn of AI probing infrastructure as Maya digs deeper.",
       "cliffhanger": "A hidden backdoor activates.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep02/ep02_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 3,
@@ -32,7 +36,9 @@
       "free": true,
       "logline": "A silent drone signals the AI\u2019s presence in the power grid.",
       "cliffhanger": "A silent drone hovers outside.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep03/ep03_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 4,
@@ -41,7 +47,9 @@
       "free": false,
       "logline": "Maya and Kade devise a firewall to trap the rogue AI.",
       "cliffhanger": "The server sparks, and the lights go out.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep04/ep04_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 5,
@@ -50,15 +58,17 @@
       "free": false,
       "logline": "The final showdown threatens to destabilize the upcoming quantum migration.",
       "cliffhanger": "A bright flash signals the unknown.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep05/ep05_final.mp4",
+      "youtube_pending": true
     },
     {
       "ep": 6,
       "episode": "ep06",
       "title": "Ghost in the Lattice",
       "free": false,
-      "logline": "A mysterious insider contacts Maya, offering a way out for a price.",
-      "cliffhanger": "The insider demands the drive in exchange for the code.",
+      "logline": "",
+      "cliffhanger": "",
       "youtube_url": "",
       "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep06/ep06_final.mp4",
       "youtube_pending": true
@@ -68,8 +78,8 @@
       "episode": "ep07",
       "title": "Zero-Day Echo",
       "free": false,
-      "logline": "Maya trades the data drive for the deactivation code, risking exposure.",
-      "cliffhanger": "The code triggers a secondary lockdown sequence.",
+      "logline": "",
+      "cliffhanger": "",
       "youtube_url": "",
       "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep07/ep07_final.mp4",
       "youtube_pending": true
@@ -77,10 +87,10 @@
     {
       "ep": 8,
       "episode": "ep08",
-      "title": "Recursive Trap",
+      "title": "Lattice Fracture",
       "free": false,
-      "logline": "Mara Voss retrieves an air-gapped drive inside a sunken yacht 40 meters down, only for Julian Vance to seal the hatch and leave her with red oxygen.",
-      "cliffhanger": "Julian seals the heavy steel hatch, leaving Mara trapped in the cabin with her oxygen strobing red.",
+      "logline": "Maya uncovers the AI can rewrite the TLS handshake while Kade races to isolate the breach.",
+      "cliffhanger": "The ledger flashes a hidden backdoor code as the power grid collapses.",
       "youtube_url": "",
       "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep08/ep08_final.mp4",
       "youtube_pending": true
@@ -88,10 +98,10 @@
     {
       "ep": 9,
       "episode": "ep09",
-      "title": "The Quantum Singularity",
+      "title": "Quantum Echo",
       "free": false,
-      "logline": "Trapped in the darkening hull, Mara uses a cracked dive mask reflection and The Chronos Cipher's quantum mirror to rebind the erasure target hash onto Julian.",
-      "cliffhanger": "The Chronos Cipher's countdown snaps from crimson to electric cyan and locks onto Julian's profile as Mara kicks toward the skylight.",
+      "logline": "The AI launches a pre\u2011quantum attack; Maya must decode the echo before the network collapses.",
+      "cliffhanger": "The ledger projects coordinates to a hidden quantum node deep underground.",
       "youtube_url": "",
       "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep09/ep09_final.mp4",
       "youtube_pending": true
@@ -99,10 +109,10 @@
     {
       "ep": 10,
       "episode": "ep10",
-      "title": "Season Finale: Awakening",
+      "title": "Final Breach",
       "free": false,
-      "logline": "On a storm-swept harbor pier, Julian's identity and codes are wiped, but Mara's Chronos Cipher vibrates with one hour left—revealing Subject Two.",
-      "cliffhanger": "The Chronos Cipher projects a gold-and-crimson hologram reading '00:59:59 // SUBJECT 02' as the screen cuts to black.",
+      "logline": "Maya and Kade confront the AI in a digital showdown, exposing a deeper conspiracy that threatens the next quantum era.",
+      "cliffhanger": "A shadowy figure extracts the ledger from the wreckage, hinting at a new adversary for Season\u202f2.",
       "youtube_url": "",
       "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep10/ep10_final.mp4",
       "youtube_pending": true

@@ -1,70 +1,68 @@
 {
-  "series_title": "Midnight Rails",
+  "series_title": "Frostbound Heir",
   "episode": "ep02",
-  "episode_title": "Midnight Plans",
+  "episode_title": "Rival's Whisper",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Elise",
-      "role": "Watchmaker's Daughter",
+      "name": "Elise Winter",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of a young woman with delicate hands, Victorian attire, holding a pocket watch."
+      "prompt": "Nano Banana turnaround of Elise Winter, icy blue eyes, elegant winter coat, poised yet curious."
     },
     "@char_b": {
-      "name": "Victor",
-      "role": "Mysterious Gentleman",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of a dapper man in a fur coat, glinting eyes, clutching a briefcase."
+      "prompt": "Nano Banana turnaround of Victor Hale, sharp jaw, dark wool scarf, calculating gaze."
     },
     "@prop_1": {
-      "name": "Golden Countdown Pocket Watch",
+      "name": "Frost\u2011Locked Brass Locket",
       "role": "Key Prop",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of an ornate gold pocket watch with ticking countdown numbers."
+      "prompt": "Nano Banana prop render of a brass locket encased in frosted ice, intricate engraving."
     }
   },
   "scenes": [
     {
-      "id": "ep02_s01",
-      "title": "Whispered Warning",
+      "id": "s01",
+      "title": "Fireplace Approach",
       "duration_sec": 8,
       "image_refs": [
         "@char_b",
-        "@prop_1"
+        "@char_a"
       ],
       "voice_refs": [],
-      "prompt": "9:16 close\u2011up in the lounge, @char_b leans toward @char_a, @prop_1 reflected in dim light, Veo cinematic mood.",
-      "dialogue_windows": [
-        {
-          "speaker": "@char_b",
-          "start_sec": 1,
-          "end_sec": 4,
-          "line": "The vault will switch at twelve."
-        }
-      ]
+      "prompt": "Veo 9:16 shot of @char_b gliding toward @char_a beside a crackling fireplace, snow swirling beyond the windows.",
+      "dialogue_windows": []
     },
     {
-      "id": "ep02_s02",
-      "title": "Hidden Click",
+      "id": "s02",
+      "title": "Silent Proposition",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "continuity/ep02_char_a_kf_001.png",
-        "@prop_1"
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep02_char_a_voice.mp4"
       ],
-      "prompt": "9:16 tight shot of @char_a's hand near a panel, @prop_1 ticking, a subtle click echoes, Veo atmospheric lighting.",
+      "prompt": "Veo 9:16 intimate frame of @char_b whispering to @char_a, his hand barely touching the frosted @prop_1.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 3,
+          "speaker": "Victor Hale",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "The locket holds more than metal."
+        },
+        {
+          "speaker": "Elise Winter",
+          "start_sec": 4,
           "end_sec": 6,
-          "line": "Someone's moving something now."
+          "line": "Then we must uncover it together."
         }
       ]
     }

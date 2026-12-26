@@ -82,6 +82,33 @@
       "youtube_url": "",
       "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep07/ep07_final.mp4",
       "youtube_pending": true
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "The Cipher Unveiled",
+      "free": false,
+      "logline": "Maya decodes the ring's hidden data while Lucas uncovers a secret board at the auction.",
+      "cliffhanger": "A shadowy figure steps out from the hologram, eyes fixed on the ring.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "The Vault Breach",
+      "free": false,
+      "logline": "The ring triggers a security lockdown, forcing Maya and Lucas into a race against time.",
+      "cliffhanger": "The vault door cracks open, revealing a hidden staircase spiraling down.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Silent Vault",
+      "free": false,
+      "logline": "Descending into the secret chamber, Maya and Lucas confront the society that controls the elite art world.",
+      "cliffhanger": "A masked leader contacts Maya, hinting at a deeper conspiracy for Season\u00a02.",
+      "youtube_url": ""
     }
   ]
 }

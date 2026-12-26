@@ -1,76 +1,77 @@
 {
-  "series_title": "The Sunken Zero",
+  "series_title": "Silent Vault",
   "episode": "ep08",
-  "episode_title": "Backstab at 40 Meters",
+  "episode_title": "The Cipher Unveiled",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mara Voss",
-      "role": "Cyber-forensics salvage diver fighting to stop her total erasure",
+      "name": "Maya Chen",
+      "role": "cybersecurity analyst",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Mara Voss, athletic woman in her early 30s with sharp intense eyes, damp short dark bob hair, weathered matte-charcoal neoprene drysuit with glowing cyan chest-rig telemetry straps, rugged forearm dive slate, subtle scar across left eyebrow, hyper-realistic skin texture, cinematic cool key light, consistent proportions, 8k photorealistic."
+      "prompt": "Nano Banana turnaround of Maya Chen, focused, modern attire"
     },
     "@char_b": {
-      "name": "Julian Vance",
-      "role": "Presumed-dead tech billionaire entangled in Project Erasure",
+      "name": "Lucas Reed",
+      "role": "art dealer",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Julian Vance, charismatic man in his mid-40s with silver temples, cold amber eyes, trimmed stubble, tailored midnight-navy waterproof trench coat over a black ribbed turtleneck, subtle metallic cybernetic suture behind left ear, leather gloves, sharp architectural lighting, hyper-realistic textures, consistent proportions, 8k photorealistic."
+      "prompt": "Nano Banana turnaround of Lucas Reed, charismatic, sleek suit"
     },
     "@prop_1": {
-      "name": "The Chronos Cipher",
-      "role": "Encrypted titanium dive watch counting down to biometric erasure",
+      "name": "Titanium Ring",
+      "role": "biometric safe key",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet on dark matte studio background, macro front, side, angled top, and exploded-detail views of The Chronos Cipher: heavy brushed-titanium deep-sea dive watch fused with a glowing quantum micro-core, cracked sapphire crystal, salt corrosion in knurled bezel, projecting a razor-sharp crimson holographic countdown timer and wireframe eye-scan grid above the dial, photorealistic industrial cyber-thriller prop, dramatic rim lighting, 8k."
+      "prompt": "Nano Banana render of a titanium ring with glowing glyphs"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "The Betrayal",
-      "duration_sec": 8,
-      "image_refs": [
-        "@char_a",
-        "@char_b"
-      ],
-      "voice_refs": [],
-      "prompt": "Vertical 9:16 dramatic underwater bulkhead shot inside the dark sunken yacht doorway forty meters down. @char_a pushes a gleaming titanium data canister through the hatch toward @char_b hovering in dark dive gear outside. Instead of grabbing her hand, @char_b catches the canister and calmly slams the heavy round steel hatch shut against swirling silver bubbles.",
-      "dialogue_windows": [
-        {
-          "speaker": "Mara Voss",
-          "start_sec": 0.6,
-          "end_sec": 3.5,
-          "line": "Air-gapped drive is loose. Hold the hatch!"
-        },
-        {
-          "speaker": "Julian Vance",
-          "start_sec": 4.1,
-          "end_sec": 7.4,
-          "line": "Sorry, Mara. Only one identity survives the reset."
-        }
-      ]
-    },
-    {
-      "id": "s02",
-      "title": "Red Oxygen",
+      "title": "Data Surge",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@prop_1",
         "continuity/ep08_char_a_kf_001.png"
       ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical low-lit server rack, @char_a's hand hovering over @prop_1, neon data streams flicker, cinematic depth",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "It's pulling something massive."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Boardroom Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1",
+        "continuity/ep08_char_b_kf_001.png"
+      ],
       "voice_refs": [
         "continuity/ep08_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 frantic underwater close-up inside the sealed cabin. @char_a hammers her gloved fist against the round riveted porthole watching @char_b's dim silhouette fade upward into black water. Her chest-rig telemetry strobes frantic red beside @prop_1's glowing crimson countdown dipping under ten minutes. Swirling particulate, muffled claustrophobic tension.",
+      "prompt": "9:16 vertical grand auction hall, @char_b watches holographic board projected from @prop_1, dramatic lighting",
       "dialogue_windows": [
         {
-          "speaker": "Mara Voss",
-          "start_sec": 1.4,
-          "end_sec": 6.2,
-          "line": "Julian! Don't seal it\u2014my oxygen's red!"
+          "speaker": "Lucas",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Who are they?"
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "We\u2019re not alone."
         }
       ]
     }

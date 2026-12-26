@@ -1448,6 +1448,29 @@
       height: 100%;
       object-fit: cover;
       display: block;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+    .movie-card:hover .movie-poster-wrap img {
+      transform: scale(1.06);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .movie-card:hover .movie-poster-wrap img {
+        transform: none;
+      }
+    }
+    .video-caption-bar {
+      min-height: 2.4rem;
+      padding: 0.45rem 0.85rem;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f8fafc;
+      font-size: 0.85rem;
+      line-height: 1.35;
+      text-align: center;
+      max-width: 340px;
+      width: 100%;
     }
     .movie-poster-overlay {
       position: absolute;
@@ -1970,6 +1993,7 @@
     </div>
     <div class="dialog-body video-stage">
       <video id="inline-video-player" class="video-9x16" controls playsinline preload="metadata" poster="./assets/vault_penthouse_bg.jpg"></video>
+      <div id="video-caption-bar" class="video-caption-bar" hidden></div>
       <p id="video-player-subtitle" class="section-desc" style="margin:0;text-align:center;"></p>
       <div style="display:flex;gap:0.6rem;flex-wrap:wrap;justify-content:center;">
         <a id="video-fallback-link" class="btn btn--secondary" href="./assets/series_trailer_9x16.mp4" target="_blank" rel="noopener">Open Direct MP4</a>
@@ -3417,17 +3441,29 @@
     // --- Inline 9:16 Video Player Dialog ---
     const videoDialog = document.getElementById('video-player-dialog');
     const inlineVideo = document.getElementById('inline-video-player');
+    const videoCaptionBar = document.getElementById('video-caption-bar');
     const videoTitleEl = document.getElementById('video-player-title');
     const videoSubEl = document.getElementById('video-player-subtitle');
     const videoFallbackLink = document.getElementById('video-fallback-link');
     const videoYtLink = document.getElementById('video-yt-fallback-link');
+    let captionTimer = null;
 
-    function openVideoPlayer({ title, subtitle = '', src, youtubeUrl = '' }) {
+    function openVideoPlayer({ title, subtitle = '', src, youtubeUrl = '', poster = '', basePath = '' }) {
       const targetSrc = sanitizeUrl(src, true) || './assets/series_trailer_9x16.mp4';
       const safeYoutube = sanitizeUrl(youtubeUrl, false);
+      const safePoster = sanitizeUrl(poster, true) || './assets/vault_penthouse_bg.jpg';
       videoTitleEl.textContent = title || 'Silent Vault — 9:16 Screening';
       videoSubEl.textContent = subtitle;
       videoFallbackLink.href = targetSrc;
+      inlineVideo.poster = safePoster;
+      if (captionTimer) {
+        clearInterval(captionTimer);
+        captionTimer = null;
+      }
+      if (videoCaptionBar) {
+        videoCaptionBar.hidden = true;
+        videoCaptionBar.textContent = '';
+      }
       if (safeYoutube) {
         videoYtLink.href = safeYoutube;
         videoYtLink.hidden = false;
@@ -3454,6 +3490,34 @@
       videoDialog.style.transform = '';
       if (!videoDialog.open) videoDialog.showModal();
       inlineVideo.play().catch(() => {});
+
+      if (basePath && videoCaptionBar) {
+        fetch(`./${basePath}/ep01.json`)
+          .then((r) => (r.ok ? r.json() : null))
+          .then((ep) => {
+            if (!ep || !Array.isArray(ep.scenes)) return;
+            const lines = [];
+            ep.scenes.forEach((sc) => {
+              (sc.dialogue_windows || []).forEach((dw) => {
+                if (dw.line) lines.push(`${dw.speaker || ''}: "${dw.line}"`);
+              });
+            });
+            if (!lines.length) return;
+            let idx = 0;
+            videoCaptionBar.textContent = lines[0];
+            videoCaptionBar.hidden = false;
+            captionTimer = setInterval(() => {
+              if (!videoDialog.open) {
+                clearInterval(captionTimer);
+                captionTimer = null;
+                return;
+              }
+              idx = (idx + 1) % lines.length;
+              videoCaptionBar.textContent = lines[idx];
+            }, 3200);
+          })
+          .catch(() => {});
+      }
     }
 
     // 1:1 swipe-to-dismiss with rubber-banding & momentum projection on Screening Room
@@ -3727,7 +3791,7 @@
       heroSlot.innerHTML = `
         <article class="store-hero">
           <div class="store-hero-poster">
-            <img src="${escapeHtml(featuredPoster)}" alt="${escapeHtml(featured.series_title)} 9:16 key art">
+            <img src="${escapeHtml(featuredPoster)}" alt="${escapeHtml(featured.series_title)} 9:16 key art" fetchpriority="high" decoding="async">
           </div>
           <div>
             <span class="store-kicker">${escapeHtml(kickerText)}</span>
@@ -3764,7 +3828,9 @@
         openVideoPlayer({
           title: `${featured.series_title} — EP01 Free Screening`,
           subtitle: featured.premise,
-          src
+          src,
+          poster: featuredPoster,
+          basePath: featured.base_path
         });
       });
       document.getElementById('hero-hub-btn')?.addEventListener('click', () => {
@@ -3833,7 +3899,7 @@
         card.className = 'movie-card';
         card.innerHTML = `
           <div class="movie-poster-wrap">
-            <img src="${escapeHtml(posterUrl)}" alt="${escapeHtml(entry.series_title)} poster" loading="lazy">
+            <img src="${escapeHtml(posterUrl)}" alt="${escapeHtml(entry.series_title)} poster" loading="lazy" decoding="async">
             <div class="movie-poster-overlay">
               <span class="movie-badge">${escapeHtml(entry.badge || entry.season_theme || 'Series')}</span>
               <span class="movie-price-tag">${unlocked ? 'Unlocked' : escapeHtml(priceStr)}</span>
@@ -3865,7 +3931,9 @@
           openVideoPlayer({
             title: `${entry.series_title} — EP01 Free Preview`,
             subtitle: entry.premise,
-            src
+            src,
+            poster: posterUrl,
+            basePath: entry.base_path
           });
         });
         card.querySelector('[data-open-hub]')?.addEventListener('click', () => {

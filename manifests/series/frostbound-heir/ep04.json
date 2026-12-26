@@ -1,76 +1,67 @@
 {
-  "series_title": "Midnight Rails",
+  "series_title": "Frostbound Heir",
   "episode": "ep04",
-  "episode_title": "The Heist Unveiled",
+  "episode_title": "Hidden Drawer",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Elise",
-      "role": "Watchmaker's Daughter",
+      "name": "Elise Winter",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of a young woman with delicate hands, Victorian attire, holding a pocket watch."
+      "prompt": "Nano Banana turnaround of Elise Winter, icy blue eyes, elegant winter coat, poised yet curious."
     },
     "@char_b": {
-      "name": "Victor",
-      "role": "Mysterious Gentleman",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of a dapper man in a fur coat, glinting eyes, clutching a briefcase."
+      "prompt": "Nano Banana turnaround of Victor Hale, sharp jaw, dark wool scarf, calculating gaze."
     },
     "@prop_1": {
-      "name": "Golden Countdown Pocket Watch",
+      "name": "Frost\u2011Locked Brass Locket",
       "role": "Key Prop",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of an ornate gold pocket watch with ticking countdown numbers."
+      "prompt": "Nano Banana prop render of a brass locket encased in frosted ice, intricate engraving."
     }
   },
   "scenes": [
     {
-      "id": "ep04_s01",
-      "title": "Confrontation",
+      "id": "s01",
+      "title": "Drawer Discovery",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "9:16 tense hallway, @char_a points @prop_1 at @char_b, snowstorm visible through windows, Veo high\u2011contrast style.",
-      "dialogue_windows": [
-        {
-          "speaker": "@char_a",
-          "start_sec": 1,
-          "end_sec": 4,
-          "line": "Your plan ends now."
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 4,
-          "end_sec": 7,
-          "line": "It already began."
-        }
-      ]
+      "prompt": "Veo 9:16 shot of @char_a sliding a secret drawer open beside @prop_1, frost clinging to its edges.",
+      "dialogue_windows": []
     },
     {
-      "id": "ep04_s02",
-      "title": "Vault Opening",
+      "id": "s02",
+      "title": "Diary Unveiled",
       "duration_sec": 8,
       "image_refs": [
-        "@prop_1",
-        "continuity/ep04_char_a_kf_001.png"
+        "@char_a"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "9:16 shot of the vault mechanism grinding, @prop_1 glows, the door cracks open, Veo dramatic lighting.",
+      "prompt": "Veo 9:16 close\u2011up of @char_a pulling a leather\u2011bound diary from the drawer, candlelight flickering.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 5,
-          "end_sec": 7,
-          "line": "It\u2019s happening!"
+          "speaker": "Elise Winter",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "A diary\u2026 from my grandfather?"
+        },
+        {
+          "speaker": "Elise Winter",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Who is Mara Lenz?"
         }
       ]
     }
