@@ -1,0 +1,70 @@
+{
+  "series_title": "Signal Hijack",
+  "episode": "ep09",
+  "episode_title": "Final Override",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+    },
+    "@char_b": {
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+    },
+    "@prop_1": {
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Manual Purge",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a typing furiously on a dual-screen tactical console",
+      "dialogue_windows": [
+        {
+          "speaker": "Lena Ortiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "I have to purge the root directory manually."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Coordinated Push",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a and @char_b working together via headset comms in split workspace",
+      "dialogue_windows": [
+        {
+          "speaker": "Mateo Ruiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Do it now before the broadcast goes live!"
+        }
+      ]
+    }
+  ]
+}

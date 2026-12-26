@@ -1,0 +1,70 @@
+{
+  "series_title": "Signal Hijack",
+  "episode": "ep07",
+  "episode_title": "Frequency Trap",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+    },
+    "@char_b": {
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+    },
+    "@prop_1": {
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Isolating Noise",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a adjusting spectrum analyzer waveforms under neon glow",
+      "dialogue_windows": [
+        {
+          "speaker": "Lena Ortiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "I'm routing a dampening filter right now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Countermeasure Firing",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic action shot, Nano Banana style, @char_a intercepting @prop_1 with an override pulse",
+      "dialogue_windows": [
+        {
+          "speaker": "Lena Ortiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Got you! Overload sequence initiated."
+        }
+      ]
+    }
+  ]
+}

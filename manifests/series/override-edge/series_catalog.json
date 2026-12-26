@@ -1,0 +1,101 @@
+{
+  "series_title": "Override Edge",
+  "premise": "A safety lead races to stop an unlogged chip from hijacking CES's star robot.",
+  "generated_at": "2026-12-26T18:50:49Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q1 2027 \u00b7 CES Las Vegas",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Discovery",
+      "free": true,
+      "logline": "Mia finds an undocumented chip in the prototype's core.",
+      "cliffhanger": "She hears a faint transmission\u2014someone's already accessing it.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "The Whisper",
+      "free": true,
+      "logline": "Eli receives a cryptic message about the chip.",
+      "cliffhanger": "He sees a shadowy figure near the demo stage.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Race Against Time",
+      "free": true,
+      "logline": "Mia and Eli converge, planning to secure the chip before the keynote.",
+      "cliffhanger": "Security alarms flash as the prototype powers up.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Live Hijack",
+      "free": false,
+      "logline": "During the keynote, the chip forces the robot to act rogue.",
+      "cliffhanger": "The robot lifts its arm, targeting the audience.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Shutdown",
+      "free": false,
+      "logline": "Mia initiates emergency protocol to cut power.",
+      "cliffhanger": "Power flickers\u2014will the robot shut down in time?",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Trace the Signal",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Lockdown Protocol",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Sabotage Reveal",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Final Countdown",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Resolution & Hook",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

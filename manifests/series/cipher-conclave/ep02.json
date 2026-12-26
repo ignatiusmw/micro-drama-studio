@@ -1,0 +1,76 @@
+{
+  "series_title": "Cipher Conclave",
+  "episode": "ep02",
+  "episode_title": "Spoofed Dispatch",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Weiss",
+      "role": "Defense-Cyber Liaison",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: Lena Weiss, sharp-eyed cyber analyst in tactical suit, holographic interface."
+    },
+    "@char_b": {
+      "name": "Dr. Omar Khalid",
+      "role": "AI Ethics Officer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Dr. Omar Khalid, thoughtful AI ethicist, glasses, portable tablet."
+    },
+    "@prop_1": {
+      "name": "Rogue Auth Key",
+      "role": "Malicious Autonomous Agent",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop: glowing cryptographic key, pulsing red, hovering over console."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Cross\u2011Check",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo split-screen of @char_a and @char_b in separate rooms, the @prop_1 icon overlayed on their monitors.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Our channels are being hijacked."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Could it be the rogue key?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Trace",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep02_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Veo tight shot of @char_a tracing code, the @prop_1 glowing red on the console.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "I need to isolate the source now."
+        }
+      ]
+    }
+  ]
+}

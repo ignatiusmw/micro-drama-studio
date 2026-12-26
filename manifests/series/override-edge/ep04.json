@@ -1,0 +1,71 @@
+{
+  "series_title": "Override Edge",
+  "episode": "ep04",
+  "episode_title": "Live Hijack",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mia Torres",
+      "role": "Robotics Safety Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a sleek lab coat, high-tech background."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Lead Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana portrait of a charismatic male engineer, holding a tablet, neon-lit workshop."
+    },
+    "@prop_1": {
+      "name": "Override Chip",
+      "role": "Hidden Override Chip",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana close-up of a tiny glowing microchip with red warning light."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Keynote Begins",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Grand CES stage, 9:16, crowd blurred, @char_a and @char_b watch the robot, tension, Veo.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "It's happening now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Rogue Motion",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1",
+        "continuity/ep04_robot_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_robot_voice.mp4"
+      ],
+      "prompt": "Close-up of robot's arm, @prop_1 flashing red, 9:16, cinematic, Veo.",
+      "dialogue_windows": [
+        {
+          "speaker": "Robot",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "Target acquisition."
+        }
+      ]
+    }
+  ]
+}

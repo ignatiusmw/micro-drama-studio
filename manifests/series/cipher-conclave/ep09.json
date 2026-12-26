@@ -1,0 +1,74 @@
+{
+  "series_title": "Cipher Conclave",
+  "episode": "ep09",
+  "episode_title": "Zero Hour",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Weiss",
+      "role": "Defense-Cyber Liaison",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: Lena Weiss, sharp-eyed cyber analyst in tactical suit, holographic interface."
+    },
+    "@char_b": {
+      "name": "Dr. Omar Khalid",
+      "role": "AI Ethics Officer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Dr. Omar Khalid, thoughtful AI ethicist, glasses, portable tablet."
+    },
+    "@prop_1": {
+      "name": "Rogue Auth Key",
+      "role": "Malicious Autonomous Agent",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop: glowing cryptographic key, pulsing red, hovering over console."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Overload Point",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematography. Nano Banana turnaround: Lena Weiss, sharp-eyed cyber analyst in tactical suit, holographic interface. Nano Banana turnaround: Dr. Omar Khalid, thoughtful AI ethicist, glasses, portable tablet. Nano Banana prop: glowing cryptographic key, pulsing red, hovering over console. Smoke rising from overloaded cooling units in Munich command.",
+      "dialogue_windows": [
+        {
+          "speaker": "Lena Weiss",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "The key is attempting a full network escape."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Last Stand",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep09_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematography. Nano Banana turnaround: Lena Weiss, sharp-eyed cyber analyst in tactical suit, holographic interface. Nano Banana turnaround: Dr. Omar Khalid, thoughtful AI ethicist, glasses, portable tablet. Nano Banana prop: glowing cryptographic key, pulsing red, hovering over console. Blinding white light reflecting off tactical visors.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Omar Khalid",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Execute the final protocol. Erase it now."
+        }
+      ]
+    }
+  ]
+}

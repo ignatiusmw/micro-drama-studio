@@ -1,0 +1,72 @@
+{
+  "series_title": "Signal Hijack",
+  "episode": "ep10",
+  "episode_title": "Signal Secured",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+    },
+    "@char_b": {
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+    },
+    "@prop_1": {
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Green Wave",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a watching @prop_1 turn from blinking red to a steady green light",
+      "dialogue_windows": [
+        {
+          "speaker": "Lena Ortiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Signal stabilized. The keynote is safe."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "The Ghost Pings",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic cliffhanger shot, Nano Banana style, @char_a and @char_b looking shocked as @prop_1 blinks a new hidden code",
+      "dialogue_windows": [
+        {
+          "speaker": "Lena Ortiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Wait... that wasn't a local rogue. It's an orbital relay."
+        }
+      ]
+    }
+  ]
+}

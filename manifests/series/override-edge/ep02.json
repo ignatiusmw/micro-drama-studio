@@ -1,0 +1,70 @@
+{
+  "series_title": "Override Edge",
+  "episode": "ep02",
+  "episode_title": "The Whisper",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mia Torres",
+      "role": "Robotics Safety Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a sleek lab coat, high-tech background."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Lead Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana portrait of a charismatic male engineer, holding a tablet, neon-lit workshop."
+    },
+    "@prop_1": {
+      "name": "Override Chip",
+      "role": "Hidden Override Chip",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana close-up of a tiny glowing microchip with red warning light."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Message Received",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "A sleek conference prep room, 9:16, @char_b reads an encrypted holo-message, neon glow, Veo cinematic.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "What did you just send me?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Stage Surveillance",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep02_char_b_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_b_voice.mp4"
+      ],
+      "prompt": "Wide angle of stage corridor, @char_b spots a silhouette, tension, 9:16, Veo.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 5,
+          "line": "Who's tampering with the demo?"
+        }
+      ]
+    }
+  ]
+}

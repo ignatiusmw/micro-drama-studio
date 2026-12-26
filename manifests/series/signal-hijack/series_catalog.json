@@ -1,0 +1,101 @@
+{
+  "series_title": "Signal Hijack",
+  "premise": "An RF engineer races to stop a rogue beacon from commandeering a satellite before the MWC keynote.",
+  "generated_at": "2026-12-26T18:53:04Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q1 2027 \u00b7 MWC Barcelona",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Beacon Blink",
+      "free": true,
+      "logline": "A stray signal flickers on the engineer's monitor.",
+      "cliffhanger": "The beacon's pattern matches a classified frequency.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Steering Shift",
+      "free": true,
+      "logline": "The beacon attempts to re-route a commercial relay.",
+      "cliffhanger": "A hidden command sequence activates the satellite's thrusters.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Countdown",
+      "free": true,
+      "logline": "Minutes to the keynote, the engineer discovers a backdoor.",
+      "cliffhanger": "The backdoor leads to an orbital weapon system.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Hijack",
+      "free": false,
+      "logline": "The engineer confronts the rogue signal's source.",
+      "cliffhanger": "A shadowy figure emerges on the live feed.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Signal Clash",
+      "free": false,
+      "logline": "A showdown in the spectrum as the engineer fights to restore control.",
+      "cliffhanger": "Will the broadband debut survive the interference?",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Uplink Breach",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Frequency Trap",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Keynote Threat",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Final Override",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Signal Secured",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

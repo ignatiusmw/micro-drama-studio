@@ -1,0 +1,78 @@
+{
+  "series_title": "Signal Hijack",
+  "episode": "ep03",
+  "episode_title": "Countdown",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+    },
+    "@char_b": {
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+    },
+    "@prop_1": {
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Discovery",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vivid 9:16 Veo shot, over-the-shoulder of @char_a scanning code, @prop_1 flickering, cool teal tones.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "There's a hidden backdoor."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Revelation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep03_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Vivid 9:16 Veo shot, tight frame on @char_a and @char_b, @prop_1 reflected on screen, dramatic shadows.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "It routes to an orbital weapon."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "We can't let this launch."
+        }
+      ]
+    }
+  ]
+}

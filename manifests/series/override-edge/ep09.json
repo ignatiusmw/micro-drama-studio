@@ -1,0 +1,77 @@
+{
+  "series_title": "Override Edge",
+  "episode": "ep09",
+  "episode_title": "Final Countdown",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mia Torres",
+      "role": "Robotics Safety Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a sleek lab coat, high-tech background."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Lead Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana portrait of a charismatic male engineer, holding a tablet, neon-lit workshop."
+    },
+    "@prop_1": {
+      "name": "Override Chip",
+      "role": "Hidden Override Chip",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana close-up of a tiny glowing microchip with red warning light."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Power Surge",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 rapid montage of @char_a and @char_b racing through a flooded expo floor, @prop_1 sparking as power spikes.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mia",
+          "start_sec": 1,
+          "end_sec": 2,
+          "line": "The main grid is failing!"
+        },
+        {
+          "speaker": "Eli",
+          "start_sec": 3,
+          "end_sec": 4,
+          "line": "Divert the backup now!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Last Stand",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep09_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 heroic silhouette of @char_a holding the robot\u2019s core, the @prop_1 flashing a final warning.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mia",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "I\u2019ll shut it down, whatever it takes."
+        }
+      ]
+    }
+  ]
+}

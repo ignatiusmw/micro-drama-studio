@@ -1,0 +1,76 @@
+{
+  "series_title": "Override Edge",
+  "episode": "ep07",
+  "episode_title": "Lockdown Protocol",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mia Torres",
+      "role": "Robotics Safety Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a sleek lab coat, high-tech background."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Lead Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana portrait of a charismatic male engineer, holding a tablet, neon-lit workshop."
+    },
+    "@prop_1": {
+      "name": "Override Chip",
+      "role": "Hidden Override Chip",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana close-up of a tiny glowing microchip with red warning light."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Code Override",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 split\u2011screen of @char_a and @char_b racing to input emergency code, red alerts flashing around @prop_1.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mia",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "We need the override now!"
+        },
+        {
+          "speaker": "Eli",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Uploading\u2026"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Security Breach",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep07_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 close\u2011up of @char_a\u2019s eyes reflected in shattered glass, the @prop_1 pulsing ominously behind her.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mia",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "The chip\u2019s defenses are adapting fast."
+        }
+      ]
+    }
+  ]
+}

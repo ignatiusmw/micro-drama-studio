@@ -1,0 +1,70 @@
+{
+  "series_title": "Frozen Ledger",
+  "episode": "ep03",
+  "episode_title": "Corridor Map",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Kline",
+      "role": "Sovereign Debt Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira Kline, sharp-eyed analyst in winter coat."
+    },
+    "@char_b": {
+      "name": "Elias Roth",
+      "role": "Intelligence Operative",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Elias Roth, covert operative with muted scarf."
+    },
+    "@prop_1": {
+      "name": "Encrypted Tablet",
+      "role": "Classified Briefing Tablet",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a rugged tablet with glowing holo display."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Holographic Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vivid 9:16 Veo of @prop_1 projecting a holographic map over a snow\u2011filled floor.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "These routes\u2026 they\u2019re shifting."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Countdown",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Close 9:16 Veo of @char_a watching the countdown, breath fogging in the cold air.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "We have minutes before it locks."
+        }
+      ]
+    }
+  ]
+}

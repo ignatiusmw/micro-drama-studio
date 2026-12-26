@@ -1,0 +1,70 @@
+{
+  "series_title": "Override Edge",
+  "episode": "ep06",
+  "episode_title": "Trace the Signal",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mia Torres",
+      "role": "Robotics Safety Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a sleek lab coat, high-tech background."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Lead Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana portrait of a charismatic male engineer, holding a tablet, neon-lit workshop."
+    },
+    "@prop_1": {
+      "name": "Override Chip",
+      "role": "Hidden Override Chip",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana close-up of a tiny glowing microchip with red warning light."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Signal Trace",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 cinematic close\u2011up of @char_a in a high\u2011tech lab, inspecting the glowing @prop_1, neon reflections on her coat.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mia",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "The signal is bouncing through the network."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Network Map",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 wide shot of @char_b at a holographic console, data streams swirling, hint of @prop_1 reflected on screens.",
+      "dialogue_windows": [
+        {
+          "speaker": "Eli",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "I\u2019ve isolated the chip\u2019s handshake pattern."
+        }
+      ]
+    }
+  ]
+}

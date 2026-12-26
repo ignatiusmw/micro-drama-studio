@@ -1,0 +1,78 @@
+{
+  "series_title": "Signal Hijack",
+  "episode": "ep02",
+  "episode_title": "Steering Shift",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+    },
+    "@char_b": {
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+    },
+    "@prop_1": {
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Anomaly",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vivid 9:16 Veo shot, close-up on @char_b watching telemetry, @prop_1 pulsing red, high contrast.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "The link is being rerouted."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Countermeasure",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep02_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Vivid 9:16 Veo shot, dynamic angle on @char_a typing, @char_b monitoring, @prop_1 on desk, neon glow.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Deploying spectrum lock."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Thrusters engaged unexpectedly."
+        }
+      ]
+    }
+  ]
+}

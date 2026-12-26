@@ -1,75 +1,76 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Signal Hijack",
   "episode": "ep02",
-  "episode_title": "Encrypted Echoes",
+  "episode_title": "Steering Shift",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mira Patel",
-      "role": "Quantitative Risk Officer",
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
     },
     "@char_b": {
-      "name": "Ethan Shaw",
-      "role": "Chief Security Analyst",
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
     },
     "@prop_1": {
-      "name": "Quantum Token",
-      "role": "Uncrackable Hardware Token",
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Lab analysis",
+      "title": "Anomaly",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
+        "@char_b",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "9:16 dim lab, @char_a connects @prop_1 to a console, screens flicker",
+      "prompt": "Vivid 9:16 Veo shot, close-up on @char_b watching telemetry, @prop_1 pulsing red, high contrast.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0,
-          "end_sec": 4,
-          "line": "Running decryption now."
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "The link is being rerouted."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Unexpected match",
+      "title": "Countermeasure",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1"
+        "@char_b",
+        "continuity/ep02_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep02_char_a_voice.mp4"
       ],
-      "prompt": "9:16 close-up of console displaying server fingerprint, @char_a’s eyes widen",
+      "prompt": "Vivid 9:16 Veo shot, dynamic angle on @char_a typing, @char_b monitoring, @prop_1 on desk, neon glow.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 0,
-          "end_sec": 3,
-          "line": "It’s the flagship bank’s code!"
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Deploying spectrum lock."
         },
         {
-          "speaker": "@char_a",
-          "start_sec": 4,
+          "speaker": "@char_b",
+          "start_sec": 5,
           "end_sec": 7,
-          "line": "Impossible…"
+          "line": "Thrusters engaged unexpectedly."
         }
       ]
     }

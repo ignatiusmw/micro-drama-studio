@@ -1,76 +1,76 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Signal Hijack",
   "episode": "ep04",
-  "episode_title": "Locked Secrets",
+  "episode_title": "Hijack",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mira Patel",
-      "role": "Quantitative Risk Officer",
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
     },
     "@char_b": {
-      "name": "Ethan Shaw",
-      "role": "Chief Security Analyst",
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
     },
     "@prop_1": {
-      "name": "Quantum Token",
-      "role": "Uncrackable Hardware Token",
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Breakthrough",
+      "title": "Trace",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "9:16 intense lab, @char_a and @char_b pry open @prop_1, data streams cascade",
+      "prompt": "Vivid 9:16 Veo shot, @char_a in command center, @prop_1 projecting a radar map, stark lighting.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 0,
-          "end_sec": 4,
-          "line": "There’s a hidden file."
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Signal source locked."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Executive trail",
+      "title": "Live Feed",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b"
+        "@char_b",
+        "continuity/ep04_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "9:16 close-up of screen, name of senior exec highlighted, @char_a looks shocked",
+      "prompt": "Vivid 9:16 Veo shot, split-screen of @char_a and @char_b watching a grainy live feed, @prop_1 reflected, tension.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
-          "start_sec": 0,
-          "end_sec": 3,
-          "line": "It’s the CFO."
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Who's behind this?"
         },
         {
-          "speaker": "@char_b",
-          "start_sec": 4,
+          "speaker": "@char_a",
+          "start_sec": 5,
           "end_sec": 7,
-          "line": "We’re in deep."
+          "line": "Figure appears now."
         }
       ]
     }

@@ -1,0 +1,71 @@
+{
+  "series_title": "Frozen Ledger",
+  "episode": "ep09",
+  "episode_title": "Episode 9",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Kline",
+      "role": "Sovereign Debt Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira Kline, sharp-eyed analyst in winter coat."
+    },
+    "@char_b": {
+      "name": "Elias Roth",
+      "role": "Intelligence Operative",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Elias Roth, covert operative with muted scarf."
+    },
+    "@prop_1": {
+      "name": "Encrypted Tablet",
+      "role": "Classified Briefing Tablet",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a rugged tablet with glowing holo display."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Summit Ultimatum",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 dramatic confrontation, @char_a and @char_b standing on a glass balcony overlooking the Davos summit.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Kline",
+          "start_sec": 1,
+          "end_sec": 5,
+          "line": "Broadcast the ledger to the world."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Last Transmission",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 close-up, @char_a pressing send on @prop_1, digital signal uploading into the winter night.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Kline",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "The truth is out."
+        }
+      ]
+    }
+  ]
+}

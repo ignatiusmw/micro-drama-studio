@@ -1,0 +1,101 @@
+{
+  "series_title": "Cipher Conclave",
+  "premise": "A cyber liaison discovers a rogue authentication key hijacking diplomatic cables at Munich.",
+  "generated_at": "2026-12-26T18:51:55Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q1 2027 \u00b7 Munich Security",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Signal Intercept",
+      "free": true,
+      "logline": "Lena spots an anomalous packet during the tabletop.",
+      "cliffhanger": "The packet contains a self-replicating key.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Spoofed Dispatch",
+      "free": true,
+      "logline": "The key begins injecting false messages into the conference feed.",
+      "cliffhanger": "A high\u2011profile diplomat receives a fabricated order.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Containment Plan",
+      "free": true,
+      "logline": "Lena and Omar devise a trap to capture the rogue key.",
+      "cliffhanger": "The trap triggers, but the key mutates.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Escalation",
+      "free": false,
+      "logline": "The mutated key launches a denial-of-service on the conference network.",
+      "cliffhanger": "Security alarms blare as the conference descends into chaos.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Counterstrike",
+      "free": false,
+      "logline": "Lena deploys a quantum decryption burst to neutralize the key.",
+      "cliffhanger": "The burst succeeds, but leaves a hidden backdoor.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Ghost Trace",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Firewall Breach",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Decryption Trap",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Zero Hour",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Conclave Finale",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "series_title": "Cipher Conclave",
+  "episode": "ep04",
+  "episode_title": "Escalation",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Weiss",
+      "role": "Defense-Cyber Liaison",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround: Lena Weiss, sharp-eyed cyber analyst in tactical suit, holographic interface."
+    },
+    "@char_b": {
+      "name": "Dr. Omar Khalid",
+      "role": "AI Ethics Officer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround: Dr. Omar Khalid, thoughtful AI ethicist, glasses, portable tablet."
+    },
+    "@prop_1": {
+      "name": "Rogue Auth Key",
+      "role": "Malicious Autonomous Agent",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop: glowing cryptographic key, pulsing red, hovering over console."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Network Collapse",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo chaotic hall, @char_a scrambling, @prop_1 projected across screens.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "We\u2019re losing control!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Manual Override",
+      "duration_sec": 8,
+      "image_refs": [
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Veo stark view of emergency protocols, @prop_1 flickering, tension high.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "Initiate manual override now!"
+        }
+      ]
+    }
+  ]
+}

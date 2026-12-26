@@ -1,76 +1,68 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Signal Hijack",
   "episode": "ep09",
-  "episode_title": "Mirror Protocol",
+  "episode_title": "Final Override",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mara Voss",
-      "role": "Cyber-forensics salvage diver fighting to stop her total erasure",
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Mara Voss, athletic woman in her early 30s with sharp intense eyes, damp short dark bob hair, weathered matte-charcoal neoprene drysuit with glowing cyan chest-rig telemetry straps, rugged forearm dive slate, subtle scar across left eyebrow, hyper-realistic skin texture, cinematic cool key light, consistent proportions, 8k photorealistic."
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
     },
     "@char_b": {
-      "name": "Julian Vance",
-      "role": "Presumed-dead tech billionaire entangled in Project Erasure",
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on neutral dark slate gray background, front view, three-quarter view, side profile, and back view of Julian Vance, charismatic man in his mid-40s with silver temples, cold amber eyes, trimmed stubble, tailored midnight-navy waterproof trench coat over a black ribbed turtleneck, subtle metallic cybernetic suture behind left ear, leather gloves, sharp architectural lighting, hyper-realistic textures, consistent proportions, 8k photorealistic."
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
     },
     "@prop_1": {
-      "name": "The Chronos Cipher",
-      "role": "Encrypted titanium dive watch counting down to biometric erasure",
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet on dark matte studio background, macro front, side, angled top, and exploded-detail views of The Chronos Cipher: heavy brushed-titanium deep-sea dive watch fused with a glowing quantum micro-core, cracked sapphire crystal, salt corrosion in knurled bezel, projecting a razor-sharp crimson holographic countdown timer and wireframe eye-scan grid above the dial, photorealistic industrial cyber-thriller prop, dramatic rim lighting, 8k."
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Cracked Visor",
+      "title": "Manual Purge",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@prop_1"
+        "@char_a"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 poetic high-stakes shot underwater inside the rapidly darkening hull. @char_a angles @prop_1 straight against a jagged crack on her dive mask reflection, cyan telemetry sparks jumping between her forearm slate and the crimson watch core as water bubbles race past her face. Extreme macro light refractions, hypnotic pulsing red-and-cyan balance.",
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a typing furiously on a dual-screen tactical console",
       "dialogue_windows": [
         {
-          "speaker": "Mara Voss",
-          "start_sec": 0.6,
-          "end_sec": 3.8,
-          "line": "Quantum mirror only needs one living biometric match."
-        },
-        {
-          "speaker": "Mara Voss",
-          "start_sec": 4.2,
-          "end_sec": 7.5,
-          "line": "Hope you didn't wipe your own backup, Julian."
+          "speaker": "Lena Ortiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "I have to purge the root directory manually."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Hash Inversion",
+      "title": "Coordinated Push",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1",
-        "continuity/ep09_char_a_kf_001.png"
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 explosive surge shot underwater. @char_a jams her thumb onto the glowing crown of @prop_1; the spinning holographic timer snaps instantaneously from crimson to blinding electric cyan before locking back onto crimson with a new silhouette profile. Shockwave bubbles blast outward as she kicks hard toward a jagged skylight above.",
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a and @char_b working together via headset comms in split workspace",
       "dialogue_windows": [
         {
-          "speaker": "Mara Voss",
-          "start_sec": 1.2,
-          "end_sec": 6.2,
-          "line": "Rebinding target hash. Your turn to disappear."
+          "speaker": "Mateo Ruiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Do it now before the broadcast goes live!"
         }
       ]
     }

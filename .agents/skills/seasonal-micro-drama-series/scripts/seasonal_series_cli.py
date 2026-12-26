@@ -238,6 +238,9 @@ def validate_manifest(m: dict) -> list[str]:
     if len(scenes) < 2:
         errs.append("Episode must have at least 2 scenes")
     for s in scenes:
+        if not isinstance(s, dict):
+            errs.append(f"Scene entry must be object, got {type(s).__name__}")
+            continue
         sid = s.get("id", "unknown")
         for k in REQUIRED_SCENE_KEYS:
             if k not in s:
@@ -398,13 +401,19 @@ Return ONLY valid JSON with key "episodes".
         raw_id = ep.get("episode") or ep.get("id") or f"ep{idx + 1:02d}"
         ep_id = f"ep{int(raw_id):02d}" if str(raw_id).isdigit() else str(raw_id)
         ep_title = ep.get("episode_title") or ep.get("title") or f"Episode {idx + 1}"
+        raw_scenes = ep.get("scenes") or ep.get("scene_list") or ep.get("clips") or []
+        if isinstance(raw_scenes, dict):
+            raw_scenes = [
+                {"id": k, **v} if isinstance(v, dict) and "id" not in v else v
+                for k, v in raw_scenes.items()
+            ]
         manifest = {
             "series_title": part1["series_title"],
             "episode": ep_id,
             "episode_title": ep_title,
             "aspect": "9:16",
             "assets": part1["assets"],
-            "scenes": ep.get("scenes") or ep.get("scene_list") or ep.get("clips") or [],
+            "scenes": raw_scenes,
         }
         errs = validate_manifest(manifest)
         if errs:

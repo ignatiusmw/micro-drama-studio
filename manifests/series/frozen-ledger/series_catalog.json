@@ -1,0 +1,101 @@
+{
+  "series_title": "Frozen Ledger",
+  "premise": "A debt analyst uncovers a secret re\u2011peg of mineral corridors amid Davos intrigue.",
+  "generated_at": "2026-12-26T18:51:15Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q1 2027 \u00b7 Davos Summit",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Snowbound Signal",
+      "free": true,
+      "logline": "Mira spots a flickering tablet in the security hub.",
+      "cliffhanger": "The tablet's screen flashes a hidden code.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Silent Cipher",
+      "free": true,
+      "logline": "Elias intercepts Mira's find, offering cryptic help.",
+      "cliffhanger": "He reveals a rival bloc's logo etched on the tablet.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Corridor Map",
+      "free": true,
+      "logline": "The tablet projects a map of mineral corridors, hinting at a secret re\u2011peg.",
+      "cliffhanger": "A countdown timer starts, ticking down to zero.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Echoes of Power",
+      "free": false,
+      "logline": "Mira contacts a hidden source, risking exposure.",
+      "cliffhanger": "A security alarm blares as doors seal.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Lockdown Reveal",
+      "free": false,
+      "logline": "The tablet finally decrypts, exposing the secret agreement.",
+      "cliffhanger": "A shadowy figure steps into view, holding a second tablet.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Episode 6",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Episode 7",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Episode 8",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Episode 9",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Episode 10",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

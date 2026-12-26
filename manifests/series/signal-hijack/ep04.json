@@ -1,0 +1,78 @@
+{
+  "series_title": "Signal Hijack",
+  "episode": "ep04",
+  "episode_title": "Hijack",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+    },
+    "@char_b": {
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+    },
+    "@prop_1": {
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Trace",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vivid 9:16 Veo shot, @char_a in command center, @prop_1 projecting a radar map, stark lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Signal source locked."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Live Feed",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Vivid 9:16 Veo shot, split-screen of @char_a and @char_b watching a grainy live feed, @prop_1 reflected, tension.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Who's behind this?"
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Figure appears now."
+        }
+      ]
+    }
+  ]
+}

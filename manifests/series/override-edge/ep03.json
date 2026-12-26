@@ -1,0 +1,77 @@
+{
+  "series_title": "Override Edge",
+  "episode": "ep03",
+  "episode_title": "Race Against Time",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mia Torres",
+      "role": "Robotics Safety Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of a focused female engineer in a sleek lab coat, high-tech background."
+    },
+    "@char_b": {
+      "name": "Eli Grant",
+      "role": "Lead Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana portrait of a charismatic male engineer, holding a tablet, neon-lit workshop."
+    },
+    "@prop_1": {
+      "name": "Override Chip",
+      "role": "Hidden Override Chip",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana close-up of a tiny glowing microchip with red warning light."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Strategy Meeting",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "A high-tech briefing room, 9:16, @char_a and @char_b lean over holographic schematics, urgent, Veo.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "We have minutes, not hours."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "I'll reroute the power."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Prototype Activation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1",
+        "continuity/ep03_prop_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep03_prop_voice.mp4"
+      ],
+      "prompt": "The humanoid prototype on stage, lights flare, @prop_1 glows ominously, 9:16 cinematic, Veo.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 2,
+          "end_sec": 5,
+          "line": "Override engaged."
+        }
+      ]
+    }
+  ]
+}

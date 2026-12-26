@@ -1,0 +1,71 @@
+{
+  "series_title": "Frozen Ledger",
+  "episode": "ep08",
+  "episode_title": "Episode 8",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Kline",
+      "role": "Sovereign Debt Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira Kline, sharp-eyed analyst in winter coat."
+    },
+    "@char_b": {
+      "name": "Elias Roth",
+      "role": "Intelligence Operative",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Elias Roth, covert operative with muted scarf."
+    },
+    "@prop_1": {
+      "name": "Encrypted Tablet",
+      "role": "Classified Briefing Tablet",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a rugged tablet with glowing holo display."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The Re-Peg Protocol",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 macro shot, @char_a analyzing glowing data on @prop_1, intense focus, snowy window reflection.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Kline",
+          "start_sec": 1,
+          "end_sec": 5,
+          "line": "The entire sovereign debt is re-pegged."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Closing Net",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic frame, @char_b shielding @prop_1 as armed guards approach in the snow outside.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elias Roth",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "We have run out of time."
+        }
+      ]
+    }
+  ]
+}

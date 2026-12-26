@@ -1,0 +1,77 @@
+{
+  "series_title": "Frozen Ledger",
+  "episode": "ep06",
+  "episode_title": "Episode 6",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Kline",
+      "role": "Sovereign Debt Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira Kline, sharp-eyed analyst in winter coat."
+    },
+    "@char_b": {
+      "name": "Elias Roth",
+      "role": "Intelligence Operative",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Elias Roth, covert operative with muted scarf."
+    },
+    "@prop_1": {
+      "name": "Encrypted Tablet",
+      "role": "Classified Briefing Tablet",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a rugged tablet with glowing holo display."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Collateral Threat",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematography, @char_a holding @prop_1 inside a dimly lit Davos snow lodge, urgent tension, cinematic lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Kline",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "They are seizing every mineral corridor tonight."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Shadow Alliance",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 cinematic close-up, @char_b steps out of the snowstorm to warn @char_a, cold Davos night background.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elias Roth",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "You cannot outrun the ledger."
+        },
+        {
+          "speaker": "Mira Kline",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Watch me expose them."
+        }
+      ]
+    }
+  ]
+}

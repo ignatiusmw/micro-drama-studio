@@ -1,0 +1,77 @@
+{
+  "series_title": "Frozen Ledger",
+  "episode": "ep02",
+  "episode_title": "Silent Cipher",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Kline",
+      "role": "Sovereign Debt Analyst",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Mira Kline, sharp-eyed analyst in winter coat."
+    },
+    "@char_b": {
+      "name": "Elias Roth",
+      "role": "Intelligence Operative",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Elias Roth, covert operative with muted scarf."
+    },
+    "@prop_1": {
+      "name": "Encrypted Tablet",
+      "role": "Classified Briefing Tablet",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a rugged tablet with glowing holo display."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Shadow Lurker",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vivid 9:16 Veo of @char_b lurking in a dim corridor, shadows stretching.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "You shouldn't be here alone."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Confrontation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Dynamic 9:16 Veo of @char_a and @char_b confronting each other over @prop_1, tension palpable.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "I found this. It's unprotected."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "That data could shift power balances."
+        }
+      ]
+    }
+  ]
+}

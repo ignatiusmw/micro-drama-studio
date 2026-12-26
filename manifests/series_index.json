@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-26T18:31:19Z",
-  "default_slug": "quantum-bell",
+  "updated_at": "2026-12-26T18:53:55Z",
+  "default_slug": "signal-hijack",
   "series": [
+    {
+      "slug": "signal-hijack",
+      "series_title": "Signal Hijack",
+      "premise": "An RF engineer races to stop a rogue beacon from commandeering a satellite before the MWC keynote.",
+      "season_theme": "Q1 2027 \u00b7 MWC Barcelona",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:53:04Z",
+      "catalog_path": "manifests/series/signal-hijack/series_catalog.json",
+      "base_path": "manifests/series/signal-hijack",
+      "poster_path": "assets/posters/signal-hijack.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/00w4gycm7fnu71x8L24sR0E",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Q1 2027 \u00b7 MWC Barcelona"
+    },
+    {
+      "slug": "cipher-conclave",
+      "series_title": "Cipher Conclave",
+      "premise": "A cyber liaison discovers a rogue authentication key hijacking diplomatic cables at Munich.",
+      "season_theme": "Q1 2027 \u00b7 Munich Security",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:51:55Z",
+      "catalog_path": "manifests/series/cipher-conclave/series_catalog.json",
+      "base_path": "manifests/series/cipher-conclave",
+      "poster_path": "assets/posters/cipher-conclave.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/14A4gy5XJb7e3Pl4uM4sR0D",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Q1 2027 \u00b7 Munich Security"
+    },
+    {
+      "slug": "frozen-ledger",
+      "series_title": "Frozen Ledger",
+      "premise": "A debt analyst uncovers a secret re\u2011peg of mineral corridors amid Davos intrigue.",
+      "season_theme": "Q1 2027 \u00b7 Davos Summit",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:51:15Z",
+      "catalog_path": "manifests/series/frozen-ledger/series_catalog.json",
+      "base_path": "manifests/series/frozen-ledger",
+      "poster_path": "assets/posters/frozen-ledger.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/4gMdR899V2AI2Lhf9q4sR0C",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Q1 2027 \u00b7 Davos Summit"
+    },
+    {
+      "slug": "override-edge",
+      "series_title": "Override Edge",
+      "premise": "A safety lead races to stop an unlogged chip from hijacking CES's star robot.",
+      "season_theme": "Q1 2027 \u00b7 CES Las Vegas",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T18:50:49Z",
+      "catalog_path": "manifests/series/override-edge/series_catalog.json",
+      "base_path": "manifests/series/override-edge",
+      "poster_path": "assets/posters/override-edge.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/8x24gy5XJejq99FbXe4sR0B",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Q1 2027 \u00b7 CES Las Vegas"
+    },
     {
       "slug": "quantum-bell",
       "series_title": "Quantum Bell",
@@ -140,9 +200,9 @@
   ],
   "bundle": {
     "title": "All-Access Studio Season Bundle",
-    "subtitle": "Unlock all 9 vertical series (90 episodes) + upcoming weekly drops",
+    "subtitle": "Unlock all 13 vertical series (130 episodes) + upcoming weekly drops",
     "price_usd": 9.99,
-    "compare_at_usd": 44.91,
+    "compare_at_usd": 64.87,
     "stripe_link": "https://buy.stripe.com/cNi14m1Htgry71xe5m4sR0t"
   }
 }

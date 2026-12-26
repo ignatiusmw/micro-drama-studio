@@ -1,77 +1,68 @@
 {
-  "series_title": "Silent Vault",
+  "series_title": "Signal Hijack",
   "episode": "ep06",
-  "episode_title": "Hidden Ally",
+  "episode_title": "Uplink Breach",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Mira Patel",
-      "role": "Quantitative Risk Officer",
+      "name": "Lena Ortiz",
+      "role": "RF Spectrum Engineer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Mira Patel, sharp eyes, tech‑wear"
+      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
     },
     "@char_b": {
-      "name": "Ethan Shaw",
-      "role": "Chief Security Analyst",
+      "name": "Mateo Ruiz",
+      "role": "Satellite Operations Lead",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround portrait of Ethan Shaw, focused, sleek suit"
+      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
     },
     "@prop_1": {
-      "name": "Quantum Token",
-      "role": "Uncrackable Hardware Token",
+      "name": "Steering Beacon Device",
+      "role": "Unauthorized Beacon",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana close‑up of a metallic quantum token, glowing core"
+      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Panic Spread",
+      "title": "Locking the Target",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
-        "continuity/ep06_char_a_kf_001.png"
+        "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic close-up of @char_a holding @prop_1 while @char_b monitors crashing stock tickers on glass screens, neon emergency lights casting red hues.",
+      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a analyzing telemetry data while @prop_1 flashes rapidly on the lab desk, cool blue tech lighting",
       "dialogue_windows": [
         {
-          "speaker": "Mira Patel",
-          "start_sec": 0,
-          "end_sec": 4,
-          "line": "The whole portfolio is bleeding out."
-        },
-        {
-          "speaker": "Ethan Shaw",
-          "start_sec": 4,
-          "end_sec": 8,
-          "line": "They are shorting every quantum asset."
+          "speaker": "Lena Ortiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "It's trying to force a secondary uplink path."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Tracing the Source",
+      "title": "Control Room Panic",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@char_b",
-        "@prop_1"
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep06_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 shot of @char_b tracing digital data streams originating from @prop_1 as @char_a looks on with determination.",
+      "prompt": "Vertical 9:16 cinematic close-up, Nano Banana style, @char_b staring at glowing satellite telemetry monitors with intense worry",
       "dialogue_windows": [
         {
-          "speaker": "Mira Patel",
-          "start_sec": 0,
-          "end_sec": 8,
-          "line": "Trace the origin of the audit leak."
+          "speaker": "Mateo Ruiz",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "We are losing telemetry lock on sector four."
         }
       ]
     }
