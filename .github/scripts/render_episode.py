@@ -18,13 +18,16 @@ IMAGE_PROVIDER_ORDER = {
     "auto": ["huggingface", "gemini"],
     "huggingface": ["huggingface"],
     "gemini": ["gemini"],
+    "none": [],
 }
 
 TTS_PROVIDER_ORDER = {
-    "auto": ["groq", "huggingface", "gemini"],
+    "auto": ["groq", "huggingface", "gemini", "edge"],
     "groq": ["groq"],
     "huggingface": ["huggingface"],
     "gemini": ["gemini"],
+    "edge": ["edge"],
+    "none": [],
 }
 
 
@@ -174,9 +177,9 @@ def slugify(text: str) -> str:
 
 
 VOICE_MAP = {
-    "@char_a": {"groq": "tara", "gemini": "Kore"},
-    "@char_b": {"groq": "leo", "gemini": "Fenrir"},
-    "narrator": {"groq": "mia", "gemini": "Aoede"},
+    "@char_a": {"groq": "tara", "gemini": "Kore", "edge": "en-US-AriaNeural"},
+    "@char_b": {"groq": "leo", "gemini": "Fenrir", "edge": "en-US-GuyNeural"},
+    "narrator": {"groq": "mia", "gemini": "Aoede", "edge": "en-US-JennyNeural"},
 }
 
 
@@ -251,6 +254,22 @@ def generate_tts(text: str, out_audio: Path, provider_mode: str = "auto", speake
             except Exception as exc:
                 print(f"[tts] Gemini fallback for {out_audio}: {exc}", flush=True)
 
+        elif provider == "edge":
+            try:
+                mp3_tmp = out_audio.with_suffix(".mp3")
+                subprocess.run(
+                    ["edge-tts", "--voice", voice_cfg["edge"], "--text", text, "--write-media", str(mp3_tmp)],
+                    check=True,
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
+                if mp3_tmp.exists() and mp3_tmp.stat().st_size > 256:
+                    mp3_tmp.replace(out_audio)
+                    print(f"[tts] Generated {out_audio} via Edge-TTS ({voice_cfg['edge']})", flush=True)
+                    return True
+            except Exception as exc:
+                print(f"[tts] Edge-TTS fallback for {out_audio}: {exc}", flush=True)
+
     return False
 
 
@@ -285,16 +304,23 @@ def render_kenburns_scene(
         provider_mode=image_provider,
     )
     if not has_still:
-        for base_dir in (series_assets, ASSETS_DIR):
-            for fallback_name in ("char_a_sheet.png", "char_b_sheet.png", "prop_1.png"):
-                candidate = base_dir / fallback_name
-                if candidate.exists() and candidate.stat().st_size > 1024:
-                    still_path = candidate
-                    has_still = True
-                    print(f"[image] Using asset sheet fallback {candidate} for {ep_id}_{sid}", flush=True)
-                    break
-            if has_still:
-                break
+        ep_num = int(ep_id.replace("ep", "")) if ep_id.startswith("ep") else 1
+        candidates = [
+            ASSETS_DIR / "posters" / f"{series_slug}.webp" if series_slug else None,
+            series_assets / "char_a_sheet.png",
+            series_assets / "char_b_sheet.png",
+            series_assets / "prop_1.png",
+            ASSETS_DIR / "ep01_s01.png",
+            ASSETS_DIR / "ep01_s02.png",
+            ASSETS_DIR / "char_a_sheet.png",
+            ASSETS_DIR / "char_b_sheet.png",
+            ASSETS_DIR / "prop_1.png",
+        ]
+        valid = [c for c in candidates if c is not None and c.exists() and c.stat().st_size > 1024]
+        if valid:
+            still_path = valid[(ep_num + scene_idx) % len(valid)]
+            has_still = True
+            print(f"[image] Using varied fallback {still_path} for {ep_id}_{sid}", flush=True)
 
     # Generate per-window timed multi-voice TTS clips
     tts_clips: list[tuple[float, Path]] = []

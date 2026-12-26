@@ -1,5 +1,5 @@
 [Script Info]
-Title: The Sunken Zero - ep09
+Title: Quantum Breach - ep09
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
@@ -10,6 +10,6 @@ Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.60,0:00:03.80,Default,Mara Voss,0,0,0,,Quantum mirror only needs one living biometric match.
-Dialogue: 0,0:00:04.20,0:00:07.50,Default,Mara Voss,0,0,0,,Hope you didn't wipe your own backup, Julian.
-Dialogue: 0,0:00:08.70,0:00:13.70,Default,Mara Voss,0,0,0,,Rebinding target hash. Your turn to disappear.
+Dialogue: 0,0:00:01.00,0:00:03.00,Default,Dr. Maya Lin,0,0,0,,The echo mirrors the exploit pattern.
+Dialogue: 0,0:00:09.50,0:00:11.50,Default,Agent Kade,0,0,0,,We’re close, keep the ledger steady.
+Dialogue: 0,0:00:12.50,0:00:14.50,Default,Dr. Maya Lin,0,0,0,,Signal spikes—prepare for a breach.

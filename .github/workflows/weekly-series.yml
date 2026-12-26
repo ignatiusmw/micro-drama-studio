@@ -63,7 +63,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg bc
-          pip install --quiet --upgrade google-genai pillow
+          pip install --quiet --upgrade google-genai pillow edge-tts
 
       - name: Generate 10-episode seasonal series manifests & cover
         id: gen_series
