@@ -3,23 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Micro-Drama Studio — Silent Vault 3D Command Deck</title>
+  <title>Micro-Drama Studio — Spatial 9:16 Storefront &amp; 3D Production Deck</title>
   <link rel="icon" href="data:,">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <style>
     :root {
-      --bg-canvas: #070b14;
-      --bg-surface: rgba(15, 23, 42, 0.78);
+      --bg-canvas: #060913;
+      --bg-surface: rgba(15, 23, 42, 0.72);
       --bg-surface-solid: #0f172a;
-      --bg-subtle: rgba(30, 41, 59, 0.65);
-      --bg-code: rgba(2, 6, 23, 0.75);
-      --border-hairline: rgba(148, 163, 184, 0.2);
-      --border-strong: rgba(148, 163, 184, 0.35);
-      --ink-primary: #f1f5f9;
+      --bg-subtle: rgba(30, 41, 59, 0.62);
+      --bg-code: rgba(2, 6, 23, 0.78);
+      --border-hairline: rgba(148, 163, 184, 0.22);
+      --border-strong: rgba(148, 163, 184, 0.38);
+      --glass-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      --ink-primary: #f8fafc;
       --ink-secondary: #cbd5e1;
       --ink-muted: #94a3b8;
       --accent: #6366f1;
       --accent-hover: #818cf8;
-      --accent-soft: rgba(99, 102, 241, 0.16);
+      --accent-soft: rgba(99, 102, 241, 0.18);
       --cyan: #06b6d4;
       --success: #10b981;
       --success-soft: rgba(16, 185, 129, 0.14);
@@ -27,11 +30,12 @@
       --warning-soft: rgba(245, 158, 11, 0.15);
       --danger: #f87171;
       --danger-soft: rgba(248, 113, 113, 0.14);
-      --shadow-sm: 0 2px 8px rgba(2, 6, 23, 0.35);
-      --shadow-md: 0 18px 42px -12px rgba(2, 6, 23, 0.65);
+      --shadow-sm: 0 8px 24px -6px rgba(2, 6, 23, 0.45);
+      --shadow-md: 0 24px 56px -14px rgba(2, 6, 23, 0.72), 0 0 1px rgba(255, 255, 255, 0.12);
+      --shadow-float: 0 28px 64px -16px rgba(2, 6, 23, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.08);
       --radius-sm: 8px;
       --radius-md: 14px;
-      --radius-lg: 20px;
+      --radius-lg: 22px;
       --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
@@ -1197,16 +1201,30 @@
       width: min(16rem, 100%);
     }
     .store-hero {
+      position: relative;
       display: grid;
       grid-template-columns: minmax(210px, 260px) 1fr;
-      gap: 2rem;
+      gap: 2.25rem;
       align-items: center;
-      background: rgba(11, 16, 30, 0.76);
-      backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: linear-gradient(145deg, rgba(15, 23, 42, 0.82), rgba(7, 11, 22, 0.78));
+      backdrop-filter: blur(20px) saturate(140%);
+      -webkit-backdrop-filter: blur(20px) saturate(140%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: var(--radius-lg);
-      padding: 1.65rem;
-      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+      padding: 1.85rem;
+      box-shadow: var(--shadow-float), var(--glass-highlight);
+      perspective: 1200px;
+      transform-style: preserve-3d;
+      overflow: hidden;
+    }
+    .store-hero::before {
+      content: "";
+      position: absolute;
+      inset: -40% -20% auto auto;
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.22), transparent 68%);
+      pointer-events: none;
     }
     @media (max-width: 720px) {
       .store-hero {
@@ -1219,8 +1237,20 @@
       aspect-ratio: 9 / 16;
       border-radius: var(--radius-md);
       overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 26px 48px -12px rgba(2, 6, 23, 0.85), 0 0 24px rgba(6, 182, 212, 0.16);
+      transform: perspective(1000px) rotateY(-8deg) rotateX(4deg);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .store-hero:hover .store-hero-poster {
+      transform: perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(-4px);
+    }
+    @media (max-width: 720px) {
+      .store-hero-poster {
+        transform: none;
+        max-width: 260px;
+        margin: 0 auto;
+      }
     }
     .store-hero-poster img {
       width: 100%;
@@ -1288,11 +1318,13 @@
       align-items: center;
       justify-content: space-between;
       gap: 1rem;
-      padding: 1.15rem 1.4rem;
-      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(99, 102, 241, 0.14));
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 1.2rem 1.45rem;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.15), rgba(99, 102, 241, 0.16));
+      backdrop-filter: blur(16px) saturate(135%);
+      -webkit-backdrop-filter: blur(16px) saturate(135%);
+      border: 1px solid rgba(251, 191, 36, 0.36);
       border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm), var(--glass-highlight);
     }
     .bundle-title {
       margin: 0 0 0.2rem;
@@ -1324,24 +1356,84 @@
       color: #fbbf24;
       font-variant-numeric: tabular-nums;
     }
+    .store-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.85rem 1.05rem;
+      margin-bottom: 1.15rem;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      box-shadow: var(--glass-highlight);
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .filter-pill {
+      appearance: none;
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      background: rgba(30, 41, 59, 0.55);
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.36rem 0.78rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .filter-pill:hover {
+      color: var(--ink-primary);
+      border-color: rgba(148, 163, 184, 0.45);
+    }
+    .filter-pill[aria-pressed="true"] {
+      background: linear-gradient(135deg, var(--accent), var(--cyan));
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 4px 14px rgba(6, 182, 212, 0.3);
+    }
+    .store-search {
+      flex: 0 1 260px;
+      min-width: 180px;
+      padding: 0.42rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: rgba(2, 6, 23, 0.72);
+      color: var(--ink-primary);
+      font-family: inherit;
+      font-size: 0.82rem;
+    }
+    .store-search::placeholder {
+      color: var(--ink-muted);
+    }
     .catalog-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.35rem;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 1.4rem;
+      perspective: 1200px;
     }
     .movie-card {
-      background: rgba(11, 16, 30, 0.72);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(15, 23, 42, 0.74);
+      backdrop-filter: blur(16px) saturate(135%);
+      -webkit-backdrop-filter: blur(16px) saturate(135%);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md), var(--glass-highlight);
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.18s ease, border-color 0.18s ease;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease;
     }
     .movie-card:hover {
-      transform: translateY(-3px);
-      border-color: rgba(251, 191, 36, 0.45);
+      transform: translateY(-5px);
+      border-color: rgba(251, 191, 36, 0.5);
     }
     .movie-poster-wrap {
       position: relative;
@@ -1418,11 +1510,13 @@
       .photoreal-layer,
       .card,
       .movie-card,
+      .store-hero-poster,
       dialog {
         transition: none !important;
       }
       .card,
-      .movie-card {
+      .movie-card,
+      .store-hero-poster {
         transform: none !important;
       }
     }
@@ -1484,10 +1578,10 @@
 
     <div class="tabs-bar">
       <div role="tablist" aria-label="Studio workspace views">
-        <button type="button" role="tab" id="tab-storyboard" aria-controls="panel-storyboard" aria-selected="true">3D Deck &amp; Storyboard</button>
+        <button type="button" role="tab" id="tab-storefront" aria-controls="panel-storefront" aria-selected="true">Storefront (15 Series)</button>
         <button type="button" role="tab" id="tab-series-hub" aria-controls="panel-series-hub" aria-selected="false">Series Hub (Ep 1–10)</button>
+        <button type="button" role="tab" id="tab-storyboard" aria-controls="panel-storyboard" aria-selected="false">3D Deck &amp; Storyboard</button>
         <button type="button" role="tab" id="tab-studio-flow" aria-controls="panel-studio-flow" aria-selected="false">Studio Flow (4-Stage)</button>
-        <button type="button" role="tab" id="tab-storefront" aria-controls="panel-storefront" aria-selected="false">Storefront (9 Series)</button>
       </div>
       <div class="series-switcher-wrap" id="series-switcher-wrap" hidden>
         <label for="series-switcher" class="series-switcher-label">Series</label>
@@ -1496,10 +1590,10 @@
     </div>
 
     <main>
+      <div id="manifest-error" class="empty-state" hidden style="margin-bottom:1rem;"></div>
       <!-- Storyboard & 3D Command Deck Panel -->
-      <section role="tabpanel" id="panel-storyboard" aria-labelledby="tab-storyboard" tabindex="0">
+      <section role="tabpanel" id="panel-storyboard" aria-labelledby="tab-storyboard" hidden="until-found">
         <div class="panel-inner">
-          <div id="manifest-error" class="empty-state" hidden></div>
 
           <!-- Top Row: 3D Ring Stage + Animated Tension Arc -->
           <div class="deck-grid-top">
@@ -1764,15 +1858,25 @@
         </div>
       </section>
 
-      <!-- Storefront Panel (9 Series + Posters + Stripe Checkout) -->
-      <section role="tabpanel" id="panel-storefront" aria-labelledby="tab-storefront" hidden="until-found">
+      <!-- Storefront Panel (All Vertical Series + Posters + Stripe Checkout) -->
+      <section role="tabpanel" id="panel-storefront" aria-labelledby="tab-storefront" tabindex="0">
         <div class="panel-inner">
           <div id="store-hero-slot"></div>
           <div id="store-bundle-slot"></div>
           <section aria-labelledby="heading-catalog">
             <div class="section-head">
-              <h2 class="section-title" id="heading-catalog">Now Streaming — 9 Vertical Original Series</h2>
-              <p class="section-desc">Episodes 1–3 stream free. Unlock full 10-episode seasons or the All-Access Winter Bundle.</p>
+              <h2 class="section-title" id="heading-catalog">Now Streaming — 15 Vertical Original Series</h2>
+              <p class="section-desc">Episodes 1–3 stream free. Unlock full 10-episode seasons or the All-Access Season Bundle.</p>
+            </div>
+            <div class="store-toolbar">
+              <div class="filter-pills" id="store-filter-pills" role="group" aria-label="Filter series by theme">
+                <button type="button" class="filter-pill" data-filter="all" aria-pressed="true">All Series</button>
+                <button type="button" class="filter-pill" data-filter="Health" aria-pressed="false">Health Habits</button>
+                <button type="button" class="filter-pill" data-filter="Q1 2027" aria-pressed="false">Q1 2027 Summits</button>
+                <button type="button" class="filter-pill" data-filter="Current Events" aria-pressed="false">Breaking News</button>
+                <button type="button" class="filter-pill" data-filter="Seasonal" aria-pressed="false">Seasonal Thrillers</button>
+              </div>
+              <input type="search" id="store-search-input" class="store-search" placeholder="Search series or premise…" aria-label="Search vertical series">
             </div>
             <div class="catalog-grid" id="store-catalog-grid"></div>
           </section>
@@ -2009,23 +2113,57 @@
       });
     });
 
-    // --- Accessible Tabs (3 Tabs with ArrowLeft/ArrowRight) ---
+    // --- Accessible Tabs (4 Tabs with ArrowLeft/ArrowRight + Spatial Entrance) ---
     const tabs = [...document.querySelectorAll('[role="tab"]')];
     const panels = [...document.querySelectorAll('[role="tabpanel"]')];
 
+    function animatePanelEntrance(panel) {
+      if (!panel || window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof window.gsap === 'undefined') {
+        return;
+      }
+      const targets = panel.querySelectorAll('.store-hero, .bundle-strip, .glass-panel, .flow-stage-card, .movie-card, .ep-card, .card');
+      if (!targets.length) return;
+      window.gsap.killTweensOf(targets);
+      window.gsap.fromTo(
+        targets,
+        { opacity: 0, y: 24, rotateX: 4, willChange: 'transform' },
+        {
+          opacity: 1,
+          y: 0,
+          rotateX: 0,
+          duration: 0.45,
+          stagger: 0.06,
+          ease: 'power3.out',
+          clearProps: 'transform,willChange,opacity'
+        }
+      );
+    }
+
     function selectTab(targetTab, moveFocus = false) {
-      tabs.forEach((tab, idx) => {
+      let activePanel = null;
+      tabs.forEach((tab) => {
         const isSelected = tab === targetTab;
         tab.setAttribute('aria-selected', String(isSelected));
-        const panel = panels[idx];
+        const panel = document.getElementById(tab.getAttribute('aria-controls'));
+        if (!panel) return;
         if (isSelected) {
           panel.removeAttribute('hidden');
           panel.setAttribute('tabindex', '0');
+          activePanel = panel;
         } else {
           panel.setAttribute('hidden', 'until-found');
           panel.removeAttribute('tabindex');
         }
       });
+      if (activePanel) {
+        if (activePanel.id === 'panel-storyboard') {
+          requestAnimationFrame(() => {
+            draw3DRing();
+            drawTimeline();
+          });
+        }
+        animatePanelEntrance(activePanel);
+      }
       if (moveFocus) targetTab.focus();
     }
 
@@ -2045,8 +2183,11 @@
       });
     });
 
-    panels.forEach((panel, idx) => {
-      panel.addEventListener('beforematch', () => selectTab(tabs[idx]));
+    panels.forEach((panel) => {
+      panel.addEventListener('beforematch', () => {
+        const tab = document.getElementById(panel.getAttribute('aria-labelledby'));
+        if (tab) selectTab(tab);
+      });
     });
 
     // --- WebAudio API Procedural Sound Engine ---
@@ -3320,6 +3461,9 @@
       });
     }
 
+    let storeFilter = 'all';
+    let storeSearchQuery = '';
+
     function renderStorefront() {
       const heroSlot = document.getElementById('store-hero-slot');
       const bundleSlot = document.getElementById('store-bundle-slot');
@@ -3327,11 +3471,19 @@
       if (!heroSlot || !grid || !seriesIndexData || !Array.isArray(seriesIndexData.series)) return;
 
       const list = seriesIndexData.series;
+      const storeTab = document.getElementById('tab-storefront');
+      if (storeTab) storeTab.textContent = `Storefront (${list.length} Series)`;
+      const catalogHeading = document.getElementById('heading-catalog');
+      if (catalogHeading) catalogHeading.textContent = `Now Streaming — ${list.length} Vertical Original Series`;
+
       const featured = list.find((s) => s.slug === activeSeriesSlug) || list[0];
       const featuredUnlocked = isSeriesUnlocked(featured.slug);
       const featuredPrice = featured.price_usd ? `$${Number(featured.price_usd).toFixed(2)}` : '$4.99';
       const featuredPoster = sanitizeUrl(`./${featured.poster_path || 'assets/ep01_s01.png'}`, true) || './assets/ep01_s01.png';
       const featuredStripe = sanitizeStripeUrl(featured.stripe_link) || DEFAULT_STRIPE_LINK;
+      const kickerText = (featured.badge && featured.season_theme && !featured.season_theme.toLowerCase().includes(featured.badge.toLowerCase().split('·')[0].trim()))
+        ? `${featured.badge} · ${featured.season_theme}`
+        : (featured.season_theme || featured.badge || '9:16 Vertical Original');
 
       heroSlot.innerHTML = `
         <article class="store-hero">
@@ -3339,7 +3491,7 @@
             <img src="${escapeHtml(featuredPoster)}" alt="${escapeHtml(featured.series_title)} 9:16 key art">
           </div>
           <div>
-            <span class="store-kicker">${escapeHtml(featured.badge || 'Seasonal Original')} · ${escapeHtml(featured.season_theme || '9:16 Vertical')}</span>
+            <span class="store-kicker">${escapeHtml(kickerText)}</span>
             <h2 class="store-hero-title">${escapeHtml(featured.series_title)}</h2>
             <p class="store-hero-premise">${escapeHtml(featured.premise)}</p>
             <div class="store-meta-row">
@@ -3352,6 +3504,7 @@
               ${featuredUnlocked
                 ? `<span class="pill pill--ok">Full Season Unlocked</span>`
                 : `<a class="btn btn--amber" href="${escapeHtml(featuredStripe)}" rel="noopener">Unlock Season 1 — ${escapeHtml(featuredPrice)}</a>`}
+              <button type="button" class="btn btn--secondary" id="hero-hub-btn">Episodes (1–10)</button>
               <button type="button" class="btn btn--secondary" id="hero-deck-btn">Inspect 3D Deck</button>
             </div>
           </div>
@@ -3375,6 +3528,13 @@
           src
         });
       });
+      document.getElementById('hero-hub-btn')?.addEventListener('click', () => {
+        activeSeriesSlug = featured.slug;
+        activeSeriesBase = `./${featured.base_path}`;
+        loadSeriesCatalog();
+        loadManifest('ep01');
+        selectTab(document.getElementById('tab-series-hub'), true);
+      });
       document.getElementById('hero-deck-btn')?.addEventListener('click', () => {
         activeSeriesSlug = featured.slug;
         activeSeriesBase = `./${featured.base_path}`;
@@ -3394,7 +3554,7 @@
               <p class="bundle-sub">${escapeHtml(bundle.subtitle)}</p>
             </div>
             <div class="bundle-price-group">
-              <span class="price-strike">$${escapeHtml(Number(bundle.compare_at_usd || 14.97).toFixed(2))}</span>
+              <span class="price-strike">$${escapeHtml(Number(bundle.compare_at_usd || 74.85).toFixed(2))}</span>
               <span class="price-now">$${escapeHtml(Number(bundle.price_usd || 9.99).toFixed(2))}</span>
               ${allUnlocked
                 ? `<span class="pill pill--ok">All-Access Active</span>`
@@ -3404,8 +3564,28 @@
         `;
       }
 
+      const q = storeSearchQuery.trim().toLowerCase();
+      const filtered = list.filter((entry) => {
+        const themeText = `${entry.season_theme || ''} ${entry.badge || ''}`;
+        const matchesFilter = storeFilter === 'all' || (
+          storeFilter === 'Seasonal'
+            ? (themeText.includes('Seasonal') || themeText.includes('New Year') || themeText.includes('Winter') || themeText.includes('Archive'))
+            : themeText.includes(storeFilter)
+        );
+        const matchesQuery = !q || `${entry.series_title} ${entry.premise} ${themeText}`.toLowerCase().includes(q);
+        return matchesFilter && matchesQuery;
+      });
+
       grid.innerHTML = '';
-      list.forEach((entry) => {
+      if (filtered.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.textContent = 'No vertical series match that filter. Clear search or choose All Series.';
+        grid.appendChild(empty);
+        return;
+      }
+
+      filtered.forEach((entry) => {
         const unlocked = isSeriesUnlocked(entry.slug);
         const priceStr = entry.price_usd ? `$${Number(entry.price_usd).toFixed(2)}` : '$4.99';
         const posterUrl = sanitizeUrl(`./${entry.poster_path || 'assets/ep01_s01.png'}`, true) || './assets/ep01_s01.png';
@@ -3425,7 +3605,8 @@
             <p class="movie-premise">${escapeHtml(entry.premise)}</p>
             <div class="movie-actions">
               <button type="button" class="btn btn--secondary" data-watch="${escapeHtml(entry.slug)}">▶ Watch Ep 01</button>
-              <button type="button" class="btn btn--primary" data-open-hub="${escapeHtml(entry.slug)}">Inspect</button>
+              <button type="button" class="btn btn--primary" data-open-hub="${escapeHtml(entry.slug)}">Episodes</button>
+              <button type="button" class="btn btn--secondary" data-open-deck="${escapeHtml(entry.slug)}">3D Deck</button>
               ${unlocked
                 ? `<span class="pill pill--ok">Owned</span>`
                 : `<a class="btn btn--amber" href="${escapeHtml(stripeUrl)}" rel="noopener">Buy ${escapeHtml(priceStr)}</a>`}
@@ -3457,10 +3638,46 @@
           loadManifest('ep01');
           selectTab(document.getElementById('tab-series-hub'), true);
         });
+        card.querySelector('[data-open-deck]')?.addEventListener('click', () => {
+          activeSeriesSlug = entry.slug;
+          activeSeriesBase = `./${entry.base_path}`;
+          const sel = document.getElementById('series-switcher');
+          if (sel) sel.value = entry.base_path;
+          loadSeriesCatalog();
+          loadManifest('ep01');
+          selectTab(document.getElementById('tab-storyboard'), true);
+        });
         attach3DTilt(card);
         grid.appendChild(card);
       });
+
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && typeof window.gsap !== 'undefined') {
+        const cards = grid.querySelectorAll('.movie-card');
+        if (cards.length) {
+          window.gsap.fromTo(
+            cards,
+            { opacity: 0, y: 28, rotateX: 5, willChange: 'transform' },
+            { opacity: 1, y: 0, rotateX: 0, duration: 0.45, stagger: 0.08, ease: 'power3.out', clearProps: 'transform,willChange,opacity' }
+          );
+        }
+      }
     }
+
+    document.getElementById('store-filter-pills')?.addEventListener('click', (e) => {
+      const btn = e.target.closest('.filter-pill');
+      if (!btn) return;
+      playUiClick();
+      storeFilter = btn.dataset.filter || 'all';
+      document.querySelectorAll('#store-filter-pills .filter-pill').forEach((p) => {
+        p.setAttribute('aria-pressed', String(p === btn));
+      });
+      renderStorefront();
+    });
+
+    document.getElementById('store-search-input')?.addEventListener('input', (e) => {
+      storeSearchQuery = e.target.value || '';
+      renderStorefront();
+    });
 
     async function loadSeriesIndex() {
       try {
@@ -3505,6 +3722,10 @@
         const res = await fetch(`${activeSeriesBase}/series_catalog.json`);
         if (res.ok) {
           const catalog = await res.json();
+          if (catalog.series_title) {
+            const titleEl = document.getElementById('series-title');
+            if (titleEl) titleEl.textContent = `${catalog.series_title} — 3D Studio Deck`;
+          }
           if (catalog.provider_used || catalog.model_used) {
             const statusEl = document.getElementById('compute-provider-status');
             if (statusEl) {
@@ -3907,6 +4128,28 @@
       drawSeasonalFrame();
     });
 
+    function initAntigravityMotion() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || typeof window.gsap === 'undefined') {
+        return;
+      }
+      const { gsap } = window;
+      if (typeof window.ScrollTrigger !== 'undefined') {
+        gsap.registerPlugin(window.ScrollTrigger);
+        gsap.to('.backdrop-stack', {
+          yPercent: -6,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '.studio-shell',
+            start: 'top top',
+            end: 'bottom bottom',
+            scrub: true
+          }
+        });
+      }
+      const activePanel = document.querySelector('[role="tabpanel"]:not([hidden])');
+      if (activePanel) animatePanelEntrance(activePanel);
+    }
+
     populateEpisodeSelectors();
     renderFlowStage1();
     renderFlowStage2();
@@ -3921,6 +4164,7 @@
     await loadSeriesIndex();
     loadSeriesCatalog();
     loadManifest('ep01');
+    initAntigravityMotion();
   </script>
 </body>
 </html>
