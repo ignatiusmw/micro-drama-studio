@@ -170,7 +170,10 @@ def main() -> None:
         sys.exit(1)
 
     manifest = json.loads(Path(f"manifests/{ep_id}.json").read_text(encoding="utf-8"))
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+        api_key=api_key,
+        http_options={"api_version": "v1beta", "timeout": 300_000},
+    )
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     CLIPS_DIR.mkdir(parents=True, exist_ok=True)
