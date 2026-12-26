@@ -110,22 +110,32 @@ def main() -> None:
         dt = datetime.now(timezone.utc) + timedelta(hours=12 * (ep_num - 3))
         publish_at = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    catalog_path = Path("manifests/series_catalog.json")
+    repo_slug = os.environ.get("GITHUB_REPOSITORY", "ignatiusmw/micro-drama-studio")
+    release_url = f"https://github.com/{repo_slug}/releases/download/render-{ep_id}/{ep_id}_final.mp4"
+
+    def update_catalog(yt_url: str = "", pending: bool = False) -> None:
+        if not catalog_path.exists():
+            return
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        for item in catalog.get("episodes", []):
+            if item.get("episode") == ep_id:
+                item["release_url"] = release_url
+                if yt_url:
+                    item["youtube_url"] = yt_url
+                item["youtube_pending"] = pending
+        catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
+
     try:
         token = get_access_token(client_id, client_secret, refresh_token)
         yt_url = upload_video(token, video_path, title, description, publish_at)
-        print(f"Uploaded {ep_id} to YouTube Shorts: {yt_url}")
-
-        catalog_path = Path("manifests/series_catalog.json")
-        if catalog_path.exists():
-            catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
-            for item in catalog.get("episodes", []):
-                if item.get("episode") == ep_id:
-                    item["youtube_url"] = yt_url
-            catalog_path.write_text(json.dumps(catalog, indent=2) + "\n", encoding="utf-8")
+        print(f"Uploaded {ep_id} to YouTube Shorts: {yt_url}", flush=True)
+        update_catalog(yt_url=yt_url, pending=False)
     except urllib.error.HTTPError as err:
         body = err.read().decode("utf-8", errors="ignore")
         if "uploadLimitExceeded" in body or "quotaExceeded" in body:
-            print(f"YouTube upload limit reached for {ep_id}; skipping YouTube upload and continuing.", flush=True)
+            print(f"YouTube upload limit reached for {ep_id}; queued in GitHub Releases ({release_url}).", flush=True)
+            update_catalog(pending=True)
             return
         print(f"YouTube upload failed ({err.code}): {body}", file=sys.stderr)
         sys.exit(1)

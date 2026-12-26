@@ -1108,7 +1108,9 @@
         card.className = `ep-card ${accessible ? '' : 'ep-card--locked'}`;
         const ytBtn = accessible && item.youtube_url
           ? `<a class="btn btn--secondary" href="${item.youtube_url}" target="_blank" rel="noopener">Watch Short</a>`
-          : '';
+          : (accessible && item.release_url
+            ? `<a class="btn btn--secondary" href="${item.release_url}" target="_blank" rel="noopener">Watch MP4</a>`
+            : '');
         card.innerHTML = `
           <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
