@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Micro-Drama Studio — Light Spatial Workspace</title>
+  <style>
+    :root {
+      --bg-canvas: #f6f7f9;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f3f6;
+      --bg-code: #f8fafc;
+      --border-hairline: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --ink-primary: #0f172a;
+      --ink-secondary: #475569;
+      --ink-muted: #64748b;
+      --accent: #4338ca;
+      --accent-hover: #3730a3;
+      --accent-soft: #eef2ff;
+      --success: #047857;
+      --success-soft: #ecfdf5;
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 24px -6px rgba(15, 23, 42, 0.07), 0 2px 6px -2px rgba(15, 23, 42, 0.03);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background:
+        radial-gradient(circle at 12% 0%, rgba(67, 56, 202, 0.05), transparent 36%),
+        radial-gradient(circle at 88% 8%, rgba(14, 165, 233, 0.05), transparent 32%),
+        var(--bg-canvas);
+      color: var(--ink-primary);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .studio-shell {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 4rem;
+    }
+
+    /* Top Spatial Header */
+    .studio-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 1.5rem;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      margin-bottom: 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 52px;
+      border-radius: 8px;
+      background: linear-gradient(155deg, var(--accent), #0ea5e9);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      box-shadow: 0 6px 14px rgba(67, 56, 202, 0.24);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      margin: 0.1rem 0 0;
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+    }
+
+    .header-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.3rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pill--accent {
+      background: var(--accent-soft);
+      border-color: rgba(67, 56, 202, 0.2);
+      color: var(--accent);
+    }
+
+    .pill--ok {
+      background: var(--success-soft);
+      border-color: rgba(4, 120, 87, 0.22);
+      color: var(--success);
+    }
+
+    .pill--warn {
+      background: var(--danger-soft);
+      border-color: rgba(185, 28, 28, 0.22);
+      color: var(--danger);
+    }
+
+    /* Accessible Tablist */
+    .tabs-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border-hairline);
+      margin-bottom: 1.5rem;
+    }
+
+    [role="tablist"] {
+      display: flex;
+      gap: 0.25rem;
+      overflow-x: auto;
+    }
+
+    [role="tab"] {
+      position: relative;
+      appearance: none;
+      background: transparent;
+      border: 0;
+      padding: 0.75rem 1.1rem;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+      flex: none;
+      border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+      transition: color 0.15s ease, background-color 0.15s ease;
+    }
+
+    [role="tab"]:hover {
+      color: var(--ink-primary);
+      background: rgba(15, 23, 42, 0.03);
+    }
+
+    [role="tab"]:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    [role="tab"][aria-selected="true"] {
+      color: var(--accent);
+    }
+
+    [role="tab"][aria-selected="true"]::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      border-block-end: 3px solid var(--accent);
+    }
+
+    /* Tab Panels: wrapper inside panel carries layout/spacing */
+    .panel-inner {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .section-desc {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    /* Asset Cards */
+    .assets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .asset-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .tag-chip {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .asset-name {
+      margin: 0.25rem 0 0;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .asset-role {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--ink-secondary);
+    }
+
+    .asset-thumb {
+      position: relative;
+      border-radius: var(--radius-sm);
+      border: 1px dashed var(--border-strong);
+      background: var(--bg-subtle);
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      color: var(--ink-muted);
+      font-size: 0.8rem;
+      text-align: center;
+      padding: 0.5rem;
+    }
+
+    .asset-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Prompt Box & Copy Button */
+    .prompt-box {
+      position: relative;
+      background: var(--bg-code);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 2.75rem 0.75rem 0.85rem;
+    }
+
+    .prompt-text {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 0.79rem;
+      line-height: 1.5;
+      color: var(--ink-primary);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .copy {
+      position: absolute;
+      inset-block-start: 0.45rem;
+      inset-inline-end: 0.45rem;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .copy-button {
+      min-inline-size: 28px;
+      min-block-size: 28px;
+      padding: 0.25rem;
+      border-radius: 6px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .copy-button:hover {
+      border-color: var(--border-strong);
+      color: var(--ink-primary);
+    }
+
+    .copy-button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .copy-button[data-copied] {
+      border-color: rgba(4, 120, 87, 0.35);
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .copy-button[data-failed] {
+      border-color: rgba(185, 28, 28, 0.35);
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .copy-button .icon-check {
+      display: none;
+    }
+
+    .copy-button[data-copied] .icon-copy {
+      display: none;
+    }
+
+    .copy-button[data-copied] .icon-check {
+      display: block;
+    }
+
+    .tip {
+      position: absolute;
+      inset-block-end: calc(100% + 6px);
+      inset-inline-end: 0;
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      background: var(--ink-primary);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+
+    .copy-button[data-copied] + .tip,
+    .copy-button[data-failed] + .tip {
+      opacity: 1;
+    }
+
+    /* Scene Storyboard */
+    .scenes-list {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .scene-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      padding: 1.25rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .scene-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .scene-id {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+    }
+
+    .scene-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .refs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .ref-pill {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .dialogue-list {
+      display: grid;
+      gap: 0.45rem;
+      border-top: 1px solid var(--border-hairline);
+      padding-top: 0.75rem;
+    }
+
+    .dialogue-item {
+      display: grid;
+      grid-template-columns: auto auto 1fr;
+      gap: 0.6rem;
+      align-items: baseline;
+      font-size: 0.86rem;
+    }
+
+    .dialogue-time {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Continuity Keyframes */
+    .continuity-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+
+    .keyframe-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .keyframe-frame {
+      aspect-ratio: 9 / 16;
+      border-radius: var(--radius-sm);
+      border: 1px dashed var(--border-strong);
+      background: linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 0.75rem;
+      overflow: hidden;
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+    }
+
+    .keyframe-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .keyframe-label {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--ink-secondary);
+      word-break: break-all;
+    }
+
+    /* Series Hub */
+    .hub-banner {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.6rem 1.05rem;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn--primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn--primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn--secondary {
+      background: var(--bg-surface);
+      border-color: var(--border-strong);
+      color: var(--ink-primary);
+    }
+
+    .btn--secondary:hover {
+      background: var(--bg-subtle);
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .episodes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .ep-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.85rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ep-card--locked {
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      border-style: dashed;
+      border-color: var(--border-strong);
+    }
+
+    .ep-num {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .ep-title {
+      margin: 0.2rem 0 0.35rem;
+      font-size: 0.98rem;
+      font-weight: 700;
+    }
+
+    .ep-logline {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+    }
+
+    .stripe-config {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+    }
+
+    .stripe-config summary {
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--ink-secondary);
+    }
+
+    .config-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.85rem;
+    }
+
+    .config-input {
+      flex: 1 1 280px;
+      padding: 0.55rem 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--ink-primary);
+    }
+
+    .empty-state {
+      padding: 1.5rem;
+      border-radius: var(--radius-md);
+      background: var(--danger-soft);
+      border: 1px solid rgba(185, 28, 28, 0.25);
+      color: var(--danger);
+      font-size: 0.9rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="studio-shell">
+    <header class="studio-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">9:16</div>
+        <div>
+          <h1 class="brand-title" id="series-title">Micro-Drama Studio</h1>
+          <p class="brand-sub" id="episode-subtitle">Zero-build vertical storyboard &amp; continuity hub</p>
+        </div>
+      </div>
+      <div class="header-meta" id="header-meta">
+        <span class="pill pill--accent" id="aspect-badge">9:16 Vertical</span>
+        <span class="pill" id="validation-badge">Validating manifest…</span>
+      </div>
+    </header>
+
+    <div class="tabs-bar">
+      <div role="tablist" aria-label="Studio workspace views">
+        <button type="button" role="tab" id="tab-storyboard" aria-selected="true">Storyboard</button>
+        <button type="button" role="tab" id="tab-series-hub" aria-selected="false">Series Hub (Ep 1–10)</button>
+      </div>
+    </div>
+
+    <main>
+      <!-- Storyboard Panel -->
+      <section role="tabpanel" id="panel-storyboard" aria-labelledby="tab-storyboard" tabindex="0">
+        <div class="panel-inner">
+          <div id="manifest-error" class="empty-state" hidden></div>
+
+          <section aria-labelledby="heading-assets">
+            <div class="section-head">
+              <h2 class="section-title" id="heading-assets">Character &amp; Prop Asset Sheets</h2>
+              <p class="section-desc">Nano Banana multi-angle turnarounds &amp; chained prop references</p>
+            </div>
+            <div class="assets-grid" id="assets-grid"></div>
+          </section>
+
+          <section aria-labelledby="heading-scenes">
+            <div class="section-head">
+              <h2 class="section-title" id="heading-scenes">Scene Prompts &amp; Dialogue Windows</h2>
+              <p class="section-desc">9:16 Veo prompts with locked <code>@character</code> &amp; <code>@prop</code> tags</p>
+            </div>
+            <div class="scenes-list" id="scenes-list"></div>
+          </section>
+
+          <section aria-labelledby="heading-continuity">
+            <div class="section-head">
+              <h2 class="section-title" id="heading-continuity">Continuity Keyframes &amp; Voice Stems</h2>
+              <p class="section-desc">Extracted via <code>render-episode.yml</code> into <code>continuity/</code></p>
+            </div>
+            <div class="continuity-grid" id="continuity-grid"></div>
+          </section>
+        </div>
+      </section>
+
+      <!-- Series Hub Panel -->
+      <section role="tabpanel" id="panel-series-hub" aria-labelledby="tab-series-hub" hidden="until-found">
+        <div class="panel-inner">
+          <div class="hub-banner">
+            <div>
+              <h2 class="section-title" id="hub-status-title">Season 1 — Episodes 1–3 Free Preview</h2>
+              <p class="section-desc" id="hub-status-desc">Unlock Episodes 4–10 via Stripe Payment Link (persisted in localStorage).</p>
+            </div>
+            <div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;">
+              <a id="stripe-unlock-link" class="btn btn--primary" href="https://buy.stripe.com/test_micro_drama_series" rel="noopener">Unlock Full Season (Ep 4–10)</a>
+              <button type="button" id="reset-unlock-btn" class="btn btn--secondary" hidden>Lock Episodes 4–10</button>
+            </div>
+          </div>
+
+          <details class="stripe-config">
+            <summary>Configure Stripe Payment Link (redirect with <code>?session_id={CHECKOUT_SESSION_ID}</code>)</summary>
+            <div class="config-row">
+              <input type="url" id="stripe-link-input" class="config-input" aria-label="Stripe Payment Link URL" placeholder="https://buy.stripe.com/...">
+              <button type="button" id="save-stripe-link-btn" class="btn btn--secondary">Save Link</button>
+            </div>
+          </details>
+
+          <div class="episodes-grid" id="episodes-grid"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module">
+    const STORAGE_UNLOCK_KEY = 'mds_series_unlocked_v1';
+    const STORAGE_STRIPE_LINK_KEY = 'mds_stripe_payment_link_v1';
+    const DEFAULT_STRIPE_LINK = 'https://buy.stripe.com/test_micro_drama_series';
+
+    const SERIES_EPISODES = [
+      { ep: 1, title: 'The Unlisted Floor', free: true, logline: 'Elena taps an obsidian keycard and discovers Floor 44B missing from every audit.' },
+      { ep: 2, title: 'Glass Signatures', free: true, logline: 'Julian reveals Elena’s own handwriting on the 44B architectural deed.' },
+      { ep: 3, title: 'The Six-Minute Gap', free: true, logline: 'Security footage shows Elena entering 44B—three years before she joined the firm.' },
+      { ep: 4, title: 'Mirror Ledger', free: false, logline: 'Inside the hidden vault, a second set of books tracks witnesses instead of assets.' },
+      { ep: 5, title: 'Voiceprint 09', free: false, logline: 'The elevator AI refuses Elena’s clearance until Julian speaks her middle name.' },
+      { ep: 6, title: 'Carbon Copy', free: false, logline: 'A forensic ink test proves the deed was signed with a twin pen kept in Julian’s safe.' },
+      { ep: 7, title: 'The Penthouse Fire Drill', free: false, logline: 'Power drops across all 44 floors, locking Elena and Julian inside the glass atrium.' },
+      { ep: 8, title: 'Zero-Sum Alibi', free: false, logline: 'Elena’s mentor calls from the lobby—claiming Julian died in Zurich last winter.' },
+      { ep: 9, title: 'Floor 44B', free: false, logline: 'The travertine wall slides open to reveal a live broadcast studio aimed at the boardroom.' },
+      { ep: 10, title: 'Final Audit', free: false, logline: 'Elena triggers the public release, only to see Season 2’s target step out of the lift.' }
+    ];
+
+    // --- Accessible Tabs ---
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+
+    function selectTab(targetTab, moveFocus = false) {
+      tabs.forEach((tab, idx) => {
+        const isSelected = tab === targetTab;
+        tab.setAttribute('aria-selected', String(isSelected));
+        const panel = panels[idx];
+        if (isSelected) {
+          panel.removeAttribute('hidden');
+          panel.setAttribute('tabindex', '0');
+        } else {
+          panel.setAttribute('hidden', 'until-found');
+          panel.removeAttribute('tabindex');
+        }
+      });
+      if (moveFocus) targetTab.focus();
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => selectTab(tab));
+      tab.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          selectTab(tabs[(idx + 1) % tabs.length], true);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          selectTab(tabs[(idx - 1 + tabs.length) % tabs.length], true);
+        }
+      });
+    });
+
+    panels.forEach((panel, idx) => {
+      panel.addEventListener('beforematch', () => selectTab(tabs[idx]));
+    });
+
+    // --- Accessible Copy Button (Invoker Commands + Fallback) ---
+    const copyTimers = new WeakMap();
+    let lastAnnouncement = '';
+
+    function reportCopy(button, ok) {
+      const tip = button.nextElementSibling;
+      clearTimeout(copyTimers.get(button));
+      button.removeAttribute('data-copied');
+      button.removeAttribute('data-failed');
+      let message = ok ? 'Copied' : 'Copy failed';
+      if (message === lastAnnouncement) message += '\u00A0';
+      lastAnnouncement = message;
+      tip.textContent = '';
+      void button.offsetWidth;
+      button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+      requestAnimationFrame(() => { tip.textContent = message; });
+      copyTimers.set(button, setTimeout(() => {
+        button.removeAttribute('data-copied');
+        button.removeAttribute('data-failed');
+        tip.textContent = '';
+      }, 2000));
+    }
+
+    async function copyTarget(button, target) {
+      const text = target?.innerText?.trim();
+      if (!text) return;
+      try {
+        await navigator.clipboard.writeText(text);
+        reportCopy(button, true);
+      } catch {
+        reportCopy(button, false);
+      }
+    }
+
+    if ('CommandEvent' in window) {
+      document.addEventListener('command', (event) => {
+        if (event.command === '--copy') copyTarget(event.source, event.target);
+      }, true);
+    } else {
+      document.addEventListener('click', (event) => {
+        const button = event.target.closest('button[command="--copy"]');
+        if (!button) return;
+        const target = document.getElementById(button.getAttribute('commandfor'));
+        if (target) copyTarget(button, target);
+      });
+    }
+
+    function createCopyControl(targetId, label) {
+      const wrap = document.createElement('span');
+      wrap.className = 'copy';
+      wrap.innerHTML = `
+        <button type="button" class="copy-button" command="--copy" commandfor="${targetId}" aria-label="${label}">
+          <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <svg class="icon-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </button>
+        <span class="tip" role="status"></span>
+      `;
+      return wrap;
+    }
+
+    // --- Manifest Validation & Rendering ---
+    function validateManifest(data) {
+      const errors = [];
+      if (data.aspect !== '9:16') errors.push(`Expected aspect "9:16", got "${data.aspect}"`);
+      const definedAssets = new Set(Object.keys(data.assets || {}));
+      (data.scenes || []).forEach((scene) => {
+        const refs = [...(scene.image_refs || [])];
+        const promptTags = scene.prompt?.match(/@[a-zA-Z0-9_]+/g) || [];
+        [...refs, ...promptTags].forEach((ref) => {
+          if (ref.startsWith('@') && !definedAssets.has(ref)) {
+            errors.push(`Scene ${scene.id} references undefined asset ${ref}`);
+          }
+        });
+      });
+      return errors;
+    }
+
+    function renderAssets(assets) {
+      const grid = document.getElementById('assets-grid');
+      grid.innerHTML = '';
+      Object.entries(assets || {}).forEach(([key, asset], i) => {
+        const card = document.createElement('article');
+        card.className = 'card';
+        const promptId = `asset-prompt-${i}`;
+
+        const thumb = document.createElement('div');
+        thumb.className = 'asset-thumb';
+        const img = document.createElement('img');
+        img.src = `./${asset.sheet_path}`;
+        img.alt = `${asset.name} sheet`;
+        img.onerror = () => {
+          thumb.innerHTML = `<span>Sheet slot: <code>${asset.sheet_path}</code><br>Generate via Nano Banana</span>`;
+        };
+        thumb.appendChild(img);
+
+        const promptBox = document.createElement('div');
+        promptBox.className = 'prompt-box';
+        const pre = document.createElement('p');
+        pre.className = 'prompt-text';
+        pre.id = promptId;
+        pre.textContent = asset.prompt;
+        promptBox.appendChild(pre);
+        promptBox.appendChild(createCopyControl(promptId, `Copy Nano Banana prompt for ${key}`));
+
+        card.innerHTML = `
+          <div class="asset-header">
+            <div>
+              <span class="tag-chip">${key}</span>
+              <h3 class="asset-name">${asset.name}</h3>
+              <p class="asset-role">${asset.role} · ${asset.type}</p>
+            </div>
+          </div>
+        `;
+        card.appendChild(thumb);
+        card.appendChild(promptBox);
+        grid.appendChild(card);
+      });
+    }
+
+    function renderScenes(scenes) {
+      const list = document.getElementById('scenes-list');
+      list.innerHTML = '';
+      (scenes || []).forEach((scene, i) => {
+        const card = document.createElement('article');
+        card.className = 'scene-card';
+        const promptId = `scene-prompt-${i}`;
+
+        const top = document.createElement('div');
+        top.className = 'scene-top';
+        top.innerHTML = `
+          <div style="display:flex;align-items:center;gap:0.6rem;">
+            <span class="scene-id">${scene.id}</span>
+            <h3 class="scene-title">${scene.title || `Scene ${scene.id}`}</h3>
+          </div>
+          <span class="pill">${scene.duration_sec}s · 9:16</span>
+        `;
+
+        const refsRow = document.createElement('div');
+        refsRow.className = 'refs-row';
+        (scene.image_refs || []).forEach((ref) => {
+          const pill = document.createElement('span');
+          pill.className = 'ref-pill';
+          pill.textContent = `img: ${ref}`;
+          refsRow.appendChild(pill);
+        });
+        (scene.voice_refs || []).forEach((ref) => {
+          const pill = document.createElement('span');
+          pill.className = 'ref-pill';
+          pill.textContent = `voice: ${ref}`;
+          refsRow.appendChild(pill);
+        });
+
+        const promptBox = document.createElement('div');
+        promptBox.className = 'prompt-box';
+        const pre = document.createElement('p');
+        pre.className = 'prompt-text';
+        pre.id = promptId;
+        pre.textContent = scene.prompt;
+        promptBox.appendChild(pre);
+        promptBox.appendChild(createCopyControl(promptId, `Copy Veo prompt for scene ${scene.id}`));
+
+        const dialogueList = document.createElement('div');
+        dialogueList.className = 'dialogue-list';
+        (scene.dialogue_windows || []).forEach((dw) => {
+          const row = document.createElement('div');
+          row.className = 'dialogue-item';
+          row.innerHTML = `
+            <span class="dialogue-time">${dw.start_sec.toFixed(1)}s–${dw.end_sec.toFixed(1)}s</span>
+            <span class="tag-chip">${dw.speaker}</span>
+            <span>“${dw.line}”</span>
+          `;
+          dialogueList.appendChild(row);
+        });
+
+        card.appendChild(top);
+        card.appendChild(refsRow);
+        card.appendChild(promptBox);
+        if ((scene.dialogue_windows || []).length > 0) card.appendChild(dialogueList);
+        list.appendChild(card);
+      });
+    }
+
+    function renderContinuity(manifest) {
+      const grid = document.getElementById('continuity-grid');
+      grid.innerHTML = '';
+      const refs = new Set();
+      (manifest.scenes || []).forEach((s) => {
+        (s.image_refs || []).forEach((r) => { if (r.startsWith('continuity/')) refs.add(r); });
+        (s.voice_refs || []).forEach((r) => { if (r.startsWith('continuity/')) refs.add(r); });
+      });
+      if (refs.size === 0) {
+        refs.add(`continuity/${manifest.episode}_char_a_kf_001.png`);
+        refs.add(`continuity/${manifest.episode}_char_a_voice.mp4`);
+      }
+
+      refs.forEach((path) => {
+        const card = document.createElement('div');
+        card.className = 'keyframe-card';
+        const frame = document.createElement('div');
+        frame.className = 'keyframe-frame';
+
+        if (path.endsWith('.mp4')) {
+          frame.innerHTML = `<span><strong>Blank 9:16 Voice Stem</strong><br>1080×1920 black video + isolated audio</span>`;
+        } else {
+          const img = document.createElement('img');
+          img.src = `./${path}`;
+          img.alt = `Continuity keyframe ${path}`;
+          img.onerror = () => {
+            frame.innerHTML = `<span><strong>9:16 Keyframe Slot</strong><br>Run <code>extract_continuity</code> workflow</span>`;
+          };
+          frame.appendChild(img);
+        }
+
+        const label = document.createElement('div');
+        label.className = 'keyframe-label';
+        label.textContent = path;
+
+        card.appendChild(frame);
+        card.appendChild(label);
+        grid.appendChild(card);
+      });
+    }
+
+    async function loadManifest() {
+      const errorEl = document.getElementById('manifest-error');
+      const valBadge = document.getElementById('validation-badge');
+      try {
+        const res = await fetch('./manifests/ep01.json');
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        document.getElementById('series-title').textContent = data.series_title || 'Micro-Drama Studio';
+        document.getElementById('episode-subtitle').textContent =
+          `${data.episode?.toUpperCase() || 'EP01'} · ${data.episode_title || 'Storyboard'} · ${(data.scenes || []).length} scenes`;
+        document.getElementById('aspect-badge').textContent = `${data.aspect || '9:16'} Vertical`;
+
+        const errors = validateManifest(data);
+        if (errors.length === 0) {
+          valBadge.className = 'pill pill--ok';
+          valBadge.textContent = 'Manifest Validated';
+        } else {
+          valBadge.className = 'pill pill--warn';
+          valBadge.textContent = `${errors.length} Validation Issue(s)`;
+          errorEl.hidden = false;
+          errorEl.textContent = errors.join(' | ');
+        }
+
+        renderAssets(data.assets);
+        renderScenes(data.scenes);
+        renderContinuity(data);
+      } catch (err) {
+        valBadge.className = 'pill pill--warn';
+        valBadge.textContent = 'Manifest Load Error';
+        errorEl.hidden = false;
+        errorEl.textContent = `Could not load ./manifests/ep01.json (${err.message}). Serve via Cloudflare Pages or a local static server.`;
+      }
+    }
+
+    // --- Series Hub & Stripe Payment Link Gating ---
+    function syncStripeUnlock() {
+      const params = new URLSearchParams(window.location.search);
+      const sessionId = params.get('session_id');
+      if (sessionId && sessionId.trim().length > 0) {
+        localStorage.setItem(STORAGE_UNLOCK_KEY, 'true');
+        params.delete('session_id');
+        const cleanUrl = `${window.location.pathname}${params.toString() ? `?${params.toString()}` : ''}${window.location.hash}`;
+        window.history.replaceState({}, '', cleanUrl);
+      }
+    }
+
+    function renderSeriesHub() {
+      const isUnlocked = localStorage.getItem(STORAGE_UNLOCK_KEY) === 'true';
+      const configuredLink = localStorage.getItem(STORAGE_STRIPE_LINK_KEY) || DEFAULT_STRIPE_LINK;
+
+      const linkEl = document.getElementById('stripe-unlock-link');
+      const inputEl = document.getElementById('stripe-link-input');
+      const resetBtn = document.getElementById('reset-unlock-btn');
+      const statusTitle = document.getElementById('hub-status-title');
+      const statusDesc = document.getElementById('hub-status-desc');
+
+      linkEl.href = configuredLink;
+      inputEl.value = configuredLink;
+      linkEl.hidden = isUnlocked;
+      resetBtn.hidden = !isUnlocked;
+
+      if (isUnlocked) {
+        statusTitle.textContent = 'Season 1 — All 10 Episodes Unlocked';
+        statusDesc.textContent = 'Verified via Stripe Checkout session_id in app-scoped localStorage.';
+      } else {
+        statusTitle.textContent = 'Season 1 — Episodes 1–3 Free Preview';
+        statusDesc.textContent = 'Episodes 4–10 are gated behind a configurable Stripe Payment Link (?session_id={CHECKOUT_SESSION_ID}).';
+      }
+
+      const grid = document.getElementById('episodes-grid');
+      grid.innerHTML = '';
+      SERIES_EPISODES.forEach((item) => {
+        const accessible = item.free || isUnlocked;
+        const card = document.createElement('article');
+        card.className = `ep-card ${accessible ? '' : 'ep-card--locked'}`;
+        card.innerHTML = `
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+              <span class="ep-num">EPISODE ${String(item.ep).padStart(2, '0')}</span>
+              <span class="pill ${item.free ? 'pill--ok' : (accessible ? 'pill--accent' : '')}">
+                ${item.free ? 'Free Preview' : (accessible ? 'Unlocked' : 'Locked')}
+              </span>
+            </div>
+            <h3 class="ep-title">${item.title}</h3>
+            <p class="ep-logline">${accessible ? item.logline : 'Unlock Season 1 to reveal cliffhanger synopsis &amp; storyboard manifest.'}</p>
+          </div>
+          ${accessible
+            ? `<span class="ref-pill" style="align-self:flex-start;">manifests/ep${String(item.ep).padStart(2, '0')}.json</span>`
+            : `<a class="btn btn--secondary" href="${configuredLink}" rel="noopener">Unlock via Stripe</a>`}
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    document.getElementById('save-stripe-link-btn').addEventListener('click', () => {
+      const val = document.getElementById('stripe-link-input').value.trim();
+      if (val) {
+        localStorage.setItem(STORAGE_STRIPE_LINK_KEY, val);
+        renderSeriesHub();
+      }
+    });
+
+    document.getElementById('reset-unlock-btn').addEventListener('click', () => {
+      localStorage.removeItem(STORAGE_UNLOCK_KEY);
+      renderSeriesHub();
+    });
+
+    syncStripeUnlock();
+    renderSeriesHub();
+    loadManifest();
+  </script>
+</body>
+</html>

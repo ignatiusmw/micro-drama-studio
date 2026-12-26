@@ -1,0 +1,79 @@
+{
+  "series_title": "The Glass Alibi",
+  "episode": "ep01",
+  "episode_title": "The Unlisted Floor",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Elena Vance",
+      "role": "Lead Forensic Auditor",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Multi-angle 3-view character turnaround sheet (front, 3/4 profile, side) on clean light-gray studio background. Elena Vance, 31, sharp tailored ivory blazer, dark espresso hair in a sleek low knot, subtle silver watch, composed intense expression, crisp daylight studio lighting, 8k photorealistic."
+    },
+    "@char_b": {
+      "name": "Julian Mercer",
+      "role": "Penthouse Architect",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Multi-angle 3-view character turnaround sheet (front, 3/4 profile, side) on clean light-gray studio background. Julian Mercer, 36, charcoal turtleneck under a structured slate overcoat, short-cropped salt-and-pepper hair, guarded smirk, crisp daylight studio lighting, 8k photorealistic."
+    },
+    "@prop_1": {
+      "name": "Obsidian Keycard",
+      "role": "Unlisted Elevator Key",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Chained prop sheet matching @char_a studio daylight palette: matte black anodized titanium keycard with a hairline brushed-gold circuit inlay reading '44B', isolated on a clean neutral studio surface, macro product photography, shallow depth of field."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The Private Elevator",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, 35mm lens, cool daylight. Inside a minimalist glass-and-travertine penthouse lobby, @char_a steps toward a brushed-steel elevator panel and taps @prop_1 against the hidden sensor. Tight push-in on her eyes as the indicator skips floor 44 and illuminates '44B'.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1.2,
+          "end_sec": 4.4,
+          "line": "Fourteen audits, and nobody noticed an entire floor missing from the blueprint."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "The Blueprint Confrontation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 two-shot, slow lateral dolly. Elevator doors part into a sunlit architectural studio. @char_b stands beside a glass drafting table, freezing as @char_a holds up @prop_1 between them. Crisp rim light, tense silence, micro-expression shift on @char_b.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0.8,
+          "end_sec": 3.6,
+          "line": "You designed the vault, Julian. Why is my signature on the deed?"
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4.1,
+          "end_sec": 7.4,
+          "line": "Because you're the only one who forgot what happened on floor 44B."
+        }
+      ]
+    }
+  ]
+}
