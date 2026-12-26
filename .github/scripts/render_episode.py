@@ -109,7 +109,7 @@ def render_kenburns_scene(client: genai.Client, ep_id: str, scene: dict, out_mp4
     has_audio = generate_tts(client, dialogue_text, wav_path)
 
     if has_still:
-        video_in = ["-loop", "1", "-i", str(still_path)]
+        video_in = ["-i", str(still_path)]
         vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,zoompan=z='min(zoom+0.0012,1.10)':d={dur * 30}:s=1080x1920:fps=30,format=yuv420p"
     else:
         video_in = ["-f", "lavfi", "-i", f"color=c=#0f172a:s=1080x1920:r=30:d={dur}"]
@@ -125,7 +125,7 @@ def render_kenburns_scene(client: genai.Client, ep_id: str, scene: dict, out_mp4
     cmd = [
         "ffmpeg", "-y", *video_in, *audio_in,
         "-vf", vf, "-af", af,
-        "-t", str(dur), "-c:v", "libx264", "-pix_fmt", "yuv420p",
+        "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-ar", "48000", "-ac", "2",
         str(out_mp4),
     ]
@@ -172,7 +172,7 @@ def main() -> None:
     manifest = json.loads(Path(f"manifests/{ep_id}.json").read_text(encoding="utf-8"))
     client = genai.Client(
         api_key=api_key,
-        http_options={"api_version": "v1beta", "timeout": 300_000},
+        http_options={"api_version": "v1beta", "timeout": 45_000},
     )
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
