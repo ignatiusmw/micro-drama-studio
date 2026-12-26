@@ -1,35 +1,35 @@
 {
-  "series_title": "The Glass Keycard",
+  "series_title": "Glass Floor 88",
   "episode": "ep07",
-  "episode_title": "Broken Loop",
+  "episode_title": "The Victim",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Maya Vance",
-      "role": "Lead vault architect and night auditor",
+      "name": "Elena Vance",
+      "role": "Lead Forensic Appraiser",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on clean neutral slate background, photorealistic East Asian woman in her early 30s named Maya Vance, sleek shoulder-length obsidian hair tucked behind one ear revealing a minimalist silver earpiece, sharp focused dark eyes, subtle determined expression. Wearing a tailored matte-charcoal mock-neck knit top, high-waisted structured black trousers, thin platinum watch, and sleek low-heeled leather boots. Full-body front view, three-quarter view, side profile, and close-up facial expression inset, crisp architectural rim lighting, ultra-detailed fabric textures, consistent proportions, 8k cinematic concept art."
+      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Elena Vance, sharp-featured woman in her early 30s with dark chestnut hair pulled into a sleek low knot, intense observant hazel eyes, tailored matte charcoal wool blazer over an ivory silk blouse, slim dark trousers, minimalist pointed ankle boots, crisp cool rim lighting, photorealistic cinema texture, zero text or labels."
     },
     "@char_b": {
-      "name": "Julian Mercer",
-      "role": "Crisis-response executive and corporate fixer",
+      "name": "Julian Cross",
+      "role": "Reclusive Tech Billionaire",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on clean neutral slate background, photorealistic man in his late 30s named Julian Mercer, angular jawline, neatly groomed short dark brown hair with faint silver at the temples, cool calculating steel-blue eyes, composed expression. Wearing a bespoke midnight-blue wool overcoat draped over an unbuttoned crisp black silk shirt, tailored slate trousers, brushed titanium cufflinks, and polished black dress shoes. Full-body front view, three-quarter view, side profile, and close-up facial expression inset, crisp architectural rim lighting, ultra-detailed wool and silk textures, consistent proportions, 8k cinematic concept art."
+      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Julian Cross, poised man in his late 30s with short neatly swept salt-and-pepper dark hair, angular jaw, calm calculating slate-blue eyes, minimalist matte-black cashmere turtleneck, sharply tailored obsidian trousers, brushed titanium watch, cool moody rim lighting, photorealistic cinema texture, zero text or labels."
     },
     "@prop_1": {
-      "name": "The Obsidian Drive",
-      "role": "Biometric glass hardware key holding the erased master ledger",
+      "name": "The Obsidian Cipher Drive",
+      "role": "Biometric Evidence Key-Drive",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet on dark charcoal studio backdrop, photorealistic luxury tech artifact called The Obsidian Drive: a palm-sized hexagonal matte-black smoked glass hardware key with beveled brushed-titanium edges, a razor-thin internal amber LED vein pulsing along the center seam, and precision laser-etched serial code 09-V near the corner. Show top-down view, angled isometric view, edge profile showing biometric contact seam, and glowing crimson alert state inset. Razor-sharp specular reflections, subtle micro-scratches, cinematic macro lighting, 8k product design render."
+      "prompt": "Nano Banana hero prop turnaround sheet, isolated on pure matte dark graphite backdrop, multiple macro orthographic angles (top-down, isometric, edge profile, tilted close-up) of a palm-sized matte-black hexagonal titanium cipher key-drive with precision chamfered bevels, micro-machined surface grain, and a single razor-thin recessed glowing amber fiber-optic ring encircling the center, subtle amber light spill, photorealistic luxury industrial design, zero text or watermarks."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Shoulder To Shoulder",
+      "title": "Twenty Minutes Prior",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -37,42 +37,41 @@
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 Veo cinematography, symmetrical centered vertical portrait of @char_a and @char_b standing shoulder to shoulder illuminated by cool cyan glass reflections, holding @prop_1 upright between them like a prism. Slow deliberate dolly back revealing them framed within soaring geometric black steel mullions against the midnight storm.",
+      "prompt": "Vertical 9:16 top-down canted angle hovering over the slick black marble floor where @char_a kneels briefly beside @prop_1 glowing brightly against the mirror-like stone, casting concentric amber rings up across her charcoal blazer sleeve. Standing tall above in the upper half of the 9:16 frame, @char_b looks coldly straight down past her toward the glowing hexagon, stark vertical power hierarchy, crisp cinematic haze.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 1.2,
-          "end_sec": 5.6,
-          "line": "Someone locked us both inside the same frame."
+          "start_sec": 0.5,
+          "end_sec": 3.5,
+          "line": "Twenty minutes ago. That's when the ring turned hot."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4.2,
+          "end_sec": 7.1,
+          "line": "Someone signed your keycard into this floor earlier."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Amber Laser",
+      "title": "Spoofed Entry",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
         "@prop_1",
         "continuity/ep07_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep07_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 Veo cinematography, dramatic suspense macro cut: a pinpoint crimson-amber laser dot slices silently through the misty window rain and settles directly on the etched serial 09-V of @prop_1 in @char_a's palm. @char_b shifts protectively into frame, glancing past her profile toward a sleek dark hovering drone descending softly outside the streaked glass.",
+      "prompt": "Vertical 9:16 fast upward crane rise tracking @char_a snapping smoothly back to full standing height, clutching @prop_1 tightly as faint amber light reflects across the tall glass elevator doors behind her. Sweating faintly beneath low warm strip lighting, her eyes flash fiercely toward off-screen right, crisp anamorphic lens streak pulsing horizontally off the glowing beveled rim of @prop_1.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 0.4,
-          "end_sec": 3.5,
-          "line": "Don't move. There's a laser on the drive."
-        },
-        {
           "speaker": "@char_a",
-          "start_sec": 4.0,
-          "end_sec": 7.3,
-          "line": "It's not a sniper. Look past the rain."
+          "start_sec": 2.1,
+          "end_sec": 5.8,
+          "line": "Lies. I only stepped off the elevator just now."
         }
       ]
     }

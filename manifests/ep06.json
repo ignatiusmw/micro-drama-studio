@@ -1,35 +1,35 @@
 {
-  "series_title": "The Glass Keycard",
+  "series_title": "Glass Floor 88",
   "episode": "ep06",
-  "episode_title": "Hostage Signal",
+  "episode_title": "Thin Air",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Maya Vance",
-      "role": "Lead vault architect and night auditor",
+      "name": "Elena Vance",
+      "role": "Lead Forensic Appraiser",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on clean neutral slate background, photorealistic East Asian woman in her early 30s named Maya Vance, sleek shoulder-length obsidian hair tucked behind one ear revealing a minimalist silver earpiece, sharp focused dark eyes, subtle determined expression. Wearing a tailored matte-charcoal mock-neck knit top, high-waisted structured black trousers, thin platinum watch, and sleek low-heeled leather boots. Full-body front view, three-quarter view, side profile, and close-up facial expression inset, crisp architectural rim lighting, ultra-detailed fabric textures, consistent proportions, 8k cinematic concept art."
+      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Elena Vance, sharp-featured woman in her early 30s with dark chestnut hair pulled into a sleek low knot, intense observant hazel eyes, tailored matte charcoal wool blazer over an ivory silk blouse, slim dark trousers, minimalist pointed ankle boots, crisp cool rim lighting, photorealistic cinema texture, zero text or labels."
     },
     "@char_b": {
-      "name": "Julian Mercer",
-      "role": "Crisis-response executive and corporate fixer",
+      "name": "Julian Cross",
+      "role": "Reclusive Tech Billionaire",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana character turnaround sheet, vertical studio layout on clean neutral slate background, photorealistic man in his late 30s named Julian Mercer, angular jawline, neatly groomed short dark brown hair with faint silver at the temples, cool calculating steel-blue eyes, composed expression. Wearing a bespoke midnight-blue wool overcoat draped over an unbuttoned crisp black silk shirt, tailored slate trousers, brushed titanium cufflinks, and polished black dress shoes. Full-body front view, three-quarter view, side profile, and close-up facial expression inset, crisp architectural rim lighting, ultra-detailed wool and silk textures, consistent proportions, 8k cinematic concept art."
+      "prompt": "Nano Banana character turnaround sheet, vertical 9:16 composition, studio neutral slate-gray backdrop, four consistent full-body and close-up angles (front, three-quarter, side profile, back) of Julian Cross, poised man in his late 30s with short neatly swept salt-and-pepper dark hair, angular jaw, calm calculating slate-blue eyes, minimalist matte-black cashmere turtleneck, sharply tailored obsidian trousers, brushed titanium watch, cool moody rim lighting, photorealistic cinema texture, zero text or labels."
     },
     "@prop_1": {
-      "name": "The Obsidian Drive",
-      "role": "Biometric glass hardware key holding the erased master ledger",
+      "name": "The Obsidian Cipher Drive",
+      "role": "Biometric Evidence Key-Drive",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana hero prop turnaround sheet on dark charcoal studio backdrop, photorealistic luxury tech artifact called The Obsidian Drive: a palm-sized hexagonal matte-black smoked glass hardware key with beveled brushed-titanium edges, a razor-thin internal amber LED vein pulsing along the center seam, and precision laser-etched serial code 09-V near the corner. Show top-down view, angled isometric view, edge profile showing biometric contact seam, and glowing crimson alert state inset. Razor-sharp specular reflections, subtle micro-scratches, cinematic macro lighting, 8k product design render."
+      "prompt": "Nano Banana hero prop turnaround sheet, isolated on pure matte dark graphite backdrop, multiple macro orthographic angles (top-down, isometric, edge profile, tilted close-up) of a palm-sized matte-black hexagonal titanium cipher key-drive with precision chamfered bevels, micro-machined surface grain, and a single razor-thin recessed glowing amber fiber-optic ring encircling the center, subtle amber light spill, photorealistic luxury industrial design, zero text or watermarks."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Edge Of Glass",
+      "title": "Stolen Breath",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -37,41 +37,42 @@
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 Veo cinematography, kinetic push-in following @char_a driving @char_b backward toward the towering dark skyscraper window, pressing the sharp bevel of @prop_1 flush against his black silk lapel. Wet neon light ripples across their fierce expressions while rain lashes 68 stories above the blurred city grid below.",
+      "prompt": "Vertical 9:16 claustrophobic tight vertical two-shot inside the dimmed amber-lit vault corridor. Shadows dominate the tall upper frame while thin amber light pools between @char_a and @char_b standing barely a foot apart, chests rising and falling in measured tension. @char_a holds @prop_1 right between their collarbones, illuminating tiny glistening reflections on their eyes and jawlines, subtle breathing handheld sway.",
       "dialogue_windows": [
         {
+          "speaker": "@char_b",
+          "start_sec": 0.6,
+          "end_sec": 3.4,
+          "line": "Breathing fast won't stretch our oxygen reserves."
+        },
+        {
           "speaker": "@char_a",
-          "start_sec": 0.8,
-          "end_sec": 5.8,
-          "line": "You own her clinic. Keep her monitor alive right now."
+          "start_sec": 4.0,
+          "end_sec": 7.1,
+          "line": "Then stop pacing and tell me who died here."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Looped Feed",
+      "title": "The Alibi Trap",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@char_b",
+        "@prop_1",
         "continuity/ep06_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep06_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 Veo cinematography, composed close two-shot as @char_b slowly elevates his wrist, projecting a crisp miniature blue surveillance feed from his brushed titanium cuff screen between them. @char_a leans tight over the tiny glowing hallway display; her pupils tighten sharply as a faint glitch flickers across the reflected glass pane.",
+      "prompt": "Vertical 9:16 razor-sharp close-up gliding smoothly around @char_a's profile as @char_b retreats silently into soft amber bokeh behind her. @prop_1 rests lifted near @char_a's fingertips, pulsing steadily in sync with the dim ceiling emergency strips. Moisture catches her temples under moody low-angle rim light, rich obsidian blacks, tense minimalist framing emphasizing isolation.",
       "dialogue_windows": [
         {
-          "speaker": "@char_b",
-          "start_sec": 0.5,
-          "end_sec": 3.5,
-          "line": "Look at the hallway feed. She's fine."
-        },
-        {
           "speaker": "@char_a",
-          "start_sec": 4.0,
-          "end_sec": 7.4,
-          "line": "No. Watch the clock. It's looping backwards."
+          "start_sec": 2.0,
+          "end_sec": 5.9,
+          "line": "You didn't hire an appraiser. You staged an alibi."
         }
       ]
     }
