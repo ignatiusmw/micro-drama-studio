@@ -61,15 +61,27 @@ Create a complete 10-episode Season 1 micro-drama JSON object with:
 Return ONLY valid JSON. No markdown fences.
 """
 
-    payload = json.dumps({"model": "gemini-helium", "input": prompt}).encode("utf-8")
-    req = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1/interactions?key={api_key}",
-        data=payload,
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=180) as resp:
-        res_json = json.loads(resp.read().decode("utf-8"))
+    import time
+    import urllib.error
+
+    res_json = None
+    for attempt, model in enumerate(("gemini-helium", "gemini-helium", "gemini-3.5-flash-lite"), start=1):
+        payload = json.dumps({"model": model, "input": prompt}).encode("utf-8")
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1/interactions?key={api_key}",
+            data=payload,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=180) as resp:
+                res_json = json.loads(resp.read().decode("utf-8"))
+                break
+        except (urllib.error.HTTPError, TimeoutError) as exc:
+            print(f"Attempt {attempt} ({model}) failed: {exc}", flush=True)
+            if attempt == 3:
+                raise
+            time.sleep(5 * attempt)
 
     raw = ""
     for step in res_json.get("steps", []):
