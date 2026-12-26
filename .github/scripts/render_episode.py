@@ -122,19 +122,25 @@ def render_kenburns_scene(client: genai.Client, ep_id: str, scene: dict, out_mp4
         )
 
     if has_audio and wav_path.exists():
-        audio_in = ["-i", str(wav_path)]
-        af = f"apad=whole_dur={dur},atrim=0:{dur}"
+        cmd = [
+            "ffmpeg", "-y", *video_in,
+            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
+            "-i", str(wav_path),
+            "-filter_complex", f"[0:v]{vf}[v];[1:a][2:a]amix=inputs=2:duration=first:normalize=0[a]",
+            "-map", "[v]", "-map", "[a]",
+            "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-ar", "48000", "-ac", "2",
+            str(out_mp4),
+        ]
     else:
-        audio_in = ["-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}"]
-        af = "anull"
-
-    cmd = [
-        "ffmpeg", "-y", *video_in, *audio_in,
-        "-vf", vf, "-af", af,
-        "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-ar", "48000", "-ac", "2",
-        str(out_mp4),
-    ]
+        cmd = [
+            "ffmpeg", "-y", *video_in,
+            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
+            "-vf", vf,
+            "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-ar", "48000", "-ac", "2",
+            str(out_mp4),
+        ]
     run(cmd)
 
 
