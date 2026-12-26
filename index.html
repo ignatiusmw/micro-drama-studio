@@ -3,29 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Micro-Drama Studio — Light Spatial Workspace</title>
+  <title>Micro-Drama Studio — Silent Vault 3D Command Deck</title>
   <style>
     :root {
-      --bg-canvas: #f6f7f9;
-      --bg-surface: #ffffff;
-      --bg-subtle: #f1f3f6;
-      --bg-code: #f8fafc;
-      --border-hairline: #e2e8f0;
-      --border-strong: #cbd5e1;
-      --ink-primary: #0f172a;
-      --ink-secondary: #475569;
-      --ink-muted: #64748b;
-      --accent: #4338ca;
-      --accent-hover: #3730a3;
-      --accent-soft: #eef2ff;
-      --success: #047857;
-      --success-soft: #ecfdf5;
-      --warning: #b45309;
-      --warning-soft: #fffbeb;
-      --danger: #b91c1c;
-      --danger-soft: #fef2f2;
-      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 8px 24px -6px rgba(15, 23, 42, 0.07), 0 2px 6px -2px rgba(15, 23, 42, 0.03);
+      --bg-canvas: #070b14;
+      --bg-surface: rgba(15, 23, 42, 0.78);
+      --bg-surface-solid: #0f172a;
+      --bg-subtle: rgba(30, 41, 59, 0.65);
+      --bg-code: rgba(2, 6, 23, 0.75);
+      --border-hairline: rgba(148, 163, 184, 0.2);
+      --border-strong: rgba(148, 163, 184, 0.35);
+      --ink-primary: #f1f5f9;
+      --ink-secondary: #cbd5e1;
+      --ink-muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-hover: #818cf8;
+      --accent-soft: rgba(99, 102, 241, 0.16);
+      --cyan: #06b6d4;
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.15);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.14);
+      --shadow-sm: 0 2px 8px rgba(2, 6, 23, 0.35);
+      --shadow-md: 0 18px 42px -12px rgba(2, 6, 23, 0.65);
       --radius-sm: 8px;
       --radius-md: 14px;
       --radius-lg: 20px;
@@ -40,19 +42,44 @@
     body {
       margin: 0;
       font-family: var(--font-sans);
-      background:
-        radial-gradient(circle at 12% 0%, rgba(67, 56, 202, 0.05), transparent 36%),
-        radial-gradient(circle at 88% 8%, rgba(14, 165, 233, 0.05), transparent 32%),
-        var(--bg-canvas);
+      background-color: var(--bg-canvas);
       color: var(--ink-primary);
       line-height: 1.55;
+      min-height: 100vh;
       -webkit-font-smoothing: antialiased;
     }
 
+    /* Photoreal Cinematic Backdrops */
+    .backdrop-stack {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .photoreal-layer {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      transform: scale(1.04);
+      transition: opacity 0.6s ease;
+    }
+
+    .backdrop-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 16% 10%, rgba(99, 102, 241, 0.22), transparent 46%),
+        radial-gradient(circle at 84% 16%, rgba(6, 182, 212, 0.18), transparent 44%),
+        linear-gradient(180deg, rgba(7, 11, 20, 0.72) 0%, rgba(7, 11, 20, 0.86) 55%, rgba(7, 11, 20, 0.96) 100%);
+    }
+
     .studio-shell {
-      max-width: 1200px;
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 1.5rem 1.25rem 4rem;
+      padding: 1.35rem 1.15rem 4rem;
     }
 
     /* Top Spatial Header */
@@ -62,34 +89,36 @@
       align-items: center;
       justify-content: space-between;
       gap: 1rem;
-      padding: 1.15rem 1.5rem;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(12px);
+      padding: 1.05rem 1.35rem;
+      background: var(--bg-surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow-md);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.35rem;
     }
 
     .brand {
       display: flex;
       align-items: center;
       gap: 0.85rem;
+      min-width: 0;
     }
 
     .brand-mark {
-      width: 38px;
-      height: 52px;
-      border-radius: 8px;
-      background: linear-gradient(155deg, var(--accent), #0ea5e9);
+      width: 40px;
+      height: 54px;
+      border-radius: 10px;
+      background: linear-gradient(155deg, var(--accent), var(--cyan));
       color: #ffffff;
       display: grid;
       place-items: center;
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       font-weight: 700;
       letter-spacing: 0.04em;
-      box-shadow: 0 6px 14px rgba(67, 56, 202, 0.24);
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
       flex-shrink: 0;
     }
 
@@ -101,12 +130,12 @@
     }
 
     .brand-sub {
-      margin: 0.1rem 0 0;
-      font-size: 0.85rem;
+      margin: 0.12rem 0 0;
+      font-size: 0.84rem;
       color: var(--ink-secondary);
     }
 
-    .header-meta {
+    .header-controls {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -117,32 +146,107 @@
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      padding: 0.3rem 0.7rem;
+      padding: 0.28rem 0.68rem;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
       border: 1px solid var(--border-hairline);
-      background: var(--bg-surface);
+      background: var(--bg-subtle);
       color: var(--ink-secondary);
       font-variant-numeric: tabular-nums;
     }
 
     .pill--accent {
       background: var(--accent-soft);
-      border-color: rgba(67, 56, 202, 0.2);
-      color: var(--accent);
+      border-color: rgba(99, 102, 241, 0.35);
+      color: #a5b4fc;
     }
 
     .pill--ok {
       background: var(--success-soft);
-      border-color: rgba(4, 120, 87, 0.22);
-      color: var(--success);
+      border-color: rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
     }
 
     .pill--warn {
       background: var(--danger-soft);
-      border-color: rgba(185, 28, 28, 0.22);
-      color: var(--danger);
+      border-color: rgba(248, 113, 113, 0.35);
+      color: #fca5a5;
+    }
+
+    .pill--vault {
+      background: var(--warning-soft);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: #fcd34d;
+    }
+
+    .seg-group {
+      display: inline-flex;
+      padding: 0.2rem;
+      border-radius: 10px;
+      background: var(--bg-code);
+      border: 1px solid var(--border-hairline);
+      gap: 0.15rem;
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 0.35rem 0.65rem;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.48rem 0.88rem;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, opacity 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn--primary {
+      background: linear-gradient(135deg, var(--accent), #4f46e5);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35);
+    }
+
+    .btn--primary:hover {
+      opacity: 0.92;
+    }
+
+    .btn--secondary {
+      background: var(--bg-subtle);
+      color: var(--ink-primary);
+      border-color: var(--border-hairline);
+    }
+
+    .btn--secondary:hover {
+      background: rgba(51, 65, 85, 0.8);
     }
 
     /* Accessible Tablist */
@@ -151,9 +255,9 @@
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 1rem;
+      gap: 0.75rem;
       border-bottom: 1px solid var(--border-hairline);
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.4rem;
     }
 
     [role="tablist"] {
@@ -169,9 +273,9 @@
       border: 0;
       padding: 0.75rem 1.1rem;
       font-family: inherit;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       font-weight: 600;
-      color: var(--ink-secondary);
+      color: var(--ink-muted);
       cursor: pointer;
       white-space: nowrap;
       flex: none;
@@ -181,29 +285,73 @@
 
     [role="tab"]:hover {
       color: var(--ink-primary);
-      background: rgba(15, 23, 42, 0.03);
+      background: rgba(255, 255, 255, 0.04);
     }
 
     [role="tab"]:focus-visible {
-      outline: 2px solid var(--accent);
+      outline: 2px solid var(--accent-hover);
       outline-offset: -2px;
     }
 
     [role="tab"][aria-selected="true"] {
-      color: var(--accent);
+      color: #ffffff;
     }
 
     [role="tab"][aria-selected="true"]::after {
       content: "";
       position: absolute;
       inset: auto 0 0;
-      border-block-end: 3px solid var(--accent);
+      border-block-end: 3px solid var(--cyan);
     }
 
-    /* Tab Panels: wrapper inside panel carries layout/spacing */
+    /* Layout Grids */
     .panel-inner {
       display: grid;
-      gap: 2rem;
+      gap: 1.6rem;
+    }
+
+    .deck-grid-top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .deck-grid-mid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 960px) {
+      .deck-grid-top {
+        grid-template-columns: 5fr 7fr;
+      }
+      .deck-grid-mid {
+        grid-template-columns: 7fr 5fr;
+      }
+    }
+
+    .glass-panel {
+      background: var(--bg-surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      min-width: 0;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--cyan);
     }
 
     .section-head {
@@ -212,7 +360,7 @@
       align-items: baseline;
       justify-content: space-between;
       gap: 0.5rem;
-      margin-bottom: 0.9rem;
+      margin-bottom: 0.75rem;
     }
 
     .section-title {
@@ -224,193 +372,125 @@
 
     .section-desc {
       margin: 0;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--ink-muted);
     }
 
-    /* Asset Cards */
-    .assets-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 1rem;
+    /* 3D Ring Canvas Stage */
+    .stage-viewport {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-hairline);
+      background: rgba(2, 6, 23, 0.55);
     }
 
-    .card {
-      background: var(--bg-surface);
+    #ring-3d-canvas {
+      display: block;
+      width: 100%;
+      height: 270px;
+      cursor: grab;
+      touch-action: none;
+    }
+
+    #ring-3d-canvas:active {
+      cursor: grabbing;
+    }
+
+    .hud-top {
+      position: absolute;
+      top: 0.65rem;
+      left: 0.65rem;
+      pointer-events: none;
+    }
+
+    .hud-bottom {
+      position: absolute;
+      bottom: 0.65rem;
+      left: 0.65rem;
+      right: 0.65rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      pointer-events: none;
+    }
+
+    .hud-chip {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      padding: 0.25rem 0.55rem;
+      border-radius: 7px;
+      background: rgba(7, 11, 20, 0.82);
       border: 1px solid var(--border-hairline);
-      border-radius: var(--radius-md);
-      box-shadow: var(--shadow-sm);
-      padding: 1.1rem;
+      color: var(--ink-secondary);
+    }
+
+    .sliders-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    .slider-label {
       display: flex;
       flex-direction: column;
-      gap: 0.85rem;
+      gap: 0.3rem;
     }
 
-    .asset-header {
+    .slider-head {
       display: flex;
-      align-items: flex-start;
       justify-content: space-between;
-      gap: 0.75rem;
     }
 
-    .tag-chip {
-      display: inline-block;
+    .slider-head strong {
       font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 0.2rem 0.55rem;
-      border-radius: 6px;
-      background: var(--accent-soft);
-      color: var(--accent);
+      color: var(--ink-primary);
     }
 
-    .asset-name {
-      margin: 0.25rem 0 0;
-      font-size: 1rem;
-      font-weight: 700;
-    }
-
-    .asset-role {
-      margin: 0;
-      font-size: 0.82rem;
-      color: var(--ink-secondary);
-    }
-
-    .asset-thumb {
-      position: relative;
-      border-radius: var(--radius-sm);
-      border: 1px dashed var(--border-strong);
-      background: var(--bg-subtle);
-      aspect-ratio: 16 / 9;
-      overflow: hidden;
-      display: grid;
-      place-items: center;
-      color: var(--ink-muted);
-      font-size: 0.8rem;
-      text-align: center;
-      padding: 0.5rem;
-    }
-
-    .asset-thumb img {
+    input[type="range"] {
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    /* Prompt Box & Copy Button */
-    .prompt-box {
-      position: relative;
-      background: var(--bg-code);
-      border: 1px solid var(--border-hairline);
-      border-radius: var(--radius-sm);
-      padding: 0.75rem 2.75rem 0.75rem 0.85rem;
-    }
-
-    .prompt-text {
-      margin: 0;
-      font-family: var(--font-mono);
-      font-size: 0.79rem;
-      line-height: 1.5;
-      color: var(--ink-primary);
-      white-space: pre-wrap;
-      word-break: break-word;
-    }
-
-    .copy {
-      position: absolute;
-      inset-block-start: 0.45rem;
-      inset-inline-end: 0.45rem;
-      display: inline-flex;
-      align-items: center;
-    }
-
-    .copy-button {
-      min-inline-size: 28px;
-      min-block-size: 28px;
-      padding: 0.25rem;
-      border-radius: 6px;
-      border: 1px solid var(--border-hairline);
-      background: var(--bg-surface);
-      color: var(--ink-secondary);
+      accent-color: var(--cyan);
       cursor: pointer;
-      display: grid;
-      place-items: center;
-      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
     }
 
-    .copy-button:hover {
-      border-color: var(--border-strong);
-      color: var(--ink-primary);
+    /* Tension SVG Chart */
+    .chart-scroll {
+      width: 100%;
+      overflow-x: auto;
     }
 
-    .copy-button:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
-    }
-
-    .copy-button[data-copied] {
-      border-color: rgba(4, 120, 87, 0.35);
-      background: var(--success-soft);
-      color: var(--success);
-    }
-
-    .copy-button[data-failed] {
-      border-color: rgba(185, 28, 28, 0.35);
-      background: var(--danger-soft);
-      color: var(--danger);
-    }
-
-    .copy-button .icon-check {
-      display: none;
-    }
-
-    .copy-button[data-copied] .icon-copy {
-      display: none;
-    }
-
-    .copy-button[data-copied] .icon-check {
+    #tension-svg {
+      width: 100%;
+      min-width: 480px;
+      height: 210px;
       display: block;
+      overflow: visible;
     }
 
-    .tip {
-      position: absolute;
-      inset-block-end: calc(100% + 6px);
-      inset-inline-end: 0;
-      padding: 0.2rem 0.5rem;
-      border-radius: 6px;
-      background: var(--ink-primary);
-      color: #ffffff;
-      font-size: 0.72rem;
-      font-weight: 600;
-      white-space: nowrap;
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.15s ease;
+    @keyframes draw-line {
+      from { stroke-dashoffset: 1200; }
+      to { stroke-dashoffset: 0; }
     }
 
-    .copy-button[data-copied] + .tip,
-    .copy-button[data-failed] + .tip {
-      opacity: 1;
+    .arc-path-animate {
+      stroke-dasharray: 1200;
+      stroke-dashoffset: 0;
     }
 
-    /* Scene Storyboard */
-    .scenes-list {
-      display: grid;
-      gap: 1rem;
+    @media (prefers-reduced-motion: no-preference) {
+      .arc-path-animate {
+        animation: draw-line 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
     }
 
-    .scene-card {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
+    .readout-box {
       border-radius: var(--radius-md);
-      box-shadow: var(--shadow-sm);
-      padding: 1.25rem;
-      display: grid;
-      gap: 1rem;
-    }
-
-    .scene-top {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 0.85rem 1rem;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -418,19 +498,218 @@
       gap: 0.75rem;
     }
 
+    .readout-score {
+      font-family: var(--font-mono);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--cyan);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Timeline Canvas */
+    .timeline-box {
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-code);
+      padding: 0.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    #timeline-canvas {
+      display: block;
+      width: 100%;
+      height: 144px;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    /* Radial Gauges */
+    .gauges-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+
+    .gauge-card {
+      border-radius: var(--radius-md);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      padding: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    /* 3D Perspective Tilt Cards */
+    .tilt-stage {
+      perspective: 1000px;
+    }
+
+    .assets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      transform-style: preserve-3d;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(6, 182, 212, 0.45);
+    }
+
+    .tag-chip {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.18rem 0.5rem;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: #a5b4fc;
+    }
+
+    .asset-name {
+      margin: 0.25rem 0 0.1rem;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .asset-role {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .asset-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-sm);
+      background: var(--bg-code);
+      border: 1px dashed var(--border-strong);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 0.75rem;
+      color: var(--ink-muted);
+      font-size: 0.78rem;
+      overflow: hidden;
+    }
+
+    .asset-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    /* Prompt Box + Accessible Copy */
+    .prompt-box {
+      position: relative;
+      background: var(--bg-code);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 0.7rem 2.6rem 0.7rem 0.8rem;
+    }
+
+    .prompt-text {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--ink-secondary);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .copy {
+      position: absolute;
+      top: 0.45rem;
+      right: 0.45rem;
+    }
+
+    .copy-button {
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface-solid);
+      color: var(--ink-secondary);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+
+    .copy-button:hover {
+      color: #ffffff;
+      border-color: var(--cyan);
+    }
+
+    .copy-button .icon-check { display: none; }
+    .copy-button[data-copied] .icon-copy { display: none; }
+    .copy-button[data-copied] .icon-check { display: block; color: var(--success); }
+
+    .tip {
+      position: absolute;
+      right: 0;
+      top: 100%;
+      margin-top: 4px;
+      font-size: 0.75rem;
+      color: var(--success);
+      white-space: nowrap;
+    }
+
+    /* Scenes & Continuity */
+    .scenes-list {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .scene-card {
+      background: var(--bg-surface);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.1rem;
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .scene-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
     .scene-id {
       font-family: var(--font-mono);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 0.2rem 0.55rem;
+      padding: 0.2rem 0.5rem;
       border-radius: 6px;
+      background: rgba(6, 182, 212, 0.16);
+      color: #67e8f9;
     }
 
     .scene-title {
       margin: 0;
-      font-size: 1.05rem;
+      font-size: 0.98rem;
       font-weight: 700;
     }
 
@@ -445,37 +724,36 @@
       font-size: 0.75rem;
       padding: 0.2rem 0.5rem;
       border-radius: 6px;
-      background: var(--bg-subtle);
-      color: var(--ink-secondary);
+      background: var(--bg-code);
       border: 1px solid var(--border-hairline);
+      color: var(--ink-muted);
     }
 
     .dialogue-list {
       display: grid;
       gap: 0.45rem;
-      border-top: 1px solid var(--border-hairline);
-      padding-top: 0.75rem;
     }
 
     .dialogue-item {
-      display: grid;
-      grid-template-columns: auto auto 1fr;
-      gap: 0.6rem;
-      align-items: baseline;
-      font-size: 0.86rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.84rem;
+      padding: 0.45rem 0.65rem;
+      border-radius: 8px;
+      background: var(--bg-subtle);
     }
 
     .dialogue-time {
       font-family: var(--font-mono);
       font-size: 0.75rem;
-      color: var(--ink-muted);
-      font-variant-numeric: tabular-nums;
+      color: var(--cyan);
     }
 
-    /* Continuity Keyframes */
     .continuity-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 1rem;
     }
 
@@ -483,103 +761,92 @@
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-md);
-      padding: 0.75rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
+      overflow: hidden;
     }
 
     .keyframe-frame {
       aspect-ratio: 9 / 16;
-      border-radius: var(--radius-sm);
-      border: 1px dashed var(--border-strong);
-      background: linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+      max-height: 220px;
+      width: 100%;
+      background: var(--bg-code);
       display: grid;
       place-items: center;
       text-align: center;
-      padding: 0.75rem;
-      overflow: hidden;
-      color: var(--ink-muted);
+      padding: 1rem;
       font-size: 0.78rem;
+      color: var(--ink-muted);
     }
 
     .keyframe-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      display: block;
     }
 
     .keyframe-label {
+      padding: 0.6rem 0.8rem;
       font-family: var(--font-mono);
-      font-size: 0.73rem;
+      font-size: 0.75rem;
+      border-top: 1px solid var(--border-hairline);
       color: var(--ink-secondary);
       word-break: break-all;
     }
 
-    /* Series Hub */
+    /* Series Hub & Stripe */
     .hub-banner {
       background: var(--bg-surface);
+      backdrop-filter: blur(16px);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-md);
-      padding: 1.25rem;
+      padding: 1.15rem 1.25rem;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 1rem;
-      box-shadow: var(--shadow-sm);
     }
 
-    .btn {
-      appearance: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.45rem;
-      padding: 0.6rem 1.05rem;
-      border-radius: var(--radius-sm);
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      border: 1px solid transparent;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .btn--primary {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    .btn--primary:hover {
-      background: var(--accent-hover);
-    }
-
-    .btn--secondary {
+    .stripe-config {
       background: var(--bg-surface);
-      border-color: var(--border-strong);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.95rem 1.2rem;
+    }
+
+    .stripe-config summary {
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--ink-secondary);
+    }
+
+    .config-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.8rem;
+    }
+
+    .config-input {
+      flex: 1 1 260px;
+      padding: 0.55rem 0.75rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-code);
       color: var(--ink-primary);
-    }
-
-    .btn--secondary:hover {
-      background: var(--bg-subtle);
-    }
-
-    .btn:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 2px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
     }
 
     .episodes-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 1rem;
     }
 
     .ep-card {
       background: var(--bg-surface);
+      backdrop-filter: blur(16px);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-md);
       padding: 1.1rem;
@@ -591,20 +858,19 @@
     }
 
     .ep-card--locked {
-      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
       border-style: dashed;
       border-color: var(--border-strong);
     }
 
     .ep-num {
       font-family: var(--font-mono);
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--ink-muted);
     }
 
     .ep-title {
-      margin: 0.2rem 0 0.35rem;
+      margin: 0.25rem 0 0.35rem;
       font-size: 0.98rem;
       font-weight: 700;
     }
@@ -615,90 +881,288 @@
       color: var(--ink-secondary);
     }
 
-    .stripe-config {
-      background: var(--bg-surface);
-      border: 1px solid var(--border-hairline);
+    .empty-state {
+      padding: 1.15rem;
       border-radius: var(--radius-md);
-      padding: 1rem 1.25rem;
+      background: var(--danger-soft);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      color: #fca5a5;
+      font-size: 0.88rem;
     }
 
-    .stripe-config summary {
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
+    /* Native Accessible Modals (Lore & Director's Guide) */
+    dialog {
+      margin: auto;
+      width: min(92vw, 640px);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      background: var(--bg-surface-solid);
+      color: var(--ink-primary);
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.75);
+      padding: 0;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(10px) scale(0.98);
+      transition:
+        opacity 0.22s ease-out,
+        transform 0.22s ease-out,
+        display 0.22s allow-discrete,
+        overlay 0.22s allow-discrete;
+    }
+
+    dialog[open] {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    @starting-style {
+      dialog[open] {
+        opacity: 0;
+        transform: translateY(12px) scale(0.97);
+      }
+    }
+
+    dialog:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog::backdrop {
+      overflow: hidden;
+      overscroll-behavior: contain;
+      background: rgba(2, 6, 23, 0.74);
+      backdrop-filter: blur(8px);
+    }
+
+    .dialog-hero {
+      position: relative;
+      height: 145px;
+      background: url('./assets/vault_penthouse_bg.jpg') center/cover no-repeat;
+    }
+
+    .dialog-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.2) 0%, var(--bg-surface-solid) 100%);
+    }
+
+    .dialog-hero-inner {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      padding: 1rem 1.25rem;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .dialog-body {
+      padding: 1.15rem 1.25rem 1.35rem;
+      max-height: 62vh;
+      overflow-y: auto;
+      display: grid;
+      gap: 0.9rem;
+      font-size: 0.86rem;
+    }
+
+    .lore-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.75rem;
+    }
+
+    .lore-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 0.85rem;
+    }
+
+    .lore-card h2 {
+      margin: 0 0 0.35rem;
+      font-size: 0.92rem;
+    }
+
+    .lore-card p {
+      margin: 0;
+      font-size: 0.8rem;
       color: var(--ink-secondary);
     }
 
-    .config-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-top: 0.85rem;
-    }
-
-    .config-input {
-      flex: 1 1 280px;
-      padding: 0.55rem 0.75rem;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-strong);
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--ink-primary);
-    }
-
-    .empty-state {
-      padding: 1.5rem;
-      border-radius: var(--radius-md);
-      background: var(--danger-soft);
-      border: 1px solid rgba(185, 28, 28, 0.25);
-      color: var(--danger);
-      font-size: 0.9rem;
-    }
-
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
+      .photoreal-layer,
+      .card,
+      dialog {
         transition: none !important;
+      }
+      .card {
+        transform: none !important;
       }
     }
   </style>
 </head>
 <body>
+  <!-- Photoreal Cinematic Backdrop Stack -->
+  <div class="backdrop-stack" aria-hidden="true">
+    <div id="bg-penthouse" class="photoreal-layer" style="background-image: url('./assets/vault_penthouse_bg.jpg'); opacity: 0.38;"></div>
+    <div id="bg-ring" class="photoreal-layer" style="background-image: url('./assets/titanium_ring_macro.jpg'); opacity: 0;"></div>
+    <div class="backdrop-scrim"></div>
+  </div>
+
   <div class="studio-shell">
     <header class="studio-header">
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">9:16</div>
-        <div>
-          <h1 class="brand-title" id="series-title">Micro-Drama Studio</h1>
+        <div style="min-width:0;">
+          <h1 class="brand-title" id="series-title">Silent Vault — 3D Studio Deck</h1>
           <p class="brand-sub" id="episode-subtitle">Zero-build vertical storyboard &amp; continuity hub</p>
         </div>
       </div>
-      <div class="header-meta" id="header-meta">
+
+      <div class="header-controls">
         <span class="pill pill--accent" id="aspect-badge">9:16 Vertical</span>
         <span class="pill" id="validation-badge">Validating manifest…</span>
+
+        <div class="seg-group" role="group" aria-label="Photoreal backdrop selector">
+          <button type="button" class="seg-btn bg-btn" data-bg="penthouse" aria-pressed="true">Penthouse</button>
+          <button type="button" class="seg-btn bg-btn" data-bg="ring" aria-pressed="false">Ring Macro</button>
+          <button type="button" class="seg-btn bg-btn" data-bg="clean" aria-pressed="false">Clean</button>
+        </div>
+
+        <button type="button" class="btn btn--secondary" command="show-modal" commandfor="lore-dialog">🗝️ Vault Lore</button>
+        <button type="button" class="btn btn--primary" command="show-modal" commandfor="help-dialog">🎬 Director's Guide</button>
       </div>
     </header>
 
     <div class="tabs-bar">
       <div role="tablist" aria-label="Studio workspace views">
-        <button type="button" role="tab" id="tab-storyboard" aria-selected="true">Storyboard</button>
+        <button type="button" role="tab" id="tab-storyboard" aria-selected="true">3D Deck &amp; Storyboard</button>
         <button type="button" role="tab" id="tab-series-hub" aria-selected="false">Series Hub (Ep 1–10)</button>
       </div>
     </div>
 
     <main>
-      <!-- Storyboard Panel -->
+      <!-- Storyboard & 3D Command Deck Panel -->
       <section role="tabpanel" id="panel-storyboard" aria-labelledby="tab-storyboard" tabindex="0">
         <div class="panel-inner">
           <div id="manifest-error" class="empty-state" hidden></div>
 
+          <!-- Top Row: 3D Ring Stage + Animated Tension Arc -->
+          <div class="deck-grid-top">
+            <section class="glass-panel" aria-labelledby="stage-3d-heading">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.5rem;">
+                <div>
+                  <span class="eyebrow">@prop_1 · 3D Artifact Inspector</span>
+                  <h2 class="section-title" id="stage-3d-heading" style="margin-top:0.2rem;">Titanium Biometric Ring</h2>
+                  <p class="section-desc">Drag to orbit in 3D · Click ring to pulse silent alarm</p>
+                </div>
+                <button type="button" id="toggle-orbit-btn" class="btn btn--secondary" style="padding:0.35rem 0.65rem;font-size:0.75rem;">Pause Orbit</button>
+              </div>
+
+              <div class="stage-viewport">
+                <canvas id="ring-3d-canvas" aria-label="Interactive 3D Titanium Biometric Ring and 9:16 camera frustum"></canvas>
+                <div class="hud-top">
+                  <span class="hud-chip">1080×1920 Frustum</span>
+                </div>
+                <div class="hud-bottom">
+                  <span id="ring-telemetry" class="hud-chip">GLYPH SYNC: NOMINAL</span>
+                  <button type="button" id="pulse-alarm-btn" class="btn btn--primary" style="pointer-events:auto;padding:0.3rem 0.65rem;font-size:0.75rem;">Pulse Ring</button>
+                </div>
+              </div>
+
+              <div class="sliders-row">
+                <label class="slider-label">
+                  <span class="slider-head"><span>Glyph Glow</span><strong id="glow-val">75%</strong></span>
+                  <input id="glow-slider" type="range" min="10" max="100" value="75">
+                </label>
+                <label class="slider-label">
+                  <span class="slider-head"><span>Orbit Speed</span><strong id="speed-val">1.0×</strong></span>
+                  <input id="speed-slider" type="range" min="0" max="25" value="10">
+                </label>
+              </div>
+            </section>
+
+            <section class="glass-panel" aria-labelledby="arc-chart-heading">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:0.5rem;">
+                <div>
+                  <span class="eyebrow">Stage 1 · Story Arc Telemetry</span>
+                  <h2 class="section-title" id="arc-chart-heading" style="margin-top:0.2rem;">Season 1 Tension &amp; Cliffhanger Curve</h2>
+                  <p class="section-desc">Click any episode node to inspect logline, cliffhanger &amp; gate status</p>
+                </div>
+                <div style="display:flex;gap:0.4rem;">
+                  <span class="pill pill--ok">Ep 1–3 Free</span>
+                  <span class="pill pill--vault">Ep 4–10 Vault</span>
+                </div>
+              </div>
+
+              <div class="chart-scroll">
+                <svg id="tension-svg" viewBox="0 0 680 215" role="img" aria-label="10-episode dramatic tension line chart"></svg>
+              </div>
+
+              <div class="readout-box">
+                <div style="min-width:0;flex:1 1 260px;">
+                  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.45rem;margin-bottom:0.25rem;">
+                    <span id="readout-ep" class="tag-chip">EP01</span>
+                    <strong id="readout-title" style="font-size:0.92rem;">The Ring Arrives</strong>
+                    <span id="readout-badge" class="pill pill--ok">Free Hook</span>
+                  </div>
+                  <p id="readout-logline" class="section-desc" style="color:var(--ink-secondary);margin-bottom:0.2rem;"></p>
+                  <p class="section-desc"><strong style="color:var(--warning);">Cliffhanger:</strong> <span id="readout-cliffhanger" style="color:var(--ink-primary);"></span></p>
+                </div>
+                <div style="text-align:right;">
+                  <div class="section-desc">Tension Index</div>
+                  <div id="readout-score" class="readout-score">68/100</div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Mid Row: Interactive Timeline + Production Readiness Gauges -->
+          <div class="deck-grid-mid">
+            <section class="glass-panel" aria-labelledby="timeline-heading">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+                <div>
+                  <span class="eyebrow">Stage 3 · Veo 9:16 Sequencer</span>
+                  <h2 class="section-title" id="timeline-heading" style="margin-top:0.2rem;">Scene Pacing &amp; Dialogue Windows</h2>
+                </div>
+                <div style="display:flex;align-items:center;gap:0.5rem;">
+                  <button type="button" id="play-timeline-btn" class="btn btn--primary" style="padding:0.38rem 0.75rem;font-size:0.76rem;">Play Preview</button>
+                  <span id="timeline-clock" class="hud-chip">02.0s / 16.0s</span>
+                </div>
+              </div>
+
+              <div class="timeline-box">
+                <canvas id="timeline-canvas" aria-label="Interactive scene timeline and dialogue waveform"></canvas>
+                <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.4rem;font-size:0.78rem;color:var(--ink-muted);">
+                  <span id="active-dialogue-line" style="color:var(--ink-primary);font-weight:500;">Click timeline or press Play Preview to scrub.</span>
+                  <span id="timeline-scenes-summary" style="font-family:var(--font-mono);">s01 (8s) + s02 (8s)</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="glass-panel" aria-labelledby="gauges-heading">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
+                <div>
+                  <span class="eyebrow">Stage 4 · Pre-Commit &amp; CI</span>
+                  <h2 class="section-title" id="gauges-heading" style="margin-top:0.2rem;">Production Readiness</h2>
+                </div>
+                <button type="button" id="toggle-scope-btn" class="btn btn--secondary" style="padding:0.35rem 0.65rem;font-size:0.75rem;">Scope: Ep 01–07</button>
+              </div>
+              <div id="gauges-grid" class="gauges-grid"></div>
+            </section>
+          </div>
+
+          <!-- Asset Sheets -->
           <section aria-labelledby="heading-assets">
             <div class="section-head">
               <h2 class="section-title" id="heading-assets">Character &amp; Prop Asset Sheets</h2>
-              <p class="section-desc">Nano Banana multi-angle turnarounds &amp; chained prop references</p>
+              <p class="section-desc">Nano Banana multi-angle turnarounds &amp; chained prop references (hover for 3D depth)</p>
             </div>
-            <div class="assets-grid" id="assets-grid"></div>
+            <div class="assets-grid tilt-stage" id="assets-grid"></div>
           </section>
 
+          <!-- Scene Prompts -->
           <section aria-labelledby="heading-scenes">
             <div class="section-head">
               <h2 class="section-title" id="heading-scenes">Scene Prompts &amp; Dialogue Windows</h2>
@@ -707,6 +1171,7 @@
             <div class="scenes-list" id="scenes-list"></div>
           </section>
 
+          <!-- Continuity -->
           <section aria-labelledby="heading-continuity">
             <div class="section-head">
               <h2 class="section-title" id="heading-continuity">Continuity Keyframes &amp; Voice Stems</h2>
@@ -715,12 +1180,13 @@
             <div class="continuity-grid" id="continuity-grid"></div>
           </section>
 
+          <!-- Compute Stack -->
           <section aria-labelledby="heading-compute">
             <div class="section-head">
               <h2 class="section-title" id="heading-compute">Inference &amp; Compute Stack</h2>
               <p class="section-desc">Multi-provider fallback: Groq Free → Hugging Face Free → Gemini, plus Colab GPU rendering</p>
             </div>
-            <div class="hub-banner" style="margin-bottom:0;">
+            <div class="hub-banner">
               <div>
                 <h3 class="ep-title" id="compute-provider-status" style="margin:0 0 0.25rem;">Active LLM: Auto (Groq → HF → Gemini)</h3>
                 <p class="section-desc" id="compute-provider-detail">Images: HF FLUX.1-schnell / Gemini · Video: FFmpeg Ken Burns / Colab GPU (LTX-Video) / Omni Flash</p>
@@ -761,23 +1227,111 @@
     </main>
   </div>
 
+  <!-- Native Accessible Modal 1: Entertaining Lore Dossier -->
+  <dialog id="lore-dialog" closedby="any" aria-labelledby="lore-title">
+    <div class="dialog-hero">
+      <div class="dialog-hero-inner">
+        <div>
+          <span class="eyebrow">Classified Production Bible</span>
+          <h1 id="lore-title" style="margin:0.15rem 0 0;font-size:1.15rem;">Silent Vault — Lore &amp; Dossiers</h1>
+        </div>
+        <form method="dialog">
+          <button value="close" autofocus class="btn btn--secondary">Close</button>
+        </form>
+      </div>
+    </div>
+    <div class="dialog-body">
+      <p style="margin:0;color:var(--ink-secondary);">
+        Welcome to the 44th floor. Every frame of <strong style="color:var(--ink-primary);">Silent Vault</strong> is shot in razor-sharp 9:16 verticality—because conspiracies look taller when you can't see what's lurking to the left or right.
+      </p>
+      <div class="lore-grid">
+        <div class="lore-card">
+          <h2>Maya Chen (@char_a)</h2>
+          <p>Ex-incident responder who found a titanium ring in her mailbox. Rule #1: never put unidentified hardware on your finger. She did it anyway. Classic Episode 1 energy.</p>
+        </div>
+        <div class="lore-card">
+          <h2>Lucas Reed (@char_b)</h2>
+          <p>Sells museum-grade forged provenance by day, guards a penthouse vault by night. Claims the ring is his. Also claims his tuxedo is "bullet-resistant."</p>
+        </div>
+      </div>
+      <div class="lore-card" style="border-color:rgba(99,102,241,0.4);background:var(--accent-soft);">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.4rem;">
+          <strong style="color:#a5b4fc;">🔒 Intercepted Ring Telemetry (Spoilers!)</strong>
+          <button type="button" id="decrypt-lore-btn" class="btn btn--primary" style="padding:0.25rem 0.6rem;font-size:0.75rem;">Decrypt Note</button>
+        </div>
+        <p id="encrypted-lore-text" style="font-family:var(--font-mono);font-size:0.76rem;color:var(--ink-secondary);">
+          0x4B 0x45 0x59 :: [ENCRYPTED — CLICK DECRYPT TO REVEAL EPISODE 7 TWIST]
+        </p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native Accessible Modal 2: Director's Field Guide (Help) -->
+  <dialog id="help-dialog" closedby="any" aria-labelledby="help-title">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.75rem;padding:1.1rem 1.25rem;border-bottom:1px solid var(--border-hairline);">
+      <div>
+        <span class="eyebrow">Zero-Build Survival Manual</span>
+        <h1 id="help-title" style="margin:0.15rem 0 0;font-size:1.15rem;">Director's Field Guide</h1>
+      </div>
+      <form method="dialog">
+        <button value="close" autofocus class="btn btn--secondary">Got It</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <div class="lore-card">
+        <h2>1. Story Arc (10 Episodes, Zero Filler)</h2>
+        <p>Episodes 1–3 hook the viewer for free. Episodes 4–9 resolve the prior cliffhanger in under 5 seconds and immediately drop a worse problem on Maya's head.</p>
+      </div>
+      <div class="lore-card">
+        <h2>2. Nano Banana Asset Sheets</h2>
+        <p>Lock <code>@char_a</code>, <code>@char_b</code>, and <code>@prop_1</code> before rolling cameras. Otherwise Maya's jacket changes color mid-elevator ride and continuity nerds riot.</p>
+      </div>
+      <div class="lore-card">
+        <h2>3. Veo 9:16 Prompts &amp; Voice Stems</h2>
+        <p>Every manifest MUST stay strictly <code>"9:16"</code>. Blank-video <code>.mp4</code> stems in <code>continuity/</code> keep Lucas sounding like Lucas even when vault alarms blare.</p>
+      </div>
+      <div class="lore-card">
+        <h2>4. Controls Cheat-Sheet</h2>
+        <p><strong>3D Ring:</strong> Drag to orbit, click <em>Pulse Ring</em> to trigger the silent alarm. <strong>Tension Chart:</strong> Click any episode node. <strong>Timeline:</strong> Click or press <em>Play Preview</em> to scrub dialogue.</p>
+      </div>
+    </div>
+  </dialog>
+
   <script type="module">
     const STORAGE_UNLOCK_KEY = 'mds_series_unlocked_v1';
     const STORAGE_STRIPE_LINK_KEY = 'mds_stripe_payment_link_v1';
     const DEFAULT_STRIPE_LINK = 'https://buy.stripe.com/bJe3cuadZgrybhNaTa4sR0q';
 
     const SERIES_EPISODES = [
-      { ep: 1, title: 'The Unlisted Floor', free: true, logline: 'Elena taps an obsidian keycard and discovers Floor 44B missing from every audit.' },
-      { ep: 2, title: 'Glass Signatures', free: true, logline: 'Julian reveals Elena’s own handwriting on the 44B architectural deed.' },
-      { ep: 3, title: 'The Six-Minute Gap', free: true, logline: 'Security footage shows Elena entering 44B—three years before she joined the firm.' },
-      { ep: 4, title: 'Mirror Ledger', free: false, logline: 'Inside the hidden vault, a second set of books tracks witnesses instead of assets.' },
-      { ep: 5, title: 'Voiceprint 09', free: false, logline: 'The elevator AI refuses Elena’s clearance until Julian speaks her middle name.' },
-      { ep: 6, title: 'Carbon Copy', free: false, logline: 'A forensic ink test proves the deed was signed with a twin pen kept in Julian’s safe.' },
-      { ep: 7, title: 'The Penthouse Fire Drill', free: false, logline: 'Power drops across all 44 floors, locking Elena and Julian inside the glass atrium.' },
-      { ep: 8, title: 'Zero-Sum Alibi', free: false, logline: 'Elena’s mentor calls from the lobby—claiming Julian died in Zurich last winter.' },
-      { ep: 9, title: 'Floor 44B', free: false, logline: 'The travertine wall slides open to reveal a live broadcast studio aimed at the boardroom.' },
-      { ep: 10, title: 'Final Audit', free: false, logline: 'Elena triggers the public release, only to see Season 2’s target step out of the lift.' }
+      { ep: 1, title: 'The Ring Arrives', free: true, tension: 68, logline: 'Maya receives a mysterious ring that triggers a silent alarm in the tower.', cliffhanger: 'The lobby lights flicker as a hidden door slides open.' },
+      { ep: 2, title: 'Encrypted Echoes', free: true, tension: 74, logline: 'Maya decodes a pulse hidden in the ring, revealing an auction schedule.', cliffhanger: 'A security drone hovers, scanning the pair.' },
+      { ep: 3, title: 'Midnight Auction', free: true, tension: 86, logline: 'The duo infiltrates the exclusive rooftop auction, where the ring is the key.', cliffhanger: 'The vault door begins to seal shut.' },
+      { ep: 4, title: 'Locked Secrets', free: false, tension: 82, logline: 'Inside the vault, Maya discovers a data drive that could expose the city’s elite.', cliffhanger: 'Alarms blare as security seals the entrance.' },
+      { ep: 5, title: 'Echo Chamber', free: false, tension: 88, logline: 'Maya uses the ring to hack the vault’s intercom, creating a diversion.', cliffhanger: 'A masked figure appears on the surveillance feed.' },
+      { ep: 6, title: 'Hidden Ally', free: false, tension: 84, logline: 'A mysterious insider contacts Maya, offering a way out for a price.', cliffhanger: 'The insider demands the drive in exchange for the code.' },
+      { ep: 7, title: 'Code Exchange', free: false, tension: 93, logline: 'Maya trades the data drive for the deactivation code, risking exposure.', cliffhanger: 'The code triggers a secondary lockdown sequence.' },
+      { ep: 8, title: 'Sub-Level Zero', free: false, tension: 95, logline: 'Secondary lockdown drops the elevator shaft toward the sub-vault.', cliffhanger: 'Lucas’s biometric signature matches the syndicate founder.' },
+      { ep: 9, title: 'Glass Alibi', free: false, tension: 97, logline: 'Maya broadcasts the auction ledger across every tower screen.', cliffhanger: 'Power cuts out—only the ring’s cyan glyphs illuminate the room.' },
+      { ep: 10, title: 'Season Finale', free: false, tension: 100, logline: 'The vault opens to the dawn skyline as Season 2’s signal pings.', cliffhanger: 'A second ring lights up on an unseen wrist in the crowd.' }
     ];
+
+    let activeEpisodes = [...SERIES_EPISODES];
+    let timelineScenes = [
+      { id: 's01', title: 'Maya examines ring', duration_sec: 8, dialogue_windows: [{ speaker: 'Maya', start_sec: 1, end_sec: 3, line: 'What are you?' }] },
+      { id: 's02', title: 'Lucas confronts Maya', duration_sec: 8, dialogue_windows: [{ speaker: 'Lucas', start_sec: 2, end_sec: 4, line: 'That ring belongs to me.' }, { speaker: 'Maya', start_sec: 5, end_sec: 7, line: 'Then why is it in my mailbox?' }] }
+    ];
+
+    // --- Photoreal Backdrop Switcher ---
+    const bgPenthouse = document.getElementById('bg-penthouse');
+    const bgRing = document.getElementById('bg-ring');
+    document.querySelectorAll('.bg-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.bg;
+        document.querySelectorAll('.bg-btn').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        bgPenthouse.style.opacity = mode === 'penthouse' ? '0.38' : '0';
+        bgRing.style.opacity = mode === 'ring' ? '0.40' : '0';
+      });
+    });
 
     // --- Accessible Tabs ---
     const tabs = [...document.querySelectorAll('[role="tab"]')];
@@ -816,7 +1370,398 @@
       panel.addEventListener('beforematch', () => selectTab(tabs[idx]));
     });
 
-    // --- Accessible Copy Button (Invoker Commands + Fallback) ---
+    // --- Interactive 3D Titanium Biometric Ring & 9:16 Frustum ---
+    const ringCanvas = document.getElementById('ring-3d-canvas');
+    const rCtx = ringCanvas.getContext('2d');
+    const orbitBtn = document.getElementById('toggle-orbit-btn');
+    const glowSlider = document.getElementById('glow-slider');
+    const speedSlider = document.getElementById('speed-slider');
+    const glowVal = document.getElementById('glow-val');
+    const speedVal = document.getElementById('speed-val');
+    const ringTelemetry = document.getElementById('ring-telemetry');
+
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let autoOrbit = !prefersReduced;
+    let rotY = 0.55;
+    let rotX = 0.42;
+    let isDragging = false;
+    let lastX = 0, lastY = 0;
+    let pulseEnergy = 0;
+
+    orbitBtn.textContent = autoOrbit ? 'Pause Orbit' : 'Play Orbit';
+    orbitBtn.addEventListener('click', () => {
+      autoOrbit = !autoOrbit;
+      orbitBtn.textContent = autoOrbit ? 'Pause Orbit' : 'Play Orbit';
+    });
+
+    function triggerPulse() {
+      pulseEnergy = 1.0;
+      ringTelemetry.textContent = 'ALARM: SILENT PULSE DETECTED';
+      setTimeout(() => {
+        if (pulseEnergy < 0.15) ringTelemetry.textContent = 'GLYPH SYNC: NOMINAL';
+      }, 1800);
+    }
+    document.getElementById('pulse-alarm-btn').addEventListener('click', triggerPulse);
+    glowSlider.addEventListener('input', () => { glowVal.textContent = `${glowSlider.value}%`; });
+    speedSlider.addEventListener('input', () => { speedVal.textContent = `${(speedSlider.value / 10).toFixed(1)}×`; });
+
+    ringCanvas.addEventListener('pointerdown', (e) => {
+      isDragging = true;
+      lastX = e.clientX;
+      lastY = e.clientY;
+      ringCanvas.setPointerCapture(e.pointerId);
+    });
+    ringCanvas.addEventListener('pointermove', (e) => {
+      if (!isDragging) return;
+      rotY += (e.clientX - lastX) * 0.01;
+      rotX = Math.max(-1.2, Math.min(1.2, rotX + (e.clientY - lastY) * 0.01));
+      lastX = e.clientX;
+      lastY = e.clientY;
+      if (!autoOrbit) draw3DRing();
+    });
+    ringCanvas.addEventListener('pointerup', () => { isDragging = false; });
+
+    function project3D(x, y, z, w, h, fov = 320) {
+      const cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+      const cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+      const x1 = x * cosY - z * sinY;
+      const z1 = x * sinY + z * cosY;
+      const y2 = y * cosX - z1 * sinX;
+      const z2 = y * sinX + z1 * cosX;
+      const scale = fov / (fov + z2 + 220);
+      return { x: w / 2 + x1 * scale, y: h / 2 + y2 * scale, z: z2 };
+    }
+
+    function draw3DRing() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const rect = ringCanvas.getBoundingClientRect();
+      if (rect.width === 0) return;
+      ringCanvas.width = rect.width * dpr;
+      ringCanvas.height = rect.height * dpr;
+      rCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const w = rect.width, h = rect.height;
+      rCtx.clearRect(0, 0, w, h);
+
+      const fw = Math.min(w * 0.34, 108);
+      const fh = fw * (16 / 9);
+      rCtx.save();
+      rCtx.strokeStyle = 'rgba(148, 163, 184, 0.3)';
+      rCtx.setLineDash([4, 4]);
+      rCtx.strokeRect((w - fw) / 2, (h - fh) / 2, fw, fh);
+      rCtx.restore();
+
+      const glow = Number(glowSlider.value) / 100;
+      const R = 68, r = 17, segU = 36, segV = 12;
+      const quads = [];
+
+      for (let i = 0; i < segU; i++) {
+        const u0 = (i / segU) * Math.PI * 2;
+        const u1 = ((i + 1) / segU) * Math.PI * 2;
+        for (let j = 0; j < segV; j++) {
+          const v0 = (j / segV) * Math.PI * 2;
+          const v1 = ((j + 1) / segV) * Math.PI * 2;
+          const pts = [[u0, v0], [u1, v0], [u1, v1], [u0, v1]].map(([u, v]) =>
+            project3D((R + r * Math.cos(v)) * Math.cos(u), r * Math.sin(v) * 1.45, (R + r * Math.cos(v)) * Math.sin(u), w, h)
+          );
+          const avgZ = (pts[0].z + pts[1].z + pts[2].z + pts[3].z) / 4;
+          quads.push({ pts, avgZ, isGlyph: j === 5 || j === 6, uIndex: i });
+        }
+      }
+
+      quads.sort((a, b) => b.avgZ - a.avgZ);
+      quads.forEach(({ pts, avgZ, isGlyph, uIndex }) => {
+        const light = Math.max(0.18, Math.min(1, 0.58 - avgZ / 150));
+        rCtx.beginPath();
+        rCtx.moveTo(pts[0].x, pts[0].y);
+        for (let k = 1; k < 4; k++) rCtx.lineTo(pts[k].x, pts[k].y);
+        rCtx.closePath();
+
+        if (isGlyph && (uIndex % 2 === 0 || pulseEnergy > 0.1)) {
+          rCtx.fillStyle = pulseEnergy > 0.1 ? '#f59e0b' : '#06b6d4';
+          rCtx.globalAlpha = Math.min(1, 0.35 + glow * 0.65 * light + pulseEnergy * 0.4);
+        } else {
+          const shade = Math.round(32 + light * 115);
+          rCtx.fillStyle = `rgb(${shade}, ${shade + 8}, ${shade + 22})`;
+          rCtx.globalAlpha = 0.94;
+        }
+        rCtx.fill();
+        rCtx.globalAlpha = 0.18;
+        rCtx.strokeStyle = '#e2e8f0';
+        rCtx.lineWidth = 0.5;
+        rCtx.stroke();
+      });
+
+      if (pulseEnergy > 0.02) {
+        rCtx.save();
+        rCtx.beginPath();
+        rCtx.arc(w / 2, h / 2, (1 - pulseEnergy) * 130 + 30, 0, Math.PI * 2);
+        rCtx.strokeStyle = '#06b6d4';
+        rCtx.globalAlpha = pulseEnergy * 0.7;
+        rCtx.lineWidth = 2.5;
+        rCtx.stroke();
+        rCtx.restore();
+      }
+      rCtx.globalAlpha = 1;
+    }
+
+    function animate3D() {
+      if (autoOrbit && !isDragging) {
+        rotY += 0.008 * (Number(speedSlider.value) / 10);
+      }
+      if (pulseEnergy > 0.01) {
+        pulseEnergy *= 0.94;
+        if (pulseEnergy <= 0.02) {
+          pulseEnergy = 0;
+          ringTelemetry.textContent = 'GLYPH SYNC: NOMINAL';
+        }
+      }
+      draw3DRing();
+      requestAnimationFrame(animate3D);
+    }
+    animate3D();
+
+    // --- Animated Tension & Cliffhanger Arc Chart ---
+    const tensionSvg = document.getElementById('tension-svg');
+    let selectedEp = 1;
+
+    function getTensionData() {
+      return activeEpisodes.map((ep, idx) => ({
+        ...ep,
+        tension: ep.tension || Math.min(100, 66 + idx * 4 + (ep.ep % 2 === 0 ? -2 : 4)),
+        cliffhanger: ep.cliffhanger || 'The vault perimeter locks down as the next clue emerges.'
+      }));
+    }
+
+    function renderTensionChart() {
+      const data = getTensionData();
+      const padL = 36, padR = 24, padT = 20, padB = 34;
+      const W = 680, H = 215;
+      const innerW = W - padL - padR;
+      const innerH = H - padT - padB;
+
+      const pts = data.map((d, i) => ({
+        ...d,
+        x: padL + (i / Math.max(1, data.length - 1)) * innerW,
+        y: padT + (1 - (d.tension - 50) / 55) * innerH
+      }));
+
+      const linePath = pts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' ');
+      const areaPath = `${linePath} L ${pts[pts.length - 1].x.toFixed(1)} ${H - padB} L ${pts[0].x.toFixed(1)} ${H - padB} Z`;
+
+      tensionSvg.innerHTML = `
+        <defs>
+          <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#10b981" />
+            <stop offset="35%" stop-color="#06b6d4" />
+            <stop offset="100%" stop-color="#6366f1" />
+          </linearGradient>
+          <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#6366f1" stop-opacity="0.32" />
+            <stop offset="100%" stop-color="#6366f1" stop-opacity="0.02" />
+          </linearGradient>
+        </defs>
+        ${[60, 80, 100].map((v) => {
+          const y = padT + (1 - (v - 50) / 55) * innerH;
+          return `
+            <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(148,163,184,0.22)" stroke-dasharray="3 4" />
+            <text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="#94a3b8" font-size="12" font-family="ui-monospace, monospace">${v}</text>
+          `;
+        }).join('')}
+        <path d="${areaPath}" fill="url(#areaFill)" />
+        <path d="${linePath}" fill="none" stroke="url(#arcGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" class="arc-path-animate" />
+        ${pts.map((p) => {
+          const isSel = p.ep === selectedEp;
+          const nodeColor = p.free ? '#10b981' : '#f59e0b';
+          return `
+            <g class="ep-node" data-ep="${p.ep}" tabindex="0" role="button" style="cursor:pointer;" aria-label="Episode ${p.ep}: ${p.title}">
+              <circle cx="${p.x}" cy="${p.y}" r="${isSel ? 13 : 9}" fill="${nodeColor}" fill-opacity="0.2" />
+              <circle cx="${p.x}" cy="${p.y}" r="${isSel ? 6.5 : 4.5}" fill="${nodeColor}" stroke="#0f172a" stroke-width="2" />
+              <text x="${p.x}" y="${H - 10}" text-anchor="middle" fill="${isSel ? '#f1f5f9' : '#94a3b8'}" font-size="12" font-weight="${isSel ? '700' : '500'}" font-family="ui-monospace, monospace">E${String(p.ep).padStart(2, '0')}</text>
+            </g>
+          `;
+        }).join('')}
+      `;
+
+      tensionSvg.querySelectorAll('.ep-node').forEach((node) => {
+        const pick = () => {
+          selectedEp = Number(node.dataset.ep);
+          updateEpisodeReadout();
+          renderTensionChart();
+        };
+        node.addEventListener('click', pick);
+        node.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); }
+        });
+      });
+    }
+
+    function updateEpisodeReadout() {
+      const data = getTensionData();
+      const ep = data.find((d) => d.ep === selectedEp) || data[0];
+      document.getElementById('readout-ep').textContent = `EP${String(ep.ep).padStart(2, '0')}`;
+      document.getElementById('readout-title').textContent = ep.title;
+      document.getElementById('readout-logline').textContent = ep.logline;
+      document.getElementById('readout-cliffhanger').textContent = ep.cliffhanger;
+      document.getElementById('readout-score').textContent = `${ep.tension}/100`;
+      const badge = document.getElementById('readout-badge');
+      badge.textContent = ep.free ? 'Free Hook' : 'Vault Gated';
+      badge.className = ep.free ? 'pill pill--ok' : 'pill pill--vault';
+    }
+
+    // --- Interactive Timeline Canvas ---
+    const tlCanvas = document.getElementById('timeline-canvas');
+    const tlCtx = tlCanvas.getContext('2d');
+    const playTlBtn = document.getElementById('play-timeline-btn');
+    const tlClock = document.getElementById('timeline-clock');
+    const activeLineEl = document.getElementById('active-dialogue-line');
+    let tlTime = 2.0, tlPlaying = false, tlLastTs = 0;
+
+    playTlBtn.addEventListener('click', () => {
+      tlPlaying = !tlPlaying;
+      playTlBtn.textContent = tlPlaying ? 'Pause Preview' : 'Play Preview';
+      tlLastTs = performance.now();
+    });
+
+    function getTotalDuration() {
+      return Math.max(1, timelineScenes.reduce((acc, s) => acc + (s.duration_sec || 8), 0));
+    }
+
+    tlCanvas.addEventListener('click', (e) => {
+      const rect = tlCanvas.getBoundingClientRect();
+      const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      tlTime = ratio * getTotalDuration();
+      drawTimeline();
+    });
+
+    function drawTimeline() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const rect = tlCanvas.getBoundingClientRect();
+      if (rect.width === 0) return;
+      tlCanvas.width = rect.width * dpr;
+      tlCanvas.height = rect.height * dpr;
+      tlCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const w = rect.width, h = rect.height;
+      const total = getTotalDuration();
+      tlCtx.clearRect(0, 0, w, h);
+
+      let cursorSec = 0;
+      const flatDialogue = [];
+      timelineScenes.forEach((sc, idx) => {
+        const dur = sc.duration_sec || 8;
+        const x = (cursorSec / total) * w;
+        const sw = (dur / total) * w;
+        tlCtx.fillStyle = idx % 2 === 0 ? 'rgba(99, 102, 241, 0.2)' : 'rgba(6, 182, 212, 0.2)';
+        tlCtx.fillRect(x + 2, 8, Math.max(20, sw - 4), 34);
+        tlCtx.font = '600 12px ui-monospace, monospace';
+        tlCtx.fillStyle = '#f1f5f9';
+        tlCtx.fillText(`${sc.id} · ${sc.title || 'Scene'}`, x + 10, 29);
+
+        (sc.dialogue_windows || []).forEach((dw) => {
+          flatDialogue.push({
+            start: cursorSec + dw.start_sec,
+            end: cursorSec + dw.end_sec,
+            speaker: dw.speaker,
+            line: dw.line
+          });
+        });
+        cursorSec += dur;
+      });
+
+      flatDialogue.forEach((dw) => {
+        const x1 = (dw.start / total) * w;
+        const x2 = (dw.end / total) * w;
+        tlCtx.fillStyle = String(dw.speaker).toLowerCase().includes('lucas') ? '#f59e0b' : '#10b981';
+        tlCtx.beginPath();
+        tlCtx.roundRect(x1, 54, Math.max(22, x2 - x1), 24, 6);
+        tlCtx.fill();
+      });
+
+      const bars = 48;
+      for (let i = 0; i < bars; i++) {
+        const bx = (i / bars) * w + 2;
+        const tAtBar = (i / bars) * total;
+        const speaking = flatDialogue.some((dw) => tAtBar >= dw.start && tAtBar <= dw.end);
+        const amp = speaking ? 16 + Math.sin(i * 1.7 + tlTime * 5) * 10 : 4 + Math.sin(i * 0.9) * 2;
+        tlCtx.fillStyle = tAtBar <= tlTime ? '#06b6d4' : 'rgba(148, 163, 184, 0.3)';
+        tlCtx.fillRect(bx, 114 - amp / 2, Math.max(2, w / bars - 3), amp);
+      }
+
+      const px = (tlTime / total) * w;
+      tlCtx.strokeStyle = '#f1f5f9';
+      tlCtx.lineWidth = 2;
+      tlCtx.beginPath();
+      tlCtx.moveTo(px, 4);
+      tlCtx.lineTo(px, h - 4);
+      tlCtx.stroke();
+
+      tlClock.textContent = `${tlTime.toFixed(1).padStart(4, '0')}s / ${total.toFixed(1)}s`;
+      const activeDw = flatDialogue.find((dw) => tlTime >= dw.start && tlTime <= dw.end);
+      activeLineEl.textContent = activeDw
+        ? `${activeDw.speaker}: “${activeDw.line}”`
+        : 'Ambient neon lobby score · awaiting dialogue cue';
+    }
+
+    function stepTimeline(now) {
+      if (tlPlaying) {
+        const dt = (now - tlLastTs) / 1000;
+        tlLastTs = now;
+        tlTime = (tlTime + dt) % getTotalDuration();
+        drawTimeline();
+      }
+      requestAnimationFrame(stepTimeline);
+    }
+    requestAnimationFrame(stepTimeline);
+
+    // --- Production Readiness Radial Gauges ---
+    const gaugesGrid = document.getElementById('gauges-grid');
+    const scopeBtn = document.getElementById('toggle-scope-btn');
+    let fullSeasonScope = false;
+
+    function renderGauges() {
+      const metrics = fullSeasonScope
+        ? [
+            { label: '9:16 Aspect Lock', val: 100, color: '#10b981' },
+            { label: 'Asset Tags Valid', val: 100, color: '#06b6d4' },
+            { label: 'Rendered Episodes', val: 70, color: '#6366f1' },
+            { label: 'Season Finale Prep', val: 40, color: '#f59e0b' }
+          ]
+        : [
+            { label: '9:16 Aspect Lock', val: 100, color: '#10b981' },
+            { label: 'Asset Tags Valid', val: 100, color: '#06b6d4' },
+            { label: 'Catalog Published', val: 100, color: '#6366f1' },
+            { label: 'YouTube Queue', val: 85, color: '#f59e0b' }
+          ];
+      const r = 22, circ = 2 * Math.PI * r;
+      gaugesGrid.innerHTML = metrics.map((m) => {
+        const offset = circ * (1 - m.val / 100);
+        return `
+          <div class="gauge-card">
+            <svg width="56" height="56" viewBox="0 0 56 56" style="flex-shrink:0;" aria-hidden="true">
+              <circle cx="28" cy="28" r="${r}" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="5.5" />
+              <circle cx="28" cy="28" r="${r}" fill="none" stroke="${m.color}" stroke-width="5.5"
+                stroke-linecap="round" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${offset.toFixed(1)}"
+                transform="rotate(-90 28 28)" />
+              <text x="28" y="32" text-anchor="middle" fill="#f1f5f9" font-size="12" font-weight="700" font-family="ui-monospace, monospace">${m.val}%</text>
+            </svg>
+            <div style="min-width:0;">
+              <div style="font-size:0.78rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${m.label}</div>
+              <div style="font-size:0.72rem;font-family:var(--font-mono);color:var(--ink-muted);">${m.val === 100 ? 'PASS' : 'ACTIVE'}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    scopeBtn.addEventListener('click', () => {
+      fullSeasonScope = !fullSeasonScope;
+      scopeBtn.textContent = fullSeasonScope ? 'Scope: Full 10-Ep' : 'Scope: Ep 01–07';
+      renderGauges();
+    });
+    renderGauges();
+
+    // --- Accessible Copy Button ---
     const copyTimers = new WeakMap();
     let lastAnnouncement = '';
 
@@ -857,9 +1802,15 @@
     } else {
       document.addEventListener('click', (event) => {
         const button = event.target.closest('button[command="--copy"]');
-        if (!button) return;
-        const target = document.getElementById(button.getAttribute('commandfor'));
-        if (target) copyTarget(button, target);
+        if (button) {
+          const target = document.getElementById(button.getAttribute('commandfor'));
+          if (target) copyTarget(button, target);
+        }
+        const modalBtn = event.target.closest('button[command="show-modal"]');
+        if (modalBtn) {
+          const dlg = document.getElementById(modalBtn.getAttribute('commandfor'));
+          if (dlg && !dlg.open) dlg.showModal();
+        }
       });
     }
 
@@ -898,6 +1849,17 @@
       return errors;
     }
 
+    function attach3DTilt(card) {
+      if (prefersReduced) return;
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width - 0.5;
+        const ny = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `rotateY(${nx * 10}deg) rotateX(${-ny * 10}deg) translateY(-3px)`;
+      });
+      card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+    }
+
     function renderAssets(assets) {
       const grid = document.getElementById('assets-grid');
       grid.innerHTML = '';
@@ -912,7 +1874,12 @@
         img.src = `./${asset.sheet_path}`;
         img.alt = `${asset.name} sheet`;
         img.onerror = () => {
-          thumb.innerHTML = `<span>Sheet slot: <code>${asset.sheet_path}</code><br>Generate via Nano Banana</span>`;
+          if (key === '@prop_1') {
+            img.onerror = null;
+            img.src = './assets/titanium_ring_macro.jpg';
+          } else {
+            thumb.innerHTML = `<span>Sheet slot: <code>${asset.sheet_path}</code><br>Generate via Nano Banana</span>`;
+          }
         };
         thumb.appendChild(img);
 
@@ -926,16 +1893,15 @@
         promptBox.appendChild(createCopyControl(promptId, `Copy Nano Banana prompt for ${key}`));
 
         card.innerHTML = `
-          <div class="asset-header">
-            <div>
-              <span class="tag-chip">${key}</span>
-              <h3 class="asset-name">${asset.name}</h3>
-              <p class="asset-role">${asset.role} · ${asset.type}</p>
-            </div>
+          <div>
+            <span class="tag-chip">${key}</span>
+            <h3 class="asset-name">${asset.name}</h3>
+            <p class="asset-role">${asset.role} · ${asset.type}</p>
           </div>
         `;
         card.appendChild(thumb);
         card.appendChild(promptBox);
+        attach3DTilt(card);
         grid.appendChild(card);
       });
     }
@@ -1037,7 +2003,6 @@
         const label = document.createElement('div');
         label.className = 'keyframe-label';
         label.textContent = path;
-
         card.appendChild(frame);
         card.appendChild(label);
         grid.appendChild(card);
@@ -1052,7 +2017,7 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
 
-        document.getElementById('series-title').textContent = data.series_title || 'Micro-Drama Studio';
+        document.getElementById('series-title').textContent = `${data.series_title || 'Micro-Drama Studio'} — 3D Studio Deck`;
         document.getElementById('episode-subtitle').textContent =
           `${data.episode?.toUpperCase() || 'EP01'} · ${data.episode_title || 'Storyboard'} · ${(data.scenes || []).length} scenes`;
         document.getElementById('aspect-badge').textContent = `${data.aspect || '9:16'} Vertical`;
@@ -1066,6 +2031,13 @@
           valBadge.textContent = `${errors.length} Validation Issue(s)`;
           errorEl.hidden = false;
           errorEl.textContent = errors.join(' | ');
+        }
+
+        if (Array.isArray(data.scenes) && data.scenes.length > 0) {
+          timelineScenes = data.scenes;
+          document.getElementById('timeline-scenes-summary').textContent =
+            timelineScenes.map((s) => `${s.id} (${s.duration_sec}s)`).join(' + ');
+          drawTimeline();
         }
 
         renderAssets(data.assets);
@@ -1091,8 +2063,6 @@
       }
     }
 
-    let activeEpisodes = [...SERIES_EPISODES];
-
     function renderSeriesHub() {
       const isUnlocked = localStorage.getItem(STORAGE_UNLOCK_KEY) === 'true';
       const configuredLink = localStorage.getItem(STORAGE_STRIPE_LINK_KEY) || DEFAULT_STRIPE_LINK;
@@ -1109,7 +2079,7 @@
       resetBtn.hidden = !isUnlocked;
 
       if (isUnlocked) {
-        statusTitle.textContent = 'Season 1 — All 10 Episodes Unlocked';
+        statusTitle.textContent = 'Season 1 — All Episodes Unlocked';
         statusDesc.textContent = 'Verified via Stripe Checkout session_id in app-scoped localStorage.';
       } else {
         statusTitle.textContent = 'Season 1 — Episodes 1–3 Free Preview';
@@ -1144,6 +2114,7 @@
               : `<a class="btn btn--secondary" href="${configuredLink}" rel="noopener">Unlock via Stripe</a>`}
           </div>
         `;
+        attach3DTilt(card);
         grid.appendChild(card);
       });
     }
@@ -1162,12 +2133,26 @@
           if (Array.isArray(catalog.episodes) && catalog.episodes.length > 0) {
             activeEpisodes = catalog.episodes;
             renderSeriesHub();
+            renderTensionChart();
+            updateEpisodeReadout();
           }
         }
       } catch {
         // Fallback to starter SERIES_EPISODES
       }
     }
+
+    // --- Lore Decryption Toggle ---
+    const decryptBtn = document.getElementById('decrypt-lore-btn');
+    const loreText = document.getElementById('encrypted-lore-text');
+    let decrypted = false;
+    decryptBtn.addEventListener('click', () => {
+      decrypted = !decrypted;
+      decryptBtn.textContent = decrypted ? 'Re-Encrypt' : 'Decrypt Note';
+      loreText.textContent = decrypted
+        ? 'DECODED: The Titanium Ring wasn’t mailed by Lucas—it was keyed to Maya’s pulse three years before she was hired. The vault isn’t protecting art; it’s protecting her erased memory.'
+        : '0x4B 0x45 0x59 :: [ENCRYPTED — CLICK DECRYPT TO REVEAL EPISODE 7 TWIST]';
+    });
 
     document.getElementById('save-stripe-link-btn').addEventListener('click', () => {
       const val = document.getElementById('stripe-link-input').value.trim();
@@ -1182,8 +2167,16 @@
       renderSeriesHub();
     });
 
+    window.addEventListener('resize', () => {
+      draw3DRing();
+      drawTimeline();
+    });
+
     syncStripeUnlock();
     renderSeriesHub();
+    renderTensionChart();
+    updateEpisodeReadout();
+    drawTimeline();
     loadSeriesCatalog();
     loadManifest();
   </script>
