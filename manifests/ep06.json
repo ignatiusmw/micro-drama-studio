@@ -1,68 +1,75 @@
 {
-  "series_title": "Signal Hijack",
+  "series_title": "Glucose Ghost",
   "episode": "ep06",
-  "episode_title": "Uplink Breach",
+  "episode_title": "Data Dive",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena Ortiz",
-      "role": "RF Spectrum Engineer",
+      "name": "Dr. Maya Lin",
+      "role": "Sports-Metabolic Coach",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
     },
     "@char_b": {
-      "name": "Mateo Ruiz",
-      "role": "Satellite Operations Lead",
+      "name": "Leo Vance",
+      "role": "Collapsed Marathoner",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
     },
     "@prop_1": {
-      "name": "Steering Beacon Device",
-      "role": "Unauthorized Beacon",
+      "name": "Tampered CGM",
+      "role": "Modified Continuous Glucose Monitor",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Locking the Target",
+      "title": "Maya's Lab",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a analyzing telemetry data while @prop_1 flashes rapidly on the lab desk, cool blue tech lighting",
+      "prompt": "Veo 9:16 cinematic view of Dr. Maya Lin scrutinizing a tampered CGM on a sleek lab bench, neon glow, high contrast.",
       "dialogue_windows": [
         {
-          "speaker": "Lena Ortiz",
+          "speaker": "Dr. Maya Lin",
           "start_sec": 1,
-          "end_sec": 7,
-          "line": "It's trying to force a secondary uplink path."
+          "end_sec": 3,
+          "line": "The data spikes are fabricated."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Control Room Panic",
+      "title": "Leo Confronts",
       "duration_sec": 8,
       "image_refs": [
+        "@char_a",
         "@char_b"
       ],
       "voice_refs": [
         "continuity/ep06_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 cinematic close-up, Nano Banana style, @char_b staring at glowing satellite telemetry monitors with intense worry",
+      "prompt": "Veo 9:16 close-up of Leo Vance and Dr. Maya Lin confronting a shadowy startup rep, tension palpable.",
       "dialogue_windows": [
         {
-          "speaker": "Mateo Ruiz",
-          "start_sec": 1,
+          "speaker": "Leo Vance",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "They sold us a lie."
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 5,
           "end_sec": 7,
-          "line": "We are losing telemetry lock on sector four."
+          "line": "We\u2019ll expose every byte."
         }
       ]
     }

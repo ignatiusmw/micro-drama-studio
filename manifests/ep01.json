@@ -1,76 +1,67 @@
 {
-  "series_title": "Signal Hijack",
+  "series_title": "Glucose Ghost",
   "episode": "ep01",
-  "episode_title": "Beacon Blink",
+  "episode_title": "The Golden Collapse",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena Ortiz",
-      "role": "RF Spectrum Engineer",
+      "name": "Dr. Maya Lin",
+      "role": "Sports-Metabolic Coach",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
     },
     "@char_b": {
-      "name": "Mateo Ruiz",
-      "role": "Satellite Operations Lead",
+      "name": "Leo Vance",
+      "role": "Collapsed Marathoner",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
     },
     "@prop_1": {
-      "name": "Steering Beacon Device",
-      "role": "Unauthorized Beacon",
+      "name": "Tampered CGM",
+      "role": "Modified Continuous Glucose Monitor",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Alert",
+      "title": "Finish Line Emergency",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@prop_1"
+        "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "Vivid 9:16 Veo shot, tight close-up on @char_a, neon lab, @prop_1 glows, cinematic lighting.",
+      "prompt": "Vertical 9:16 cinematic shot, @char_b collapses on a gleaming stadium track, panicked crowd blurred in background, dramatic lens flare, photorealistic.",
       "dialogue_windows": [
         {
-          "speaker": "@char_a",
+          "speaker": "@char_b",
           "start_sec": 1,
-          "end_sec": 3,
-          "line": "What is that signal?"
+          "end_sec": 7,
+          "line": "My legs... they just completely vanished."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Investigation",
+      "title": "Normal Labs Mystery",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@char_b",
-        "continuity/ep01_char_a_kf_001.png"
+        "@char_a"
       ],
       "voice_refs": [
         "continuity/ep01_char_a_voice.mp4"
       ],
-      "prompt": "Vivid 9:16 Veo shot, side view of @char_a and @char_b analyzing data, @prop_1 in foreground, low-key lighting.",
+      "prompt": "Vertical 9:16 shot, @char_a stares at holographic medical readouts in a dimly lit clinic, furrowed brow, glowing blue screen reflections.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
-          "start_sec": 2,
-          "end_sec": 4,
-          "line": "It's hijacking our relay."
-        },
-        {
-          "speaker": "@char_b",
-          "start_sec": 5,
+          "start_sec": 1,
           "end_sec": 7,
-          "line": "We must stop it now."
+          "line": "His panels are pristine. So why is his cellular energy dead?"
         }
       ]
     }

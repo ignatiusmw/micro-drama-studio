@@ -1,0 +1,101 @@
+{
+  "series_title": "Clockwork Dreams",
+  "premise": "A physiologist uncovers a falsified sleep patch and restores natural dawn to save a founder's REM.",
+  "generated_at": "2026-12-26T19:36:52Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Health Habits \u00b7 Circadian Sleep",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Morning Glitch",
+      "free": true,
+      "logline": "Dr. Maya notices irregular REM data in Eli's chart.",
+      "cliffhanger": "A hidden error code flashes on the patch display.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Nightfall Reveal",
+      "free": true,
+      "logline": "Maya discovers the patch's data stream is being spoofed.",
+      "cliffhanger": "She finds a hidden backdoor in the clinic's server.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Dawn Deception",
+      "free": true,
+      "logline": "Maya confronts Eli about the sabotage and proposes a natural reset.",
+      "cliffhanger": "Eli hesitates as the clinic's lights dim unexpectedly.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Dawn Protocol",
+      "free": false,
+      "logline": "Maya implements natural light therapy to reset Eli's circadian rhythm.",
+      "cliffhanger": "Eli's REM spikes, but a new alert blinks on the monitor.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Sleep Reclaimed",
+      "free": false,
+      "logline": "The true sabotage is exposed, and the clinic recalibrates for all patients.",
+      "cliffhanger": "A final sunrise promises lasting change for the clinic.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Midnight Audit",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Pulse of Dawn",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Echoes of the Patch",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Breakthrough",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Final Reset",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

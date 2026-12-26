@@ -1,70 +1,69 @@
 {
-  "series_title": "Signal Hijack",
+  "series_title": "Glucose Ghost",
   "episode": "ep10",
-  "episode_title": "Signal Secured",
+  "episode_title": "New Horizon",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena Ortiz",
-      "role": "RF Spectrum Engineer",
+      "name": "Dr. Maya Lin",
+      "role": "Sports-Metabolic Coach",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
     },
     "@char_b": {
-      "name": "Mateo Ruiz",
-      "role": "Satellite Operations Lead",
+      "name": "Leo Vance",
+      "role": "Collapsed Marathoner",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
     },
     "@prop_1": {
-      "name": "Steering Beacon Device",
-      "role": "Unauthorized Beacon",
+      "name": "Tampered CGM",
+      "role": "Modified Continuous Glucose Monitor",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Green Wave",
+      "title": "Maya's Vision",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1"
+        "continuity/ep10_char_a_kf_001.png"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana style, @char_a watching @prop_1 turn from blinking red to a steady green light",
+      "prompt": "Veo 9:16 bright studio, Dr. Maya Lin unveils a community metabolic movement program, hopeful crowd.",
       "dialogue_windows": [
         {
-          "speaker": "Lena Ortiz",
+          "speaker": "Dr. Maya Lin",
           "start_sec": 1,
-          "end_sec": 7,
-          "line": "Signal stabilized. The keynote is safe."
+          "end_sec": 3,
+          "line": "Together we rebuild health."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "The Ghost Pings",
+      "title": "Season 2 Hook",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
         "@char_b",
-        "@prop_1"
+        "continuity/ep10_char_a_kf_002.png"
       ],
       "voice_refs": [
         "continuity/ep10_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 cinematic cliffhanger shot, Nano Banana style, @char_a and @char_b looking shocked as @prop_1 blinks a new hidden code",
+      "prompt": "Veo 9:16 silhouette of a new athlete stepping onto a misty track, bio\u2011lights flicker, mystery looming.",
       "dialogue_windows": [
         {
-          "speaker": "Lena Ortiz",
-          "start_sec": 1,
-          "end_sec": 7,
-          "line": "Wait... that wasn't a local rogue. It's an orbital relay."
+          "speaker": "Leo Vance",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "The next challenge awaits."
         }
       ]
     }

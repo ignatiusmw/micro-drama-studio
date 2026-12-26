@@ -1,0 +1,101 @@
+{
+  "series_title": "Glucose Ghost",
+  "premise": "A metabolic coach exposes a fake endurance startup after a star marathoner collapses despite pristine lab panels.",
+  "generated_at": "2026-12-26T19:37:18Z",
+  "aspect": "9:16",
+  "provider_used": "gemini",
+  "model_used": "gemini-3.5-flash-lite",
+  "season_theme": "Health Habits \u00b7 Metabolic Movement",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "The Golden Collapse",
+      "free": true,
+      "logline": "Marathoner Leo Vance crashes at the finish line, shocking the crowd while his lab tests read completely normal.",
+      "cliffhanger": "Maya discovers the blood work doesn't match the body's catastrophic crash.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "The Sponsor's Secret",
+      "free": true,
+      "logline": "Maya confronts Leo about his elite wellness sponsor and their proprietary endurance tech.",
+      "cliffhanger": "Leo defends the wearable sensor that tracks every single micro-spike.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Inside the Chip",
+      "free": true,
+      "logline": "Maya runs a diagnostic on Leo's removed sensor and finds a shocking hardware override.",
+      "cliffhanger": "The sensor isn't reading glucose\u2014it's transmitting a fake, perfect baseline.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "The Real Fuel",
+      "free": false,
+      "logline": "Maya introduces Leo to foundational metabolic movement: zone 2 walking, heavy resistance, and whole foods.",
+      "cliffhanger": "Leo realizes real endurance requires daily strength, not algorithmic magic.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "The Whistleblower's Strike",
+      "free": false,
+      "logline": "Armed with proof, Maya and Leo upload the real biometric data to expose the startup's fraud live.",
+      "cliffhanger": "The startup CEO sends a threatening legal notice right as the broadcast goes live.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Data Dive",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "The Leak",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Countermeasure",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Public Reckoning",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "New Horizon",
+      "free": false,
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

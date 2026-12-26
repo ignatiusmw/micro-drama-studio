@@ -1,76 +1,68 @@
 {
-  "series_title": "Signal Hijack",
+  "series_title": "Glucose Ghost",
   "episode": "ep04",
-  "episode_title": "Hijack",
+  "episode_title": "The Real Fuel",
   "aspect": "9:16",
   "assets": {
     "@char_a": {
-      "name": "Lena Ortiz",
-      "role": "RF Spectrum Engineer",
+      "name": "Dr. Maya Lin",
+      "role": "Sports-Metabolic Coach",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana style portrait of Lena, focused, tech gear"
+      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
     },
     "@char_b": {
-      "name": "Mateo Ruiz",
-      "role": "Satellite Operations Lead",
+      "name": "Leo Vance",
+      "role": "Collapsed Marathoner",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana style portrait of Mateo, confident, headset"
+      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
     },
     "@prop_1": {
-      "name": "Steering Beacon Device",
-      "role": "Unauthorized Beacon",
+      "name": "Tampered CGM",
+      "role": "Modified Continuous Glucose Monitor",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a compact beacon with blinking LEDs"
+      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Trace",
+      "title": "Back to Basics",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1"
+        "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "Vivid 9:16 Veo shot, @char_a in command center, @prop_1 projecting a radar map, stark lighting.",
+      "prompt": "Vertical 9:16 shot, @char_a guides @char_b through heavy kettlebell lifts in a raw, sunlit industrial gym space.",
       "dialogue_windows": [
         {
           "speaker": "@char_a",
           "start_sec": 1,
-          "end_sec": 3,
-          "line": "Signal source locked."
+          "end_sec": 7,
+          "line": "Drop the synthetic gels. Build mitochondrial density with real food and muscle."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Live Feed",
+      "title": "The True Walking Baseline",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@char_b",
-        "continuity/ep04_char_a_kf_001.png"
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "Vivid 9:16 Veo shot, split-screen of @char_a and @char_b watching a grainy live feed, @prop_1 reflected, tension.",
+      "prompt": "Vertical 9:16 shot, @char_b walking outdoors in morning sunlight, breathing deeply, looking naturally energized.",
       "dialogue_windows": [
         {
           "speaker": "@char_b",
-          "start_sec": 2,
-          "end_sec": 4,
-          "line": "Who's behind this?"
-        },
-        {
-          "speaker": "@char_a",
-          "start_sec": 5,
+          "start_sec": 1,
           "end_sec": 7,
-          "line": "Figure appears now."
+          "line": "For the first time in years, my body feels like it's actually working."
         }
       ]
     }

@@ -1,0 +1,69 @@
+{
+  "series_title": "Glucose Ghost",
+  "episode": "ep01",
+  "episode_title": "The Golden Collapse",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Sports-Metabolic Coach",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
+    },
+    "@char_b": {
+      "name": "Leo Vance",
+      "role": "Collapsed Marathoner",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
+    },
+    "@prop_1": {
+      "name": "Tampered CGM",
+      "role": "Modified Continuous Glucose Monitor",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Finish Line Emergency",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 cinematic shot, @char_b collapses on a gleaming stadium track, panicked crowd blurred in background, dramatic lens flare, photorealistic.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "My legs... they just completely vanished."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Normal Labs Mystery",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 shot, @char_a stares at holographic medical readouts in a dimly lit clinic, furrowed brow, glowing blue screen reflections.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "His panels are pristine. So why is his cellular energy dead?"
+        }
+      ]
+    }
+  ]
+}

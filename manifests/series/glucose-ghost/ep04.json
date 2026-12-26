@@ -1,0 +1,70 @@
+{
+  "series_title": "Glucose Ghost",
+  "episode": "ep04",
+  "episode_title": "The Real Fuel",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Sports-Metabolic Coach",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
+    },
+    "@char_b": {
+      "name": "Leo Vance",
+      "role": "Collapsed Marathoner",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
+    },
+    "@prop_1": {
+      "name": "Tampered CGM",
+      "role": "Modified Continuous Glucose Monitor",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Back to Basics",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 shot, @char_a guides @char_b through heavy kettlebell lifts in a raw, sunlit industrial gym space.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "Drop the synthetic gels. Build mitochondrial density with real food and muscle."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "The True Walking Baseline",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 shot, @char_b walking outdoors in morning sunlight, breathing deeply, looking naturally energized.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 7,
+          "line": "For the first time in years, my body feels like it's actually working."
+        }
+      ]
+    }
+  ]
+}

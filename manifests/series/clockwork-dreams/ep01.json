@@ -1,0 +1,78 @@
+{
+  "series_title": "Clockwork Dreams",
+  "episode": "ep01",
+  "episode_title": "Morning Glitch",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lumen",
+      "role": "Circadian Physiologist",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Dr. Maya Lumen, focused, lab coat, analytical eyes."
+    },
+    "@char_b": {
+      "name": "Eli Voss",
+      "role": "Tech Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Eli Voss, tired, sleek tech CEO, gaunt."
+    },
+    "@prop_1": {
+      "name": "Sleep Telemetry Patch",
+      "role": "Data Patch",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a small adhesive patch with blinking LED, labeled 'Sleep Sync'."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Data Review",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 close-up of @char_a analyzing holographic sleep graphs, @prop_1 glowing on desk, clinical lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "These REM numbers don't add up."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Patch Inspection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 tight shot of @char_b wearing @prop_1, @char_a examining the device, soft morning light.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "The firmware signature is mismatched."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "I thought it was calibrated."
+        }
+      ]
+    }
+  ]
+}

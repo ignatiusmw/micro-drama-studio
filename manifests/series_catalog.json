@@ -1,111 +1,101 @@
 {
-  "series_title": "Signal Hijack",
-  "premise": "An RF engineer races to stop a rogue beacon from commandeering a satellite before the MWC keynote.",
-  "generated_at": "2026-12-26T18:53:04Z",
+  "series_title": "Glucose Ghost",
+  "premise": "A metabolic coach exposes a fake endurance startup after a star marathoner collapses despite pristine lab panels.",
+  "generated_at": "2026-12-26T19:37:18Z",
   "aspect": "9:16",
-  "provider_used": "groq",
-  "model_used": "openai/gpt-oss-120b",
-  "season_theme": "Q1 2027 \u00b7 MWC Barcelona",
+  "provider_used": "gemini",
+  "model_used": "gemini-3.5-flash-lite",
+  "season_theme": "Health Habits \u00b7 Metabolic Movement",
   "episodes": [
     {
       "ep": 1,
       "episode": "ep01",
-      "title": "Beacon Blink",
+      "title": "The Golden Collapse",
       "free": true,
-      "logline": "A stray signal flickers on the engineer's monitor.",
-      "cliffhanger": "The beacon's pattern matches a classified frequency.",
+      "logline": "Marathoner Leo Vance crashes at the finish line, shocking the crowd while his lab tests read completely normal.",
+      "cliffhanger": "Maya discovers the blood work doesn't match the body's catastrophic crash.",
       "youtube_url": ""
     },
     {
       "ep": 2,
       "episode": "ep02",
-      "title": "Steering Shift",
+      "title": "The Sponsor's Secret",
       "free": true,
-      "logline": "The beacon attempts to re-route a commercial relay.",
-      "cliffhanger": "A hidden command sequence activates the satellite's thrusters.",
+      "logline": "Maya confronts Leo about his elite wellness sponsor and their proprietary endurance tech.",
+      "cliffhanger": "Leo defends the wearable sensor that tracks every single micro-spike.",
       "youtube_url": ""
     },
     {
       "ep": 3,
       "episode": "ep03",
-      "title": "Countdown",
+      "title": "Inside the Chip",
       "free": true,
-      "logline": "Minutes to the keynote, the engineer discovers a backdoor.",
-      "cliffhanger": "The backdoor leads to an orbital weapon system.",
+      "logline": "Maya runs a diagnostic on Leo's removed sensor and finds a shocking hardware override.",
+      "cliffhanger": "The sensor isn't reading glucose\u2014it's transmitting a fake, perfect baseline.",
       "youtube_url": ""
     },
     {
       "ep": 4,
       "episode": "ep04",
-      "title": "Hijack",
+      "title": "The Real Fuel",
       "free": false,
-      "logline": "The engineer confronts the rogue signal's source.",
-      "cliffhanger": "A shadowy figure emerges on the live feed.",
+      "logline": "Maya introduces Leo to foundational metabolic movement: zone 2 walking, heavy resistance, and whole foods.",
+      "cliffhanger": "Leo realizes real endurance requires daily strength, not algorithmic magic.",
       "youtube_url": ""
     },
     {
       "ep": 5,
       "episode": "ep05",
-      "title": "Signal Clash",
+      "title": "The Whistleblower's Strike",
       "free": false,
-      "logline": "A showdown in the spectrum as the engineer fights to restore control.",
-      "cliffhanger": "Will the broadband debut survive the interference?",
+      "logline": "Armed with proof, Maya and Leo upload the real biometric data to expose the startup's fraud live.",
+      "cliffhanger": "The startup CEO sends a threatening legal notice right as the broadcast goes live.",
       "youtube_url": ""
     },
     {
       "ep": 6,
       "episode": "ep06",
-      "title": "Uplink Breach",
+      "title": "Data Dive",
       "free": false,
-      "logline": "A mysterious insider contacts Maya, offering a way out for a price.",
-      "cliffhanger": "The insider demands the drive in exchange for the code.",
-      "youtube_url": "",
-      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep06/ep06_final.mp4",
-      "youtube_pending": true
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
     },
     {
       "ep": 7,
       "episode": "ep07",
-      "title": "Frequency Trap",
+      "title": "The Leak",
       "free": false,
-      "logline": "Maya trades the data drive for the deactivation code, risking exposure.",
-      "cliffhanger": "The code triggers a secondary lockdown sequence.",
-      "youtube_url": "",
-      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep07/ep07_final.mp4",
-      "youtube_pending": true
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
     },
     {
       "ep": 8,
       "episode": "ep08",
-      "title": "Keynote Threat",
+      "title": "Countermeasure",
       "free": false,
-      "logline": "Mara Voss retrieves an air-gapped drive inside a sunken yacht 40 meters down, only for Julian Vance to seal the hatch and leave her with red oxygen.",
-      "cliffhanger": "Julian seals the heavy steel hatch, leaving Mara trapped in the cabin with her oxygen strobing red.",
-      "youtube_url": "",
-      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep08/ep08_final.mp4",
-      "youtube_pending": true
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
     },
     {
       "ep": 9,
       "episode": "ep09",
-      "title": "Final Override",
+      "title": "Public Reckoning",
       "free": false,
-      "logline": "Trapped in the darkening hull, Mara uses a cracked dive mask reflection and The Chronos Cipher's quantum mirror to rebind the erasure target hash onto Julian.",
-      "cliffhanger": "The Chronos Cipher's countdown snaps from crimson to electric cyan and locks onto Julian's profile as Mara kicks toward the skylight.",
-      "youtube_url": "",
-      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep09/ep09_final.mp4",
-      "youtube_pending": true
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
     },
     {
       "ep": 10,
       "episode": "ep10",
-      "title": "Signal Secured",
+      "title": "New Horizon",
       "free": false,
-      "logline": "On a storm-swept harbor pier, Julian's identity and codes are wiped, but Mara's Chronos Cipher vibrates with one hour left—revealing Subject Two.",
-      "cliffhanger": "The Chronos Cipher projects a gold-and-crimson hologram reading '00:59:59 // SUBJECT 02' as the screen cuts to black.",
-      "youtube_url": "",
-      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep10/ep10_final.mp4",
-      "youtube_pending": true
+      "logline": "",
+      "cliffhanger": "",
+      "youtube_url": ""
     }
   ]
 }

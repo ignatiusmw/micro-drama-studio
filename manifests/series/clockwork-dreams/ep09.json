@@ -1,0 +1,70 @@
+{
+  "series_title": "Clockwork Dreams",
+  "episode": "ep09",
+  "episode_title": "Breakthrough",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lumen",
+      "role": "Circadian Physiologist",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana turnaround of Dr. Maya Lumen, focused, lab coat, analytical eyes."
+    },
+    "@char_b": {
+      "name": "Eli Voss",
+      "role": "Tech Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana turnaround of Eli Voss, tired, sleek tech CEO, gaunt."
+    },
+    "@prop_1": {
+      "name": "Sleep Telemetry Patch",
+      "role": "Data Patch",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana turnaround of a small adhesive patch with blinking LED, labeled 'Sleep Sync'."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Maya presents plan",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo medium shot of Dr. Maya Lumen addressing a team, sunrise graphic behind, patch glowing",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lumen",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "We'll reset everyone's circadian clocks."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Eli shares vision",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep09_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo close-up of Eli Voss speaking to investors, sunrise overlay, patch pulsing",
+      "dialogue_windows": [
+        {
+          "speaker": "Eli Voss",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "The world will wake naturally."
+        }
+      ]
+    }
+  ]
+}

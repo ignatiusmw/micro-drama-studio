@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-26T18:53:55Z",
-  "default_slug": "signal-hijack",
+  "updated_at": "2026-12-26T19:38:20Z",
+  "default_slug": "glucose-ghost",
   "series": [
+    {
+      "slug": "glucose-ghost",
+      "series_title": "Glucose Ghost",
+      "premise": "A metabolic coach exposes a fake endurance startup after a star marathoner collapses despite pristine lab panels.",
+      "season_theme": "Health Habits \u00b7 Metabolic Movement",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T19:37:18Z",
+      "catalog_path": "manifests/series/glucose-ghost/series_catalog.json",
+      "base_path": "manifests/series/glucose-ghost",
+      "poster_path": "assets/posters/glucose-ghost.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/6oU00ieufb7e1Hdf9q4sR0G",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Health \u00b7 Metabolic Movement"
+    },
+    {
+      "slug": "clockwork-dreams",
+      "series_title": "Clockwork Dreams",
+      "premise": "A physiologist uncovers a falsified sleep patch and restores natural dawn to save a founder's REM.",
+      "season_theme": "Health Habits \u00b7 Circadian Sleep",
+      "episode_count": 10,
+      "generated_at": "2026-12-26T19:36:52Z",
+      "catalog_path": "manifests/series/clockwork-dreams/series_catalog.json",
+      "base_path": "manifests/series/clockwork-dreams",
+      "poster_path": "assets/posters/clockwork-dreams.png",
+      "price_usd": 4.99,
+      "stripe_link": "https://buy.stripe.com/3cI3cu3PB7V21Hd0ew4sR0F",
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Health \u00b7 Circadian Sleep"
+    },
     {
       "slug": "signal-hijack",
       "series_title": "Signal Hijack",
@@ -200,9 +230,9 @@
   ],
   "bundle": {
     "title": "All-Access Studio Season Bundle",
-    "subtitle": "Unlock all 13 vertical series (130 episodes) + upcoming weekly drops",
+    "subtitle": "Unlock all 15 vertical series (150 episodes) + upcoming weekly drops",
     "price_usd": 9.99,
-    "compare_at_usd": 64.87,
+    "compare_at_usd": 74.85,
     "stripe_link": "https://buy.stripe.com/cNi14m1Htgry71xe5m4sR0t"
   }
 }

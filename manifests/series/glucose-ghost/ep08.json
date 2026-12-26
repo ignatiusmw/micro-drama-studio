@@ -1,0 +1,77 @@
+{
+  "series_title": "Glucose Ghost",
+  "episode": "ep08",
+  "episode_title": "Countermeasure",
+  "aspect": "9:16",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Sports-Metabolic Coach",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana character turnaround of Dr. Maya Lin, 32, sharp analytical gaze, wearing a sleek athletic lab vest over a dark hoodie, highly detailed facial features, cinematic lighting, 9:16 aspect ratio."
+    },
+    "@char_b": {
+      "name": "Leo Vance",
+      "role": "Collapsed Marathoner",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana character turnaround of Leo Vance, 28, elite marathoner look with pale exhausted skin, wearing high-tech compression gear, tense posture, cinematic lighting, 9:16 aspect ratio."
+    },
+    "@prop_1": {
+      "name": "Tampered CGM",
+      "role": "Modified Continuous Glucose Monitor",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana prop sheet of a modified medical continuous glucose sensor, subtle microscopic tampering visible on the microchip casing, glowing blue indicator LED, macro photography, 9:16 aspect ratio."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Maya's Fix",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16 close-up of Dr. Maya Lin calibrating a new CGM prototype, blue LEDs pulsing steadily.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "This sensor reports reality."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Leo Tests",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16 sunrise run, Leo Vance straps the new CGM, breath visible, determination in eyes.",
+      "dialogue_windows": [
+        {
+          "speaker": "Leo Vance",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Feel the real fuel."
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Your body will thank you."
+        }
+      ]
+    }
+  ]
+}
