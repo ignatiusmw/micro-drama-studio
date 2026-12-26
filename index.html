@@ -1075,6 +1075,8 @@
       }
     }
 
+    let activeEpisodes = [...SERIES_EPISODES];
+
     function renderSeriesHub() {
       const isUnlocked = localStorage.getItem(STORAGE_UNLOCK_KEY) === 'true';
       const configuredLink = localStorage.getItem(STORAGE_STRIPE_LINK_KEY) || DEFAULT_STRIPE_LINK;
@@ -1100,10 +1102,13 @@
 
       const grid = document.getElementById('episodes-grid');
       grid.innerHTML = '';
-      SERIES_EPISODES.forEach((item) => {
+      activeEpisodes.forEach((item) => {
         const accessible = item.free || isUnlocked;
         const card = document.createElement('article');
         card.className = `ep-card ${accessible ? '' : 'ep-card--locked'}`;
+        const ytBtn = accessible && item.youtube_url
+          ? `<a class="btn btn--secondary" href="${item.youtube_url}" target="_blank" rel="noopener">Watch Short</a>`
+          : '';
         card.innerHTML = `
           <div>
             <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;">
@@ -1115,12 +1120,29 @@
             <h3 class="ep-title">${item.title}</h3>
             <p class="ep-logline">${accessible ? item.logline : 'Unlock Season 1 to reveal cliffhanger synopsis &amp; storyboard manifest.'}</p>
           </div>
-          ${accessible
-            ? `<span class="ref-pill" style="align-self:flex-start;">manifests/ep${String(item.ep).padStart(2, '0')}.json</span>`
-            : `<a class="btn btn--secondary" href="${configuredLink}" rel="noopener">Unlock via Stripe</a>`}
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;">
+            ${accessible
+              ? `<span class="ref-pill">manifests/ep${String(item.ep).padStart(2, '0')}.json</span>${ytBtn}`
+              : `<a class="btn btn--secondary" href="${configuredLink}" rel="noopener">Unlock via Stripe</a>`}
+          </div>
         `;
         grid.appendChild(card);
       });
+    }
+
+    async function loadSeriesCatalog() {
+      try {
+        const res = await fetch('./manifests/series_catalog.json');
+        if (res.ok) {
+          const catalog = await res.json();
+          if (Array.isArray(catalog.episodes) && catalog.episodes.length > 0) {
+            activeEpisodes = catalog.episodes;
+            renderSeriesHub();
+          }
+        }
+      } catch {
+        // Fallback to starter SERIES_EPISODES
+      }
     }
 
     document.getElementById('save-stripe-link-btn').addEventListener('click', () => {
@@ -1138,6 +1160,7 @@
 
     syncStripeUnlock();
     renderSeriesHub();
+    loadSeriesCatalog();
     loadManifest();
   </script>
 </body>
