@@ -1,0 +1,111 @@
+{
+  "series_title": "Triaged Pulse",
+  "episode": "ep06",
+  "episode_title": "Guardrails",
+  "aspect": "9:16",
+  "concept_taught": "Prompt Injection Guardrails",
+  "takeaway_skill": "Implement runtime sanitization of AI prompts",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Ortiz",
+      "role": "Design Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused engineer in sleek techwear, neon teal lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Chief Surgeon Liu",
+      "role": "Surgeon",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a surgeon in scrubs, blood\u2011spatter details, harsh OR lighting, gritty realism."
+    },
+    "@prop_1": {
+      "name": "Portable Holo\u2011Console",
+      "role": "Interface Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop: sleek holographic console, matte black chassis, blue pulse UI, soft rim lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Detect",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16, 35mm lens, slow dolly in on Maya @char_a at console @prop_1, teal backlight, neon haze, focus pull to screen code lines.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "The AI is pulling unexpected strings."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We need a guard before it runs."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Sanitize",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16, handheld close-up, Maya @char_a typing, blue UI glow, shallow depth, side rim light, rapid cut to code block.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Inject a validation layer on the prompt."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Only allow whitelisted tokens."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Secure",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16, crane up reveal surgeon Liu @char_b watching console, low-key OR lighting, red accents, steady cam.",
+      "dialogue_windows": [
+        {
+          "speaker": "Liu",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Your guard held the rogue input."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Patient vitals stay steady."
+        }
+      ]
+    }
+  ]
+}

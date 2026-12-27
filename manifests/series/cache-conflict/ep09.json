@@ -1,0 +1,114 @@
+{
+  "series_title": "Cache Conflict",
+  "episode": "ep09",
+  "episode_title": "Meta\u2011Shift",
+  "aspect": "9:16",
+  "concept_taught": "Meta\u2011Optimization Loop \u2013 agents self\u2011tune caching strategies via meta\u2011learning over performance metrics.",
+  "takeaway_skill": "Deploy a meta\u2011optimizer that adjusts cache policies based on rollout feedback.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya",
+      "role": "Principal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of Maya in a sleek tech\u2011wear jacket, neon\u2011blue accents, low\u2011key studio lighting, reflective visor, standing confident."
+    },
+    "@char_b": {
+      "name": "ECA",
+      "role": "Enterprise Coding Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a holographic avatar, translucent circuitry skin, pulsing amber core, ambient backlight, floating in data\u2011stream."
+    },
+    "@prop_1": {
+      "name": "Quantum Cache Node",
+      "role": "Cache hardware",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "High\u2011detail prop of a rack\u2011mount quantum cache unit, chrome panels, icy\u2011blue LEDs, vapor\u2011mist ambience, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Metric Harvest",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep08_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, static shot of Maya reviewing performance graphs projected from the Quantum Cache Node, cool teal and amber hues.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Metrics show cache latency variance."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Let\u2019s let the agent meta\u2011learn its policy."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Meta Learner",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up 9:16, dolly out as Maya uploads a meta\u2011optimizer to @char_b, amber core brightens, node LEDs pulse in rhythmic bars.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Agent, adapt cache eviction based on feedback."
+        },
+        {
+          "speaker": "ECA",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Initiating meta\u2011optimization loop now."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Self\u2011Tuned",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Wide 9:16, crane rise shows the cache rack humming smoothly, Maya smiles, neon\u2011green light washes the scene.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Latency dropped, policy auto\u2011tuned."
+        },
+        {
+          "speaker": "ECA",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Meta\u2011learning achieved optimal cache balance."
+        }
+      ]
+    }
+  ]
+}

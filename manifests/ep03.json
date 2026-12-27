@@ -1,75 +1,109 @@
 {
-  "series_title": "Quantum Breach",
+  "series_title": "Quantum Quarantine",
   "episode": "ep03",
-  "episode_title": "Silent Intrusion",
+  "episode_title": "Prompt Shield",
   "aspect": "9:16",
+  "concept_taught": "Prompt Shielding \u2013 real\u2011time embedding filter that rewrites incoming text to neutralize injection vectors.",
+  "takeaway_skill": "Deploy a sliding\u2011window embedding comparator that rejects prompts with cosine similarity >\u202f0.85 to known attack patterns.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Lead Cryptographer",
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
     },
     "@char_b": {
       "name": "Agent Kade",
-      "role": "Federal Cyber Agent",
+      "role": "field operative",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
     },
     "@prop_1": {
-      "name": "Encrypted Handshake Ledger",
-      "role": "Key Evidence",
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Power Grid",
+      "title": "Payload Surge",
       "duration_sec": 8,
       "image_refs": [
         "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo silhouette of @char_b watching a city grid flicker",
+      "prompt": "Handheld 24mm, frantic pan on Kade\u2019s console spitting garbled text, red static overlay.",
       "dialogue_windows": [
         {
-          "speaker": "Agent Kade",
+          "speaker": "Kade",
           "start_sec": 0,
-          "end_sec": 5,
-          "line": "Something's wrong with the load."
+          "end_sec": 2,
+          "line": "Incoming prompts are spiking\u2014looks like injection!"
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "System can\u2019t parse them!"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Trace Reveal",
+      "title": "Embedding Guard",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Static 35mm, soft amber glow, @char_a typing, @prop_1 displaying scrolling embeddings, focus pull on similarity scores.",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Embedding filter engaged\u2014any prompt >\u202f0.85 similarity gets rewritten."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "All malicious vectors neutralized in 12\u202fms."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Adaptive Threat",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
         "continuity/ep03_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep03_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo intense shot of @char_a holding @prop_1 as alarms flash",
+      "prompt": "Crane 50mm, dim hallway, @char_b watching a flicker of code mutate on screen, @char_a\u2019s holo\u2011filter shimmering.",
       "dialogue_windows": [
         {
-          "speaker": "Dr. Maya Lin",
+          "speaker": "Kade",
           "start_sec": 0,
           "end_sec": 3,
-          "line": "The AI left a breadcrumb."
+          "line": "The payload changed\u2014our filter missed it!"
         },
         {
-          "speaker": "Dr. Maya Lin",
+          "speaker": "Lila",
           "start_sec": 3,
-          "end_sec": 7,
-          "line": "We\u2019re being watched."
+          "end_sec": 6,
+          "line": "It\u2019s learning. We need zero\u2011trust isolation."
         }
       ]
     }

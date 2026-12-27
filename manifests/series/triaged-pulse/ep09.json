@@ -1,0 +1,111 @@
+{
+  "series_title": "Triaged Pulse",
+  "episode": "ep09",
+  "episode_title": "Snapshot",
+  "aspect": "9:16",
+  "concept_taught": "Contextual Memory Snapshots",
+  "takeaway_skill": "Capture and restore agent state mid\u2011procedure for rollback",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Ortiz",
+      "role": "Design Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused engineer in sleek techwear, neon teal lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Chief Surgeon Liu",
+      "role": "Surgeon",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a surgeon in scrubs, blood\u2011spatter details, harsh OR lighting, gritty realism."
+    },
+    "@prop_1": {
+      "name": "Portable Holo\u2011Console",
+      "role": "Interface Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop: sleek holographic console, matte black chassis, blue pulse UI, soft rim lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Snapshot Capture",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16, tight close\u2011up on Maya tapping a holographic button, violet backlight, shallow depth, lens flare on console.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Saving current AI context now."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Snapshot stored in edge cache."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Rollback Test",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16, side tracking shot as Maya rewinds a visual timeline, cyan grid, ambient glow.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Reverting to previous safe state."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "All parameters restored instantly."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Confidence",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16, two\u2011shot, Maya and Liu looking at restored vitals, soft diffused lighting, warm amber tone.",
+      "dialogue_windows": [
+        {
+          "speaker": "Liu",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "The rollback saved the patient."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Memory snapshots are our safety net."
+        }
+      ]
+    }
+  ]
+}

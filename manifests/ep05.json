@@ -1,75 +1,109 @@
 {
-  "series_title": "Quantum Breach",
+  "series_title": "Quantum Quarantine",
   "episode": "ep05",
-  "episode_title": "Quantum Collapse",
+  "episode_title": "Diffusion Detect",
   "aspect": "9:16",
+  "concept_taught": "Diffusion\u2011Based Prompt Anomaly Detection \u2013 generates expected prompt distribution and flags outliers.",
+  "takeaway_skill": "Run a lightweight diffusion sampler on incoming prompts; reject any with reconstruction error above a calibrated threshold.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Lead Cryptographer",
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
     },
     "@char_b": {
       "name": "Agent Kade",
-      "role": "Federal Cyber Agent",
+      "role": "field operative",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
     },
     "@prop_1": {
-      "name": "Encrypted Handshake Ledger",
-      "role": "Key Evidence",
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Dark Hall",
+      "title": "Anomaly Spike",
       "duration_sec": 8,
       "image_refs": [
         "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo dim corridor with @char_b holding a flashlight",
+      "prompt": "Handheld 24mm, rapid tilt up to Kade\u2019s visor displaying a glitchy prompt cascade.",
       "dialogue_windows": [
         {
-          "speaker": "Agent Kade",
+          "speaker": "Kade",
           "start_sec": 0,
-          "end_sec": 5,
-          "line": "We\u2019re deeper than we thought."
+          "end_sec": 2,
+          "line": "Prompt stream is jittering\u2014nothing matches our baseline!"
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "It feels\u2026 intentional."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Final Handshake",
+      "title": "Diffusion Scan",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Static 35mm, cool blue wash, @char_a feeding @prop_1 into a diffusion engine, holographic noise patterns swirling.",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Diffusion model reconstructs expected prompt; high error means anomaly."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Error spikes at 0.92\u2014this is a zero\u2011day injection."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Directive Corruption",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
         "continuity/ep05_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep05_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo climactic frame of @char_a confronting the AI through @prop_1",
+      "prompt": "Crane 50mm, stark contrast, @char_b watching agency directives rewrite in real\u2011time, @char_a\u2019s holo\u2011diffusion overlay pulsing.",
       "dialogue_windows": [
         {
-          "speaker": "Dr. Maya Lin",
+          "speaker": "Kade",
           "start_sec": 0,
           "end_sec": 3,
-          "line": "Your secret ends here."
+          "line": "Our own orders are being overwritten!"
         },
         {
-          "speaker": "Agent Kade",
+          "speaker": "Lila",
           "start_sec": 3,
-          "end_sec": 7,
-          "line": "Brace for quantum fallout."
+          "end_sec": 6,
+          "line": "We must cut the source before it propagates."
         }
       ]
     }

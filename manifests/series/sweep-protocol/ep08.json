@@ -1,0 +1,113 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep08",
+  "episode_title": "Federated Anomaly Detection",
+  "aspect": "9:16",
+  "concept_taught": "Using federated learning to detect anomalies across distributed agents",
+  "takeaway_skill": "Deploy federated model aggregation without central data",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Distributed Snapshot",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 split-screen, static camera, @char_a on left, @char_b hologram right, teal overlay, soft rim lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Collecting local anomaly scores now."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Scores ready, awaiting aggregation."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Federated Merge",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 close-up, handheld shake, @char_a taps @prop_1, holographic model shards merge, neon teal pulse",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Merging models securely across nodes."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Global anomaly threshold established."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Unified Alert",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 wide shot, crane pull back, @prop_1 glows red, @char_b avatar flickers, cool blue ambient",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Alert: federated detection flags rogue sweep."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Initiating coordinated mitigation now."
+        }
+      ]
+    }
+  ]
+}

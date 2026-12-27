@@ -1,0 +1,113 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep08",
+  "episode_title": "Decentralized Identifiers",
+  "aspect": "9:16",
+  "concept_taught": "DID\u2011based identity for agents across federated domains",
+  "takeaway_skill": "Register a DID, resolve it, and bind it to a capability card",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "DID Generation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep08_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 50mm prime, static on @char_a generating DID, low\u2011key key light, navy blazer, holographic DID string, continuity/ep08_char_a_kf_001.png overlay",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Each agent now owns a self\u2011controlled DID."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "It resolves to a signed DID document."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Resolution Test",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 35mm lens, slow push\u2011in on @char_b scanning @prop_1, teal accent tie, soft fill, neon\u2011green verification UI",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Resolving the DID proves the card\u2019s provenance."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "No central registry needed, trust is cryptographic."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Cross\u2011Domain Bind",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 24mm wide\u2011angle, handheld sway as @char_a hands @prop_1 to @char_b, blue\u2011purple neon backlight, dynamic blocking",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "DID attached, capability card now federated."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Token breach contained across org boundaries."
+        }
+      ]
+    }
+  ]
+}

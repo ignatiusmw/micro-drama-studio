@@ -1,0 +1,113 @@
+{
+  "series_title": "Triaged Pulse",
+  "episode": "ep04",
+  "episode_title": "Anchors",
+  "aspect": "9:16",
+  "concept_taught": "Adaptive Prompt Chaining with Contextual Anchors \u2013 dynamic insertion of real\u2011time context into multi\u2011step agent prompts.",
+  "takeaway_skill": "Insert {{anchor}} tokens in prompts and update them via API to steer downstream responses.",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Ortiz",
+      "role": "Design Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused engineer in sleek techwear, neon teal lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Chief Surgeon Liu",
+      "role": "Surgeon",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a surgeon in scrubs, blood\u2011spatter details, harsh OR lighting, gritty realism."
+    },
+    "@prop_1": {
+      "name": "Portable Holo\u2011Console",
+      "role": "Interface Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop: sleek holographic console, matte black chassis, blue pulse UI, soft rim lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Chain Draft",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Medium shot, cold blue lighting, Surgeon Liu watches as Maya types a chained prompt on the console.",
+      "dialogue_windows": [
+        {
+          "speaker": "Chief Surgeon Liu",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Make sure the AI follows the protocol."
+        },
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Building adaptive chain with anchors now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Anchor Injection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up, green data\u2011stream overlay, Maya injects {{patient_age}} and {{medication}} anchors into the prompt chain.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Anchors set: age 42, med Epinephrine."
+        },
+        {
+          "speaker": "System",
+          "start_sec": 3,
+          "end_sec": 5,
+          "line": "Prompt chain ready for execution."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Rogue Rewrite",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Jarring cut, red warning flash, console shows anchor payload altered to {{medication}}=KCl.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Alert: anchor payload modified."
+        },
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "That dosage is lethal\u2014who changed it?"
+        }
+      ]
+    }
+  ]
+}

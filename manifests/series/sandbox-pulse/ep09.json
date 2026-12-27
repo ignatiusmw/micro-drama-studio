@@ -1,0 +1,112 @@
+{
+  "series_title": "Sandbox Pulse",
+  "episode": "ep09",
+  "episode_title": "Zero\u2011Shot Policy Synthesis",
+  "aspect": "9:16",
+  "concept_taught": "Zero\u2011Shot LLM Policy Generation",
+  "takeaway_skill": "Generate security policies on\u2011the\u2011fly via LLM prompts",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Platform Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Mira in a teal tech\u2011jacket, short hair, cyber\u2011glasses, soft rim lighting, reflective floor."
+    },
+    "@char_b": {
+      "name": "Jax Liu",
+      "role": "Rogue Developer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Jax in a dark hoodie, messy hair, neon\u2011blue tattoo, harsh side light, gritty backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted USB Drive",
+      "role": "Critical Artifact",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana 3\u2011view: small metallic USB, pulsing red LED, matte finish, spotlight on its surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Policy Gap Identified",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep09_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 28mm lens, stark contrast lighting, @char_a reviewing empty policy list, blue hologram overlay, slight camera dolly",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "We lack a rule for this vector."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Let\u2019s ask the LLM to synthesize one."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "LLM Generates Rule",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep09_char_a_kf_002.png"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, steady cam, soft cyan glow, @char_a typing, LLM response streaming, lens flare on screen",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Zero\u2011shot output: block exec syscalls from unknown origins."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Injecting rule into microVM policy engine."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Enforcement Live",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, crane pull back, warm amber lighting, @char_a placing @prop_1 into slot, reflective floor, focus shift",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Policy active, rogue attempts blocked."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Zero\u2011shot synthesis proved decisive."
+        }
+      ]
+    }
+  ]
+}

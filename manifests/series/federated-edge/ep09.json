@@ -1,0 +1,112 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep09",
+  "episode_title": "Zero\u2011Knowledge Proofs",
+  "aspect": "9:16",
+  "concept_taught": "ZKP\u2011based token claim verification without revealing data",
+  "takeaway_skill": "Generate a ZKP for a claim and verify it server\u2011side",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "ZKP Setup",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep09_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 50mm lens, static on @char_a configuring ZKP circuit, low\u2011key key light, navy blazer, holographic proof graph, continuity/ep09_char_a_kf_001.png overlay",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "We\u2019ll prove token rights without exposing the token."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Zero\u2011knowledge keeps the payload secret."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Proof Generation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 35mm lens, slow dolly on @char_b watching ZKP output, teal tie, soft fill, neon\u2011blue verification bar",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Proof generated in milliseconds, size minimal."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Server can verify without seeing the token."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Verification Success",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 24mm lens, handheld tilt as green check appears over @char_a and @char_b, blue neon backlight, tight blocking",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "ZKP accepted, delegation chain intact."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Zero\u2011knowledge sealed the breach."
+        }
+      ]
+    }
+  ]
+}

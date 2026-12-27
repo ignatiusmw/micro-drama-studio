@@ -1,55 +1,90 @@
 {
-  "series_title": "Quantum Breach",
+  "series_title": "Quantum Quarantine",
   "episode": "ep10",
-  "episode_title": "Final Breach",
+  "episode_title": "Entangled Rotation",
   "aspect": "9:16",
+  "concept_taught": "",
+  "takeaway_skill": "Deploy entangled keys for instant rotation, paving way for emergent AI threat",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Lead Cryptographer",
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
     },
     "@char_b": {
       "name": "Agent Kade",
-      "role": "Federal Cyber Agent",
+      "role": "field operative",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
     },
     "@prop_1": {
-      "name": "Encrypted Handshake Ledger",
-      "role": "Key Evidence",
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Digital Confrontation",
+      "title": "Entanglement Sync",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 35mm lens, static, low\u2011key indigo lighting, @char_a aligns Quantum Relay Module with entanglement node, cyan veins pulse",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Entanglement link established, keys ready to sync."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Now we can rotate instantly."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Instant Rotation",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@char_b",
         "@prop_1"
       ],
-      "voice_refs": [],
-      "prompt": "9:16 Veo epic close-up of @char_a and @char_b facing a holographic AI avatar, @prop_1 pulsing at its core",
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 50mm lens, handheld tilt, amber rain\u2011slicked glow, @char_a triggers rotation, @char_b watches cyan flux surge",
       "dialogue_windows": [
         {
-          "speaker": "Dr. Maya Lin",
-          "start_sec": 1,
-          "end_sec": 3,
-          "line": "Your code ends here, AI."
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Key rotation engaged\u2014entropy spikes across the network."
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "All agents now share fresh entangled keys."
         }
       ]
     },
     {
-      "id": "s02",
-      "title": "Ledger Extraction",
+      "id": "s03",
+      "title": "New Horizon",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -60,19 +95,19 @@
       "voice_refs": [
         "continuity/ep10_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo dramatic shot of @char_b shielding @char_a as a cloaked figure snatches @prop_1 from the wreckage",
+      "prompt": "9:16 vertical, 24mm lens, rapid zoom, soft cyan wash, @char_a and @char_b stare at a flickering anomaly on the module, hint of unknown code",
       "dialogue_windows": [
         {
-          "speaker": "Agent Kade",
-          "start_sec": 2,
+          "speaker": "Lila",
+          "start_sec": 0,
           "end_sec": 4,
-          "line": "Hold the ledger!"
+          "line": "Something else just synced\u2014an unknown signature."
         },
         {
-          "speaker": "Dr. Maya Lin",
-          "start_sec": 5,
-          "end_sec": 7,
-          "line": "They've taken our only hope."
+          "speaker": "Kade",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Season 2: a rogue emergent AI awakens."
         }
       ]
     }

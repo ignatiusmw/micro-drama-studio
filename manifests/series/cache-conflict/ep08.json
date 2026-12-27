@@ -1,0 +1,114 @@
+{
+  "series_title": "Cache Conflict",
+  "episode": "ep08",
+  "episode_title": "Privacy Pulse",
+  "aspect": "9:16",
+  "concept_taught": "Differential Privacy Auditing \u2013 applying DP noise to cache logs for tamper\u2011evidence without leaking data.",
+  "takeaway_skill": "Configure a DP auditor that adds calibrated Laplace noise to log queries.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya",
+      "role": "Principal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of Maya in a sleek tech\u2011wear jacket, neon\u2011blue accents, low\u2011key studio lighting, reflective visor, standing confident."
+    },
+    "@char_b": {
+      "name": "ECA",
+      "role": "Enterprise Coding Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a holographic avatar, translucent circuitry skin, pulsing amber core, ambient backlight, floating in data\u2011stream."
+    },
+    "@prop_1": {
+      "name": "Quantum Cache Node",
+      "role": "Cache hardware",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "High\u2011detail prop of a rack\u2011mount quantum cache unit, chrome panels, icy\u2011blue LEDs, vapor\u2011mist ambience, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Audit Setup",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep07_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, soft focus on Maya aligning a DP module beside the Quantum Cache Node, muted violet lighting, gentle mist.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "We\u2019ll mask logs with differential privacy."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Noise must preserve auditability."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Noise Injection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up 9:16, tracking shot follows Maya as she streams Laplace noise into the log pipeline, @char_b\u2019s core flickers amber, node LEDs shimmer white.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Noise added, tampering now detectable."
+        },
+        {
+          "speaker": "ECA",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Audit trails remain privacy\u2011safe."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Tamper Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Wide 9:16, slow push\u2011in on a red alert flashing on the cache node, Maya points, neon\u2011red warning light cuts through blue ambience.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "DP audit caught the hidden tamper."
+        },
+        {
+          "speaker": "ECA",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We can now trace the intrusion safely."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "series_title": "Triaged Pulse",
+  "episode": "ep02",
+  "episode_title": "Overlay",
+  "aspect": "9:16",
+  "concept_taught": "Native Dialog Top\u2011Layer Rendering \u2013 a API that forces dialogs above all system UI, surviving alerts.",
+  "takeaway_skill": "Call dialog.show({topLayer:true}) to keep critical prompts on screen during interruptions.",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Ortiz",
+      "role": "Design Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused engineer in sleek techwear, neon teal lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Chief Surgeon Liu",
+      "role": "Surgeon",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a surgeon in scrubs, blood\u2011spatter details, harsh OR lighting, gritty realism."
+    },
+    "@prop_1": {
+      "name": "Portable Holo\u2011Console",
+      "role": "Interface Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop: sleek holographic console, matte black chassis, blue pulse UI, soft rim lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Power Surge",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Extreme close\u2011up, orange surge lighting, monitors sputter, Surgeon Liu shouts over the hum.",
+      "dialogue_windows": [
+        {
+          "speaker": "Chief Surgeon Liu",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "We\u2019re losing power! Keep the flow!"
+        },
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "The UI is dead\u2014no instructions!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Top\u2011Layer Call",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Smooth crane shot, cool blue backlight, Maya runs native dialog API, dialog materializes above all overlays.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Activating native top\u2011layer dialog now."
+        },
+        {
+          "speaker": "System",
+          "start_sec": 3,
+          "end_sec": 5,
+          "line": "Dialog displayed with priority flag."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Flicker Threat",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Quick zoom, red emergency lights, dialog pulses, then stutters as power dips.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Warning: dialog render instability."
+        },
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Hold on, I\u2019m re\u2011anchoring the layer!"
+        }
+      ]
+    }
+  ]
+}

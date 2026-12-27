@@ -1,76 +1,110 @@
 {
-  "series_title": "Quantum Breach",
+  "series_title": "Quantum Quarantine",
   "episode": "ep09",
-  "episode_title": "Quantum Echo",
+  "episode_title": "Cache Sentinel",
   "aspect": "9:16",
+  "concept_taught": "Neural Cache Poisoning Detection",
+  "takeaway_skill": "Monitor LLM cache for malicious payloads and purge them instantly",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Lead Cryptographer",
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
     },
     "@char_b": {
       "name": "Agent Kade",
-      "role": "Federal Cyber Agent",
+      "role": "field operative",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
     },
     "@prop_1": {
-      "name": "Encrypted Handshake Ledger",
-      "role": "Key Evidence",
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Echo Pulse",
+      "title": "Cache Scan",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@prop_1"
+        "@char_a"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo intense shot of @char_a watching @prop_1 pulse in sync with a quantum echo waveform",
+      "prompt": "9:16 vertical, 35mm lens, static, low\u2011key magenta lighting, @char_a peers at cache logs on the Relay Module, cyan entries scroll",
       "dialogue_windows": [
         {
-          "speaker": "Dr. Maya Lin",
-          "start_sec": 1,
-          "end_sec": 3,
-          "line": "The echo mirrors the exploit pattern."
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Cache shows repeated token patterns."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Potential poisoning in progress."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Node Hunt",
+      "title": "Poison Flag",
       "duration_sec": 8,
       "image_refs": [
+        "@char_a",
         "@char_b",
-        "@prop_1",
-        "continuity/ep09_char_a_kf_001.png"
+        "@prop_1"
       ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo cinematic view of @char_b leading Maya through a dim tunnel, @prop_1 projecting coordinates onto the wall",
+      "prompt": "9:16 vertical, 50mm lens, dolly forward, amber rain\u2011slicked ambience, @char_a and @char_b isolate flagged cache segment, cyan LEDs flare",
       "dialogue_windows": [
         {
-          "speaker": "Agent Kade",
-          "start_sec": 2,
+          "speaker": "Lila",
+          "start_sec": 0,
           "end_sec": 4,
-          "line": "We\u2019re close, keep the ledger steady."
+          "line": "Isolation protocol activated on suspect cache slice."
         },
         {
-          "speaker": "Dr. Maya Lin",
-          "start_sec": 5,
-          "end_sec": 7,
-          "line": "Signal spikes\u2014prepare for a breach."
+          "speaker": "Kade",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Ready to purge on your command."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Clean Slate",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 24mm lens, quick pan, soft cyan wash, @char_a confirms purge, @char_b watches the module reset",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Cache cleared\u2014no remnants remain."
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Shields are back at full strength."
         }
       ]
     }

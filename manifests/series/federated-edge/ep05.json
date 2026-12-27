@@ -1,0 +1,111 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep05",
+  "episode_title": "Zero\u2011Trust Handshake",
+  "aspect": "9:16",
+  "concept_taught": "Zero\u2011Trust Agent Handshake \u2013 use TPM\u2011based attestation to verify both parties before trust.",
+  "takeaway_skill": "Exchange signed TPM quotes and verify platform measurements prior to token grant.",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Handshake Failure",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "24mm handheld, flickering orange warning lights, @char_a watches a \u201chandshake timeout\u201d screen.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Our agents aren\u2019t completing the attestation!"
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "All token flows are stalled."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Attestation Setup",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "35mm dolly forward, soft green backlight, @char_a holds @prop_1 displaying a TPM quote, camera tracks.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Each agent now sends a signed TPM quote first."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We verify platform measurements before any token."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Network Dark",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "35mm static, deep blue shadows, @char_b stares at a blacked\u2011out dashboard, tension high.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "The handshake rejected every agent!"
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We\u2019ve isolated the breach\u2014but at what cost?"
+        }
+      ]
+    }
+  ]
+}

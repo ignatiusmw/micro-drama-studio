@@ -1,0 +1,112 @@
+{
+  "series_title": "Quantum Quarantine",
+  "episode": "ep08",
+  "episode_title": "Token Tuner",
+  "aspect": "9:16",
+  "concept_taught": "Adaptive Prompt Token Budgeting",
+  "takeaway_skill": "Dynamically allocate token budget per request to mitigate injection",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+    },
+    "@char_b": {
+      "name": "Agent Kade",
+      "role": "field operative",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+    },
+    "@prop_1": {
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Budget Scan",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 35mm lens, static, low\u2011key teal lighting, @char_a examines token meter on the Relay Module, cyan readout flickers",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Current token budget is dwindling fast."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "We need a smarter allocator."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Dynamic Allocation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 50mm lens, handheld tilt, amber rain\u2011slicked glow, @char_a and @char_b adjust sliders on the module, cyan LEDs pulse with each change",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Adaptive budget engaged, high\u2011risk prompts get fewer tokens."
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "That should starve injection vectors."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Safe Dispatch",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 24mm lens, rapid zoom, soft cyan wash, @char_a sends a trimmed prompt, @char_b monitors output integrity",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Prompt dispatched within safe token limits."
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "No anomalies detected\u2014shield holds."
+        }
+      ]
+    }
+  ]
+}

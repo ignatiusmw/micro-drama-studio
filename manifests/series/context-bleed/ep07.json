@@ -1,0 +1,112 @@
+{
+  "series_title": "Context Bleed",
+  "episode": "ep07",
+  "episode_title": "Self\u2011Describing Contracts",
+  "aspect": "9:16",
+  "concept_taught": "Self\u2011Describing Function Contracts",
+  "takeaway_skill": "Design safe, self\u2011documenting JSON tool schemas",
+  "assets": {
+    "@char_a": {
+      "name": "Kai Thorne",
+      "role": "Lead Inference Systems Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "3-view turnaround character sheet of a stressed 28-year-old female systems engineer, messy dark bun, wire-rimmed glasses reflecting blue terminal light, wearing an oversized charcoal hoodie and matte black tactical utility vest filled with flash drives, volumetric neon rim lighting, 9:16 vertical frame, hyper-realistic, photorealistic."
+    },
+    "@char_b": {
+      "name": "Dr. Aris Thorne",
+      "role": "Chief AI Architect & Co-Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "3-view turnaround character sheet of a cold 42-year-old male chief architect, silver-streaked slicked-back hair, sharp jawline, wearing a tailored midnight blue turtleneck and a titanium smart-watch displaying live token burn rates, cinematic high-contrast rim lighting, 9:16 vertical frame, photorealistic."
+    },
+    "@prop_1": {
+      "name": "The 80k Bloat Terminal",
+      "role": "Context Window Monitor & Inference Deck",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Detailed 3-view turnaround of a custom vertical cybernetic control deck, glowing red-orange status bars showing 84,210 tokens consumed, exposed fiber-optic data lines pulsing with data, frosted glass casing, tactile mechanical switches, industrial sci-fi aesthetic, 9:16 vertical aspect ratio."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Schema Draft",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Wide 35mm lens on @char_a drafting schema on @prop_1, soft teal lighting, vertical 9:16, photorealistic.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Our tools need contracts that describe themselves."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Include type hints and safety flags in the JSON."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Validation Loop",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Medium 50mm shot of @char_a running validator, @prop_1 glows green on success, subtle rim lighting, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Validator flags missing fields instantly."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Now the model only calls vetted tools."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Safe Execution",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up 85mm on @char_a approving contract, @prop_1 displays lock icon, cool blue backlight, vertical 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Contract sealed, tool execution authorized."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "No more hidden payloads in schemas."
+        }
+      ]
+    }
+  ]
+}

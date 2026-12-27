@@ -1,0 +1,111 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep07",
+  "episode_title": "Temporal Logic Guardrails",
+  "aspect": "9:16",
+  "concept_taught": "Applying LTL constraints to enforce safe action sequences",
+  "takeaway_skill": "Design temporal logic formulas for agent behavior",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Heartbeat Timing Scan",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close-up on @char_a, steady cam, neon teal lighting, background dark, focus on eyes",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Swarm heartbeat shows irregular intervals."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "We need temporal guardrails now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "LTL Formula Injection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 medium shot, dolly left, @char_a inputs @prop_1, holographic LTL symbols float, teal glow",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Injecting G(F safe) into protocol stack."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Future safety guaranteed, no premature actions."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Guardrail Activation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 wide angle, crane up, @char_b avatar pulses, @char_a watches, cool blue backlight",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Temporal guardrails live, swarm syncs."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Sequence approved, proceeding within constraints."
+        }
+      ]
+    }
+  ]
+}

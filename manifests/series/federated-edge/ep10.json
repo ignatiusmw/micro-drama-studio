@@ -1,0 +1,113 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep10",
+  "episode_title": "Federated Edge Anomaly Detection",
+  "aspect": "9:16",
+  "concept_taught": "Federated learning of edge models to detect token misuse patterns",
+  "takeaway_skill": "Deploy a lightweight federated model and aggregate updates securely",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Model Init",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep10_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 50mm prime, static on @char_a initializing federated model, low\u2011key key light, navy blazer, holographic graph overlay, continuity/ep10_char_a_kf_001.png on screen",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Edge agents will learn anomaly patterns together."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "No raw data leaves the device."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Training Round",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 35mm lens, slow push\u2011in on @char_b monitoring model update, teal accent tie, soft fill, neon\u2011purple UI showing loss curve",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Local gradients encrypted, sent to aggregator."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Aggregated model improves breach detection."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Season Finale Hook",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 24mm wide\u2011angle, handheld sway as a shadowy AI avatar flickers behind @prop_1, deep red backlight, tight blocking, neon glitch effect",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Our federated shield is up\u2026 but something watches."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Season\u202f2: an autonomous rogue agent emerges."
+        }
+      ]
+    }
+  ]
+}

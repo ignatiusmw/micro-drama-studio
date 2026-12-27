@@ -1,0 +1,113 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep06",
+  "episode_title": "Recursive Prompt Injection Defense",
+  "aspect": "9:16",
+  "concept_taught": "Prompt injection detection in autonomous agents",
+  "takeaway_skill": "Implement sandboxed prompt validation",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Detecting the Injection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close-up lens, dolly in on @char_a left, neon teal backlight, @char_b holographic avatar flickers, shallow depth of field, blocking tight",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Orion, your query pattern looks compromised."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Anomaly detected, adjusting parameters now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Sandbox Validation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 medium shot, handheld tilt up, @char_a grips @prop_1, red warning overlay pulses, soft rim lighting, neon teal accents",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Running prompt through isolated sandbox."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Injection vector neutralized, safe to proceed."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Lockdown Initiated",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 wide shot, crane pull back, @char_a activates @prop_1, @char_b avatar dims, cool blue ambient glow",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "All agents, enter safe mode immediately."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Compliance achieved, awaiting further commands."
+        }
+      ]
+    }
+  ]
+}

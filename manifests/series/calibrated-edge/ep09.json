@@ -1,0 +1,115 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep09",
+  "episode_title": "Posterior Trap",
+  "aspect": "9:16",
+  "concept_taught": "Posterior Predictive Checks (PPC) \u2013 validating generative model assumptions against observed reality.",
+  "takeaway_skill": "Simulating replicated data from fitted posteriors to expose hidden backdoors in agent logic.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Synthetic Reality",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16, medium shot of @char_a analyzing @prop_1 rendering synthetic trajectories, 35mm lens, low angle, dark background with pulsing teal UI.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "The model's outputs look clean, but let's run a PPC."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "We'll generate replica data straight from the posterior."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Divergent Check",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16, close-up of @char_a tracking test statistics on @prop_1, 50mm macro lens, tracking shot right, high-contrast cyan lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Observed test statistic falls completely outside the replicate cloud."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "There's an unmodeled conditional dependency right here."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Backdoor Found",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16, medium shot of @char_a pointing at @prop_1 while @char_b looks on in shock, 35mm lens, static framing, intense backlighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan Shaw",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "It's an activation backdoor planted in the core weights."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "And our posterior checks just exposed the exact trigger."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep01",
+  "episode_title": "Signed Cards",
+  "aspect": "9:16",
+  "concept_taught": "Signed Capability Cards \u2013 embed cryptographic signatures in .well-known/agent.json to bind rights.",
+  "takeaway_skill": "Generate a JWS\u2011signed agent.json and verify it before granting access.",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Alarm Burst",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "24mm prime, handheld shake as red alerts flood the screen, harsh backlight, neon red hue, @char_b clutches @prop_1.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Our agents are looping!"
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "The token signatures are the same!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Mara\u2019s Counter",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Smooth dolly in on @char_a at 35mm, soft key light, cool blue palette, she holds @prop_1, camera tilts up as she scans.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Deploy the signed capability card now."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Its JWS will invalidate the stale tokens."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Unexpected Echo",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "35mm static shot, low key, cyan spill on @char_b, background flickers with another bank\u2019s logo, tension.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "It worked\u2014until the echo from Bank\u202fC hit."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We\u2019re being hijacked across orgs!"
+        }
+      ]
+    }
+  ]
+}

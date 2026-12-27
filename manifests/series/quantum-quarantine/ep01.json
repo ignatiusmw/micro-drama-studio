@@ -1,0 +1,111 @@
+{
+  "series_title": "Quantum Quarantine",
+  "episode": "ep01",
+  "episode_title": "Taint Trail",
+  "aspect": "9:16",
+  "concept_taught": "Telemetry Taint Graph \u2013 visual map of data provenance that flags untrusted streams.",
+  "takeaway_skill": "Log incoming telemetry to a directed acyclic graph and reject nodes without verified ancestry.",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+    },
+    "@char_b": {
+      "name": "Agent Kade",
+      "role": "field operative",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+    },
+    "@prop_1": {
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Hijacked Feed",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Close\u2011up 24mm lens, handheld shake, neon rain, @char_b staring at flickering HUD, red warning glow.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kade",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "My feed\u2019s corrupted\u2014can't see the target!"
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "System overload, abort!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Graph Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Static 35mm, dolly in on Lila at lab bench, @prop_1 humming, blue backlight, @char_a tracing graph on holo\u2011screen.",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Telemetry taint graph\u2014every packet\u2019s lineage visualized."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "This node\u2019s origin is unknown. Block it now."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Breach Echo",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Steadicam 50mm, low angle, flashing red alerts, @char_b clutching his weapon, silhouette of Lila\u2019s graph projected behind.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kade",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "The source is our own server! Who\u2019s feeding us lies?"
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "We\u2019re being watched from inside. Trust no node."
+        }
+      ]
+    }
+  ]
+}

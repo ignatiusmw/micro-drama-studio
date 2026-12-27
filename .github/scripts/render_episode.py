@@ -55,23 +55,25 @@ def write_ass_subtitles(manifest: dict, ep_id: str) -> Path:
         "",
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-        "Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,3,1,2,60,60,260,1",
+        "Style: Default,DejaVu Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,1,0,0,0,100,100,0,0,1,3,1,2,64,64,300,1",
         "",
         "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
     offset = 0.0
-    for idx, scene in enumerate(manifest.get("scenes", [])):
+    scenes = manifest.get("scenes", [])
+    for idx, scene in enumerate(scenes):
         dur = float(scene.get("duration_sec", 8))
         for dw in scene.get("dialogue_windows", []):
             start = offset + float(dw.get("start_sec", 0))
-            end = offset + float(dw.get("end_sec", 3))
-            text = dw.get("line", "").replace("\n", " ")
-            speaker = dw.get("speaker", "")
+            end = offset + float(dw.get("end_sec", 3.5))
+            text = str(dw.get("line", "")).replace("\n", " ").strip()
+            speaker = str(dw.get("speaker", "")).strip()
+            styled = f"{{\\c&H00FBBF24&}}{speaker}:{{\\c&H00FFFFFF&}} {text}" if speaker else text
             lines.append(
-                f"Dialogue: 0,{fmt_ass_time(start)},{fmt_ass_time(end)},Default,{speaker},0,0,0,,{text}"
+                f"Dialogue: 0,{fmt_ass_time(start)},{fmt_ass_time(end)},Default,{speaker},0,0,0,,{styled}"
             )
-        offset += max(0.0, dur - 0.5) if idx == 0 else dur
+        offset += max(0.0, dur - 0.5) if idx < len(scenes) - 1 else dur
 
     ass_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return ass_path
@@ -303,9 +305,7 @@ def render_kenburns_scene(
     out_mp4: Path,
     image_provider: str = "auto",
     tts_provider: str = "auto",
-    series_slug: str = "",
     scene_idx: int = 0,
-    assets: dict | None = None,
 ) -> None:
     sid = scene["id"]
     dur = int(scene.get("duration_sec", 8))
@@ -349,7 +349,12 @@ def render_kenburns_scene(
 
     if has_still:
         video_in = ["-i", str(still_path)]
-        vf = _camera_filter(scene_idx, dur * 30)
+        frames = dur * 30
+        if scene_idx % 2 == 0:
+            zp = f"zoompan=z='min(zoom+0.0014,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30"
+        else:
+            zp = f"zoompan=z='if(lte(zoom,1.0),1.12,max(1.0,zoom-0.0012))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30"
+        vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{zp},eq=contrast=1.06:saturation=1.10,format=yuv420p"
     else:
         print(f"[warn] No visual asset available for {ep_id}_{sid}; rendering placeholder card", file=sys.stderr, flush=True)
         (CLIPS_DIR / f"{ep_id}.no_image").write_text("missing_still\n", encoding="utf-8")
@@ -362,27 +367,26 @@ def render_kenburns_scene(
             "format=yuv420p"
         )
 
-    # Subtle thriller ambient drone bed + timed dialogue windows
-    ambient_in = ["-f", "lavfi", "-i", f"aevalsrc=0.025*sin(2*PI*55*t)+0.015*sin(2*PI*82.4*t):s=48000:c=stereo:d={dur}"]
-    extra_inputs: list[str] = []
-    audio_filters: list[str] = ["[1:a]volume=0.85[amb]"]
-    mix_labels = ["[amb]"]
-    for idx, (start_sec, wav_path) in enumerate(tts_clips):
-        extra_inputs.extend(["-i", str(wav_path)])
-        in_idx = 2 + idx
-        delay_ms = int(round(start_sec * 1000))
-        audio_filters.append(f"[{in_idx}:a]adelay={delay_ms}|{delay_ms},volume=1.15[d{idx}]")
-        mix_labels.append(f"[d{idx}]")
-
-    audio_chain = ";".join(audio_filters) + f";{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0[a]"
-    cmd = [
-        "ffmpeg", "-y", *video_in, *ambient_in, *extra_inputs,
-        "-filter_complex", f"[0:v]{vf}[v];{audio_chain}",
-        "-map", "[v]", "-map", "[a]",
-        "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-ar", "48000", "-ac", "2",
-        str(out_mp4),
-    ]
+    if has_audio and wav_path.exists():
+        cmd = [
+            "ffmpeg", "-y", *video_in,
+            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
+            "-i", str(wav_path),
+            "-filter_complex", f"[0:v]{vf}[v];[2:a]loudnorm=I=-16:TP=-1.5:LRA=11[norm];[1:a][norm]amix=inputs=2:duration=first:normalize=0[a]",
+            "-map", "[v]", "-map", "[a]",
+            "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-ar", "48000", "-ac", "2",
+            str(out_mp4),
+        ]
+    else:
+        cmd = [
+            "ffmpeg", "-y", *video_in,
+            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
+            "-vf", vf,
+            "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-ar", "48000", "-ac", "2",
+            str(out_mp4),
+        ]
     run(cmd)
 
 
@@ -491,12 +495,78 @@ def render_omni_scene(
     )
 
 
+def _probe_duration(path: Path) -> float:
+    out = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(path)],
+        text=True,
+    ).strip()
+    return float(out)
+
+
+def assemble_episode(manifest: dict, ep_id: str) -> Path:
+    scenes = manifest.get("scenes", [])
+    clips = [CLIPS_DIR / f"{ep_id}_{s['id']}.mp4" for s in scenes if (CLIPS_DIR / f"{ep_id}_{s['id']}.mp4").exists()]
+    if not clips:
+        raise RuntimeError(f"No scene clips found for {ep_id}")
+
+    stitched = Path(f"/tmp/{ep_id}_stitched.mp4")
+    if len(clips) == 1:
+        stitched.write_bytes(clips[0].read_bytes())
+    else:
+        transitions = ("fade", "smoothleft", "wipeup")
+        inputs = []
+        for c in clips:
+            inputs.extend(["-i", str(c)])
+        durs = [_probe_duration(c) for c in clips]
+        vf_parts = []
+        af_parts = []
+        v_prev = "[0:v]"
+        a_prev = "[0:a]"
+        acc_dur = durs[0]
+        for idx in range(1, len(clips)):
+            offset = max(0.0, acc_dur - 0.5)
+            v_out = f"[v{idx}]" if idx < len(clips) - 1 else "[v]"
+            a_out = f"[a{idx}]" if idx < len(clips) - 1 else "[a]"
+            tr = transitions[(idx - 1) % len(transitions)]
+            vf_parts.append(f"{v_prev}[{idx}:v]xfade=transition={tr}:duration=0.5:offset={offset:.3f}{v_out}")
+            af_parts.append(f"{a_prev}[{idx}:a]acrossfade=d=0.5{a_out}")
+            v_prev, a_prev = v_out, a_out
+            acc_dur = offset + durs[idx]
+        run([
+            "ffmpeg", "-y", *inputs,
+            "-filter_complex", ";".join(vf_parts + af_parts),
+            "-map", "[v]", "-map", "[a]",
+            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-ar", "48000", "-ac", "2",
+            str(stitched),
+        ])
+
+    subs = SUBS_DIR / f"{ep_id}.ass"
+    subbed = Path(f"/tmp/{ep_id}_subbed.mp4")
+    if subs.exists():
+        run(["ffmpeg", "-y", "-i", str(stitched), "-vf", f"ass={subs}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "copy", str(subbed)])
+    else:
+        subbed.write_bytes(stitched.read_bytes())
+
+    last_frame = Path(f"/tmp/{ep_id}_last.png")
+    flash = Path(f"/tmp/{ep_id}_flash.mp4")
+    cliff = Path(f"/tmp/{ep_id}_cliff.mp4")
+    final_out = Path(f"{ep_id}_final.mp4")
+    run(["ffmpeg", "-y", "-sseof", "-0.1", "-i", str(subbed), "-update", "1", "-frames:v", "1", str(last_frame)])
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", "color=c=white:s=1080x1920:r=30:d=0.15", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo:d=0.15", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", str(flash)])
+    run(["ffmpeg", "-y", "-i", str(last_frame), "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo:d=1.5", "-filter_complex", "[0:v]hue=s=0,zoompan=z='min(zoom+0.0025,1.12)':d=45:s=1080x1920:fps=30,format=yuv420p[v]", "-map", "[v]", "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast", "-c:a", "aac", "-t", "1.5", str(cliff)])
+    run(["ffmpeg", "-y", "-i", str(subbed), "-i", str(flash), "-i", str(cliff), "-filter_complex", "[0:v][0:a][1:v][1:a][2:v][2:a]concat=n=3:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-movflags", "+faststart", str(final_out)])
+    print(f"Assembled {final_out} ({len(clips)} scenes)", flush=True)
+    return final_out
+
+
 def main() -> None:
     if len(sys.argv) < 2:
-        print("Usage: render_episode.py <epXX>", file=sys.stderr)
+        print("Usage: render_episode.py <epXX> [--assemble]", file=sys.stderr)
         sys.exit(1)
 
     ep_id = sys.argv[1]
+    do_assemble = "--assemble" in sys.argv[2:]
     engine = os.environ.get("VIDEO_ENGINE", "ffmpeg_kenburns").strip().lower() or "ffmpeg_kenburns"
     image_provider = os.environ.get("IMAGE_PROVIDER", "auto").strip().lower() or "auto"
     tts_provider = os.environ.get("TTS_PROVIDER", "auto").strip().lower() or "auto"
@@ -516,7 +586,7 @@ def main() -> None:
 
     write_ass_subtitles(manifest, ep_id)
 
-    for scene_idx, scene in enumerate(manifest.get("scenes", [])):
+    for idx, scene in enumerate(manifest.get("scenes", [])):
         out_mp4 = CLIPS_DIR / f"{ep_id}_{scene['id']}.mp4"
         if engine == "omni_flash":
             render_omni_scene(
@@ -531,13 +601,11 @@ def main() -> None:
                 series_slug=series_slug, scene_idx=scene_idx,
             )
         else:
-            render_kenburns_scene(
-                ep_id, scene, out_mp4,
-                image_provider=image_provider, tts_provider=tts_provider,
-                series_slug=series_slug, scene_idx=scene_idx,
-                assets=manifest.get("assets"),
-            )
+            render_kenburns_scene(ep_id, scene, out_mp4, image_provider=image_provider, tts_provider=tts_provider, scene_idx=idx)
         print(f"Rendered {out_mp4} using {engine} (image={image_provider}, tts={tts_provider})", flush=True)
+
+    if do_assemble:
+        assemble_episode(manifest, ep_id)
 
 
 if __name__ == "__main__":

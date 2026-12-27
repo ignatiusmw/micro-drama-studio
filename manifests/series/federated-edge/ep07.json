@@ -1,0 +1,112 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep07",
+  "episode_title": "Policy Decision Point",
+  "aspect": "9:16",
+  "concept_taught": "OPA\u2011based Policy Decision Point for dynamic scope enforcement",
+  "takeaway_skill": "Write Rego policies that evaluate token scopes in real time",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Policy Draft",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep07_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 50mm lens, static on @char_a typing, low\u2011key key light, navy blazer, holographic code overlay, continuity/ep07_char_a_kf_001.png on screen",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Our PDP will reject any out\u2011of\u2011scope request."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Rego lets us express fine\u2011grained rules."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Policy Test",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 35mm lens, slow dolly on @char_b reviewing logs, soft teal fill, cyber\u2011punk office, @prop_1 glowing beside him",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Simulating a token with extra privileges now."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "OPA flags it before it reaches the service."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Enforce & Log",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 24mm lens, handheld tilt as @char_a and @char_b watch a green pass/fail bar, neon\u2011blue backlight, tight blocking",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Policy applied, token denied, audit trail recorded."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Now every scope breach is immutable."
+        }
+      ]
+    }
+  ]
+}

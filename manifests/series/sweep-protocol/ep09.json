@@ -1,0 +1,111 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep09",
+  "episode_title": "Causal Counterfactual Tracing",
+  "aspect": "9:16",
+  "concept_taught": "Generating counterfactuals to trace cause of rogue actions",
+  "takeaway_skill": "Build causal graphs for decision audit",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Trace Initiation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close-up on @char_a, steady cam, neon teal light rim, background dark",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Launching causal trace on last transaction."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Need counterfactual pathways now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Graph Construction",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 medium shot, dolly in, @char_a holds @prop_1, holographic graph nodes appear, teal glow",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Mapping cause-effect edges across agents."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Identified rogue decision branch."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Counterfactual Block",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 wide angle, crane up, @char_b avatar fades, @char_a points @prop_1, cool blue backlight",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Reverting to safe alternate timeline."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Rollback successful, no rogue sweep."
+        }
+      ]
+    }
+  ]
+}

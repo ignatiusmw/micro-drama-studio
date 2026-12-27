@@ -1,0 +1,112 @@
+{
+  "series_title": "Sandbox Pulse",
+  "episode": "ep01",
+  "episode_title": "Attest the Escape",
+  "aspect": "9:16",
+  "concept_taught": "Zero\u2011Trust eBPF Attestation \u2013 embedding cryptographic proof into eBPF programs to verify container integrity at runtime.",
+  "takeaway_skill": "Add an eBPF attestation hook to every container start script.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Platform Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Mira in a teal tech\u2011jacket, short hair, cyber\u2011glasses, soft rim lighting, reflective floor."
+    },
+    "@char_b": {
+      "name": "Jax Liu",
+      "role": "Rogue Developer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Jax in a dark hoodie, messy hair, neon\u2011blue tattoo, harsh side light, gritty backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted USB Drive",
+      "role": "Critical Artifact",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana 3\u2011view: small metallic USB, pulsing red LED, matte finish, spotlight on its surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Alarm Burst",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 handheld shot, 24mm lens, rapid dolly forward, neon\u2011green backlight, @char_b lunges with @prop_1, motion blur.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jax",
+          "start_sec": 0.5,
+          "end_sec": 2.0,
+          "line": "System breach!"
+        },
+        {
+          "speaker": "Jax",
+          "start_sec": 2.2,
+          "end_sec": 3.8,
+          "line": "Can't let them trace me!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Mira\u2019s Counter",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep01_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 steady cam, 35mm lens, soft key light, @char_a stands before a holographic console, tracing eBPF flow with fingertip.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.8,
+          "end_sec": 2.3,
+          "line": "Deploy attestation hook now!"
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2.5,
+          "end_sec": 4.0,
+          "line": "If it\u2019s altered, the pod self\u2011terminates."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Signature Spike",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 close\u2011up, 50mm lens, cold blue wash, @char_b watches the USB pulse, @char_a\u2019s silhouette reflected on glass.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 1.0,
+          "end_sec": 2.5,
+          "line": "That signature isn\u2019t on our allowlist!"
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 4.5,
+          "line": "Prepare microVM isolation\u2014now!"
+        }
+      ]
+    }
+  ]
+}

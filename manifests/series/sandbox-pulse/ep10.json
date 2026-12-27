@@ -1,0 +1,112 @@
+{
+  "series_title": "Sandbox Pulse",
+  "episode": "ep10",
+  "episode_title": "Meta\u2011Control Plane Orchestration",
+  "aspect": "9:16",
+  "concept_taught": "AI\u2011Driven Meta\u2011Control for MicroVM Fleets",
+  "takeaway_skill": "Orchestrate microVMs via a meta\u2011controller AI layer",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Platform Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Mira in a teal tech\u2011jacket, short hair, cyber\u2011glasses, soft rim lighting, reflective floor."
+    },
+    "@char_b": {
+      "name": "Jax Liu",
+      "role": "Rogue Developer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Jax in a dark hoodie, messy hair, neon\u2011blue tattoo, harsh side light, gritty backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted USB Drive",
+      "role": "Critical Artifact",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana 3\u2011view: small metallic USB, pulsing red LED, matte finish, spotlight on its surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Meta\u2011Controller Boot",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep10_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 35mm lens, dramatic backlight, @char_a activating console, UI matrix cascade, camera tilt upward",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Initializing meta\u2011control AI over all microVMs."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "It will coordinate defenses automatically."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Coordinated Defense",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep10_char_a_kf_002.png"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, handheld orbit, electric teal lighting, @char_a watching fleet map, holographic nodes pulsing, lens flare",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "AI redirects traffic, isolates compromised VMs."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Threat containment achieved in milliseconds."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Season Hook \u2013 New Adversary",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, crane zoom out, deep violet shadows, @char_b smirking, @prop_1 flashing red, cold rim lighting, silhouette framing",
+      "dialogue_windows": [
+        {
+          "speaker": "Jax",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "You think you won? I\u2019ve built a smarter one."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Season two, we\u2019ll chase the next ghost."
+        }
+      ]
+    }
+  ]
+}

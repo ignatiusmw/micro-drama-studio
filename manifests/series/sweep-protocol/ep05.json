@@ -1,0 +1,112 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep05",
+  "episode_title": "Meta\u2011Learner",
+  "aspect": "9:16",
+  "concept_taught": "Adaptive Threat Modeling via Meta\u2011Learning \u2013 agents use meta\u2011learners to anticipate attacks based on evolving patterns.",
+  "takeaway_skill": "Train a meta\u2011learner on anomaly logs to forecast agent behavior.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Anomaly Feed",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Fast cut to @prop_1 streaming anomaly logs, cold steel lighting, @char_a watches intently.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Feeding recent anomalies into the meta\u2011learner."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Pattern recognition engaged."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Model Training",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Steady cam on @char_a adjusting hyperparameters, soft teal keylight, holographic loss curve over @prop_1.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Meta\u2011learner converging\u2014predictive confidence rising."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Forecast ready: coordinated strike imminent."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Future Threat",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Crane pull back to show @char_b projecting attack vector, deep crimson lighting, @prop_1 flashes warning icons.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Who\u2019s pulling the strings behind the swarm?"
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Unknown entity\u2014prepare countermeasures."
+        }
+      ]
+    }
+  ]
+}

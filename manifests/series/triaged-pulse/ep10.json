@@ -1,0 +1,112 @@
+{
+  "series_title": "Triaged Pulse",
+  "episode": "ep10",
+  "episode_title": "Self\u2011Heal",
+  "aspect": "9:16",
+  "concept_taught": "Self\u2011Healing UI via Federated Feedback Loop",
+  "takeaway_skill": "Auto\u2011patch UI components using aggregated telemetry across ORs",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Ortiz",
+      "role": "Design Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused engineer in sleek techwear, neon teal lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Chief Surgeon Liu",
+      "role": "Surgeon",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a surgeon in scrubs, blood\u2011spatter details, harsh OR lighting, gritty realism."
+    },
+    "@prop_1": {
+      "name": "Portable Holo\u2011Console",
+      "role": "Interface Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop: sleek holographic console, matte black chassis, blue pulse UI, soft rim lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Feedback Gather",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16, aerial drone shot over multiple consoles, Maya @char_a syncing data, deep indigo lighting, holographic lines connecting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Collecting telemetry from all stations."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Aggregating error signatures now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Auto\u2011Patch",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16, extreme close\u2011up of UI code auto\u2011rewriting, green code rain, high contrast, flickering console.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Deploying self\u2011healing patch across edge."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "UI stabilizes in milliseconds."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Future Hook",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "continuity/ep10_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16, wide shot, Maya and Liu watching a new robotic arm silhouette, sunrise orange light, cinematic tilt up.",
+      "dialogue_windows": [
+        {
+          "speaker": "Liu",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "What\u2019s that new assistant?"
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Next season, AI\u2011driven robotics joins us."
+        }
+      ]
+    }
+  ]
+}

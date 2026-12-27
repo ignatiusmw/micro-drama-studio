@@ -1,0 +1,112 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep04",
+  "episode_title": "Quantum Check",
+  "aspect": "9:16",
+  "concept_taught": "Quantum Signature Verification \u2013 using post\u2011quantum KEM algorithms to validate approvals against quantum\u2011resistant threats.",
+  "takeaway_skill": "Execute a PQ\u2011KEM verification routine on incoming signatures in real time.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Quantum Alert",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "High\u2011speed zoom on @prop_1 displaying quantum hash, neon violet glow, @char_b flickers with error code.",
+      "dialogue_windows": [
+        {
+          "speaker": "Orion",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Signature fails quantum integrity test!"
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Run full verification now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Verification Run",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up on @char_a entering PQ\u2011KEM parameters, soft teal backlight, holographic progress bar over @prop_1.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Quantum verification complete\u2014signature is forged."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Compromise detected at treasury level."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Deeper Breach",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Rotating shot reveals hidden ledger node behind @char_b, deep red lighting, @char_a eyes widen.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "The breach goes beyond this transaction!"
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "System integrity at stake\u2014prepare response."
+        }
+      ]
+    }
+  ]
+}

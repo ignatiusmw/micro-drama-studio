@@ -1,0 +1,112 @@
+{
+  "series_title": "Cache Conflict",
+  "episode": "ep03",
+  "episode_title": "Checkpoint Clash",
+  "aspect": "9:16",
+  "concept_taught": "Stateful Reasoning Checkpoints \u2013 persisting agent reasoning graphs after critical steps to enable rollback.",
+  "takeaway_skill": "Create immutable checkpoint objects after each major operation and reference them on resume.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya",
+      "role": "Principal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of Maya in a sleek tech\u2011wear jacket, neon\u2011blue accents, low\u2011key studio lighting, reflective visor, standing confident."
+    },
+    "@char_b": {
+      "name": "ECA",
+      "role": "Enterprise Coding Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a holographic avatar, translucent circuitry skin, pulsing amber core, ambient backlight, floating in data\u2011stream."
+    },
+    "@prop_1": {
+      "name": "Quantum Cache Node",
+      "role": "Cache hardware",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "High\u2011detail prop of a rack\u2011mount quantum cache unit, chrome panels, icy\u2011blue LEDs, vapor\u2011mist ambience, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Stalled Sync",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Fast cut, high\u2011contrast backlight, Maya watches a loading bar freeze, ECA\u2019s avatar glitches.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "The migration halted at phase three!"
+        },
+        {
+          "speaker": "ECA",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "State diverged, cannot continue."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Checkpoint Deploy",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Static 35mm, soft rim light, Maya presses a physical button on the cache node, holographic checkpoint appears.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Saving a checkpoint after each phase locks reasoning."
+        },
+        {
+          "speaker": "ECA",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Checkpoint created, immutable hash attached."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Corrupt Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Low angle, flickering red LED, Maya inspects corrupted checkpoint data, ECA\u2019s eyes turn amber.",
+      "dialogue_windows": [
+        {
+          "speaker": "ECA",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Checkpoint hash fails verification!"
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "It\u2019s showing a reasoning path we never took."
+        }
+      ]
+    }
+  ]
+}

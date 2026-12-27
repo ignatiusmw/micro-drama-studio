@@ -1,0 +1,113 @@
+{
+  "series_title": "Context Bleed",
+  "episode": "ep01",
+  "episode_title": "The Eighty-Thousand Token Sieve",
+  "aspect": "9:16",
+  "concept_taught": "Lazy Tool Context: Deferring full tool definition injection until semantic intent triggers retrieval, preventing massive upfront context saturation.",
+  "takeaway_skill": "Replace static tool list injections with a dynamic vector-indexed tool registry fetched via zero-shot embedding lookup.",
+  "assets": {
+    "@char_a": {
+      "name": "Kai Thorne",
+      "role": "Lead Inference Systems Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "3-view turnaround character sheet of a stressed 28-year-old female systems engineer, messy dark bun, wire-rimmed glasses reflecting blue terminal light, wearing an oversized charcoal hoodie and matte black tactical utility vest filled with flash drives, volumetric neon rim lighting, 9:16 vertical frame, hyper-realistic, photorealistic."
+    },
+    "@char_b": {
+      "name": "Dr. Aris Thorne",
+      "role": "Chief AI Architect & Co-Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "3-view turnaround character sheet of a cold 42-year-old male chief architect, silver-streaked slicked-back hair, sharp jawline, wearing a tailored midnight blue turtleneck and a titanium smart-watch displaying live token burn rates, cinematic high-contrast rim lighting, 9:16 vertical frame, photorealistic."
+    },
+    "@prop_1": {
+      "name": "The 80k Bloat Terminal",
+      "role": "Context Window Monitor & Inference Deck",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Detailed 3-view turnaround of a custom vertical cybernetic control deck, glowing red-orange status bars showing 84,210 tokens consumed, exposed fiber-optic data lines pulsing with data, frosted glass casing, tactile mechanical switches, industrial sci-fi aesthetic, 9:16 vertical aspect ratio."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Token Burnout",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 shot, extreme close-up on @char_a's terrified eyes reflected in @prop_1 as the token counter flashes crimson at 84,210. Handheld camera, frantic shaky motion, cold fluorescent wash with piercing red warning strobes.",
+      "dialogue_windows": [
+        {
+          "speaker": "none",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "[Alarm klaxons wailing]"
+        },
+        {
+          "speaker": "none",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "[Fan coolers screaming at maximum RPM]"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Lazy Loading Intervention",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 medium shot, @char_a slams her hand onto @prop_1, typing furiously to strip out static schemas. Smooth dolly-in, cool teal and neon-violet color palette, sharp cinematic focus on her fingers.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Eighty thousand tokens just for tool declarations? We are burning capital on dead weight."
+        },
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Activating lazy tool search. Inject only what the semantic intent demands."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "The Ghost Function",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 low-angle shot, @char_b steps into frame behind @char_a, watching @prop_1 as green execution logs scroll wildly. Deep shadows, stark cyan key light cutting across their faces.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Tokens are dropping, Kai. But look at that execution ID. What tool just ran?"
+        },
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "That's impossible... it's executing a function we never wrote."
+        }
+      ]
+    }
+  ]
+}

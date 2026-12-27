@@ -1,0 +1,113 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep01",
+  "episode_title": "Elicit the Pause",
+  "aspect": "9:16",
+  "concept_taught": "MCP Elicitation \u2013 a query protocol that extracts hidden state from multi\u2011agent swarms in real time.",
+  "takeaway_skill": "Craft a precise MCP Elicitation request to pause an autonomous agent.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Sweep Triggered",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 35mm lens, rapid dolly\u2011in on @char_b hologram flashing red, harsh backlight, neon teal, @prop_1 glows on table, shallow depth of field.",
+      "dialogue_windows": [
+        {
+          "speaker": "Orion",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Unauthorized sweep initiated!"
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "System breach\u2014engage containment!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Mira Fires Elicitation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Steady cam close\u2011up on @char_a fingers tapping @prop_1, soft keylight on face, teal ambient glow, holographic @char_b flickers in background.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Hold the sweep. Initiating MCP Elicitation now."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "State unknown, awaiting response."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Signature Red Flag",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Crane up reveal @prop_1 screen flashing red, @char_a gasps, @char_b flickers, cold blue lighting casts stark shadows.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "This signature\u2026 it\u2019s not from the CFO."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Alert: unauthorized command detected."
+        }
+      ]
+    }
+  ]
+}

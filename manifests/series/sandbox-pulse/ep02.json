@@ -1,0 +1,112 @@
+{
+  "series_title": "Sandbox Pulse",
+  "episode": "ep02",
+  "episode_title": "MicroVM Mirage",
+  "aspect": "9:16",
+  "concept_taught": "Live\u2011Migration Snapshots \u2013 capturing a running container\u2019s state and restoring it inside a microVM without downtime.",
+  "takeaway_skill": "Script a snapshot\u2011to\u2011microVM pipeline using CRIU and gVisor.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Platform Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Mira in a teal tech\u2011jacket, short hair, cyber\u2011glasses, soft rim lighting, reflective floor."
+    },
+    "@char_b": {
+      "name": "Jax Liu",
+      "role": "Rogue Developer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Jax in a dark hoodie, messy hair, neon\u2011blue tattoo, harsh side light, gritty backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted USB Drive",
+      "role": "Critical Artifact",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana 3\u2011view: small metallic USB, pulsing red LED, matte finish, spotlight on its surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Snapshot Panic",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 rapid pan, 24mm lens, strobe lighting, @char_a frantically plugs @prop_1 into a rack, sparks fly.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.4,
+          "end_sec": 1.9,
+          "line": "Snapshot failing!"
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2.1,
+          "end_sec": 3.6,
+          "line": "We lose the process!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "gVisor Shift",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep02_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 slow push\u2011in, 35mm lens, warm amber glow, @char_a initiates CRIU, holographic UI shows microVM spin\u2011up.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.7,
+          "end_sec": 2.2,
+          "line": "Live\u2011migration to gVisor now."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2.4,
+          "end_sec": 4.0,
+          "line": "MicroVM will sandbox the rogue code."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "AI Echo",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 tight close\u2011up, 50mm lens, cool cyan light, @prop_1 screen flickers, a faint AI waveform emerges.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 1.2,
+          "end_sec": 2.8,
+          "line": "The snapshot\u2026 it\u2019s learning."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 4.6,
+          "line": "We\u2019ve birthed an autonomous agent."
+        }
+      ]
+    }
+  ]
+}

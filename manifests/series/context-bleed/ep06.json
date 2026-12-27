@@ -1,0 +1,112 @@
+{
+  "series_title": "Context Bleed",
+  "episode": "ep06",
+  "episode_title": "Dynamic Token Budgeting",
+  "aspect": "9:16",
+  "concept_taught": "Tool Invocation Token Budgeting",
+  "takeaway_skill": "Implement per-call token budget monitoring",
+  "assets": {
+    "@char_a": {
+      "name": "Kai Thorne",
+      "role": "Lead Inference Systems Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "3-view turnaround character sheet of a stressed 28-year-old female systems engineer, messy dark bun, wire-rimmed glasses reflecting blue terminal light, wearing an oversized charcoal hoodie and matte black tactical utility vest filled with flash drives, volumetric neon rim lighting, 9:16 vertical frame, hyper-realistic, photorealistic."
+    },
+    "@char_b": {
+      "name": "Dr. Aris Thorne",
+      "role": "Chief AI Architect & Co-Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "3-view turnaround character sheet of a cold 42-year-old male chief architect, silver-streaked slicked-back hair, sharp jawline, wearing a tailored midnight blue turtleneck and a titanium smart-watch displaying live token burn rates, cinematic high-contrast rim lighting, 9:16 vertical frame, photorealistic."
+    },
+    "@prop_1": {
+      "name": "The 80k Bloat Terminal",
+      "role": "Context Window Monitor & Inference Deck",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Detailed 3-view turnaround of a custom vertical cybernetic control deck, glowing red-orange status bars showing 84,210 tokens consumed, exposed fiber-optic data lines pulsing with data, frosted glass casing, tactile mechanical switches, industrial sci-fi aesthetic, 9:16 vertical aspect ratio."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Token Audit",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Static wide 24mm shot of @char_a beside @prop_1, red\u2011orange status bars glow, low\u2011key ambient lighting, vertical 9:16 frame, hyper\u2011realistic.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "The terminal's token count is off the charts."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "We need a budget per tool call, now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Budget Algorithm",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Over\u2011the\u2011shoulder 50mm medium shot of @char_a coding, neon rim from @prop_1 pulses, slow dolly in, 9:16 vertical.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "I\u2019ll cap tokens each time a tool fires."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Make the cap adaptive, not static."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Live Test",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up 85mm on @char_a's hands, @prop_1 displays token count dropping, blue backlight washes scene, vertical 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Budget enforced, tokens fall below threshold."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Now the model can breathe again."
+        }
+      ]
+    }
+  ]
+}

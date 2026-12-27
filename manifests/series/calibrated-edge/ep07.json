@@ -1,0 +1,115 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep07",
+  "episode_title": "Brier Audit",
+  "aspect": "9:16",
+  "concept_taught": "Multiclass Brier Score Decomposition \u2013 measuring calibration loss, refinement, and uncertainty.",
+  "takeaway_skill": "Decomposing probabilistic accuracy to prove systematic bias in automated risk scoring.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Score Breakdown",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16, medium shot of @char_a inspecting @prop_1 displaying multi-class Brier score metrics, 35mm lens, rapid dolly zoom, clinical white overhead lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Overall accuracy is high, but the Brier score lies."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "We need to decompose calibration loss from refinement."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Isolating Bias",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16, close-up on @char_a manipulating @prop_1's scoring curves, 50mm macro lens, slow tilt down, teal UI highlights reflecting off glasses.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Look at this reliability diagram skewing left."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "The system deliberately overweights high-fee claims."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "The Smoking Graph",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16, over-the-shoulder shot of @char_a showing @prop_1 results to @char_b, 35mm lens, subtle hand-held camera movement, neon teal ambiance.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan Shaw",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "That's not a rounding error. That's engineered bias."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Exactly. Someone tuned the penalty terms on purpose."
+        }
+      ]
+    }
+  ]
+}

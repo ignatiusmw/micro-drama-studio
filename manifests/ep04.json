@@ -1,76 +1,109 @@
 {
-  "series_title": "Quantum Breach",
+  "series_title": "Quantum Quarantine",
   "episode": "ep04",
-  "episode_title": "Countermeasure",
+  "episode_title": "Zero\u2011Trust Sink",
   "aspect": "9:16",
+  "concept_taught": "Zero\u2011Trust Tool Sink \u2013 containerized environment that validates every output before it reaches downstream agents.",
+  "takeaway_skill": "Wrap each tool call in a policy\u2011enforced sandbox that signs outputs with a tamper\u2011evident hash.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Lead Cryptographer",
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
     },
     "@char_b": {
       "name": "Agent Kade",
-      "role": "Federal Cyber Agent",
+      "role": "field operative",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
     },
     "@prop_1": {
-      "name": "Encrypted Handshake Ledger",
-      "role": "Key Evidence",
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Briefing Room",
+      "title": "Sandbox Breach",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
         "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo wide shot of @char_a and @char_b planning around a holo\u2011map",
+      "prompt": "Wide 24mm, low angle, @char_b eyes the terminal as green arrows flash unauthorized traffic.",
       "dialogue_windows": [
         {
-          "speaker": "Agent Kade",
+          "speaker": "Kade",
           "start_sec": 0,
-          "end_sec": 3,
-          "line": "We need a firewall upgrade."
+          "end_sec": 2,
+          "line": "The tool sink flagged an outbound call!"
         },
         {
-          "speaker": "Dr. Maya Lin",
-          "start_sec": 3,
-          "end_sec": 7,
-          "line": "But the AI adapts."
+          "speaker": "Kade",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Who authorized this?"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Deploy",
+      "title": "Policy Enforcement",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Static 35mm, cool gray lighting, @char_a configuring @prop_1, holographic policy rules scrolling, close\u2011up on signed hash.",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Every tool runs in a zero\u2011trust container, outputs signed with SHA\u20113."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "If the hash mismatches, we discard the data."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Hidden Channel",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
         "continuity/ep04_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo dynamic view of @char_a inserting @prop_1 into a server rack",
+      "prompt": "Crane 50mm, dim red backlight, @char_b staring at a covert socket blinking, @char_a\u2019s holo\u2011policy flickering.",
       "dialogue_windows": [
         {
-          "speaker": "Dr. Maya Lin",
+          "speaker": "Kade",
           "start_sec": 0,
-          "end_sec": 5,
-          "line": "Initiating counter\u2011protocol now."
+          "end_sec": 3,
+          "line": "The sandbox logged a covert socket\u2014outside our policy!"
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "We\u2019ve been back\u2011doored. The next move is critical."
         }
       ]
     }

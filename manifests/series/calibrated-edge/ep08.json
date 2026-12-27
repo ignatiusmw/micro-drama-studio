@@ -1,0 +1,115 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep08",
+  "episode_title": "Conformal Shift",
+  "aspect": "9:16",
+  "concept_taught": "Adaptive Conformal Inference (ACI) \u2013 dynamically adjusting prediction set sizes under distribution drift.",
+  "takeaway_skill": "Maintaining strict coverage guarantees when data distributions change abruptly.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Drift Wave",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16, wide cinematic shot of @char_a watching @prop_1 flash red as incoming data streams shift, 35mm lens, rapid pan right, dark tech lab with neon accents.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Incoming data shift is violating our static confidence bounds."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Prediction sets are collapsing right when we need them."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Adaptive Loop",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16, close-up of @char_a coding on @prop_1, implementing step-size alpha updates, 50mm macro lens, steady push-in, bright blue holographic light.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "We switch from static sets to adaptive conformal inference."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Alpha updates online with every single transaction."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Coverage Locked",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16, two-shot of @char_a and @char_b looking at @prop_1 stabilizing into steady green bounds, 35mm lens, slow pull-back, crisp lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan Shaw",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Coverage error is locked at exactly five percent."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "No matter how fast they shift the data, the guard holds."
+        }
+      ]
+    }
+  ]
+}

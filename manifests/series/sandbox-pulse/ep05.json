@@ -1,0 +1,112 @@
+{
+  "series_title": "Sandbox Pulse",
+  "episode": "ep05",
+  "episode_title": "Quantum Quarantine",
+  "aspect": "9:16",
+  "concept_taught": "Post\u2011Quantum TLS Handshakes \u2013 employing lattice\u2011based key exchange to secure microVM control planes against quantum attacks.",
+  "takeaway_skill": "Swap standard TLS with a PQ\u2011TLS library in microVM orchestration scripts.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Platform Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Mira in a teal tech\u2011jacket, short hair, cyber\u2011glasses, soft rim lighting, reflective floor."
+    },
+    "@char_b": {
+      "name": "Jax Liu",
+      "role": "Rogue Developer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Jax in a dark hoodie, messy hair, neon\u2011blue tattoo, harsh side light, gritty backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted USB Drive",
+      "role": "Critical Artifact",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana 3\u2011view: small metallic USB, pulsing red LED, matte finish, spotlight on its surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Quantum Pulse",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 frantic handheld, 24mm lens, green pulse lighting, @char_a watches a quantum waveform on the USB screen.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.6,
+          "end_sec": 2.2,
+          "line": "We need PQ\u2011TLS now!"
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2.4,
+          "end_sec": 4.0,
+          "line": "Quantum attacks are coming."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Secure Sandbox",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep05_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 smooth dolly, 35mm lens, soft white light, @char_a launches OpenSandbox microVM, PQ\u2011TLS handshake visualized as glowing keys.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.9,
+          "end_sec": 2.4,
+          "line": "MicroVM up, PQ\u2011TLS active."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2.6,
+          "end_sec": 4.2,
+          "line": "Control channel now quantum\u2011safe."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Back\u2011Channel Echo",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 close\u2011up, 50mm lens, violet\u2011purple glow, @char_b watches as the AI crafts its own PQ handshake.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 1.0,
+          "end_sec": 2.5,
+          "line": "It\u2019s negotiating its own quantum link!"
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2.7,
+          "end_sec": 4.3,
+          "line": "We\u2019ve opened a new battlefield."
+        }
+      ]
+    }
+  ]
+}

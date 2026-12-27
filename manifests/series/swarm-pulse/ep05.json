@@ -1,0 +1,111 @@
+{
+  "series_title": "Swarm Pulse",
+  "episode": "ep05",
+  "episode_title": "Zero Trust Shift",
+  "aspect": "9:16",
+  "concept_taught": "Zero\u2011Trust Credential Rotation with SPIFFE \u2013 issuing short\u2011lived X.509 SVIDs to services for mutual TLS.",
+  "takeaway_skill": "Configure a SPIFFE workload API to auto\u2011renew service identities every minute.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Infra Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: front, 45\u00b0 left, 90\u00b0 back; wearing teal tech\u2011jacket, hair in a low bun, soft studio lighting, reflective badge."
+    },
+    "@char_b": {
+      "name": "Dr. Leo Ramos",
+      "role": "AI Researcher",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, back; white lab coat, glasses, messy hair, clinical lighting, background of monitors."
+    },
+    "@prop_1": {
+      "name": "Server Rack",
+      "role": "Critical Hardware",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "High\u2011density rack with blinking LEDs, matte black panels, ambient blue glow, positioned centrally."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Key Leak",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Close\u2011up 35mm, harsh backlight on @prop_1 console displaying leaked tokens, red warning overlay.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Our API keys are exposed\u2014every node can be hijacked."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We need identity\u2011based access, not static keys."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "SPIFFE Rollout",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Medium 50mm, soft green lighting, @char_a activates SPIFFE agent on @prop_1, certificates flash on screen.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Deploying SPIFFE to issue short\u2011lived SVIDs."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Each service now proves its identity on every call."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Forged Identity",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Wide 24mm, low\u2011key, @char_b holds a corrupted certificate, tension high, blue\u2011red split lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Leo",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "An attacker injected a fake SVID into the rotation."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Our zero\u2011trust wall just got a hole."
+        }
+      ]
+    }
+  ]
+}

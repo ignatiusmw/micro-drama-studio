@@ -1,0 +1,114 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep01",
+  "episode_title": "Monte Carlo Pulse",
+  "aspect": "9:16",
+  "concept_taught": "Monte Carlo Confidence Intervals \u2013 estimating model error by sampling thousands of outcomes.",
+  "takeaway_skill": "Run a quick Monte Carlo loop and read the 95% interval to flag outliers.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Auto\u2011Reject Surge",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, handheld 35mm, tight on Maya's eyes as red alert flashes on CalibraBoard, low\u2011key office lighting, teal\u2011blue contrast.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Alert: 1,000 claims auto\u2011rejected."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "That can't be right\u2014run the numbers now!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Simulation Sprint",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Steadicam pull back to reveal Maya typing, CalibraBoard projecting 1,000 simulation arcs, soft keylight from the board.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Monte Carlo gives a 92\u201198% confidence band\u2014these rejections fall outside."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "The model\u2019s threshold is being forced higher."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Threshold Twist",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4",
+        "continuity/ep01_char_b_voice.mp4"
+      ],
+      "prompt": "Cranial dolly rotate, both characters facing board, harsh backlight, red warning overlay.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "You\u2019re seeing what we programmed\u2014an override for high\u2011risk claims."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Someone set that threshold on purpose. Show me the code!"
+        }
+      ]
+    }
+  ]
+}

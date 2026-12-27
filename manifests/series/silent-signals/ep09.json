@@ -1,0 +1,113 @@
+{
+  "series_title": "Silent Signals",
+  "episode": "ep09",
+  "episode_title": "Circuit Sketching with Counterfactuals",
+  "aspect": "9:16",
+  "concept_taught": "Building circuit sketches via counterfactual input probing",
+  "takeaway_skill": "Generate counterfactuals to map hidden decision circuits",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Lin",
+      "role": "Interpretability Researcher",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of Maya Lin, mid\u201130s, lab coat over sleek black turtleneck, short dark hair, focused eyes, studio lighting with cool blue key and soft fill."
+    },
+    "@char_b": {
+      "name": "Alex Rivera",
+      "role": "Senior ML Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of Alex Rivera, late 20s, casual hoodie, headphones around neck, short curly hair, warm amber lighting, slight smirk."
+    },
+    "@prop_1": {
+      "name": "Secure Lab Terminal",
+      "role": "Critical Interface",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "High\u2011resolution prop of a sleek terminal with holographic display, brushed metal frame, neon green status lights, ambient backlight, shot from three angles."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Generating counterfactuals",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 Veo, 35mm lens, slow push\u2011in, cool blue key, @char_a typing counterfactual code at @prop_1",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Create an input that flips the backdoor activation."
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "If the model reacts, we\u2019ve isolated the circuit."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Reviewing the sketch",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo, 24mm lens, side view, warm amber light on @char_b, holographic circuit overlay on @prop_1",
+      "dialogue_windows": [
+        {
+          "speaker": "Alex Rivera",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "The counterfactual triggers a tight node cluster."
+        },
+        {
+          "speaker": "Alex Rivera",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "That must be the hidden decision path."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Final circuit map",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 Veo, 50mm lens, overhead crane, cool blue key, soft fill, @char_a and @char_b examining completed sketch on @prop_1",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Circuit mapped; we can now target it precisely."
+        },
+        {
+          "speaker": "Dr. Maya Lin",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Prepare the patch for deployment."
+        }
+      ]
+    }
+  ]
+}

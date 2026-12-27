@@ -1,69 +1,112 @@
 {
-  "series_title": "Quantum Breach",
+  "series_title": "Quantum Quarantine",
   "episode": "ep06",
-  "episode_title": "Ghost in the Lattice",
+  "episode_title": "Homomorphic Guard",
   "aspect": "9:16",
+  "concept_taught": "Homomorphic Encryption Runtime Monitoring",
+  "takeaway_skill": "Implement live integrity checks on encrypted compute streams",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Lead Cryptographer",
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
     },
     "@char_b": {
       "name": "Agent Kade",
-      "role": "Federal Cyber Agent",
+      "role": "field operative",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
     },
     "@prop_1": {
-      "name": "Encrypted Handshake Ledger",
-      "role": "Key Evidence",
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Decryption Attempt",
+      "title": "Cipher Flow Scan",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_a analyzing @prop_1 under neon green terminal glow, intense cyber-sleuth focus",
+      "prompt": "9:16 vertical, 35mm lens, slow push\u2011in, low\u2011key blue lighting, @char_a stands before Quantum Relay Module, reflective visor glints, cyan LEDs pulse on dark workbench",
       "dialogue_windows": [
         {
-          "speaker": "Dr. Maya Lin",
-          "start_sec": 1,
-          "end_sec": 7,
-          "line": "The TLS exploit is spreading through lattice pathways."
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "The relay's ciphertext is moving\u2014no leaks visible."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "I need a watchdog on this homomorphic stream."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Perimeter Breach",
+      "title": "Watchdog Activation",
       "duration_sec": 8,
       "image_refs": [
+        "@char_a",
         "@char_b",
-        "continuity/ep06_char_a_kf_001.png"
+        "@prop_1"
       ],
       "voice_refs": [
         "continuity/ep06_char_a_voice.mp4"
       ],
-      "prompt": "Vertical 9:16 cinematic shot, Nano Banana render of @char_b securing the perimeter as @char_a works on @prop_1",
+      "prompt": "9:16 vertical, 50mm lens, handheld tilt, amber street\u2011light glow through rain\u2011slicked window, @char_a and @char_b beside the pulsing module, shadows stretch across the bench",
       "dialogue_windows": [
         {
-          "speaker": "Agent Kade",
-          "start_sec": 1,
-          "end_sec": 7,
-          "line": "We've lost containment on sector four."
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Running homomorphic watchdog now."
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "If it flags, we cut the feed."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Alert Shutdown",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 24mm lens, rapid zoom, cyan backlight from module, @char_a reaches for emergency switch, @char_b watches tense",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Alert! Cipher drift detected."
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Shut it down before it propagates."
         }
       ]
     }

@@ -1,0 +1,114 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep05",
+  "episode_title": "RL Threshold",
+  "aspect": "9:16",
+  "concept_taught": "Dynamic Threshold Optimization via RL \u2013 using a reward\u2011driven agent to continuously tune decision cut\u2011offs.",
+  "takeaway_skill": "Define a reward (e.g., claim payout vs. false\u2011negative cost) and let the agent adjust thresholds each batch.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Threshold Turbulence",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Quick zoom on fluctuating threshold slider on CalibraBoard, strobe lighting, tension\u2011filled atmosphere.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Threshold jittering beyond safe range."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Deploy the RL tuner now!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Agent Learning",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Steadicam circles Maya as the RL dashboard lights up, cool cyan glow, soft focus.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Reward: maximize approved claims, minimize false payouts."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Agent converges\u2014threshold settles at 0.73."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Shutdown Suggestion",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4",
+        "continuity/ep05_char_b_voice.mp4"
+      ],
+      "prompt": "Handheld shake as Dylan reads the RL recommendation, board flashes red STOP, dramatic shadows.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "The agent recommends halting all claims to avoid risk."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "We can\u2019t shut down\u2014find the bias in its reward!"
+        }
+      ]
+    }
+  ]
+}

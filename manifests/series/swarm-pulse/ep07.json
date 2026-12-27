@@ -1,0 +1,112 @@
+{
+  "series_title": "Swarm Pulse",
+  "episode": "ep07",
+  "episode_title": "Quantum Shard",
+  "aspect": "9:16",
+  "concept_taught": "Consistent Hashing with Virtual Nodes for Agent State Partitioning",
+  "takeaway_skill": "Distribute swarm workload evenly across stateful nodes using consistent hashing rings to eliminate hot spots.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Infra Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: front, 45\u00b0 left, 90\u00b0 back; wearing teal tech\u2011jacket, hair in a low bun, soft studio lighting, reflective badge."
+    },
+    "@char_b": {
+      "name": "Dr. Leo Ramos",
+      "role": "AI Researcher",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, back; white lab coat, glasses, messy hair, clinical lighting, background of monitors."
+    },
+    "@prop_1": {
+      "name": "Server Rack",
+      "role": "Critical Hardware",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "High\u2011density rack with blinking LEDs, matte black panels, ambient blue glow, positioned centrally."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Hotspot Alert",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 aspect ratio, medium shot, 35mm lens, slow tilt down. @char_b in a white lab coat points at @prop_1 showing a single overloaded server shard. High-contrast warning lights, reddish tint.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Leo Ramos",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "Shard three is melting down from agent memory traffic."
+        },
+        {
+          "speaker": "Dr. Leo Ramos",
+          "start_sec": 5,
+          "end_sec": 8,
+          "line": "Our static partitioning scheme completely failed."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Ring Rebalance",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 aspect ratio, over-the-shoulder shot, 50mm lens, subtle push-in. @char_a in a teal tech\u2011jacket guides @char_b near @prop_1. Vibrant neon cyan and violet lighting, reflective surfaces.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "We'll deploy a consistent hash ring with virtual nodes."
+        },
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 5,
+          "end_sec": 8,
+          "line": "This spreads agent state across every available rack."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Distributed Balance",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 aspect ratio, wide tracking shot, 35mm lens. @char_a in a teal tech\u2011jacket observes @prop_1 flashing synchronized blue lights. Clean industrial aesthetic, balanced lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "Load distribution is completely uniform across the ring."
+        },
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 5,
+          "end_sec": 8,
+          "line": "No more single points of catastrophic shard failure."
+        }
+      ]
+    }
+  ]
+}

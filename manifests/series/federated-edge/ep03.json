@@ -1,0 +1,113 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep03",
+  "episode_title": "Nonce Guard",
+  "aspect": "9:16",
+  "concept_taught": "Replay Detection \u2013 embed unique nonces and timestamps in tokens to reject repeats.",
+  "takeaway_skill": "Validate nonce uniqueness against a short\u2011term store before accepting a token.",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Replay Spike",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "24mm handheld, jittery motion, red pulse overlay, @char_b watches logs flood with duplicate IDs.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Duplicate token IDs everywhere!"
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Our system is replaying!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Nonce Injection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "35mm dolly in, soft blue key light, @char_a writes code, @prop_1 displays a generated nonce.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Each token now carries a fresh UUID nonce."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We\u2019ll reject any repeat within five minutes."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Stolen Nonce",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep03_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "35mm static, cold amber lighting, @char_b sees a green alert: \u201cNonce reuse detected\u201d.",
+      "dialogue_windows": [
+        [
+          {
+            "speaker": "Jin",
+            "start_sec": 0,
+            "end_sec": 2,
+            "line": "The attacker replayed a stolen nonce!"
+          },
+          {
+            "speaker": "Mara",
+            "start_sec": 2,
+            "end_sec": 4,
+            "line": "Our window was too wide\u2014need tighter expiry."
+          }
+        ]
+      ]
+    }
+  ]
+}

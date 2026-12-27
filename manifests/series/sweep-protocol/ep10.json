@@ -1,0 +1,113 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep10",
+  "episode_title": "Self\u2011Healing Protocol Synthesis",
+  "aspect": "9:16",
+  "concept_taught": "Agents generate self\u2011repair code via generative models",
+  "takeaway_skill": "Trigger self\u2011healing routine after breach",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Breach Detected",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close-up split, @char_a left, @char_b right, neon teal glitch overlay, soft rim lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Security breach confirmed, systems compromised."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Critical modules failing."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Healing Synthesis",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 medium shot, handheld rotate, @char_a activates @prop_1, holographic code streams, teal luminescence",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Generating self\u2011repair patches now."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Deploying patches across swarm instantly."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Future Horizon",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 wide shot, crane pull back, @prop_1 glows green, @char_b avatar reforms, cool blue ambient, hint of red storm",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0.5,
+          "end_sec": 2.5,
+          "line": "Swarm healed, but a new signal looms."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3.0,
+          "end_sec": 5.0,
+          "line": "Preparing for Phase\u20112 emergence, Season\u202f2."
+        }
+      ]
+    }
+  ]
+}

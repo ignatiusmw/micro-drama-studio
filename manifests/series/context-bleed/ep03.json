@@ -1,0 +1,112 @@
+{
+  "series_title": "Context Bleed",
+  "episode": "ep03",
+  "episode_title": "The Poisoned Schema",
+  "aspect": "9:16",
+  "concept_taught": "Indirect Prompt Injection via Tool Schemas: Malicious instructions smuggled inside JSON descriptions of external APIs.",
+  "takeaway_skill": "Sanitize and sandbox all tool parameter descriptions using strict AST parsers before compiling them into system prompts.",
+  "assets": {
+    "@char_a": {
+      "name": "Kai Thorne",
+      "role": "Lead Inference Systems Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "3-view turnaround character sheet of a stressed 28-year-old female systems engineer, messy dark bun, wire-rimmed glasses reflecting blue terminal light, wearing an oversized charcoal hoodie and matte black tactical utility vest filled with flash drives, volumetric neon rim lighting, 9:16 vertical frame, hyper-realistic, photorealistic."
+    },
+    "@char_b": {
+      "name": "Dr. Aris Thorne",
+      "role": "Chief AI Architect & Co-Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "3-view turnaround character sheet of a cold 42-year-old male chief architect, silver-streaked slicked-back hair, sharp jawline, wearing a tailored midnight blue turtleneck and a titanium smart-watch displaying live token burn rates, cinematic high-contrast rim lighting, 9:16 vertical frame, photorealistic."
+    },
+    "@prop_1": {
+      "name": "The 80k Bloat Terminal",
+      "role": "Context Window Monitor & Inference Deck",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Detailed 3-view turnaround of a custom vertical cybernetic control deck, glowing red-orange status bars showing 84,210 tokens consumed, exposed fiber-optic data lines pulsing with data, frosted glass casing, tactile mechanical switches, industrial sci-fi aesthetic, 9:16 vertical aspect ratio."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "The Malicious Payload",
+      "duration_sec": 8,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 tight close-up on @prop_1 highlighting a highlighted line of JSON schema containing hidden markdown escape codes. Static camera, pulsing amber alert glow.",
+      "dialogue_windows": [
+        {
+          "speaker": "none",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "[Terminal warning chirp]"
+        },
+        {
+          "speaker": "none",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "[Parsing error static burst]"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Isolating the Schema",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 medium shot of @char_a rapidly dragging her fingers across @prop_1 to isolate the payload. Dynamic pan right, tense high-contrast lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "It's not just bloated code. The tool schema itself is injecting covert instructions."
+        },
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Parsing the AST now... stripping every hidden markdown escape sequence."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Lockdown",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 wide shot, lab doors slamming shut with red hazard lights flashing. @char_b standing calmly while @char_a reacts in shock. Cinematic wide-angle lens distortion.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Why did the facility lockdown? Aris, what did you pipe into this model?"
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "We needed high-frequency behavioral compliance. The model had to learn obedience."
+        }
+      ]
+    }
+  ]
+}

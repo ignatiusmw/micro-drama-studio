@@ -1,75 +1,109 @@
 {
-  "series_title": "Quantum Breach",
+  "series_title": "Quantum Quarantine",
   "episode": "ep02",
-  "episode_title": "Quantum Rumors",
+  "episode_title": "Hybrid Handshake",
   "aspect": "9:16",
+  "concept_taught": "ML\u2011KEM Hybrid Key Exchange \u2013 combines post\u2011quantum KEM with machine\u2011learned key prediction for low latency.",
+  "takeaway_skill": "Integrate a lightweight ML model to pre\u2011select KEM parameters, reducing handshake time by 40\u202f%.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Maya Lin",
-      "role": "Lead Cryptographer",
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana turnaround of Dr. Maya Lin, focused, cyber\u2011sleuth"
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
     },
     "@char_b": {
       "name": "Agent Kade",
-      "role": "Federal Cyber Agent",
+      "role": "field operative",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana turnaround of Agent Kade, stoic, field operative"
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
     },
     "@prop_1": {
-      "name": "Encrypted Handshake Ledger",
-      "role": "Key Evidence",
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Nano Banana render of a glowing ledger showing handshake trace"
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "News Feed",
+      "title": "Alarmed Breach",
       "duration_sec": 8,
       "image_refs": [
         "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 Veo view of @char_b scanning a holo\u2011screen of quantum migration headlines",
+      "prompt": "Wide 24mm, rapid zoom on Kade\u2019s wrist device beeping, rain\u2011slick neon, @char_b eyes widening.",
       "dialogue_windows": [
         {
-          "speaker": "Agent Kade",
+          "speaker": "Kade",
           "start_sec": 0,
-          "end_sec": 5,
-          "line": "The deadline looms."
+          "end_sec": 2,
+          "line": "The relay\u2019s pinging\u2014something\u2019s wrong!"
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We\u2019re being traced!"
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Data Dive",
+      "title": "Hybrid Activation",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Medium shot 35mm, static, soft teal lighting, @char_a inserting @prop_1, holographic key matrix swirling.",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Running ML\u2011KEM hybrid\u2014AI predicts optimal lattice, then quantum\u2011secure KEM locks it."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Handshake complete in 0.12\u202fs. We\u2019re sealed."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Silent Sentinel",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
         "continuity/ep02_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep02_char_a_voice.mp4"
       ],
-      "prompt": "9:16 Veo close-up of @char_a decrypting @prop_1, code streams flooding",
+      "prompt": "Crane 50mm, low light, @char_b glances at a blinking red dot on the wall, silhouette of Lila\u2019s holo\u2011key in background.",
       "dialogue_windows": [
         {
-          "speaker": "Dr. Maya Lin",
+          "speaker": "Kade",
           "start_sec": 0,
           "end_sec": 3,
-          "line": "This model predates the upgrade."
+          "line": "The alarm\u2019s off\u2014someone logged our keys!"
         },
         {
-          "speaker": "Dr. Maya Lin",
+          "speaker": "Lila",
           "start_sec": 3,
-          "end_sec": 7,
-          "line": "It already cracked TLS."
+          "end_sec": 6,
+          "line": "Our handshake was visible. We need a prompt shield."
         }
       ]
     }

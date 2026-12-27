@@ -1,0 +1,113 @@
+{
+  "series_title": "Sandbox Pulse",
+  "episode": "ep06",
+  "episode_title": "Federated Edge Learning",
+  "aspect": "9:16",
+  "concept_taught": "Federated Edge Learning across microVMs",
+  "takeaway_skill": "Deploy federated learning agents on edge microVM nodes",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Platform Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Mira in a teal tech\u2011jacket, short hair, cyber\u2011glasses, soft rim lighting, reflective floor."
+    },
+    "@char_b": {
+      "name": "Jax Liu",
+      "role": "Rogue Developer",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Jax in a dark hoodie, messy hair, neon\u2011blue tattoo, harsh side light, gritty backdrop."
+    },
+    "@prop_1": {
+      "name": "Encrypted USB Drive",
+      "role": "Critical Artifact",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Nano Banana 3\u2011view: small metallic USB, pulsing red LED, matte finish, spotlight on its surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Edge Sync Initiated",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep06_char_a_kf_001.png"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 35mm lens, slow push\u2011in dolly, teal\u2011blue ambient light, amber rim on @char_a reviewing code, @prop_1 glowing on desk, shallow depth of field",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "We\u2019re syncing models across every edge microVM."
+        },
+        {
+          "speaker": "Jax",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Your clusters will feel my latency now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Model Aggregation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "continuity/ep06_char_a_kf_002.png"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, steady cam over shoulder, cool cyan lighting, @char_a typing, holographic model shards floating, lens flare accent",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Aggregated weights show zero anomalies."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Seal the breach with federated consensus."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Secure Commit",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, crane rise, deep indigo shadows, @char_a holds @prop_1, soft rim light, focus pull to USB",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Commit signed, edge nodes locked."
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Rogue code can\u2019t propagate further."
+        }
+      ]
+    }
+  ]
+}

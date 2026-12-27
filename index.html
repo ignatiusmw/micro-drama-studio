@@ -3970,6 +3970,8 @@
             </div>
             <h3 class="ep-title">${escapeHtml(item.title)}</h3>
             <p class="ep-logline">${accessible ? escapeHtml(item.logline) : 'Unlock Season 1 to reveal cliffhanger synopsis &amp; storyboard manifest.'}</p>
+            ${accessible && item.concept_taught ? `<p class="ep-logline" style="margin-top:0.45rem;color:#fbbf24;font-size:0.78rem;"><strong>Concept:</strong> ${escapeHtml(item.concept_taught)}</p>` : ''}
+            ${accessible && item.takeaway_skill ? `<p class="ep-logline" style="margin-top:0.2rem;color:#34d399;font-size:0.78rem;"><strong>Skill:</strong> ${escapeHtml(item.takeaway_skill)}</p>` : ''}
           </div>
           <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;">
             ${accessible
@@ -3987,9 +3989,10 @@
         btn.addEventListener('click', () => {
           const epId = btn.dataset.ep;
           const item = activeEpisodes.find((e) => (e.episode || `ep${String(e.ep).padStart(2, '0')}`) === epId);
+          const extra = item?.concept_taught ? ` · Concept: ${item.concept_taught}` : '';
           openVideoPlayer({
             title: `${epId.toUpperCase()} — ${item?.title || 'Episode Screening'}`,
-            subtitle: item?.logline || '',
+            subtitle: `${item?.logline || ''}${extra}`,
             src: sanitizeUrl(item?.release_url, true) || './assets/series_trailer_9x16.mp4',
             youtubeUrl: sanitizeUrl(item?.youtube_url, false)
           });
@@ -4238,6 +4241,9 @@
         seriesIndexData = index;
         const list = Array.isArray(index.series) ? index.series : [];
         if (list.length === 0) return;
+
+        const storeTab = document.getElementById('tab-storefront');
+        if (storeTab) storeTab.textContent = `Storefront (${list.length} Series)`;
 
         const wrap = document.getElementById('series-switcher-wrap');
         const select = document.getElementById('series-switcher');

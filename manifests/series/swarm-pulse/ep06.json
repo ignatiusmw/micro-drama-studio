@@ -1,0 +1,112 @@
+{
+  "series_title": "Swarm Pulse",
+  "episode": "ep06",
+  "episode_title": "Backpressure Loop",
+  "aspect": "9:16",
+  "concept_taught": "Reactive Streams Backpressure with Sliding Window Metrics",
+  "takeaway_skill": "Implement dynamic demand signaling over async reactive streams to prevent downstream mailbox overflow.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Infra Lead",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: front, 45\u00b0 left, 90\u00b0 back; wearing teal tech\u2011jacket, hair in a low bun, soft studio lighting, reflective badge."
+    },
+    "@char_b": {
+      "name": "Dr. Leo Ramos",
+      "role": "AI Researcher",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, back; white lab coat, glasses, messy hair, clinical lighting, background of monitors."
+    },
+    "@prop_1": {
+      "name": "Server Rack",
+      "role": "Critical Hardware",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "High\u2011density rack with blinking LEDs, matte black panels, ambient blue glow, positioned centrally."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Queue Surge",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16 aspect ratio, close-up shot, 35mm lens, rapid push-in. @char_a wearing a teal tech\u2011jacket stands in front of @prop_1 with blinking LEDs, reviewing a massive telemetry spike. Cool cyan and amber studio lighting, cyberpunk aesthetic.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "The asynchronous workers are drowning the ingress queue."
+        },
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 5,
+          "end_sec": 8,
+          "line": "We need reactive backpressure before memory exhaustion hits."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Sliding Window",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 aspect ratio, medium shot, 50mm lens, panning left to right. @char_a in a teal tech\u2011jacket collaborates with @char_b in a white lab coat near @prop_1. Dramatic clinical lighting, deep blue color grading, crisp focus.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Leo Ramos",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "My agents can't pause without dropping state models."
+        },
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 5,
+          "end_sec": 8,
+          "line": "Use sliding window demand signals to pace their requests."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Flow Stabilized",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16 aspect ratio, wide shot, 24mm lens, static lock-off. @char_a in a teal tech\u2011jacket monitors @prop_1 displaying stable green status indicators. Soft rim lighting, calm neon accents.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 1,
+          "end_sec": 4,
+          "line": "Look at that ingress buffer stabilizing in real-time."
+        },
+        {
+          "speaker": "Mira Patel",
+          "start_sec": 5,
+          "end_sec": 8,
+          "line": "Reactive backpressure just saved our entire pipeline."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "series_title": "Cache Conflict",
+  "premise": "When a coding agent forgets its migration memory, a principal engineer battles hidden cache tampering.",
+  "generated_at": "2026-12-27T00:15:01Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q4 2026 \u00b7 Stateful Reasoning",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Prefix Panic",
+      "free": true,
+      "logline": "Maya discovers the agent's cache prefixes corrupted mid\u2011migration.",
+      "concept_taught": "Semantic KV\u2011Prefix Cache Invalidation \u2013 selective purge of stale prefixes using semantic hashes.",
+      "takeaway_skill": "Generate hash\u2011based prefix keys and invalidate only affected cache slices.",
+      "cliffhanger": "A rogue process rewrites the prefix list just as Maya deploys the fix.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Signature Loop",
+      "free": true,
+      "logline": "Maya uncovers missing thought signatures that break the agent\u2019s continuity.",
+      "concept_taught": "Thought Signature Chaining \u2013 embedding previous_interaction_id in each request to guarantee continuity.",
+      "takeaway_skill": "Attach a signed previous_interaction_id header to every agent call.",
+      "cliffhanger": "The signature verification fails\u2014someone forged a prior ID.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Checkpoint Clash",
+      "free": true,
+      "logline": "Maya forces the agent to snapshot its state at each migration stage.",
+      "concept_taught": "Stateful Reasoning Checkpoints \u2013 persisting agent reasoning graphs after critical steps to enable rollback.",
+      "takeaway_skill": "Create immutable checkpoint objects after each major operation and reference them on resume.",
+      "cliffhanger": "The latest checkpoint is corrupted, showing a divergent reasoning path.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Signed Vectors",
+      "free": false,
+      "logline": "Maya discovers cache entries signed with HMAC to detect tampering.",
+      "concept_taught": "Tamper\u2011Evident Vector Embedding \u2013 using keyed\u2011hash signatures on cached semantic vectors.",
+      "takeaway_skill": "Apply HMAC to each cached vector and verify on read.",
+      "cliffhanger": "The HMAC key itself is missing from the vault.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Memory Rehydrate",
+      "free": false,
+      "logline": "Maya uses multi\u2011modal similarity to reconstruct the agent\u2019s lost context.",
+      "concept_taught": "Multi\u2011Modal Memory Rehydration \u2013 rebuilding forgotten state by querying vector stores across text, code, and logs.",
+      "takeaway_skill": "Run a similarity search over multi\u2011modal embeddings to regenerate missing context.",
+      "cliffhanger": "The retrieved memory hints at an external sabotage module.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Routing Rift",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Dynamic Contextual Routing \u2013 directing sub\u2011agent queries based on real\u2011time context tags.",
+      "takeaway_skill": "Implement a context\u2011aware routing layer that maps intents to cache shards.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Gradient Drift",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Stochastic Gradient Cache Refresh \u2013 probabilistically invalidating cache entries based on gradient drift signals.",
+      "takeaway_skill": "Schedule a stochastic refresh loop that samples gradient variance to trigger invalidation.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Privacy Pulse",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Differential Privacy Auditing \u2013 applying DP noise to cache logs for tamper\u2011evidence without leaking data.",
+      "takeaway_skill": "Configure a DP auditor that adds calibrated Laplace noise to log queries.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Meta\u2011Shift",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Meta\u2011Optimization Loop \u2013 agents self\u2011tune caching strategies via meta\u2011learning over performance metrics.",
+      "takeaway_skill": "Deploy a meta\u2011optimizer that adjusts cache policies based on rollout feedback.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Entanglement Edge",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Quantum Entanglement Sync \u2013 using entangled qubits to synchronize distributed caches in real time.",
+      "takeaway_skill": "Design an entanglement\u2011based sync protocol linking remote cache nodes.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

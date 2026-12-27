@@ -1,0 +1,114 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep06",
+  "episode_title": "Verifiable Credentials",
+  "aspect": "9:16",
+  "concept_taught": "Verifiable Credentials (VC) for agents",
+  "takeaway_skill": "Issue and verify signed VC JSON\u2011LD for capability cards",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Schema Review",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 vertical, 50mm prime, static close\u2011up on @char_a at desk, low\u2011key key light, navy blazer, holographic UI overlay, @prop_1 on table, cyber\u2011punk office backdrop",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "These VCs bind rights to a cryptographic proof."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Each claim is tamper\u2011evident and instantly verifiable."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Verification Flow",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1",
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 35mm lens, slow push\u2011in on @char_b holding @prop_1, teal tie accent, soft fill lighting, cyber\u2011punk office glow, @char_a reflected on screen",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Our system can read the VC without exposing private keys."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "A single verification seals the delegation chain."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Seal the Card",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep06_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 vertical, 24mm wide\u2011angle, handheld sway as @char_a and @char_b exchange @prop_1, blue neon backlight, dynamic blocking, QR code glows",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Embed the VC into .well\u2011known/agent.json now."
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Token breach contained, credential locked."
+        }
+      ]
+    }
+  ]
+}

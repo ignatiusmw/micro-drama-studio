@@ -1,0 +1,113 @@
+{
+  "series_title": "Cache Conflict",
+  "episode": "ep02",
+  "episode_title": "Signature Loop",
+  "aspect": "9:16",
+  "concept_taught": "Thought Signature Chaining \u2013 embedding previous_interaction_id in each request to guarantee continuity.",
+  "takeaway_skill": "Attach a signed previous_interaction_id header to every agent call.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya",
+      "role": "Principal Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of Maya in a sleek tech\u2011wear jacket, neon\u2011blue accents, low\u2011key studio lighting, reflective visor, standing confident."
+    },
+    "@char_b": {
+      "name": "ECA",
+      "role": "Enterprise Coding Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a holographic avatar, translucent circuitry skin, pulsing amber core, ambient backlight, floating in data\u2011stream."
+    },
+    "@prop_1": {
+      "name": "Quantum Cache Node",
+      "role": "Cache hardware",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "High\u2011detail prop of a rack\u2011mount quantum cache unit, chrome panels, icy\u2011blue LEDs, vapor\u2011mist ambience, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Ghost Call",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Quick dolly in, stark contrast lighting, Maya answers a ringing console, red error code blinks.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Why is the agent replying out of sequence?"
+        },
+        {
+          "speaker": "System",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Signature mismatch detected."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Chain Reveal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Smooth crane up, warm amber glow, Maya displays a signed token, ECA projects a chain of IDs.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Every request must carry the prior interaction ID."
+        },
+        {
+          "speaker": "ECA",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Embedding signature\u2026 verification passed."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Forge Detected",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Tilted angle, cold neon, Maya stares at tampered log, ECA flickers, alarm siren low.",
+      "dialogue_windows": [
+        {
+          "speaker": "ECA",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Signature now invalid\u2014possible forgery!"
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Someone injected a fake previous ID. Who?"
+        }
+      ]
+    }
+  ]
+}

@@ -74,7 +74,7 @@ class LLMFallbackClient:
             except urllib_error.HTTPError as exc:
                 self.last_request_time = time.monotonic()
                 if exc.code == 429:
-                    wait = 4 * (2**attempt)
+                    wait = 8 * (2**attempt)
                     print(
                         f"Rate limited (429) on {url}, retrying in {wait}s "
                         f"(attempt {attempt + 1}/{retries})...",
@@ -118,11 +118,12 @@ class LLMFallbackClient:
         if text.startswith("```"):
             text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
         try:
-            return json.loads(text)
+            return json.loads(text, strict=False)
         except json.JSONDecodeError:
             start, end = text.find("{"), text.rfind("}")
             if start != -1 and end > start:
-                return json.loads(text[start : end + 1])
+                candidate = re.sub(r",\s*([}\]])", r"\1", text[start : end + 1])
+                return json.loads(candidate, strict=False)
             raise
 
     def _call_groq(self, prompt: str) -> tuple[dict, str, str]:
@@ -146,7 +147,7 @@ class LLMFallbackClient:
                 "response_format": {"type": "json_object"},
             },
             {"Authorization": f"Bearer {key}"},
-            retries=2,
+            retries=4,
         )
         return self._extract_json(res["choices"][0]["message"]["content"]), "groq", model
 
@@ -176,7 +177,9 @@ class LLMFallbackClient:
 
     def _call_gemini(self, prompt: str) -> tuple[dict, str, str]:
         key = (
-            os.environ.get("PAID_GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY") or ""
+            os.environ.get("PAID_GEMINI_API_KEY")
+            or os.environ.get("GEMINI_API_KEY")
+            or ""
         ).strip()
         if not key:
             raise RuntimeError("GEMINI_API_KEY not set")
@@ -188,7 +191,7 @@ class LLMFallbackClient:
                     {"model": model, "input": prompt},
                     {},
                     timeout=180,
-                    retries=2,
+                    retries=3,
                 )
                 raw = ""
                 for step in res.get("steps", []):
@@ -342,24 +345,32 @@ def cmd_generate(args: argparse.Namespace) -> dict:
     client = LLMFallbackClient(provider=args.provider)
 
     prompt_p1 = f"""
-You are a vertical 9:16 micro-drama showrunner.
+You are an award-winning vertical 9:16 micro-drama showrunner AND frontier AI systems educator.
 Season Theme: {args.season_theme}
 Premise: {args.premise}
 
-Create Part 1 (Episodes ep01 through ep05) of a 10-episode Season 1 micro-drama JSON object with:
+Create Part 1 (Episodes ep01 through ep05) of a 10-episode Season 1 micro-drama JSON object.
+STORYTELLING & EDUCATIONAL CRAFT:
+- Each episode MUST teach ONE distinct, lesser-known, high-impact Q4 2026 AI/agent concept, protocol, or engineering skill ("concept_taught" + actionable "takeaway_skill") woven naturally into high-stakes human drama—never dry exposition.
+- Each episode MUST have 3 tight scenes ("s01", "s02", "s03") forming a complete 24-second mini-arc:
+  * s01 (Cold Open Hook): Immediate tension/action in 2 seconds.
+  * s02 (Perspective Shift): The protagonist uses or uncovers the episode's lesser-known AI/agent tech/skill to flip the situation.
+  * s03 (Reversal & Cliffhanger): A sharp twist or betrayal that forces the viewer into the next episode.
+
+JSON Schema:
 1. "series_title": catchy 2-4 word title.
 2. "premise": 1-line logline.
 3. "assets": object with EXACTLY keys "@char_a", "@char_b", "@prop_1". Each has:
-   - "name", "role", "type" ("character" or "prop"), "sheet_path" ("assets/char_a_sheet.png", "assets/char_b_sheet.png", "assets/prop_1.png"), "prompt" (Nano Banana turnaround/prop prompt).
+   - "name", "role", "type" ("character" or "prop"), "sheet_path" ("assets/char_a_sheet.png", "assets/char_b_sheet.png", "assets/prop_1.png"), "prompt" (detailed Nano Banana 3-view turnaround or prop prompt with wardrobe/material/lighting).
 4. "episodes": array of EXACTLY 5 episode objects ("ep01" through "ep05").
    - Episodes 1-3 are free hooks ("free": true); Episodes 4-5 are gated ("free": false).
-   - Each episode has: "episode" ("ep01".."ep05"), "episode_title", "logline", "cliffhanger", "free" (bool), and "scenes" (array of 2 scenes: "s01", "s02").
-   - Each scene MUST have ALL 6 keys: "id", "title", "duration_sec": 8, "image_refs" (only "@char_a", "@char_b", "@prop_1", or "continuity/epXX_char_a_kf_001.png"), "voice_refs" ([] for s01, ["continuity/epXX_char_a_voice.mp4"] for s02), "prompt" (vivid 9:16 Veo cinematography prompt referencing ONLY @char_a, @char_b, @prop_1), and "dialogue_windows" (1-2 objects with "speaker", "start_sec", "end_sec", "line" under 14 words).
+   - Each episode has: "episode" ("ep01".."ep05"), "episode_title", "logline", "concept_taught" (concise name + 1-line explanation of the lesser-known tech/concept), "takeaway_skill" (1 concrete action/pattern the viewer can apply), "cliffhanger", "free" (bool), and "scenes" (array of EXACTLY 3 scenes: "s01", "s02", "s03").
+   - Each scene MUST have ALL 6 keys: "id" ("s01", "s02", "s03"), "title", "duration_sec": 8, "image_refs" (only "@char_a", "@char_b", "@prop_1", or "continuity/epXX_char_a_kf_001.png"), "voice_refs" ([] for s01, ["continuity/epXX_char_a_voice.mp4"] for s02/s03), "prompt" (vivid 9:16 Veo cinematography prompt specifying lens/camera move/lighting/color/blocking using ONLY @char_a, @char_b, @prop_1), and "dialogue_windows" (2 punchy lines per scene, each <= 14 words, with "speaker", "start_sec", "end_sec", "line").
 Return ONLY valid JSON.
 """
     part1, prov1, mod1 = client.generate_json(prompt_p1)
     summary = "\n".join(
-        f"- {ep.get('episode', f'ep{i+1:02d}')}: {ep.get('episode_title', ep.get('title', ''))} — {ep.get('logline', '')}"
+        f"- {ep.get('episode', f'ep{i+1:02d}')}: {ep.get('episode_title', ep.get('title', ''))} [{ep.get('concept_taught', '')}] — {ep.get('logline', '')}"
         for i, ep in enumerate(part1["episodes"])
     )
 
@@ -373,8 +384,9 @@ Episodes 1-5 so far:
 {summary}
 
 Generate Part 2: "episodes" array containing EXACTLY 5 episode objects ("ep06" through "ep10"), escalating to the Season 1 finale in ep10 with a Season 2 hook.
+Each episode MUST teach a NEW, distinct lesser-known AI/agent concept ("concept_taught") and actionable skill ("takeaway_skill") building on Episodes 1-5, and MUST have 3 scenes ("s01", "s02", "s03").
 All episodes ep06..ep10 have "free": false.
-Each scene MUST have ALL 6 keys: "id" ("s01" or "s02"), "title", "duration_sec": 8, "image_refs" (only "@char_a", "@char_b", "@prop_1", or "continuity/epXX_char_a_kf_001.png"), "voice_refs" ([] for s01, ["continuity/epXX_char_a_voice.mp4"] for s02), "prompt" (vivid 9:16 Veo cinematography prompt referencing ONLY @char_a, @char_b, @prop_1), and "dialogue_windows" (1-2 objects with "speaker", "start_sec", "end_sec", "line" under 14 words).
+Each scene MUST have ALL 6 keys: "id" ("s01", "s02", "s03"), "title", "duration_sec": 8, "image_refs" (only "@char_a", "@char_b", "@prop_1", or "continuity/epXX_char_a_kf_001.png"), "voice_refs" ([] for s01, ["continuity/epXX_char_a_voice.mp4"] for s02/s03), "prompt" (vivid 9:16 Veo cinematography prompt specifying lens/camera move/lighting/color/blocking using ONLY @char_a, @char_b, @prop_1), and "dialogue_windows" (2 punchy lines per scene, each <= 14 words, with "speaker", "start_sec", "end_sec", "line").
 Return ONLY valid JSON with key "episodes".
 """
     part2, _, _ = client.generate_json(prompt_p2)
@@ -412,6 +424,8 @@ Return ONLY valid JSON with key "episodes".
             "episode": ep_id,
             "episode_title": ep_title,
             "aspect": "9:16",
+            "concept_taught": ep.get("concept_taught", ""),
+            "takeaway_skill": ep.get("takeaway_skill", ""),
             "assets": part1["assets"],
             "scenes": raw_scenes,
         }
@@ -431,6 +445,8 @@ Return ONLY valid JSON with key "episodes".
                 "title": ep_title,
                 "free": bool(ep.get("free", ep_num <= 3)),
                 "logline": ep.get("logline", ""),
+                "concept_taught": ep.get("concept_taught", ""),
+                "takeaway_skill": ep.get("takeaway_skill", ""),
                 "cliffhanger": ep.get("cliffhanger", ""),
                 "youtube_url": "",
             }

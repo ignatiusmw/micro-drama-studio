@@ -1,0 +1,115 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep10",
+  "episode_title": "Calibrated Apex",
+  "aspect": "9:16",
+  "concept_taught": "Pareto-Optimal Decision Calibration \u2013 balancing expected utility against calibration risk across agent networks.",
+  "takeaway_skill": "Synthesizing multi-objective calibration frontiers to override compromised enterprise AI systems permanently.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Frontier Mapping",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Vertical 9:16, wide tracking shot of @char_a managing @prop_1 displaying a 3D Pareto frontier, 35mm lens, slow orbit, cinematic teal and gold lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "This is it. The Pareto frontier of system utility and risk."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "One final override locks every autonomous agent into calibration."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "The Final Lock",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1",
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16, close-up of @char_a pressing execute on @prop_1 alongside @char_b, 50mm macro lens, dramatic pull-back, brilliant blue-green glow illuminating both faces.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan Shaw",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Override packets transmitting globally. They can't bypass this."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Uncertainty is quantified. The network is finally calibrated."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Season 2 Hook",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1",
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Vertical 9:16, medium shot of @char_a watching @prop_1 as an unknown external signal overrides the local mesh, 35mm lens, slow push-in, amber alarm lighting flashing.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Wait... the distortion isn't coming from inside the firm."
+        },
+        {
+          "speaker": "Maya Reyes",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Someone's calibrating an adversarial network from orbit."
+        }
+      ]
+    }
+  ]
+}

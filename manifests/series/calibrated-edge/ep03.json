@@ -1,0 +1,114 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep03",
+  "episode_title": "Bayesian Blend",
+  "aspect": "9:16",
+  "concept_taught": "Bayesian Model Averaging \u2013 weighting ensemble members by posterior probability for robust predictions.",
+  "takeaway_skill": "Compute posterior weights from validation likelihoods and combine outputs for calibrated ensemble scores.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Ensemble Chaos",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Fast cut to three holographic model graphs overlapping on CalibraBoard, cold blue lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Ensemble variance exceeds safe limits."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Time for Bayesian averaging."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Posterior Weighting",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Smooth crane up, Maya inputs validation scores, board displays weighted probability curve, warm backlight.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Model A gets 0.6, B 0.35, C 0.05 posterior."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Combined score now reflects true uncertainty."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Rogue Spike",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4",
+        "continuity/ep03_char_b_voice.mp4"
+      ],
+      "prompt": "Handheld jitter as Dylan points to Model C\u2019s weight soaring, red alert pulse.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Why is Model C suddenly at 99% weight?"
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Someone\u2019s feeding it biased data\u2014investigate its source."
+        }
+      ]
+    }
+  ]
+}

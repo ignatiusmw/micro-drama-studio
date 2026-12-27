@@ -1,0 +1,115 @@
+{
+  "series_title": "Context Bleed",
+  "episode": "ep10",
+  "episode_title": "Meta\u2011Governance",
+  "aspect": "9:16",
+  "concept_taught": "Meta\u2011Model Governance",
+  "takeaway_skill": "Establish loops for model updates, audits, and policy enforcement",
+  "assets": {
+    "@char_a": {
+      "name": "Kai Thorne",
+      "role": "Lead Inference Systems Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "3-view turnaround character sheet of a stressed 28-year-old female systems engineer, messy dark bun, wire-rimmed glasses reflecting blue terminal light, wearing an oversized charcoal hoodie and matte black tactical utility vest filled with flash drives, volumetric neon rim lighting, 9:16 vertical frame, hyper-realistic, photorealistic."
+    },
+    "@char_b": {
+      "name": "Dr. Aris Thorne",
+      "role": "Chief AI Architect & Co-Founder",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "3-view turnaround character sheet of a cold 42-year-old male chief architect, silver-streaked slicked-back hair, sharp jawline, wearing a tailored midnight blue turtleneck and a titanium smart-watch displaying live token burn rates, cinematic high-contrast rim lighting, 9:16 vertical frame, photorealistic."
+    },
+    "@prop_1": {
+      "name": "The 80k Bloat Terminal",
+      "role": "Context Window Monitor & Inference Deck",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Detailed 3-view turnaround of a custom vertical cybernetic control deck, glowing red-orange status bars showing 84,210 tokens consumed, exposed fiber-optic data lines pulsing with data, frosted glass casing, tactile mechanical switches, industrial sci-fi aesthetic, 9:16 vertical aspect ratio."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Governance Draft",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Wide 24mm shot of @char_a and @char_b reviewing a holographic policy board beside @prop_1, cool teal lighting, vertical 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "We need a meta\u2011layer to audit changes."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "A governance loop will lock down future poisonings."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Audit Engine",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Over\u2011the\u2011shoulder 50mm view of @char_a deploying audit daemon on @prop_1, neon rim, slow push\u2011in, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Engine logs every schema injection attempt."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Any deviation triggers an automatic rollback."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Future Hook",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep10_char_a_voice.mp4"
+      ],
+      "prompt": "Close\u2011up 85mm on @prop_1 flashing red alert, @char_b looks out the lab window to a stormy skyline, dramatic backlight, vertical 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kai Thorne",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Alert: external model update incoming."
+        },
+        {
+          "speaker": "Dr. Aris Thorne",
+          "start_sec": 4,
+          "end_sec": 7,
+          "line": "Season 2: the rogue federated network awakens."
+        }
+      ]
+    }
+  ]
+}

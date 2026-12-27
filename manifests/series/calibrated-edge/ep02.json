@@ -1,0 +1,114 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep02",
+  "episode_title": "Temperature Tweak",
+  "aspect": "9:16",
+  "concept_taught": "Temperature Scaling \u2013 a post\u2011hoc calibration that smooths softmax probabilities without retraining.",
+  "takeaway_skill": "Adjust the temperature parameter (e.g., T=2.0) and recompute scores to regain calibrated confidence.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Over\u2011Confidence Spike",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Quick pan to CalibraBoard flashing 99.9% confidence on a dubious claim, harsh fluorescent lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Model confidence: 99.9% approval."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "That\u2019s absurd\u2014run a temperature check!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Cooling the Model",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Slow dolly left as Maya slides a temperature slider on the board, warm amber light softens.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Set T to 2.0\u2014softmax now spreads probability."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Confidence drops to 71% and the flag appears."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Flagged Fallout",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4",
+        "continuity/ep02_char_b_voice.mp4"
+      ],
+      "prompt": "Cranial tilt up, Dylan leans in, board glows red, low\u2011key shadows.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Now the system blocks a life\u2011saving claim?"
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Temperature fixed calibration\u2014but the data changed underneath."
+        }
+      ]
+    }
+  ]
+}

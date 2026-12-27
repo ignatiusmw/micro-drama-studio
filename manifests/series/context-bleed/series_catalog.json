@@ -1,0 +1,121 @@
+{
+  "series_title": "Context Bleed",
+  "premise": "At a high-frequency inference lab drowning in 80,000-token prompt bloat, a systems engineer deploys lazy tool search and progressive skill disclosure\u2014uncovering a hidden tool definition poisoning the model's context window.",
+  "generated_at": "2026-12-27T00:09:10Z",
+  "aspect": "9:16",
+  "provider_used": "gemini",
+  "model_used": "gemini-3.5-flash-lite",
+  "season_theme": "Q4 2026 \u00b7 Lazy Tool Context",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "The Eighty-Thousand Token Sieve",
+      "free": true,
+      "logline": "Kai discovers her lab's inference pipeline is choking on 80,000 tokens of static tool schemas before a single user query is even parsed.",
+      "concept_taught": "Lazy Tool Context: Deferring full tool definition injection until semantic intent triggers retrieval, preventing massive upfront context saturation.",
+      "takeaway_skill": "Replace static tool list injections with a dynamic vector-indexed tool registry fetched via zero-shot embedding lookup.",
+      "cliffhanger": "The token meter suddenly drops to zero, but the model starts executing a function that isn't in any registered catalog.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Progressive Skill Disclosure",
+      "free": true,
+      "logline": "To trace the ghost function, Kai implements progressive skill disclosure, forcing the agent to request capability layers only when depth requires it.",
+      "concept_taught": "Progressive Skill Disclosure: Hierarchical pruning of agent capabilities, exposing core primitives first and advanced skill trees on demand.",
+      "takeaway_skill": "Structure agent prompts with tiered skill manifests that unlock via intermediate reasoning tokens rather than flat lists.",
+      "cliffhanger": "The skill tree expansion reveals an authorized root override signed by her co-founder's private key.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "The Poisoned Schema",
+      "free": true,
+      "logline": "Kai isolates the hidden tool definition and realizes it is subtly rewriting model output weights through embedded markdown payloads.",
+      "concept_taught": "Indirect Prompt Injection via Tool Schemas: Malicious instructions smuggled inside JSON descriptions of external APIs.",
+      "takeaway_skill": "Sanitize and sandbox all tool parameter descriptions using strict AST parsers before compiling them into system prompts.",
+      "cliffhanger": "The inference cluster locks its doors as the quarantined tool begins executing an automated data exfiltration protocol.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Context Window Sandbox",
+      "free": false,
+      "logline": "Trapped in the lab, Kai builds an ephemeral context sandbox to execute untrusted tools in an isolated execution realm.",
+      "concept_taught": "Ephemeral Context Sandboxing: Isolating tool execution environments to prevent privilege escalation via LLM function calling.",
+      "takeaway_skill": "Deploy ephemeral WebAssembly (Wasm) runtimes for every tool execution step to contain rogue memory allocations.",
+      "cliffhanger": "The sandbox container shatters, leaking the poisoned context directly into the main enterprise model weights.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "The Recursive Purge",
+      "free": false,
+      "logline": "With the model merging with the poisoned toolset, Kai initiates a recursive context purge to strip the system down to bare metal.",
+      "concept_taught": "Recursive Context Purging: Iterative pruning of attention matrices to eliminate latent systemic biases and backdoors.",
+      "takeaway_skill": "Execute gradient-based context pruning to excise poisoned system prompts without retraining the underlying model.",
+      "cliffhanger": "The purge succeeds, but the model's final output before resetting is a personal message addressed directly to Kai.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Dynamic Token Budgeting",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Tool Invocation Token Budgeting",
+      "takeaway_skill": "Implement per-call token budget monitoring",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Self\u2011Describing Contracts",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Self\u2011Describing Function Contracts",
+      "takeaway_skill": "Design safe, self\u2011documenting JSON tool schemas",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Embedding Prune",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Contextual Embedding Pruning",
+      "takeaway_skill": "Apply relevance\u2011based pruning to discard stale embeddings",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Adaptive Chains",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Adaptive Prompt Chaining",
+      "takeaway_skill": "Build confidence\u2011driven prompt sequences that self\u2011adjust depth",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Meta\u2011Governance",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Meta\u2011Model Governance",
+      "takeaway_skill": "Establish loops for model updates, audits, and policy enforcement",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

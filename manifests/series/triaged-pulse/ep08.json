@@ -1,0 +1,111 @@
+{
+  "series_title": "Triaged Pulse",
+  "episode": "ep08",
+  "episode_title": "Quantize",
+  "aspect": "9:16",
+  "concept_taught": "Dynamic Model Quantization on the Fly",
+  "takeaway_skill": "Adjust model precision during operation to balance speed and accuracy",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Ortiz",
+      "role": "Design Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused engineer in sleek techwear, neon teal lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Chief Surgeon Liu",
+      "role": "Surgeon",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a surgeon in scrubs, blood\u2011spatter details, harsh OR lighting, gritty realism."
+    },
+    "@prop_1": {
+      "name": "Portable Holo\u2011Console",
+      "role": "Interface Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop: sleek holographic console, matte black chassis, blue pulse UI, soft rim lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Load Light",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Veo 9:16, macro lens, Maya @char_a flipping a switch on console @prop_1, amber glow, soft focus on hardware.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Switching to 8\u2011bit quantization."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We gain milliseconds now."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Test Accuracy",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16, over\u2011the\u2011shoulder view of Maya monitoring loss curves, teal overlay, high contrast, steady cam.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Error margin stays within safe range."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Proceed with quantized model."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Balance",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "Veo 9:16, rotating crane around Maya and Liu, dual lighting\u2014cold blue on Maya, warm red on Liu, cinematic depth.",
+      "dialogue_windows": [
+        {
+          "speaker": "Liu",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Speed is critical, but safety first."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Quantization gives both."
+        }
+      ]
+    }
+  ]
+}

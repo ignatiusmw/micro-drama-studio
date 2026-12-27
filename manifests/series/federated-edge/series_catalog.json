@@ -1,0 +1,121 @@
+{
+  "series_title": "Federated Edge",
+  "premise": "When stale delegation tokens surface, a protocol architect races to seal the breach with signed capability cards and scoped OAuth.",
+  "generated_at": "2026-12-27T00:18:29Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q4 2026 \u00b7 A2A Federation",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Signed Cards",
+      "free": true,
+      "logline": "Mara deploys a signed capability card to stop a rogue token cascade.",
+      "concept_taught": "Signed Capability Cards \u2013 embed cryptographic signatures in .well-known/agent.json to bind rights.",
+      "takeaway_skill": "Generate a JWS\u2011signed agent.json and verify it before granting access.",
+      "cliffhanger": "The card flashes red\u2014another bank\u2019s token is replaying the same signature.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Scoped Delegation",
+      "free": true,
+      "logline": "Jin narrows OAuth scopes to isolate the compromised agent.",
+      "concept_taught": "Scoped OAuth\u202f2.1 \u2013 define fine\u2011grained scopes to limit delegated agent power.",
+      "takeaway_skill": "Design scope strings like\u202fagent:read:transactions and enforce them at token issuance.",
+      "cliffhanger": "A token with a broader scope slips through the filter.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Nonce Guard",
+      "free": true,
+      "logline": "Mara adds nonces to every token, catching replay attacks in real time.",
+      "concept_taught": "Replay Detection \u2013 embed unique nonces and timestamps in tokens to reject repeats.",
+      "takeaway_skill": "Validate nonce uniqueness against a short\u2011term store before accepting a token.",
+      "cliffhanger": "The attacker reuses a stolen nonce before it expires.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Audit Chains",
+      "free": false,
+      "logline": "Jin implements cryptographic audit trails that survive cross\u2011org tampering.",
+      "concept_taught": "Cross\u2011Org Token Auditing \u2013 use hash\u2011linked logs with digital signatures to prove token history.",
+      "takeaway_skill": "Append each token event to a Merkle\u2011tree log signed by a root key.",
+      "cliffhanger": "The audit log shows a missing block\u2014someone erased evidence.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Zero\u2011Trust Handshake",
+      "free": false,
+      "logline": "Mara forces a mutual attestation handshake before any token exchange.",
+      "concept_taught": "Zero\u2011Trust Agent Handshake \u2013 use TPM\u2011based attestation to verify both parties before trust.",
+      "takeaway_skill": "Exchange signed TPM quotes and verify platform measurements prior to token grant.",
+      "cliffhanger": "The attestation fails; the agents go dark, leaving the network blind.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Verifiable Credentials",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Verifiable Credentials (VC) for agents",
+      "takeaway_skill": "Issue and verify signed VC JSON\u2011LD for capability cards",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Policy Decision Point",
+      "free": false,
+      "logline": "",
+      "concept_taught": "OPA\u2011based Policy Decision Point for dynamic scope enforcement",
+      "takeaway_skill": "Write Rego policies that evaluate token scopes in real time",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Decentralized Identifiers",
+      "free": false,
+      "logline": "",
+      "concept_taught": "DID\u2011based identity for agents across federated domains",
+      "takeaway_skill": "Register a DID, resolve it, and bind it to a capability card",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Zero\u2011Knowledge Proofs",
+      "free": false,
+      "logline": "",
+      "concept_taught": "ZKP\u2011based token claim verification without revealing data",
+      "takeaway_skill": "Generate a ZKP for a claim and verify it server\u2011side",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Federated Edge Anomaly Detection",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Federated learning of edge models to detect token misuse patterns",
+      "takeaway_skill": "Deploy a lightweight federated model and aggregate updates securely",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

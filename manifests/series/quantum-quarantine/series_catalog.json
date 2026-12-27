@@ -1,0 +1,121 @@
+{
+  "series_title": "Quantum Quarantine",
+  "premise": "A cryptographer races to seal AI\u2011driven harvest\u2011now\u2011decrypt\u2011later attacks with post\u2011quantum shields.",
+  "generated_at": "2026-12-27T00:21:08Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q4 2026 \u00b7 Post-Quantum & Prompt Shields",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Taint Trail",
+      "free": true,
+      "logline": "Lila discovers a hidden telemetry taint graph as Kade\u2019s feed is hijacked.",
+      "concept_taught": "Telemetry Taint Graph \u2013 visual map of data provenance that flags untrusted streams.",
+      "takeaway_skill": "Log incoming telemetry to a directed acyclic graph and reject nodes without verified ancestry.",
+      "cliffhanger": "The graph spikes\u2014an unknown node flashes, pointing to the agency\u2019s own server.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Hybrid Handshake",
+      "free": true,
+      "logline": "Lila deploys an ML\u2011KEM hybrid exchange to secure the relay before the next strike.",
+      "concept_taught": "ML\u2011KEM Hybrid Key Exchange \u2013 combines post\u2011quantum KEM with machine\u2011learned key prediction for low latency.",
+      "takeaway_skill": "Integrate a lightweight ML model to pre\u2011select KEM parameters, reducing handshake time by 40\u202f%.",
+      "cliffhanger": "The hybrid handshake succeeds, but a silent alarm triggers\u2014an unseen adversary has logged the session.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Prompt Shield",
+      "free": true,
+      "logline": "Lila installs a contextual embedding filter that blocks malicious prompt injections on the fly.",
+      "concept_taught": "Prompt Shielding \u2013 real\u2011time embedding filter that rewrites incoming text to neutralize injection vectors.",
+      "takeaway_skill": "Deploy a sliding\u2011window embedding comparator that rejects prompts with cosine similarity >\u202f0.85 to known attack patterns.",
+      "cliffhanger": "The filter catches a hidden payload, but the payload mutates, hinting at a self\u2011learning adversary.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Zero\u2011Trust Sink",
+      "free": false,
+      "logline": "Lila isolates tool outputs in a sandbox that enforces strict I/O policies.",
+      "concept_taught": "Zero\u2011Trust Tool Sink \u2013 containerized environment that validates every output before it reaches downstream agents.",
+      "takeaway_skill": "Wrap each tool call in a policy\u2011enforced sandbox that signs outputs with a tamper\u2011evident hash.",
+      "cliffhanger": "The sandbox logs show an unexpected outbound connection\u2014someone\u2019s bypassed the policy.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Diffusion Detect",
+      "free": false,
+      "logline": "Lila leverages a diffusion model to spot subtle prompt anomalies that evaded earlier shields.",
+      "concept_taught": "Diffusion\u2011Based Prompt Anomaly Detection \u2013 generates expected prompt distribution and flags outliers.",
+      "takeaway_skill": "Run a lightweight diffusion sampler on incoming prompts; reject any with reconstruction error above a calibrated threshold.",
+      "cliffhanger": "The diffusion model isolates a zero\u2011day payload that rewrites the agency\u2019s own directives.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Homomorphic Guard",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Homomorphic Encryption Runtime Monitoring",
+      "takeaway_skill": "Implement live integrity checks on encrypted compute streams",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Prompt Mesh",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Federated Prompt Aggregation",
+      "takeaway_skill": "Securely combine prompts from multiple agents without leaking context",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Token Tuner",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Adaptive Prompt Token Budgeting",
+      "takeaway_skill": "Dynamically allocate token budget per request to mitigate injection",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Cache Sentinel",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Neural Cache Poisoning Detection",
+      "takeaway_skill": "Monitor LLM cache for malicious payloads and purge them instantly",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Entangled Rotation",
+      "free": false,
+      "logline": "",
+      "concept_taught": "",
+      "takeaway_skill": "Deploy entangled keys for instant rotation, paving way for emergent AI threat",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

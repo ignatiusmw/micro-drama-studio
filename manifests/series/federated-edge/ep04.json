@@ -1,0 +1,112 @@
+{
+  "series_title": "Federated Edge",
+  "episode": "ep04",
+  "episode_title": "Audit Chains",
+  "aspect": "9:16",
+  "concept_taught": "Cross\u2011Org Token Auditing \u2013 use hash\u2011linked logs with digital signatures to prove token history.",
+  "takeaway_skill": "Append each token event to a Merkle\u2011tree log signed by a root key.",
+  "assets": {
+    "@char_a": {
+      "name": "Mara Kline",
+      "role": "Protocol Architect",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused woman in a sleek navy blazer, low\u2011key key light, slight rim, cyber\u2011punk office backdrop."
+    },
+    "@char_b": {
+      "name": "Jin Park",
+      "role": "Bank Security Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a sharp man in a charcoal suit, subtle teal accent tie, soft fill, high\u2011contrast office lighting."
+    },
+    "@prop_1": {
+      "name": "Agent Credential Card",
+      "role": "Signed .well-known/agent.json card",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up of a metallic smart card, embossed with a QR code, glowing blue edge lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Log Alert",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "24mm handheld, stark white light, @char_b inspects a ledger screen, @prop_1 glows with hash chains.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Our audit chain is breaking!"
+        },
+        {
+          "speaker": "Jin",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "A block hash doesn\u2019t match the previous link."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Mara Secures",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "35mm steady, cool cyan wash, @char_a writes a Merkle leaf, @prop_1 projects a signed root.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mara",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Every token event now hashes into a signed Merkle tree."
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Root signatures can be verified across banks."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Tamper Detected",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "35mm static, low amber light, @char_b watches a red X over a missing block entry.",
+      "dialogue_windows": [
+        {
+          "speaker": "Jin",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Someone deleted a block from the log!"
+        },
+        {
+          "speaker": "Mara",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "We need immutable storage\u2014this can\u2019t happen again."
+        }
+      ]
+    }
+  ]
+}

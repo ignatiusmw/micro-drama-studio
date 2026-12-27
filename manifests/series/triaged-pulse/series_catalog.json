@@ -1,0 +1,121 @@
+{
+  "series_title": "Triaged Pulse",
+  "premise": "When a bloated AI chat crashes mid\u2011surgery, a design engineer rebuilds the workflow with zero\u2011build HTML, native dialogs, and live telemetry.",
+  "generated_at": "2026-12-27T00:20:11Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q4 2026 \u00b7 Beyond-Chat UX",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Trigger",
+      "free": true,
+      "logline": "Maya races to replace the crashed chat UI with a single command tag as the patient\u2019s vitals plunge.",
+      "concept_taught": "Zero\u2011Build HTML5 Commandfor \u2013 a tag that directly invokes an AI agent without bundling code.",
+      "takeaway_skill": "Write a <commandfor src='agent'/> tag to launch an agent in any web page.",
+      "cliffhanger": "The console flickers\u2014an unknown process hijacks the command.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Overlay",
+      "free": true,
+      "logline": "Maya lifts the triage dialog to a native top\u2011layer, keeping guidance visible as the OR power flickers.",
+      "concept_taught": "Native Dialog Top\u2011Layer Rendering \u2013 a API that forces dialogs above all system UI, surviving alerts.",
+      "takeaway_skill": "Call dialog.show({topLayer:true}) to keep critical prompts on screen during interruptions.",
+      "cliffhanger": "The top\u2011layer dialog flickers as the OR power cycles, threatening visibility.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Telemetry",
+      "free": true,
+      "logline": "Maya streams live canvas telemetry, overlaying patient vitals on the holographic canvas while the surgeon operates.",
+      "concept_taught": "Live Canvas Telemetry Streaming \u2013 per\u2011frame event feed that paints real\u2011time data onto an HTML5 canvas.",
+      "takeaway_skill": "Subscribe to canvas.on('telemetry',cb) to render live vitals directly on the UI.",
+      "cliffhanger": "The telemetry feed flashes a phantom patient\u2019s vitals, contradicting the real case.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Anchors",
+      "free": false,
+      "logline": "Maya builds adaptive prompt chains with contextual anchors, but a malicious anchor rewrites the triage steps.",
+      "concept_taught": "Adaptive Prompt Chaining with Contextual Anchors \u2013 dynamic insertion of real\u2011time context into multi\u2011step agent prompts.",
+      "takeaway_skill": "Insert {{anchor}} tokens in prompts and update them via API to steer downstream responses.",
+      "cliffhanger": "A rogue anchor replaces the dosage instruction with a harmful command.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Swap",
+      "free": false,
+      "logline": "Maya swaps the edge\u2011hosted AI model via a WASM sandbox, but the sandbox crashes, leaving the console dead.",
+      "concept_taught": "Secure Edge\u2011Hosted Model Swapping via WASM Sandbox \u2013 loading alternative models in a WebAssembly sandbox for isolation and instant updates.",
+      "takeaway_skill": "Compile a model to WASM, load with sandbox.load('model.wasm'), then route queries safely.",
+      "cliffhanger": "The sandbox aborts, the console goes dark, and the patient\u2019s status is unknown.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Guardrails",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Prompt Injection Guardrails",
+      "takeaway_skill": "Implement runtime sanitization of AI prompts",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Edge Chain",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Zero\u2011Latency Edge Function Chaining",
+      "takeaway_skill": "Orchestrate async edge functions with streaming responses",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Quantize",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Dynamic Model Quantization on the Fly",
+      "takeaway_skill": "Adjust model precision during operation to balance speed and accuracy",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Snapshot",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Contextual Memory Snapshots",
+      "takeaway_skill": "Capture and restore agent state mid\u2011procedure for rollback",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Self\u2011Heal",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Self\u2011Healing UI via Federated Feedback Loop",
+      "takeaway_skill": "Auto\u2011patch UI components using aggregated telemetry across ORs",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

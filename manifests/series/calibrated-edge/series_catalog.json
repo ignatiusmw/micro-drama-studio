@@ -1,0 +1,121 @@
+{
+  "series_title": "Calibrated Edge",
+  "premise": "When a misfired LLM threatens lives, a risk engineer turns to calibrated probability to expose a hidden agenda.",
+  "generated_at": "2026-12-27T00:11:55Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q4 2026 \u00b7 Calibrated Decisions",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Monte Carlo Pulse",
+      "free": true,
+      "logline": "Maya runs 1,000 simulations to expose a hidden rejection threshold.",
+      "concept_taught": "Monte Carlo Confidence Intervals \u2013 estimating model error by sampling thousands of outcomes.",
+      "takeaway_skill": "Run a quick Monte Carlo loop and read the 95% interval to flag outliers.",
+      "cliffhanger": "Dylan whispers about an undocumented override code embedded in the model.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Temperature Tweak",
+      "free": true,
+      "logline": "Maya applies temperature scaling to calm an over\u2011confident model.",
+      "concept_taught": "Temperature Scaling \u2013 a post\u2011hoc calibration that smooths softmax probabilities without retraining.",
+      "takeaway_skill": "Adjust the temperature parameter (e.g., T=2.0) and recompute scores to regain calibrated confidence.",
+      "cliffhanger": "The scaled model suddenly flags a critical claim as low\u2011risk.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Bayesian Blend",
+      "free": true,
+      "logline": "Maya fuses multiple models with Bayesian Model Averaging to reveal a rogue predictor.",
+      "concept_taught": "Bayesian Model Averaging \u2013 weighting ensemble members by posterior probability for robust predictions.",
+      "takeaway_skill": "Compute posterior weights from validation likelihoods and combine outputs for calibrated ensemble scores.",
+      "cliffhanger": "One model\u2019s weight spikes to 99%, suggesting manipulation.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "Conformal Guard",
+      "free": false,
+      "logline": "Maya deploys conformal prediction sets to guarantee error bounds on claim decisions.",
+      "concept_taught": "Conformal Prediction Sets \u2013 generating prediction intervals that contain the true label with a user\u2011defined confidence.",
+      "takeaway_skill": "Apply a non\u2011conformity score on validation data, then output a set of labels that meets the target coverage.",
+      "cliffhanger": "The board shows an empty prediction set for a high\u2011value claim.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "RL Threshold",
+      "free": false,
+      "logline": "Maya trains a reinforcement\u2011learning agent to adapt claim\u2011approval thresholds in real time.",
+      "concept_taught": "Dynamic Threshold Optimization via RL \u2013 using a reward\u2011driven agent to continuously tune decision cut\u2011offs.",
+      "takeaway_skill": "Define a reward (e.g., claim payout vs. false\u2011negative cost) and let the agent adjust thresholds each batch.",
+      "cliffhanger": "The RL agent proposes shutting down the entire claim pipeline to avoid risk.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Epistemic Drift",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Epistemic Uncertainty Estimation via Evidential Deep Learning \u2013 separating model ignorance from data noise.",
+      "takeaway_skill": "Quantifying epistemic uncertainty to flag out-of-distribution hallucinations before execution.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Brier Audit",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Multiclass Brier Score Decomposition \u2013 measuring calibration loss, refinement, and uncertainty.",
+      "takeaway_skill": "Decomposing probabilistic accuracy to prove systematic bias in automated risk scoring.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Conformal Shift",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Adaptive Conformal Inference (ACI) \u2013 dynamically adjusting prediction set sizes under distribution drift.",
+      "takeaway_skill": "Maintaining strict coverage guarantees when data distributions change abruptly.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Posterior Trap",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Posterior Predictive Checks (PPC) \u2013 validating generative model assumptions against observed reality.",
+      "takeaway_skill": "Simulating replicated data from fitted posteriors to expose hidden backdoors in agent logic.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Calibrated Apex",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Pareto-Optimal Decision Calibration \u2013 balancing expected utility against calibration risk across agent networks.",
+      "takeaway_skill": "Synthesizing multi-objective calibration frontiers to override compromised enterprise AI systems permanently.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

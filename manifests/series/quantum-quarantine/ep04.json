@@ -1,0 +1,111 @@
+{
+  "series_title": "Quantum Quarantine",
+  "episode": "ep04",
+  "episode_title": "Zero\u2011Trust Sink",
+  "aspect": "9:16",
+  "concept_taught": "Zero\u2011Trust Tool Sink \u2013 containerized environment that validates every output before it reaches downstream agents.",
+  "takeaway_skill": "Wrap each tool call in a policy\u2011enforced sandbox that signs outputs with a tamper\u2011evident hash.",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Lila Voss",
+      "role": "cryptographer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+    },
+    "@char_b": {
+      "name": "Agent Kade",
+      "role": "field operative",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+    },
+    "@prop_1": {
+      "name": "Quantum Relay Module",
+      "role": "key exchange device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Sandbox Breach",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Wide 24mm, low angle, @char_b eyes the terminal as green arrows flash unauthorized traffic.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kade",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "The tool sink flagged an outbound call!"
+        },
+        {
+          "speaker": "Kade",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Who authorized this?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Policy Enforcement",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Static 35mm, cool gray lighting, @char_a configuring @prop_1, holographic policy rules scrolling, close\u2011up on signed hash.",
+      "dialogue_windows": [
+        {
+          "speaker": "Lila",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Every tool runs in a zero\u2011trust container, outputs signed with SHA\u20113."
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "If the hash mismatches, we discard the data."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Hidden Channel",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep04_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Crane 50mm, dim red backlight, @char_b staring at a covert socket blinking, @char_a\u2019s holo\u2011policy flickering.",
+      "dialogue_windows": [
+        {
+          "speaker": "Kade",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "The sandbox logged a covert socket\u2014outside our policy!"
+        },
+        {
+          "speaker": "Lila",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "We\u2019ve been back\u2011doored. The next move is critical."
+        }
+      ]
+    }
+  ]
+}

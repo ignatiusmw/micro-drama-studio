@@ -1,0 +1,111 @@
+{
+  "series_title": "Sweep Protocol",
+  "episode": "ep03",
+  "episode_title": "Consensus Intercept",
+  "aspect": "9:16",
+  "concept_taught": "Swarm Consensus Interception \u2013 listening to the consensus heartbeat and broadcasting a veto to halt coordinated actions.",
+  "takeaway_skill": "Capture the heartbeat channel and broadcast a veto packet to pause a swarm.",
+  "assets": {
+    "@char_a": {
+      "name": "Mira Patel",
+      "role": "Junior Protocol Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: front, side, \u00be view. Mira in sleek navy tech jacket, dark hair pulled back, neon teal accent lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Orion Kade",
+      "role": "Autonomous Fintech Agent",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: holographic UI avatar, translucent teal form, circuit patterns, glowing eyes, ambient backlight."
+    },
+    "@prop_1": {
+      "name": "MCP Ledger Tablet",
+      "role": "Destructive\u2011tool annotation device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Handheld matte black tablet, holo\u2011display, red warning overlay, soft rim lighting."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Heartbeat Spike",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "Rapid cut to @char_b pulsating waveform overlay, high\u2011contrast neon, low\u2011angle lens, staccato lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Orion",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Consensus pulse accelerating!"
+        },
+        {
+          "speaker": "Mira",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Too fast\u2014need to intercept."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Veto Injection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Steady cam on @char_a typing command into @prop_1, teal keylight, heartbeat waveform projected behind.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Injecting veto packet into consensus stream now."
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Veto received, suspending coordination."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Hidden Layer",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Crane pull back to show secondary pulse overlay on @char_b, cold blue lighting, @prop_1 screen flashes warning.",
+      "dialogue_windows": [
+        {
+          "speaker": "Mira",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Another pulse\u2014someone else controls the swarm!"
+        },
+        {
+          "speaker": "Orion",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Alert: secondary consensus node active."
+        }
+      ]
+    }
+  ]
+}

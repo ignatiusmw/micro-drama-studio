@@ -1,0 +1,114 @@
+{
+  "series_title": "Calibrated Edge",
+  "episode": "ep04",
+  "episode_title": "Conformal Guard",
+  "aspect": "9:16",
+  "concept_taught": "Conformal Prediction Sets \u2013 generating prediction intervals that contain the true label with a user\u2011defined confidence.",
+  "takeaway_skill": "Apply a non\u2011conformity score on validation data, then output a set of labels that meets the target coverage.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya Reyes",
+      "role": "Risk Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Maya in sleek teal tech jacket, short dark hair, reflective office lighting, medium\u2011shot, 35mm lens."
+    },
+    "@char_b": {
+      "name": "Dylan Shaw",
+      "role": "AI Ops Lead",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround: Dylan in casual gray hoodie, glasses, neon backlight, 35mm lens, side profile."
+    },
+    "@prop_1": {
+      "name": "CalibraBoard",
+      "role": "probability scoring dashboard",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop prompt: high\u2011resolution holographic display board, blue\u2011green UI, soft backlight, reflective surface, 50mm macro."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Empty Set Alarm",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "Static shot of CalibraBoard flashing \u201cNO PREDICTION\u201d in stark white, cold LED lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Conformal set: \u2205 for claim #842."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Impossible\u2014our coverage is 95%!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Coverage Calculation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Smooth dolly forward as Maya runs non\u2011conformity scoring, amber glow from the board.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Non\u2011conformity exceeds threshold; set collapses."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "We need to tighten the calibration window."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Hidden Manipulation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4",
+        "continuity/ep04_char_b_voice.mp4"
+      ],
+      "prompt": "Cranial rotate, Dylan leans over board, red warning flickers, low\u2011key shadows.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dylan",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "The non\u2011conformity scores were altered upstream."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 3,
+          "end_sec": 6,
+          "line": "Someone\u2019s sabotaging our error guarantees\u2014trace the pipeline!"
+        }
+      ]
+    }
+  ]
+}

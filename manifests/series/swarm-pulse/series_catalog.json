@@ -1,0 +1,121 @@
+{
+  "series_title": "Swarm Pulse",
+  "premise": "A research swarm overloads a hospital API, forcing an infra lead to tame chaos with cutting\u2011edge concurrency tricks.",
+  "generated_at": "2026-12-27T00:11:16Z",
+  "aspect": "9:16",
+  "provider_used": "groq",
+  "model_used": "openai/gpt-oss-120b",
+  "season_theme": "Q4 2026 \u00b7 Swarm Concurrency",
+  "episodes": [
+    {
+      "ep": 1,
+      "episode": "ep01",
+      "title": "Burst Control",
+      "free": true,
+      "logline": "Mira races to throttle a swarm\u2011induced 429 storm with a jittered token bucket.",
+      "concept_taught": "Adaptive Token Bucket with Jitter \u2013 a dynamic bucket that adds random jitter to smooth burst traffic.",
+      "takeaway_skill": "Add jitter to token\u2011bucket refills to prevent synchronized retries.",
+      "cliffhanger": "A hidden agent has duplicated the API key, bypassing the bucket.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 2,
+      "episode": "ep02",
+      "title": "Lockstep",
+      "free": true,
+      "logline": "Mira isolates the rogue worker using cross\u2011process fcntl file\u2011lock pacing.",
+      "concept_taught": "Cross\u2011process fcntl File\u2011Lock Pacing \u2013 using advisory file locks to serialize access across independent processes.",
+      "takeaway_skill": "Wrap critical sections with fcntl lockf calls to enforce pacing across workers.",
+      "cliffhanger": "The rogue worker spawns a second process that evades the lock.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 3,
+      "episode": "ep03",
+      "title": "Consensus Crash",
+      "free": true,
+      "logline": "Mira leverages CRDT\u2011based swarm consensus to enforce distributed rate limits.",
+      "concept_taught": "Swarm Consensus via CRDT Rate Limiter \u2013 using conflict\u2011free replicated data types to share token counts without coordination.",
+      "takeaway_skill": "Implement a G\u2011Counter CRDT to propagate remaining tokens across nodes safely.",
+      "cliffhanger": "The CRDT diverges when a node loses connectivity, causing inconsistent limits.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 4,
+      "episode": "ep04",
+      "title": "eBPF Edge",
+      "free": false,
+      "logline": "Mira injects an eBPF filter into the service mesh to prune rogue API calls on the fly.",
+      "concept_taught": "Dynamic Service Mesh with eBPF Rate Filters \u2013 attaching eBPF programs to mesh gateways for real\u2011time traffic shaping.",
+      "takeaway_skill": "Write a simple eBPF XDP program that drops packets exceeding a per\u2011second quota.",
+      "cliffhanger": "The eBPF program crashes the mesh, isolating the hospital's critical services.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 5,
+      "episode": "ep05",
+      "title": "Zero Trust Shift",
+      "free": false,
+      "logline": "Mira adopts SPIFFE identities to rotate credentials, sealing the API against compromised keys.",
+      "concept_taught": "Zero\u2011Trust Credential Rotation with SPIFFE \u2013 issuing short\u2011lived X.509 SVIDs to services for mutual TLS.",
+      "takeaway_skill": "Configure a SPIFFE workload API to auto\u2011renew service identities every minute.",
+      "cliffhanger": "A malicious actor intercepts the rotation process, injecting a forged identity.",
+      "youtube_url": ""
+    },
+    {
+      "ep": 6,
+      "episode": "ep06",
+      "title": "Backpressure Loop",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Reactive Streams Backpressure with Sliding Window Metrics",
+      "takeaway_skill": "Implement dynamic demand signaling over async reactive streams to prevent downstream mailbox overflow.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 7,
+      "episode": "ep07",
+      "title": "Quantum Shard",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Consistent Hashing with Virtual Nodes for Agent State Partitioning",
+      "takeaway_skill": "Distribute swarm workload evenly across stateful nodes using consistent hashing rings to eliminate hot spots.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 8,
+      "episode": "ep08",
+      "title": "Circuit Breaker Cascade",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Hierarchical Circuit Breakers with Health-Aware Fallbacks",
+      "takeaway_skill": "Cascade failure isolation up service dependency trees while returning graceful degraded responses.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 9,
+      "episode": "ep09",
+      "title": "Gossip Ledger",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Epidemic Gossip Protocol with Merkle Tree Anti-Entropy",
+      "takeaway_skill": "Synchronize distributed agent state clusters rapidly without central coordinators using cryptographic gossip.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    },
+    {
+      "ep": 10,
+      "episode": "ep10",
+      "title": "Swarm Zero",
+      "free": false,
+      "logline": "",
+      "concept_taught": "Self-Healing Autonomous Mesh with Reinforcement Learning Routing",
+      "takeaway_skill": "Build self-optimizing infrastructure that uses online reinforcement learning to route unpredictable agent swarms.",
+      "cliffhanger": "",
+      "youtube_url": ""
+    }
+  ]
+}

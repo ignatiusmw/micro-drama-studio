@@ -1,0 +1,113 @@
+{
+  "series_title": "Triaged Pulse",
+  "episode": "ep01",
+  "episode_title": "Trigger",
+  "aspect": "9:16",
+  "concept_taught": "Zero\u2011Build HTML5 Commandfor \u2013 a tag that directly invokes an AI agent without bundling code.",
+  "takeaway_skill": "Write a <commandfor src='agent'/> tag to launch an agent in any web page.",
+  "assets": {
+    "@char_a": {
+      "name": "Dr. Maya Ortiz",
+      "role": "Design Engineer",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view turnaround of a focused engineer in sleek techwear, neon teal lighting, studio backdrop."
+    },
+    "@char_b": {
+      "name": "Chief Surgeon Liu",
+      "role": "Surgeon",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view of a surgeon in scrubs, blood\u2011spatter details, harsh OR lighting, gritty realism."
+    },
+    "@prop_1": {
+      "name": "Portable Holo\u2011Console",
+      "role": "Interface Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Prop: sleek holographic console, matte black chassis, blue pulse UI, soft rim lighting, reflective surface."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Vitals Crash",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close\u2011up, handheld shake, harsh OR fluorescent light, Dr. Liu gasps as monitors flash red, holo\u2011console glows.",
+      "dialogue_windows": [
+        {
+          "speaker": "Chief Surgeon Liu",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Code red! Patient in cardiac arrest!"
+        },
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Chat UI froze\u2014no guidance!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Command Deploy",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Steadicam dolly in, soft teal backlight, Maya taps holo\u2011console, UI dissolves into raw HTML tag overlay.",
+      "dialogue_windows": [
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 0,
+          "end_sec": 3,
+          "line": "Deploying zero\u2011build command\u2014instant AI triage!"
+        },
+        {
+          "speaker": "System",
+          "start_sec": 3,
+          "end_sec": 5,
+          "line": "Initializing agent\u2026"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Hijack Alert",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Rapid cut, low\u2011angle, red alarm strobe, console glitches, unknown code overlays.",
+      "dialogue_windows": [
+        {
+          "speaker": "System",
+          "start_sec": 0,
+          "end_sec": 2,
+          "line": "Unauthorized access detected."
+        },
+        {
+          "speaker": "Dr. Maya Ortiz",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "Who\u2019s overriding my command?"
+        }
+      ]
+    }
+  ]
+}
