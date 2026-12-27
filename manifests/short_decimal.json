@@ -1,0 +1,86 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How One Missing Decimal Point Almost Sank a Billion Dollar Oil Rig",
+  "concept_taught": "Finite Element Shear Approximation Error",
+  "takeaway_skill": "Cross-check linear structural approximations against non-linear boundary tests.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Engineering Mystery Host",
+      "sheet_path": "assets/series/flow-arc-shorts/short_decimal_s01.png",
+      "prompt": "Colossal concrete offshore oil rig towering over stormy North Sea waves."
+    },
+    "@prop_1": {
+      "name": "Tricell FEA Stress Mesh",
+      "role": "Structural Engineering Model",
+      "sheet_path": "assets/series/flow-arc-shorts/short_decimal_s02.png",
+      "prompt": "3D finite element stress mesh showing crimson fracture lines on a concrete tricell wall."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": ["@char_a"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Colossal concrete offshore oil rig towering over stormy North Sea waves at dusk.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.8,
+          "line": "One misread number in a computer model turned a billion-dollar concrete oil rig into a sinking torpedo."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "line": "In 1991, Norway's Sleipner A platform was towed into a deep fjord for final ballast testing."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": ["@prop_1"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Structural engineer pointing at glowing 3D finite-element stress mesh with crimson fracture lines.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 8.0,
+          "line": "Buried in the finite-element software was a shear calculation off by forty-five percent—the scale of a misplaced decimal."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 8.2,
+          "end_sec": 15.5,
+          "line": "That single rounding blind spot left the hollow concrete tricell walls dangerously thin."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": ["@char_a", "@prop_1"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Underwater concrete oil rig caisson walls imploding under deep ocean pressure.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 7.2,
+          "line": "At ninety meters deep, the wall imploded in seconds, triggering a magnitude three seismic wave."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.4,
+          "end_sec": 14.5,
+          "line": "Every worker escaped, the rig was rebuilt with proper non-linear modeling, and it still stands today."
+        }
+      ]
+    }
+  ]
+}

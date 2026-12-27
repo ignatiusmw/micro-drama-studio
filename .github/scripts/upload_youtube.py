@@ -94,10 +94,12 @@ def main() -> None:
         print("Skipping YouTube upload: set YT_CLIENT_ID, YT_CLIENT_SECRET, and YT_REFRESH_TOKEN_V2 secrets to enable.")
         return
 
-    manifest = json.loads(Path(f"manifests/{ep_id}.json").read_text(encoding="utf-8"))
-    ep_num = int(ep_id.replace("ep", ""))
+    manifest_file = Path(os.environ.get("MANIFEST_PATH") or f"manifests/{ep_id}.json")
+    manifest = json.loads(manifest_file.read_text(encoding="utf-8"))
     series_title = manifest.get("series_title", "Micro-Drama")
     ep_title = manifest.get("episode_title", ep_id.upper())
+    is_short = ep_id.startswith("short_")
+    ep_num = 1 if is_short else int(ep_id.replace("ep", ""))
 
     stripe_link = STRIPE_LINK
     idx_path = Path("manifests/series_index.json")
@@ -111,19 +113,29 @@ def main() -> None:
         except (OSError, json.JSONDecodeError):
             pass
 
-    title = f"{series_title} | Ep {ep_num}: {ep_title} #Shorts"
-    description = (
-        f"{series_title} — Episode {ep_num}: {ep_title}\n\n"
-        f"Watch Episodes 1–3 free & explore the storyboard: {STUDIO_URL}\n"
-        f"Unlock Full Season (Episodes 4–10): {stripe_link}\n\n"
-        f"#Shorts #MicroDrama #VerticalDrama"
-    )
+    if is_short:
+        title = f"{ep_title} #Shorts"
+        description = (
+            f"{ep_title}\n\n"
+            f"Concept: {manifest.get('concept_taught', 'Curiosity Short')}\n"
+            f"Explore more 9:16 micro-dramas: {STUDIO_URL}\n\n"
+            f"#Shorts #MicroDrama #Curiosity #Storytelling"
+        )
+        publish_at = None
+    else:
+        title = f"{series_title} | Ep {ep_num}: {ep_title} #Shorts"
+        description = (
+            f"{series_title} — Episode {ep_num}: {ep_title}\n\n"
+            f"Watch Episodes 1–3 free & explore the storyboard: {STUDIO_URL}\n"
+            f"Unlock Full Season (Episodes 4–10): {stripe_link}\n\n"
+            f"#Shorts #MicroDrama #VerticalDrama"
+        )
 
-    # Ep 1-3 publish immediately; Ep 4-10 stagger across the week (12h intervals)
-    publish_at = None
-    if ep_num > 3:
-        dt = datetime.now(timezone.utc) + timedelta(hours=12 * (ep_num - 3))
-        publish_at = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+        # Ep 1-3 publish immediately; Ep 4-10 stagger across the week (12h intervals)
+        publish_at = None
+        if ep_num > 3:
+            dt = datetime.now(timezone.utc) + timedelta(hours=12 * (ep_num - 3))
+            publish_at = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
     catalog_path = Path("manifests/series_catalog.json")
     repo_slug = os.environ.get("GITHUB_REPOSITORY", "ignatiusmw/micro-drama-studio")

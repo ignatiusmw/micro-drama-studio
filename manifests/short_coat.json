@@ -1,0 +1,86 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Whose Name Was Written Inside the Thrift Store Coat Pocket?",
+  "concept_taught": "Micro-Drama Chekhov's Prop & Twist",
+  "takeaway_skill": "Plant a tangible physical clue in frame one that reframes the protagonist's identity in frame three.",
+  "assets": {
+    "@char_a": {
+      "name": "Maya",
+      "role": "Thrift Shopper & Protagonist",
+      "sheet_path": "assets/series/flow-arc-shorts/short_coat_s01.png",
+      "prompt": "Young woman pulling a heavy charcoal wool trench coat off a vintage thrift store rack."
+    },
+    "@prop_1": {
+      "name": "Stitched Coat Pocket & Key 104",
+      "role": "Mystery Clue",
+      "sheet_path": "assets/series/flow-arc-shorts/short_coat_s02.png",
+      "prompt": "Torn inner coat pocket showing faded label 'A. Sterling, Oct. 1942' and brass key 104."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": ["@char_a"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Dimly lit vintage thrift store as a young woman pulls a heavy charcoal wool coat from the rack.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0.3,
+          "end_sec": 6.8,
+          "line": "I bought a twelve-dollar wool coat at a thrift store—until I felt something heavy sewn inside the left pocket."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "line": "The lining had been stitched shut by hand decades ago."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": ["@prop_1"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Macro close-up under warm lamp showing faded stitched label 'A. Sterling, Oct. 1942' and brass key 104.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0.3,
+          "end_sec": 8.0,
+          "line": "Inside was a tarnished brass key stamped 104, and a name in faded ink: Arthur Sterling, October 1942."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 8.2,
+          "end_sec": 15.5,
+          "line": "One archive search tied Arthur Sterling to a wartime harbor disappearance nobody ever solved."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": ["@char_a", "@prop_1"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Rainy harbor locker corridor at night, open locker 104 revealing a velvet box and faded Polaroid of two men.",
+      "dialogue_windows": [
+        {
+          "speaker": "Maya",
+          "start_sec": 0.3,
+          "end_sec": 7.2,
+          "line": "When I finally unlocked Harbor Locker 104, there wasn't cash inside—just a dusty velvet box."
+        },
+        {
+          "speaker": "Maya",
+          "start_sec": 7.4,
+          "end_sec": 14.5,
+          "line": "And a faded photograph of Arthur shaking hands on this exact pier with my own grandfather."
+        }
+      ]
+    }
+  ]
+}

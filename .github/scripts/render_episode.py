@@ -366,22 +366,24 @@ def render_kenburns_scene(
             "format=yuv420p"
         )
 
-    # Subtle low-volume cinematic tension bed + timed multi-voice TTS mix
-    bed_input = ["-f", "lavfi", "-i", f"aevalsrc=0.025*sin(2*PI*65*t)+0.015*sin(2*PI*97.5*t):s=48000:c=stereo:d={dur}"]
     if tts_clips:
-        tts_inputs: list[str] = []
-        filter_parts = [f"[0:v]{vf}[v]"]
-        mix_labels = ["[1:a]"]
-        for c_idx, (start_sec, clip_path) in enumerate(tts_clips):
-            tts_inputs.extend(["-i", str(clip_path)])
-            in_idx = c_idx + 2
+        extra_inputs: list[str] = []
+        filter_parts: list[str] = [f"[0:v]{vf}[v]"]
+        mix_labels: list[str] = ["[1:a]"]
+        for i, (start_sec, clip_path) in enumerate(tts_clips):
+            extra_inputs.extend(["-i", str(clip_path)])
             delay_ms = max(0, int(round(start_sec * 1000)))
-            lbl = f"[t{c_idx}]"
-            filter_parts.append(f"[{in_idx}:a]adelay={delay_ms}|{delay_ms},loudnorm=I=-16:TP=-1.5:LRA=11{lbl}")
-            mix_labels.append(lbl)
-        filter_parts.append(f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0,alimiter=limit=0.95[a]")
+            filter_parts.append(
+                f"[{i + 2}:a]adelay={delay_ms}|{delay_ms},loudnorm=I=-16:TP=-1.5:LRA=11[t{i}]"
+            )
+            mix_labels.append(f"[t{i}]")
+        filter_parts.append(
+            f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0[a]"
+        )
         cmd = [
-            "ffmpeg", "-y", *video_in, *bed_input, *tts_inputs,
+            "ffmpeg", "-y", *video_in,
+            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
+            *extra_inputs,
             "-filter_complex", ";".join(filter_parts),
             "-map", "[v]", "-map", "[a]",
             "-t", str(dur), "-c:v", "libx264", "-crf", "22", "-preset", "medium", "-pix_fmt", "yuv420p",
@@ -581,7 +583,8 @@ def main() -> None:
     image_provider = os.environ.get("IMAGE_PROVIDER", "auto").strip().lower() or "auto"
     tts_provider = os.environ.get("TTS_PROVIDER", "auto").strip().lower() or "auto"
 
-    manifest = json.loads(Path(f"manifests/{ep_id}.json").read_text(encoding="utf-8"))
+    manifest_file = Path(os.environ.get("MANIFEST_PATH") or f"manifests/{ep_id}.json")
+    manifest = json.loads(manifest_file.read_text(encoding="utf-8"))
     series_slug = slugify(manifest.get("series_title", "default"))
 
     series_assets_dir = ASSETS_DIR / "series" / series_slug

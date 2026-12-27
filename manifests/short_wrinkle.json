@@ -1,0 +1,86 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Your Fingers Wrinkle Faster in Warm Bathwater Than Cold?",
+  "concept_taught": "Autonomic Sympathetic Vasoconstriction",
+  "takeaway_skill": "Test wet-grip friction after 4 minutes in warm water vs cold water.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Curious Science Host",
+      "sheet_path": "assets/series/flow-arc-shorts/short_wrinkle_s01.png",
+      "prompt": "Human fingertips submerged in clear steaming warm bathwater."
+    },
+    "@prop_1": {
+      "name": "Nerve-Vascular Fingertip Model",
+      "role": "Anatomical Visualization",
+      "sheet_path": "assets/series/flow-arc-shorts/short_wrinkle_s02.png",
+      "prompt": "Translucent fingertip showing sympathetic nerves constricting blood vessels."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": ["@char_a"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Macro shot of human fingertips in steaming bathwater as subtle wrinkles begin to form.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.8,
+          "line": "Everyone thinks your fingers wrinkle in the bath because your skin soaks up water like a sponge."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "line": "That's completely wrong. If it were just osmosis, severed nerves wouldn't stop it—yet they do."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": ["@prop_1"],
+      "voice_refs": ["@char_a"],
+      "prompt": "3D medical visualization of glowing sympathetic nerve fibers constricting blood vessels under the fingertip.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 8.0,
+          "line": "Your autonomic nervous system actively fires vasoconstriction signals, shrinking blood vessels beneath your fingertips."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 8.2,
+          "end_sec": 15.5,
+          "line": "As volume drops underneath, the outer skin collapses into precision rain-tread channels."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": ["@char_a", "@prop_1"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Split-contrast macro of wrinkled fingertip gripping wet tile in warm water versus smooth skin in ice water.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 7.2,
+          "line": "And warm water accelerates nerve-driven vasoconstriction and softens keratin three times faster than cold."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.4,
+          "end_sec": 14.5,
+          "line": "Your body isn't waterlogged—it's deploying evolutionary tire treads for wet grip."
+        }
+      ]
+    }
+  ]
+}

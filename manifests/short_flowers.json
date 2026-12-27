@@ -1,0 +1,86 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Grocery Stores Put Fresh Flowers Right Inside the Front Entrance",
+  "concept_taught": "Retail Decompression Zone & Halo Effect",
+  "takeaway_skill": "Notice sensory anchors at store entrances before grabbing a basket.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Consumer Psychology Host",
+      "sheet_path": "assets/series/flow-arc-shorts/short_flowers_s01.png",
+      "prompt": "Automatic supermarket glass doors sliding open to a vibrant wall of fresh tulips and roses."
+    },
+    "@prop_1": {
+      "name": "Decompression Zone Display",
+      "role": "Retail Psychology Anchor",
+      "sheet_path": "assets/series/flow-arc-shorts/short_flowers_s02.png",
+      "prompt": "Smiling shopper pausing beside misty fresh floral buckets at a modern grocery entrance."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": ["@char_a"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Supermarket automatic glass doors opening to a luminous wall of fresh colorful flowers.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.8,
+          "line": "Ever notice you have to walk past fifty bouquets of flowers before you can even buy milk?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.0,
+          "end_sec": 13.5,
+          "line": "It's one of the oldest traps in retail psychology—and it has almost nothing to do with selling flowers."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": ["@prop_1"],
+      "voice_refs": ["@char_a"],
+      "prompt": "Shopper slowing down beside misty floral buckets in warm amber entrance lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 8.0,
+          "line": "Retail architects call the first fifteen feet the Decompression Zone, where your brain transitions from street speed."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 8.2,
+          "end_sec": 15.5,
+          "line": "Bright petals and natural scent trigger a sensory halo, convincing you the entire store is ultra-fresh."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": ["@char_a", "@prop_1"],
+      "voice_refs": ["@char_a"],
+      "prompt": "High-angle sunlit grocery store view leading from entrance flowers to bakery and produce.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 7.2,
+          "line": "That mood shift slows your walking pace by thirty percent and steers you straight toward high-margin bakery."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.4,
+          "end_sec": 14.5,
+          "line": "Once your guard drops at the door, you spend up to fifteen percent more before reaching aisle one."
+        }
+      ]
+    }
+  ]
+}

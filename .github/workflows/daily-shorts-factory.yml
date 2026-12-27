@@ -1,0 +1,83 @@
+name: Daily 60+ Shorts Factory
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # Daily at 06:00 UTC (starts at 60/day, +20/day every week)
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Override daily Shorts count (0 = auto: 60 + 20 * weeks)"
+        required: false
+        default: "0"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      batch_date: ${{ steps.set_date.outputs.date }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: set_date
+        run: echo "date=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+      - name: Generate daily Shorts batch manifests
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PAID_GEMINI_API_KEY: ${{ secrets.PAID_GEMINI_API_KEY }}
+        run: |
+          python3 .github/scripts/daily_shorts_factory.py plan --date "${{ steps.set_date.outputs.date }}" --count "${{ inputs.count || '0' }}"
+      - name: Commit daily batch manifests
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifests/shorts/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(shorts): plan daily batch for ${{ steps.set_date.outputs.date }}"
+            git push
+          fi
+
+  render-and-upload:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg & edge-tts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install --quiet edge-tts
+      - name: Render & upload shard ${{ matrix.shard }}
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PAID_GEMINI_API_KEY: ${{ secrets.PAID_GEMINI_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_V2: ${{ secrets.YT_REFRESH_TOKEN_V2 }}
+          TTS_PROVIDER: edge
+        run: |
+          python3 .github/scripts/daily_shorts_factory.py run-shard --date "${{ needs.plan.outputs.batch_date }}" --shard ${{ matrix.shard }} --total-shards 10
+      - name: Upload rendered MP4s to daily GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="shorts-${{ needs.plan.outputs.batch_date }}"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Daily Shorts ${{ needs.plan.outputs.batch_date }}" --notes "Automated 60+/day Shorts batch" || true
+          for f in short_*_final.mp4; do
+            [ -f "$f" ] && gh release upload "$TAG" "$f" --clobber
+          done
