@@ -126,6 +126,34 @@
       "cliffhanger": "An unknown signature syncs back\u2014Season 2 awakens a rogue emergent AI.",
       "youtube_url": "",
       "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep10/ep10_final.mp4"
+    },
+    {
+      "episode": "short_wrinkle",
+      "series_title": "Flow Arc Shorts",
+      "episode_title": "Why Do Your Fingers Wrinkle Faster in Warm Bathwater Than Cold?",
+      "release_url": "https://micro-drama-studio.pages.dev/assets/shorts/short_wrinkle_final.mp4",
+      "youtube_pending": true
+    },
+    {
+      "episode": "short_decimal",
+      "series_title": "Flow Arc Shorts",
+      "episode_title": "How One Missing Decimal Point Almost Sank a Billion Dollar Oil Rig",
+      "release_url": "https://micro-drama-studio.pages.dev/assets/shorts/short_decimal_final.mp4",
+      "youtube_pending": true
+    },
+    {
+      "episode": "short_flowers",
+      "series_title": "Flow Arc Shorts",
+      "episode_title": "Why Grocery Stores Put Fresh Flowers Right Inside the Front Entrance",
+      "release_url": "https://micro-drama-studio.pages.dev/assets/shorts/short_flowers_final.mp4",
+      "youtube_pending": true
+    },
+    {
+      "episode": "short_coat",
+      "series_title": "Flow Arc Shorts",
+      "episode_title": "Whose Name Was Written Inside the Thrift Store Coat Pocket?",
+      "release_url": "https://micro-drama-studio.pages.dev/assets/shorts/short_coat_final.mp4",
+      "youtube_pending": true
     }
   ]
 }

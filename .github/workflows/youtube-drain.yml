@@ -44,8 +44,8 @@ jobs:
           fi
 
           for EP in $PENDING; do
-            echo "Draining ${EP} from GitHub Releases..."
-            gh release download "render-${EP}" -p "${EP}_final.mp4" --clobber
+            echo "Draining ${EP}..."
+            gh release download "render-${EP}" -p "${EP}_final.mp4" --clobber || curl -fsSL "https://micro-drama-studio.pages.dev/assets/shorts/${EP}_final.mp4" -o "${EP}_final.mp4"
             python3 .github/scripts/upload_youtube.py "$EP"
             rm -f "${EP}_final.mp4"
           done
