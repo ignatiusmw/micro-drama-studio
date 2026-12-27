@@ -231,16 +231,21 @@ class TestTier4Scenarios(unittest.TestCase):
 
     def test_s05_mobile_9x16_viewport_and_optional_live_smoke(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(f"{srv.base_url}/studio/index.html", viewport=(390, 844)) as bs:
-                overflow = bs.page.evaluate(
-                    "() => document.documentElement.scrollWidth > window.innerWidth"
-                )
-                self.assertFalse(overflow, "Mobile 9:16 viewport must not overflow horizontally")
-                self.assertEqual(bs.page_errors, [])
+            for path in ("/index.html", "/studio/index.html"):
+                with open_chrome_page(f"{srv.base_url}{path}", viewport=(390, 844)) as bs:
+                    overflow = bs.page.evaluate(
+                        "() => document.documentElement.scrollWidth > window.innerWidth"
+                    )
+                    self.assertFalse(overflow, f"Mobile 9:16 viewport must not overflow horizontally on {path}")
+                    self.assertEqual(bs.page_errors, [])
 
         if is_live_enabled():
-            live_url = get_live_base_url()
-            with open_chrome_page(live_url, viewport=(1280, 900)) as bs:
+            live_url = get_live_base_url().rstrip("/")
+            with open_chrome_page(f"{live_url}/", viewport=(1280, 900)) as bs:
+                self.assertIn("Micro-Drama", bs.page.title())
+                self.assertEqual(bs.page_errors, [], f"Live storefront page errors: {bs.page_errors}")
+                self.assertEqual(bs.console_errors, [], f"Live storefront console errors: {bs.console_errors}")
+            with open_chrome_page(f"{live_url}/studio/", viewport=(1280, 900)) as bs:
                 self.assertIn("Micro-Drama Studio", bs.page.title())
-                self.assertEqual(bs.page_errors, [], f"Live page errors: {bs.page_errors}")
-                self.assertEqual(bs.console_errors, [], f"Live console errors: {bs.console_errors}")
+                self.assertEqual(bs.page_errors, [], f"Live studio page errors: {bs.page_errors}")
+                self.assertEqual(bs.console_errors, [], f"Live studio console errors: {bs.console_errors}")
