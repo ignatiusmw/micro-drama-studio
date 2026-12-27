@@ -270,7 +270,7 @@ class TestTier2Boundaries(unittest.TestCase):
     # =========================================================================
     def test_f5_b01_mobile_9x16_viewport_no_horizontal_overflow(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url, viewport=(390, 844)) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html", viewport=(390, 844)) as bs:
                 overflow = bs.page.evaluate(
                     "() => document.documentElement.scrollWidth > window.innerWidth"
                 )
@@ -278,7 +278,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f5_b02_clean_backdrop_mode_hides_backdrops(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.locator('.bg-btn[data-bg="clean"]').click()
                 bs.page.wait_for_function(
                     """() => {
@@ -299,7 +299,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f5_b03_inline_video_player_has_playsinline_and_controls(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 ok = bs.page.evaluate(
                     """() => {
                         const videos = [...document.querySelectorAll('video')].filter(
@@ -312,7 +312,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f5_b04_invalid_episode_query_param_handled_gracefully(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(f"{srv.base_url}/?episode=ep99") as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html?episode=ep99") as bs:
                 self.assertEqual(bs.page_errors, [], f"Invalid ?episode=ep99 caused page errors: {bs.page_errors}")
                 self.assertTrue(bs.page.locator("#series-title").is_visible(), "Studio UI must remain usable on invalid ?episode=")
                 sel_count = bs.page.locator("#episode-select, select[data-role='episode-select'], select[name='episode']").count()
@@ -320,7 +320,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f5_b05_missing_manifest_shows_error_banner_gracefully(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 # Intercept ep01.json with 404 and reload
                 bs.page.route("**/manifests/ep01.json", lambda route: route.fulfill(status=404, body="Not Found"))
                 bs.page.reload(wait_until="load")
@@ -332,7 +332,7 @@ class TestTier2Boundaries(unittest.TestCase):
     # =========================================================================
     def test_f6_b01_forged_session_id_does_not_unlock_paid_episodes(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            url = f"{srv.base_url}/?session_id=cs_forged_invalid_999"
+            url = f"{srv.base_url}/studio/index.html?session_id=cs_forged_invalid_999"
             with open_chrome_page(url) as bs:
                 # Ensure /api/verify-session is not mocked to true; locally 404/unpaid must NOT unlock
                 bs.page.wait_for_timeout(400)
@@ -345,7 +345,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f6_b02_custom_stripe_link_rejects_javascript_scheme(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.locator("#tab-series-hub").click()
                 bs.page.locator("details.stripe-config summary").click()
                 bs.page.locator("#stripe-link-input").fill("javascript:alert(1)")
@@ -355,7 +355,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f6_b03_corrupt_localstorage_does_not_crash_hub(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.evaluate("() => localStorage.setItem('mds_series_unlocked_v1', '{corrupt')")
                 bs.page.reload(wait_until="load")
                 bs.page.locator("#tab-series-hub").click()
@@ -364,7 +364,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f6_b04_free_episodes_ep01_to_ep03_unlocked_even_when_series_locked(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.evaluate("() => localStorage.removeItem('mds_series_unlocked_v1')")
                 bs.page.reload(wait_until="load")
                 bs.page.locator("#tab-series-hub").click()
@@ -373,7 +373,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f6_b05_checkout_api_failure_falls_back_or_reports_gracefully(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.route("**/api/checkout", lambda route: route.fulfill(status=500, body='{"error":"down"}'))
                 bs.page.route("https://buy.stripe.com/**", lambda route: route.abort())
                 bs.page.locator("#tab-series-hub").click()
@@ -392,7 +392,7 @@ class TestTier2Boundaries(unittest.TestCase):
     # =========================================================================
     def test_f7_b01_rapid_season_switching_produces_no_errors(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 ok = bs.page.evaluate(
                     """() => {
                         const sel = document.querySelector('#season-select');
@@ -416,7 +416,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f7_b02_seasonal_layer_does_not_intercept_ui_clicks(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 layer_pe = bs.page.evaluate(
                     """() => {
                         const el = document.querySelector('#seasonal-canvas, canvas.seasonal-canvas, [data-seasonal-layer]');
@@ -429,7 +429,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f7_b03_sound_toggle_switches_state_cleanly(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 toggled = bs.page.evaluate(
                     """() => {
                         const btn = document.querySelector('#sound-toggle-btn, [data-sound-toggle]');
@@ -444,7 +444,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f7_b04_reduced_motion_chrome_context_no_errors(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url, reduced_motion=True) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html", reduced_motion=True) as bs:
                 res = bs.page.evaluate(
                     """() => {
                         const rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -469,7 +469,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f7_b05_clicking_stage_with_season_active_no_errors(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 activated = bs.page.evaluate(
                     """() => {
                         const sel = document.querySelector('#season-select');
@@ -498,7 +498,7 @@ class TestTier2Boundaries(unittest.TestCase):
     # =========================================================================
     def test_f8_b01_empty_premise_handled_without_crash(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()
@@ -512,7 +512,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f8_b02_flow_stage_navigation_forward_and_back(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()
@@ -533,7 +533,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f8_b03_stage3_prompts_reference_at_tags(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()
@@ -548,7 +548,7 @@ class TestTier2Boundaries(unittest.TestCase):
 
     def test_f8_b04_stage4_export_produces_valid_9_16_json(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()
@@ -570,7 +570,7 @@ class TestTier2Boundaries(unittest.TestCase):
     def test_f8_b05_flow_ui_does_not_mutate_disk_manifests(self) -> None:
         before = (REPO_ROOT / "manifests" / "ep01.json").read_text(encoding="utf-8")
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()

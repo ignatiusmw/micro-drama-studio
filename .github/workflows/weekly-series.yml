@@ -140,8 +140,8 @@ jobs:
 
             # Extract continuity keyframe & blank-video voice stem from s01
             mkdir -p continuity
-            ffmpeg -y -i "${CLIPS[0]}" -vf "fps=1/8,scale=1080:1920" "continuity/${EP}_char_a_kf_%03d.png"
-            ffmpeg -y -f lavfi -i "color=c=black:s=1080x1920:r=24" -ss 00:00:00 -to 00:00:08 -i "${CLIPS[0]}" \
+            ffmpeg -y -i "$S01" -vf "fps=1/8,scale=1080:1920" "continuity/${EP}_char_a_kf_%03d.png"
+            ffmpeg -y -f lavfi -i "color=c=black:s=1080x1920:r=24" -ss 00:00:00 -to 00:00:08 -i "$S01" \
               -map 0:v:0 -map 1:a:0 -c:v libx264 -pix_fmt yuv420p -c:a aac -ar 48000 -ac 2 -shortest \
               "continuity/${EP}_char_a_voice.mp4"
 

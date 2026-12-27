@@ -228,7 +228,7 @@ class TestTier1Features(unittest.TestCase):
     # =========================================================================
     def test_f5_01_episode_selector_present_and_lists_10_episodes(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 # Look for an episode selector (<select> or episode switcher buttons) covering ep01..ep10
                 count = bs.page.evaluate(
                     """() => {
@@ -246,7 +246,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f5_02_switching_episode_loads_manifest_dynamically(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 initial_sub = bs.page.locator("#episode-subtitle").inner_text()
                 changed = bs.page.evaluate(
                     """async () => {
@@ -268,7 +268,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f5_03_inline_9x16_video_player_present(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 has_player = bs.page.evaluate(
                     """() => {
                         const videos = [...document.querySelectorAll('video')].filter(
@@ -289,7 +289,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f5_04_backdrop_video_loops_with_poster_fallback(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 info = bs.page.evaluate(
                     """() => {
                         const videos = [...document.querySelectorAll('video')];
@@ -312,7 +312,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f5_05_no_console_or_page_errors_on_load(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 self.assertEqual(bs.page_errors, [], f"Uncaught page errors: {bs.page_errors}")
                 self.assertEqual(bs.console_errors, [], f"Console errors: {bs.console_errors}")
 
@@ -321,7 +321,7 @@ class TestTier1Features(unittest.TestCase):
     # =========================================================================
     def test_f6_01_series_hub_renders_10_episode_cards(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.locator("#tab-series-hub").click()
                 bs.page.wait_for_timeout(200)
                 cards = bs.page.locator("#episodes-grid > *").count()
@@ -329,7 +329,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f6_02_free_vs_locked_gating_visual_state(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.locator("#tab-series-hub").click()
                 bs.page.wait_for_timeout(200)
                 text_upper = bs.page.locator("#episodes-grid").inner_text().upper()
@@ -343,7 +343,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f6_03_unlock_action_calls_api_checkout(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 checkout_reqs: list[str] = []
 
                 def handle_checkout(route):
@@ -366,7 +366,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f6_04_session_id_query_verifies_via_api_verify_session(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 verify_reqs: list[tuple[str, str]] = []
 
                 def handle_verify(route):
@@ -378,7 +378,7 @@ class TestTier1Features(unittest.TestCase):
                     )
 
                 bs.page.route("**/api/verify-session*", handle_verify)
-                bs.page.goto(f"{srv.base_url}/?session_id=cs_test_t1_ok", wait_until="load")
+                bs.page.goto(f"{srv.base_url}/studio/index.html?session_id=cs_test_t1_ok", wait_until="load")
                 bs.page.wait_for_timeout(400)
                 self.assertTrue(
                     any(m == "GET" and "cs_test_t1_ok" in u for m, u in verify_reqs),
@@ -392,7 +392,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f6_05_reset_unlock_button_clears_unlocked_state(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.evaluate("() => localStorage.setItem('mds_series_unlocked_v1', 'true')")
                 bs.page.reload(wait_until="load")
                 bs.page.locator("#tab-series-hub").click()
@@ -405,7 +405,7 @@ class TestTier1Features(unittest.TestCase):
     # =========================================================================
     def test_f7_01_seasonal_theme_selector_supports_all_5_modes(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 body_html = bs.page.content().lower()
                 for mode in ("winter", "spring", "summer", "autumn"):
                     self.assertIn(mode, body_html, f"Missing seasonal mode '{mode}' in index.html")
@@ -418,7 +418,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f7_02_seasonal_canvas_or_layer_renders_when_active(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 has_layer = bs.page.evaluate(
                     """() => Boolean(
                         document.querySelector('#seasonal-canvas, canvas.seasonal-canvas, [data-seasonal-layer]')
@@ -428,7 +428,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f7_03_sound_toggle_control_present_and_interactive(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.evaluate(
                     """() => {
                         window.__audioCtxCreated = 0;
@@ -455,7 +455,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f7_04_seasonal_off_mode_disables_adornment_layer(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 off_ok = bs.page.evaluate(
                     """() => {
                         const offBtn = document.querySelector('[data-season="off"], #season-select option[value="off"]');
@@ -490,7 +490,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f7_05_prefers_reduced_motion_respected(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url, reduced_motion=True) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html", reduced_motion=True) as bs:
                 res = bs.page.evaluate(
                     """() => {
                         const rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -516,7 +516,7 @@ class TestTier1Features(unittest.TestCase):
     # =========================================================================
     def test_f8_01_studio_flow_tab_or_section_present(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 has_flow = bs.page.locator(
                     "#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow'), "
                     "#panel-studio-flow, #panel-movie-flow, [data-movie-flow]"
@@ -525,7 +525,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f8_02_stage_1_story_arc_premise_input(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()
@@ -544,7 +544,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f8_03_stage_2_asset_sheets_turnaround_prompts(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()
@@ -558,7 +558,7 @@ class TestTier1Features(unittest.TestCase):
 
     def test_f8_04_stage_3_9x16_prompt_sequencer(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()
@@ -574,7 +574,7 @@ class TestTier1Features(unittest.TestCase):
         import json
 
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(tab.count(), 0, "Studio/Movie Flow tab missing")
                 tab.first.click()
@@ -640,10 +640,63 @@ class TestTier1Features(unittest.TestCase):
         base = get_live_base_url()
         status, body = http_get(f"{base}/")
         self.assertEqual(status, 200, f"Live site {base} returned {status}")
-        self.assertIn("Micro-Drama Studio", body)
+        self.assertIn("Micro-Drama", body)
+        s_status, s_body = http_get(f"{base}/studio/")
+        self.assertEqual(s_status, 200, f"Live studio {base}/studio/ returned {s_status}")
+        self.assertIn("Micro-Drama Studio", s_body)
         c_status, c_body = http_get(f"{base}/manifests/series_catalog.json")
         self.assertEqual(c_status, 200, f"Live catalog returned {c_status}")
         import json
 
         cat = json.loads(c_body)
         self.assertEqual(len(cat.get("episodes", [])), 10, "Live series_catalog.json must have 10 episodes")
+
+    def test_f9_06_storefront_and_studio_subdirectory_separation(self) -> None:
+        self.assertTrue((REPO_ROOT / "studio" / "index.html").is_file(), "Missing studio/index.html")
+        with LocalStaticServer(REPO_ROOT) as srv:
+            # Verify Storefront at /
+            with open_chrome_page(f"{srv.base_url}/index.html") as bs:
+                self.assertGreater(bs.page.locator("#hero-spotlight .store-hero").count(), 0)
+                self.assertGreater(bs.page.locator("#store-catalog-grid .movie-card").count(), 0)
+                self.assertEqual(bs.page.locator("#tab-storyboard").count(), 0, "Storefront must not contain studio tabs")
+                self.assertEqual(bs.page.locator("#tab-studio-flow").count(), 0, "Storefront must not contain studio flow")
+                self.assertGreater(bs.page.locator('a[href="./studio/"]').count(), 0, "Storefront must link to ./studio/")
+                self.assertEqual(bs.console_errors, [])
+                self.assertEqual(bs.page_errors, [])
+
+            # Verify Studio at /studio/
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
+                self.assertGreater(bs.page.locator("#tab-storyboard").count(), 0)
+                self.assertGreater(bs.page.locator("#tab-studio-flow").count(), 0)
+                self.assertEqual(bs.page.locator("#tab-storefront").count(), 0, "Studio must not contain storefront tab")
+                self.assertGreater(bs.page.locator('a[href="../"]').count(), 0, "Studio must link back to ../")
+                self.assertEqual(bs.console_errors, [])
+                self.assertEqual(bs.page_errors, [])
+
+    def test_f9_07_storefront_theater_and_three_tier_paywall(self) -> None:
+        with LocalStaticServer(REPO_ROOT) as srv:
+            with open_chrome_page(f"{srv.base_url}/index.html") as bs:
+                bs.page.locator("#hero-watch-btn").click()
+                bs.page.wait_for_selector("#theater-dialog[open]")
+                self.assertGreater(bs.page.locator("#theater-ep-rail .ep-chip").count(), 9)
+                # Clicking locked EP04 reveals the 3-tier cliffhanger paywall
+                bs.page.locator('#theater-ep-rail .ep-chip[data-ep="4"]').click()
+                bs.page.wait_for_selector("#theater-paywall:not([hidden])")
+                self.assertTrue(bs.page.locator("#tier-btn-episode").is_visible())
+                self.assertTrue(bs.page.locator("#tier-btn-season").is_visible())
+                self.assertTrue(bs.page.locator("#tier-btn-bundle").is_visible())
+                self.assertEqual(bs.console_errors, [])
+                self.assertEqual(bs.page_errors, [])
+
+    def test_f9_08_render_episode_pipeline_integrity(self) -> None:
+        render_py = (REPO_ROOT / ".github" / "scripts" / "render_episode.py").read_text(encoding="utf-8")
+        self.assertNotIn("has_audio", render_py, "Stale undefined has_audio must not exist in render_episode.py")
+        self.assertIn("adelay=", render_py, "render_episode.py must mix timed TTS clips via adelay")
+        self.assertIn("scale=2160:3840", render_py, "render_episode.py must 2x-supersample before zoompan")
+        proc = subprocess.run(
+            ["python3", "-m", "py_compile", str(REPO_ROOT / ".github" / "scripts" / "render_episode.py")],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+

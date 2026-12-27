@@ -351,26 +351,28 @@ Premise: {args.premise}
 
 Create Part 1 (Episodes ep01 through ep05) of a 10-episode Season 1 micro-drama JSON object.
 STORYTELLING & EDUCATIONAL CRAFT:
-- Each episode MUST teach ONE distinct, lesser-known, high-impact Q4 2026 AI/agent concept, protocol, or engineering skill ("concept_taught" + actionable "takeaway_skill") woven naturally into high-stakes human drama—never dry exposition.
+- Every episode MUST feel like a gripping thriller: personal stakes, betrayal, ticking clock, and sharp subtext—NEVER dry technical exposition or robotic status updates.
+- Each episode MUST weave ONE distinct, lesser-known, high-impact Q4 2026 AI/agent concept or engineering skill ("concept_taught" + actionable "takeaway_skill") into a human conflict where using (or failing to use) that technique decides who survives or wins.
+- Dialogue MUST feature tense back-and-forth between @char_a and @char_b (not one character narrating to themselves), with contractions, urgency, and subtext.
 - Each episode MUST have 3 tight scenes ("s01", "s02", "s03") forming a complete 24-second mini-arc:
-  * s01 (Cold Open Hook): Immediate tension/action in 2 seconds.
-  * s02 (Perspective Shift): The protagonist uses or uncovers the episode's lesser-known AI/agent tech/skill to flip the situation.
-  * s03 (Reversal & Cliffhanger): A sharp twist or betrayal that forces the viewer into the next episode.
+  * s01 (Cold Open Hook): Immediate peril, confrontation, or shock in the first 2 seconds.
+  * s02 (Perspective Shift): @char_a or @char_b weaponizes the episode's lesser-known AI/agent skill to flip the power dynamic.
+  * s03 (Reversal & Cliffhanger): A visceral betrayal or revelation that forces the viewer into the next episode.
 
 JSON Schema:
 1. "series_title": catchy 2-4 word title.
-2. "premise": 1-line logline.
+2. "premise": 1-line high-stakes logline.
 3. "assets": object with EXACTLY keys "@char_a", "@char_b", "@prop_1". Each has:
    - "name", "role", "type" ("character" or "prop"), "sheet_path" ("assets/char_a_sheet.png", "assets/char_b_sheet.png", "assets/prop_1.png"), "prompt" (detailed Nano Banana 3-view turnaround or prop prompt with wardrobe/material/lighting).
 4. "episodes": array of EXACTLY 5 episode objects ("ep01" through "ep05").
    - Episodes 1-3 are free hooks ("free": true); Episodes 4-5 are gated ("free": false).
-   - Each episode has: "episode" ("ep01".."ep05"), "episode_title", "logline", "concept_taught" (concise name + 1-line explanation of the lesser-known tech/concept), "takeaway_skill" (1 concrete action/pattern the viewer can apply), "cliffhanger", "free" (bool), and "scenes" (array of EXACTLY 3 scenes: "s01", "s02", "s03").
-   - Each scene MUST have ALL 6 keys: "id" ("s01", "s02", "s03"), "title", "duration_sec": 8, "image_refs" (only "@char_a", "@char_b", "@prop_1", or "continuity/epXX_char_a_kf_001.png"), "voice_refs" ([] for s01, ["continuity/epXX_char_a_voice.mp4"] for s02/s03), "prompt" (vivid 9:16 Veo cinematography prompt specifying lens/camera move/lighting/color/blocking using ONLY @char_a, @char_b, @prop_1), and "dialogue_windows" (2 punchy lines per scene, each <= 14 words, with "speaker", "start_sec", "end_sec", "line").
+   - Each episode MUST have non-empty strings for ALL of: "episode" ("ep01".."ep05"), "episode_title", "logline", "concept_taught" (concise name + 1-line explanation), "takeaway_skill" (1 concrete action), "cliffhanger" (1-sentence hook ending), "free" (bool), and "scenes" (array of EXACTLY 3 scenes: "s01", "s02", "s03").
+   - Each scene MUST have ALL 6 keys: "id" ("s01", "s02", "s03"), "title", "duration_sec": 8, "image_refs" (only "@char_a", "@char_b", "@prop_1", or "continuity/epXX_char_a_kf_001.png"), "voice_refs" ([] for s01, ["continuity/epXX_char_a_voice.mp4"] for s02/s03), "prompt" (vivid 9:16 Veo cinematography prompt specifying lens/camera move/lighting/color/blocking using ONLY @char_a, @char_b, @prop_1), and "dialogue_windows" (2 punchy lines per scene, each <= 14 words, alternating speakers where appropriate, with "speaker", "start_sec", "end_sec", "line").
 Return ONLY valid JSON.
 """
     part1, prov1, mod1 = client.generate_json(prompt_p1)
     summary = "\n".join(
-        f"- {ep.get('episode', f'ep{i+1:02d}')}: {ep.get('episode_title', ep.get('title', ''))} [{ep.get('concept_taught', '')}] — {ep.get('logline', '')}"
+        f"- {ep.get('episode', f'ep{i+1:02d}')}: {ep.get('episode_title', ep.get('title', ''))} [{ep.get('concept_taught', '')}] — {ep.get('logline', '')} (Cliffhanger: {ep.get('cliffhanger', '')})"
         for i, ep in enumerate(part1["episodes"])
     )
 
@@ -383,10 +385,11 @@ Assets (MUST use ONLY these keys): {json.dumps(part1['assets'])}
 Episodes 1-5 so far:
 {summary}
 
-Generate Part 2: "episodes" array containing EXACTLY 5 episode objects ("ep06" through "ep10"), escalating to the Season 1 finale in ep10 with a Season 2 hook.
-Each episode MUST teach a NEW, distinct lesser-known AI/agent concept ("concept_taught") and actionable skill ("takeaway_skill") building on Episodes 1-5, and MUST have 3 scenes ("s01", "s02", "s03").
-All episodes ep06..ep10 have "free": false.
-Each scene MUST have ALL 6 keys: "id" ("s01", "s02", "s03"), "title", "duration_sec": 8, "image_refs" (only "@char_a", "@char_b", "@prop_1", or "continuity/epXX_char_a_kf_001.png"), "voice_refs" ([] for s01, ["continuity/epXX_char_a_voice.mp4"] for s02/s03), "prompt" (vivid 9:16 Veo cinematography prompt specifying lens/camera move/lighting/color/blocking using ONLY @char_a, @char_b, @prop_1), and "dialogue_windows" (2 punchy lines per scene, each <= 14 words, with "speaker", "start_sec", "end_sec", "line").
+Generate Part 2: "episodes" array containing EXACTLY 5 episode objects ("ep06" through "ep10"), escalating emotional stakes and betrayals to the Season 1 finale in ep10 with a Season 2 hook.
+CRITICAL RULES FOR EVERY EPISODE (ep06..ep10):
+- Every episode MUST have non-empty strings for ALL of: "episode" ("ep06".."ep10"), "episode_title", "logline" (1-sentence dramatic summary), "concept_taught" (NEW distinct Q4 2026 AI/agent concept), "takeaway_skill" (concrete actionable pattern), "cliffhanger" (1-sentence twist ending; ep10 plants Season 2 hook), and "free": false.
+- Dialogue MUST be tense human drama with subtext and back-and-forth between @char_a and @char_b—never dry status reports.
+- Each episode MUST have 3 scenes ("s01", "s02", "s03") with ALL 6 keys: "id", "title", "duration_sec": 8, "image_refs" (only "@char_a", "@char_b", "@prop_1", or "continuity/epXX_char_a_kf_001.png"), "voice_refs" ([] for s01, ["continuity/epXX_char_a_voice.mp4"] for s02/s03), "prompt" (vivid 9:16 Veo cinematography prompt specifying lens/camera move/lighting/color/blocking using ONLY @char_a, @char_b, @prop_1), and "dialogue_windows" (2 punchy lines per scene, each <= 14 words, with "speaker", "start_sec", "end_sec", "line").
 Return ONLY valid JSON with key "episodes".
 """
     part2, _, _ = client.generate_json(prompt_p2)
@@ -397,6 +400,7 @@ Return ONLY valid JSON with key "episodes".
     slug = slugify(part1["series_title"])
     dest = manifests_dir / "series" / slug
     dest.mkdir(parents=True, exist_ok=True)
+    repo_slug = os.environ.get("GITHUB_REPOSITORY", "ignatiusmw/micro-drama-studio")
 
     catalog = {
         "series_title": part1["series_title"],
@@ -438,17 +442,19 @@ Return ONLY valid JSON with key "episodes".
                 json.dumps(manifest, indent=2) + "\n", encoding="utf-8"
             )
         ep_num = int(ep_id.replace("ep", ""))
+        release_url = f"https://github.com/{repo_slug}/releases/download/render-{ep_id}/{ep_id}_final.mp4"
         catalog["episodes"].append(
             {
                 "ep": ep_num,
                 "episode": ep_id,
                 "title": ep_title,
                 "free": bool(ep.get("free", ep_num <= 3)),
-                "logline": ep.get("logline", ""),
+                "logline": ep.get("logline", "") or f"{ep_title} escalates the stakes in {part1['series_title']}.",
                 "concept_taught": ep.get("concept_taught", ""),
                 "takeaway_skill": ep.get("takeaway_skill", ""),
-                "cliffhanger": ep.get("cliffhanger", ""),
+                "cliffhanger": ep.get("cliffhanger", "") or (raw_scenes[-1].get("dialogue_windows", [{}])[-1].get("line", "") if raw_scenes else ""),
                 "youtube_url": "",
+                "release_url": release_url,
             }
         )
 

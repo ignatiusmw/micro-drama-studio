@@ -96,24 +96,47 @@ export async function onRequestPost(context) {
     ? body.cancel_url.trim()
     : defaultCancelUrl;
 
-  const params = new URLSearchParams();
-  params.set('mode', 'payment');
-  params.set('success_url', successUrl);
-  params.set('cancel_url', cancelUrl);
-  params.set('line_items[0][price_data][currency]', 'usd');
-  params.set('line_items[0][price_data][unit_amount]', '499');
-  params.set(
-    'line_items[0][price_data][product_data][name]',
-    'Silent Vault — Season 1 Full Access (Ep 4–10)'
-  );
-  params.set(
-    'line_items[0][price_data][product_data][description]',
-    'Unlock all Season 1 episodes (Ep 4–10) of Silent Vault in 9:16 vertical cinema.'
-  );
-  params.set('line_items[0][quantity]', '1');
-  params.set('metadata[series]', 'Silent Vault');
-  params.set('metadata[unlock_scope]', 'ep04-ep10');
+  const TIERS = {
+    episode: {
+      amount: '99',
+      scope: 'single_episode',
+      label: (title, ep) => `${title} — ${(ep || 'ep04').toUpperCase()} Single Episode`,
+      desc: (title, ep) => `Instant unlock for ${(ep || 'ep04').toUpperCase()} of ${title} in 9:16 vertical cinema.`,
+    },
+    season_pass: {
+      amount: '499',
+      scope: 'ep04-ep10',
+      label: (title) => `${title} — Season 1 Full Access (Ep 4–10)`,
+      desc: (title) => `Unlock all Season 1 episodes (Ep 4–10) of ${title} in 9:16 vertical cinema.`,
+    },
+    bundle: {
+      amount: '1999',
+      scope: 'all_series',
+      label: () => 'Micro-Drama Vault — All-Access Pass (All Series)',
+      desc: () => 'Unlock every vertical 9:16 micro-drama series (310+ episodes) plus upcoming weekly drops.',
+    },
+  };
 
+  let tier = 'season_pass';
+  if (body.tier !== undefined) {
+    if (typeof body.tier !== 'string' || !Object.hasOwn(TIERS, body.tier.trim())) {
+      return jsonResponse({ error: 'Invalid tier parameter.' }, 400);
+    }
+    tier = body.tier.trim();
+  }
+
+  let seriesSlug = 'silent-vault';
+  if (body.series_slug !== undefined) {
+    if (typeof body.series_slug !== 'string' || !/^[a-z0-9-]{1,80}$/.test(body.series_slug.trim())) {
+      return jsonResponse({ error: 'Invalid series_slug parameter.' }, 400);
+    }
+    seriesSlug = body.series_slug.trim();
+  }
+
+  const rawTitle = typeof body.series_title === 'string' ? body.series_title.trim().slice(0, 120) : '';
+  const seriesTitle = rawTitle || 'Silent Vault';
+
+  let episodeParam = '';
   if (body.episode !== undefined) {
     if (
       typeof body.episode !== 'string' ||
@@ -121,7 +144,32 @@ export async function onRequestPost(context) {
     ) {
       return jsonResponse({ error: 'Invalid episode parameter.' }, 400);
     }
-    params.set('metadata[episode]', body.episode.trim());
+    episodeParam = body.episode.trim();
+  }
+
+  const tierCfg = TIERS[tier];
+  const params = new URLSearchParams();
+  params.set('mode', 'payment');
+  params.set('success_url', successUrl);
+  params.set('cancel_url', cancelUrl);
+  params.set('line_items[0][price_data][currency]', 'usd');
+  params.set('line_items[0][price_data][unit_amount]', tierCfg.amount);
+  params.set(
+    'line_items[0][price_data][product_data][name]',
+    tierCfg.label(seriesTitle, episodeParam)
+  );
+  params.set(
+    'line_items[0][price_data][product_data][description]',
+    tierCfg.desc(seriesTitle, episodeParam)
+  );
+  params.set('line_items[0][quantity]', '1');
+  params.set('metadata[series]', seriesTitle);
+  params.set('metadata[series_slug]', seriesSlug);
+  params.set('metadata[tier]', tier);
+  params.set('metadata[unlock_scope]', tierCfg.scope);
+
+  if (episodeParam) {
+    params.set('metadata[episode]', episodeParam);
   }
 
   try {

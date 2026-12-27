@@ -243,6 +243,7 @@ Return ONLY valid JSON. No markdown fences.
         out_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
         ep_num = int(ep_id.replace("ep", ""))
+        repo_slug = os.environ.get("GITHUB_REPOSITORY", "ignatiusmw/micro-drama-studio")
         catalog["episodes"].append({
             "ep": ep_num,
             "episode": ep_id,
@@ -251,6 +252,7 @@ Return ONLY valid JSON. No markdown fences.
             "logline": ep.get("logline", ""),
             "cliffhanger": ep.get("cliffhanger", ""),
             "youtube_url": "",
+            "release_url": f"https://github.com/{repo_slug}/releases/download/render-{ep_id}/{ep_id}_final.mp4",
         })
 
     (MANIFESTS_DIR / "series_catalog.json").write_text(

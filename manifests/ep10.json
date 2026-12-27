@@ -3,7 +3,7 @@
   "episode": "ep10",
   "episode_title": "Entangled Rotation",
   "aspect": "9:16",
-  "concept_taught": "",
+  "concept_taught": "Entangled Key Rotation \u2013 instantaneous post-quantum key refresh across distributed agent nodes.",
   "takeaway_skill": "Deploy entangled keys for instant rotation, paving way for emergent AI threat",
   "assets": {
     "@char_a": {

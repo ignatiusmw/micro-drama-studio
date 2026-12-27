@@ -21,7 +21,7 @@ class TestTier4Scenarios(unittest.TestCase):
 
     def test_s01_first_time_viewer_browses_storyboard_switches_episode_and_plays_free_video(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 # 1. Verify Storyboard loads ep01
                 self.assertTrue(bs.page.locator("#series-title").is_visible())
                 ep1_sub = bs.page.locator("#episode-subtitle").inner_text()
@@ -73,7 +73,7 @@ class TestTier4Scenarios(unittest.TestCase):
     def test_s02_viewer_forged_session_rejected_then_verified_unlock_and_reset(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
             # 1. Forged session_id must NOT unlock
-            with open_chrome_page(f"{srv.base_url}/?session_id=cs_forged_attacker") as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html?session_id=cs_forged_attacker") as bs:
                 bs.page.wait_for_timeout(400)
                 self.assertNotEqual(
                     bs.page.evaluate("() => localStorage.getItem('mds_series_unlocked_v1')"),
@@ -82,7 +82,7 @@ class TestTier4Scenarios(unittest.TestCase):
                 )
 
             # 2. Verified paid session_id from /api/verify-session unlocks, then reset locks again
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.route(
                     "**/api/verify-session**",
                     lambda route: route.fulfill(
@@ -98,7 +98,7 @@ class TestTier4Scenarios(unittest.TestCase):
                         ),
                     ),
                 )
-                bs.page.goto(f"{srv.base_url}/?session_id=cs_test_verifiedok", wait_until="load")
+                bs.page.goto(f"{srv.base_url}/studio/index.html?session_id=cs_test_verifiedok", wait_until="load")
                 bs.page.wait_for_timeout(400)
                 self.assertEqual(
                     bs.page.evaluate("() => localStorage.getItem('mds_series_unlocked_v1')"),
@@ -116,7 +116,7 @@ class TestTier4Scenarios(unittest.TestCase):
         from pathlib import Path
 
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 flow_tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(flow_tab.count(), 0, "Studio/Movie Flow tab missing")
                 flow_tab.first.click()
@@ -167,7 +167,7 @@ class TestTier4Scenarios(unittest.TestCase):
 
     def test_s04_seasonal_adornments_sound_toggle_and_reduced_motion_journey(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 switched = bs.page.evaluate(
                     """() => {
                         const sel = document.querySelector('#season-select');
@@ -209,7 +209,7 @@ class TestTier4Scenarios(unittest.TestCase):
                 self.assertEqual(bs.page_errors, [])
                 self.assertEqual(bs.console_errors, [])
 
-            with open_chrome_page(srv.base_url, reduced_motion=True) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html", reduced_motion=True) as bs:
                 rm_ok = bs.page.evaluate(
                     """() => {
                         const rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -231,7 +231,7 @@ class TestTier4Scenarios(unittest.TestCase):
 
     def test_s05_mobile_9x16_viewport_and_optional_live_smoke(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url, viewport=(390, 844)) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html", viewport=(390, 844)) as bs:
                 overflow = bs.page.evaluate(
                     "() => document.documentElement.scrollWidth > window.innerWidth"
                 )

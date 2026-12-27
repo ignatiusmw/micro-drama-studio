@@ -76,7 +76,7 @@ class Tier5AdversarialTests(unittest.TestCase):
         ep01["scenes"][0]["dialogue_windows"][0]["line"] = xss_img
 
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 dialogs: list[str] = []
                 bs.page.on("dialog", lambda d: (dialogs.append(d.message), d.dismiss()))
                 bs.page.route(
@@ -115,7 +115,7 @@ class Tier5AdversarialTests(unittest.TestCase):
         payload_svg = '<svg onload="window.__flowXss=1">'
         payload_attr = '"><img src=x onerror="window.__flowXss=2">'
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.locator("#tab-studio-flow").click()
                 bs.page.locator("#flow-premise-input").fill(payload_svg)
                 bs.page.locator("#flow-generate-arc-btn").click()
@@ -139,7 +139,7 @@ class Tier5AdversarialTests(unittest.TestCase):
         ]
         with LocalStaticServer(REPO_ROOT) as srv:
             for name, spec in cases:
-                with open_chrome_page(srv.base_url) as bs:
+                with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                     def make_handler(s):
                         def _handler(route):
                             if s is None:
@@ -149,7 +149,7 @@ class Tier5AdversarialTests(unittest.TestCase):
                         return _handler
 
                     bs.page.route("**/api/verify-session*", make_handler(spec))
-                    bs.page.goto(f"{srv.base_url}/?session_id=cs_test_fail_{name}", wait_until="load")
+                    bs.page.goto(f"{srv.base_url}/studio/index.html?session_id=cs_test_fail_{name}", wait_until="load")
                     bs.page.wait_for_timeout(350)
 
                     self.assertNotEqual(
@@ -166,7 +166,7 @@ class Tier5AdversarialTests(unittest.TestCase):
 
     def test_t5_04_stripe_reset_clears_verify_banner_and_relocks(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.route(
                     "**/api/verify-session*",
                     lambda route: route.fulfill(
@@ -175,7 +175,7 @@ class Tier5AdversarialTests(unittest.TestCase):
                         body='{"paid":true,"status":"complete","payment_status":"paid","session_id":"cs_test_ok123"}',
                     ),
                 )
-                bs.page.goto(f"{srv.base_url}/?session_id=cs_test_ok123", wait_until="load")
+                bs.page.goto(f"{srv.base_url}/studio/index.html?session_id=cs_test_ok123", wait_until="load")
                 bs.page.wait_for_timeout(350)
                 bs.page.locator("#tab-series-hub").click()
 
@@ -192,7 +192,7 @@ class Tier5AdversarialTests(unittest.TestCase):
 
     def test_t5_05_stripe_link_double_click_guard_and_domain_restriction(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 checkout_calls = 0
 
                 def handle_checkout(route):
@@ -201,7 +201,7 @@ class Tier5AdversarialTests(unittest.TestCase):
                     route.fulfill(
                         status=200,
                         content_type="application/json",
-                        body=json.dumps({"id": "cs_test_dbl", "url": f"{srv.base_url}/#ok"}),
+                        body=json.dumps({"id": "cs_test_dbl", "url": f"{srv.base_url}/studio/index.html#ok"}),
                     )
 
                 bs.page.route("**/api/checkout", handle_checkout)
@@ -254,7 +254,7 @@ class Tier5AdversarialTests(unittest.TestCase):
                         page = ctx.new_page()
                         page_errors: list[str] = []
                         page.on("pageerror", lambda err: page_errors.append(str(err)))
-                        page.goto(srv.base_url, wait_until="load")
+                        page.goto(f"{srv.base_url}/studio/index.html", wait_until="load")
                         page.wait_for_timeout(200)
 
                         page.locator("#sound-toggle-btn").click()
@@ -288,7 +288,7 @@ class Tier5AdversarialTests(unittest.TestCase):
                     page = ctx.new_page()
                     page_errors: list[str] = []
                     page.on("pageerror", lambda err: page_errors.append(str(err)))
-                    page.goto(srv.base_url, wait_until="load")
+                    page.goto(f"{srv.base_url}/studio/index.html", wait_until="load")
                     page.wait_for_timeout(200)
 
                     sel_val = page.locator("#season-select").input_value()
@@ -312,7 +312,7 @@ class Tier5AdversarialTests(unittest.TestCase):
 
     def test_t5_08_flow_stage3_validation_bounds_and_unique_scene_ids(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.locator("#tab-studio-flow").click()
                 bs.page.wait_for_timeout(200)
 

@@ -97,12 +97,19 @@ export async function onRequestGet(context) {
     }
 
     if (stripeData.status === 'complete' && stripeData.payment_status === 'paid') {
+      const meta = stripeData.metadata && typeof stripeData.metadata === 'object' ? stripeData.metadata : {};
       return jsonResponse(
         {
           paid: true,
           status: stripeData.status,
           payment_status: stripeData.payment_status,
           session_id: stripeData.id,
+          tier: meta.tier || 'season_pass',
+          series_slug: meta.series_slug || '',
+          episode: meta.episode || '',
+          unlock_scope: meta.unlock_scope || 'ep04-ep10',
+          amount_total: stripeData.amount_total ?? null,
+          currency: stripeData.currency || 'usd',
         },
         200
       );

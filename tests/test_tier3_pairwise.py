@@ -25,7 +25,7 @@ class TestTier3Pairwise(unittest.TestCase):
         cat_eps = [ep.get("episode") for ep in cat.get("episodes", [])]
         self.assertEqual(len(cat_eps), 10, "Catalog must have 10 episodes first")
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 dom_eps = bs.page.evaluate(
                     """() => {
                         const sel = document.querySelector('#episode-select, select[data-role="episode-select"], select[name="episode"]');
@@ -39,7 +39,7 @@ class TestTier3Pairwise(unittest.TestCase):
         for name in ("char_a_sheet.png", "char_b_sheet.png", "prop_1.png"):
             self.assertTrue((REPO_ROOT / "assets" / name).is_file(), f"Missing assets/{name}")
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 info = bs.page.evaluate(
                     """() => {
                         const imgs = [...document.querySelectorAll('#assets-grid img')];
@@ -60,7 +60,7 @@ class TestTier3Pairwise(unittest.TestCase):
             self.assertTrue(info["has_ftyp"] and info["has_moov"] and info["has_mdat"])
             self.assertLess(info["size_bytes"], MAX_CLOUDFLARE_FILE_BYTES)
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bg = bs.page.evaluate(
                     """() => {
                         const vids = [...document.querySelectorAll('video')].filter(
@@ -88,7 +88,7 @@ class TestTier3Pairwise(unittest.TestCase):
         checkout_js = REPO_ROOT / "functions" / "api" / "checkout.js"
         self.assertTrue(checkout_js.is_file(), f"Missing {checkout_js}")
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 reqs: list[str] = []
 
                 def on_checkout(route):
@@ -110,7 +110,7 @@ class TestTier3Pairwise(unittest.TestCase):
         verify_js = REPO_ROOT / "functions" / "api" / "verify-session.js"
         self.assertTrue(verify_js.is_file(), f"Missing {verify_js}")
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 reqs: list[tuple[str, str]] = []
 
                 def on_verify(route):
@@ -122,7 +122,7 @@ class TestTier3Pairwise(unittest.TestCase):
                     )
 
                 bs.page.route("**/api/verify-session*", on_verify)
-                bs.page.goto(f"{srv.base_url}/?session_id=cs_test_p05_ok", wait_until="load")
+                bs.page.goto(f"{srv.base_url}/studio/index.html?session_id=cs_test_p05_ok", wait_until="load")
                 bs.page.wait_for_timeout(400)
                 self.assertTrue(
                     any(m == "GET" and "cs_test_p05_ok" in u for m, u in reqs),
@@ -135,7 +135,7 @@ class TestTier3Pairwise(unittest.TestCase):
 
     def test_p06_f5_f6_free_episodes_playable_while_paid_episodes_gated(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.locator("#tab-series-hub").click()
                 cards = bs.page.locator("#episodes-grid > *")
                 self.assertEqual(cards.count(), 10)
@@ -146,7 +146,7 @@ class TestTier3Pairwise(unittest.TestCase):
 
     def test_p07_f5_f7_episode_switch_with_active_season_no_errors(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 initial_sub = bs.page.locator("#episode-subtitle").inner_text()
                 season_ok = bs.page.evaluate(
                     """() => {
@@ -183,7 +183,7 @@ class TestTier3Pairwise(unittest.TestCase):
 
     def test_p08_f6_f7_toggling_sound_in_series_hub_preserves_unlock_state(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 bs.page.evaluate("() => localStorage.setItem('mds_series_unlocked_v1', 'true')")
                 bs.page.reload(wait_until="load")
                 bs.page.locator("#tab-series-hub").click()
@@ -195,7 +195,7 @@ class TestTier3Pairwise(unittest.TestCase):
 
     def test_p09_f5_f8_switching_between_storyboard_and_movie_flow_preserves_state(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 switched = bs.page.evaluate(
                     """() => {
                         const sel = document.querySelector('#episode-select, select[data-role="episode-select"]');
@@ -225,7 +225,7 @@ class TestTier3Pairwise(unittest.TestCase):
 
     def test_p10_f2_f8_movie_flow_stage2_references_nano_banana_turnaround(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html") as bs:
                 flow_tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(flow_tab.count(), 0, "Studio/Movie Flow tab missing")
                 flow_tab.first.click()
@@ -249,7 +249,7 @@ class TestTier3Pairwise(unittest.TestCase):
 
     def test_p12_f7_f8_movie_flow_usable_with_reduced_motion_enabled(self) -> None:
         with LocalStaticServer(REPO_ROOT) as srv:
-            with open_chrome_page(srv.base_url, reduced_motion=True) as bs:
+            with open_chrome_page(f"{srv.base_url}/studio/index.html", reduced_motion=True) as bs:
                 flow_tab = bs.page.locator("#tab-studio-flow, #tab-movie-flow, [data-movie-flow-tab], [role='tab']:has-text('Flow')")
                 self.assertGreater(flow_tab.count(), 0, "Studio/Movie Flow tab missing")
                 flow_tab.first.click()

@@ -55,7 +55,7 @@ def write_ass_subtitles(manifest: dict, ep_id: str) -> Path:
         "",
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-        "Style: Default,DejaVu Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,1,0,0,0,100,100,0,0,1,3,1,2,64,64,300,1",
+        "Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&HB0000000,1,0,0,0,100,100,0,0,1,4,2,2,64,64,340,1",
         "",
         "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
@@ -276,15 +276,15 @@ def generate_tts(text: str, out_audio: Path, provider_mode: str = "auto", speake
 
 
 def _camera_filter(scene_idx: int, frames: int) -> str:
-    """Return varied cinematic Ken Burns motion + color grade per scene."""
+    """Return varied 2x-supersampled cinematic Ken Burns motion + color grade per scene."""
     moves = [
         f"zoompan=z='min(zoom+0.0014,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30",
         f"zoompan=z='if(lte(zoom,1.0),1.12,max(1.0,zoom-0.0012))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30",
-        f"zoompan=z='1.08':x='min(iw-iw/zoom,on*0.45)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30",
-        f"zoompan=z='1.08':x='iw/2-(iw/zoom/2)':y='max(0,(ih-ih/zoom)-on*0.55)':d={frames}:s=1080x1920:fps=30",
+        f"zoompan=z='1.08':x='min(iw-iw/zoom,on*0.85)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30",
+        f"zoompan=z='1.08':x='iw/2-(iw/zoom/2)':y='max(0,(ih-ih/zoom)-on*1.05)':d={frames}:s=1080x1920:fps=30",
     ]
     zp = moves[scene_idx % len(moves)]
-    return f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{zp},eq=contrast=1.06:saturation=1.08,vignette=PI/4,format=yuv420p"
+    return f"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,{zp},eq=contrast=1.08:saturation=1.12,vignette=PI/4,format=yuv420p"
 
 
 def _resolve_speaker_key(speaker: str, assets: dict | None) -> str:
@@ -305,6 +305,8 @@ def render_kenburns_scene(
     out_mp4: Path,
     image_provider: str = "auto",
     tts_provider: str = "auto",
+    series_slug: str = "",
+    assets: dict | None = None,
     scene_idx: int = 0,
 ) -> None:
     sid = scene["id"]
@@ -312,7 +314,7 @@ def render_kenburns_scene(
     series_assets = ASSETS_DIR / "series" / series_slug if series_slug else ASSETS_DIR
     still_path = series_assets / f"{ep_id}_{sid}.png"
     has_still = generate_still(
-        f"9:16 vertical cinematic still frame: {scene['prompt']}",
+        f"9:16 vertical cinematic still frame, anamorphic film grain, dramatic rim lighting: {scene['prompt']}",
         still_path,
         provider_mode=image_provider,
     )
@@ -320,6 +322,7 @@ def render_kenburns_scene(
         ep_num = int(ep_id.replace("ep", "")) if ep_id.startswith("ep") else 1
         candidates = [
             ASSETS_DIR / "posters" / f"{series_slug}.webp" if series_slug else None,
+            ASSETS_DIR / "posters" / f"{series_slug}.png" if series_slug else None,
             series_assets / "char_a_sheet.png",
             series_assets / "char_b_sheet.png",
             series_assets / "prop_1.png",
@@ -350,11 +353,7 @@ def render_kenburns_scene(
     if has_still:
         video_in = ["-i", str(still_path)]
         frames = dur * 30
-        if scene_idx % 2 == 0:
-            zp = f"zoompan=z='min(zoom+0.0014,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30"
-        else:
-            zp = f"zoompan=z='if(lte(zoom,1.0),1.12,max(1.0,zoom-0.0012))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s=1080x1920:fps=30"
-        vf = f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,{zp},eq=contrast=1.06:saturation=1.10,format=yuv420p"
+        vf = _camera_filter(scene_idx, frames)
     else:
         print(f"[warn] No visual asset available for {ep_id}_{sid}; rendering placeholder card", file=sys.stderr, flush=True)
         (CLIPS_DIR / f"{ep_id}.no_image").write_text("missing_still\n", encoding="utf-8")
@@ -367,23 +366,34 @@ def render_kenburns_scene(
             "format=yuv420p"
         )
 
-    if has_audio and wav_path.exists():
+    # Subtle low-volume cinematic tension bed + timed multi-voice TTS mix
+    bed_input = ["-f", "lavfi", "-i", f"aevalsrc=0.025*sin(2*PI*65*t)+0.015*sin(2*PI*97.5*t):s=48000:c=stereo:d={dur}"]
+    if tts_clips:
+        tts_inputs: list[str] = []
+        filter_parts = [f"[0:v]{vf}[v]"]
+        mix_labels = ["[1:a]"]
+        for c_idx, (start_sec, clip_path) in enumerate(tts_clips):
+            tts_inputs.extend(["-i", str(clip_path)])
+            in_idx = c_idx + 2
+            delay_ms = max(0, int(round(start_sec * 1000)))
+            lbl = f"[t{c_idx}]"
+            filter_parts.append(f"[{in_idx}:a]adelay={delay_ms}|{delay_ms},loudnorm=I=-16:TP=-1.5:LRA=11{lbl}")
+            mix_labels.append(lbl)
+        filter_parts.append(f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:normalize=0,alimiter=limit=0.95[a]")
         cmd = [
-            "ffmpeg", "-y", *video_in,
-            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
-            "-i", str(wav_path),
-            "-filter_complex", f"[0:v]{vf}[v];[2:a]loudnorm=I=-16:TP=-1.5:LRA=11[norm];[1:a][norm]amix=inputs=2:duration=first:normalize=0[a]",
+            "ffmpeg", "-y", *video_in, *bed_input, *tts_inputs,
+            "-filter_complex", ";".join(filter_parts),
             "-map", "[v]", "-map", "[a]",
-            "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-t", str(dur), "-c:v", "libx264", "-crf", "22", "-preset", "medium", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-ar", "48000", "-ac", "2",
             str(out_mp4),
         ]
     else:
         cmd = [
-            "ffmpeg", "-y", *video_in,
-            "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=stereo:d={dur}",
+            "ffmpeg", "-y", *video_in, *bed_input,
             "-vf", vf,
-            "-t", str(dur), "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-map", "0:v", "-map", "1:a",
+            "-t", str(dur), "-c:v", "libx264", "-crf", "22", "-preset", "medium", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-ar", "48000", "-ac", "2",
             str(out_mp4),
         ]
@@ -430,7 +440,7 @@ def render_colab_gpu_scene(
     render_kenburns_scene(
         ep_id, scene, out_mp4,
         image_provider=image_provider, tts_provider=tts_provider,
-        series_slug=series_slug, scene_idx=scene_idx,
+        series_slug=series_slug, assets=manifest.get("assets"), scene_idx=scene_idx,
     )
 
 
@@ -450,7 +460,7 @@ def render_omni_scene(
         render_kenburns_scene(
             ep_id, scene, out_mp4,
             image_provider=image_provider, tts_provider=tts_provider,
-            series_slug=series_slug, scene_idx=scene_idx,
+            series_slug=series_slug, assets=manifest.get("assets"), scene_idx=scene_idx,
         )
         return
 
@@ -491,7 +501,7 @@ def render_omni_scene(
     render_kenburns_scene(
         ep_id, scene, out_mp4,
         image_provider=image_provider, tts_provider=tts_provider,
-        series_slug=series_slug, scene_idx=scene_idx,
+        series_slug=series_slug, assets=manifest.get("assets"), scene_idx=scene_idx,
     )
 
 
@@ -536,7 +546,7 @@ def assemble_episode(manifest: dict, ep_id: str) -> Path:
             "ffmpeg", "-y", *inputs,
             "-filter_complex", ";".join(vf_parts + af_parts),
             "-map", "[v]", "-map", "[a]",
-            "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p",
+            "-c:v", "libx264", "-crf", "22", "-preset", "medium", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-ar", "48000", "-ac", "2",
             str(stitched),
         ])
@@ -544,7 +554,7 @@ def assemble_episode(manifest: dict, ep_id: str) -> Path:
     subs = SUBS_DIR / f"{ep_id}.ass"
     subbed = Path(f"/tmp/{ep_id}_subbed.mp4")
     if subs.exists():
-        run(["ffmpeg", "-y", "-i", str(stitched), "-vf", f"ass={subs}", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "copy", str(subbed)])
+        run(["ffmpeg", "-y", "-i", str(stitched), "-vf", f"ass={subs}", "-c:v", "libx264", "-crf", "22", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "copy", str(subbed)])
     else:
         subbed.write_bytes(stitched.read_bytes())
 
@@ -554,8 +564,8 @@ def assemble_episode(manifest: dict, ep_id: str) -> Path:
     final_out = Path(f"{ep_id}_final.mp4")
     run(["ffmpeg", "-y", "-sseof", "-0.1", "-i", str(subbed), "-update", "1", "-frames:v", "1", str(last_frame)])
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", "color=c=white:s=1080x1920:r=30:d=0.15", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo:d=0.15", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", str(flash)])
-    run(["ffmpeg", "-y", "-i", str(last_frame), "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo:d=1.5", "-filter_complex", "[0:v]hue=s=0,zoompan=z='min(zoom+0.0025,1.12)':d=45:s=1080x1920:fps=30,format=yuv420p[v]", "-map", "[v]", "-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast", "-c:a", "aac", "-t", "1.5", str(cliff)])
-    run(["ffmpeg", "-y", "-i", str(subbed), "-i", str(flash), "-i", str(cliff), "-filter_complex", "[0:v][0:a][1:v][1:a][2:v][2:a]concat=n=3:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-movflags", "+faststart", str(final_out)])
+    run(["ffmpeg", "-y", "-i", str(last_frame), "-f", "lavfi", "-i", "aevalsrc=0.14*sin(2*PI*55*t)*exp(-1.8*t):s=48000:c=stereo:d=1.5", "-filter_complex", "[0:v]scale=2160:3840,hue=s=0,zoompan=z='min(zoom+0.0025,1.12)':d=45:s=1080x1920:fps=30,format=yuv420p[v]", "-map", "[v]", "-map", "1:a:0", "-c:v", "libx264", "-preset", "medium", "-c:a", "aac", "-t", "1.5", str(cliff)])
+    run(["ffmpeg", "-y", "-i", str(subbed), "-i", str(flash), "-i", str(cliff), "-filter_complex", "[0:v][0:a][1:v][1:a][2:v][2:a]concat=n=3:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "22", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-movflags", "+faststart", str(final_out)])
     print(f"Assembled {final_out} ({len(clips)} scenes)", flush=True)
     return final_out
 
@@ -592,16 +602,20 @@ def main() -> None:
             render_omni_scene(
                 ep_id, manifest, scene, out_mp4,
                 image_provider=image_provider, tts_provider=tts_provider,
-                series_slug=series_slug, scene_idx=scene_idx,
+                series_slug=series_slug, scene_idx=idx,
             )
         elif engine == "colab_gpu":
             render_colab_gpu_scene(
                 ep_id, manifest, scene, out_mp4,
                 image_provider=image_provider, tts_provider=tts_provider,
-                series_slug=series_slug, scene_idx=scene_idx,
+                series_slug=series_slug, scene_idx=idx,
             )
         else:
-            render_kenburns_scene(ep_id, scene, out_mp4, image_provider=image_provider, tts_provider=tts_provider, scene_idx=idx)
+            render_kenburns_scene(
+                ep_id, scene, out_mp4,
+                image_provider=image_provider, tts_provider=tts_provider,
+                series_slug=series_slug, assets=manifest.get("assets"), scene_idx=idx,
+            )
         print(f"Rendered {out_mp4} using {engine} (image={image_provider}, tts={tts_provider})", flush=True)
 
     if do_assemble:

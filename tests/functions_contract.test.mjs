@@ -789,3 +789,98 @@ test('T5-VER-03: GET /api/verify-session returns 502 when Stripe 200 returns non
   );
 });
 
+test('POST /api/checkout supports episode ($0.99) and bundle ($19.99) tiers + series_slug', async () => {
+  const mod = await loadHandlerModule(CHECKOUT_PATH);
+  const handler = getPostHandler(mod);
+  const captured = [];
+
+  await withMockFetch(
+    async (_url, init = {}) => {
+      captured.push(new URLSearchParams(String(init.body || '')));
+      return new Response(
+        JSON.stringify({ id: 'cs_test_tier_001', url: 'https://checkout.stripe.com/c/pay/cs_test_tier_001' }),
+        { status: 200, headers: { 'content-type': 'application/json' } }
+      );
+    },
+    async () => {
+      const epReq = new Request('https://micro-drama-studio.pages.dev/api/checkout', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          tier: 'episode',
+          series_slug: 'quantum-quarantine',
+          series_title: 'Quantum Quarantine',
+          episode: 'ep04',
+        }),
+      });
+      const epRes = await handler({ request: epReq, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+      assert.equal(epRes.status, 200);
+      assert.equal(captured[0].get('line_items[0][price_data][unit_amount]'), '99');
+      assert.equal(captured[0].get('metadata[series_slug]'), 'quantum-quarantine');
+      assert.equal(captured[0].get('metadata[tier]'), 'episode');
+
+      const bundleReq = new Request('https://micro-drama-studio.pages.dev/api/checkout', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          tier: 'bundle',
+          series_slug: 'all-access',
+          series_title: 'All-Access Vault',
+        }),
+      });
+      const bundleRes = await handler({ request: bundleReq, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+      assert.equal(bundleRes.status, 200);
+      assert.equal(captured[1].get('line_items[0][price_data][unit_amount]'), '1999');
+      assert.equal(captured[1].get('metadata[unlock_scope]'), 'all_series');
+
+      const badReq = new Request('https://micro-drama-studio.pages.dev/api/checkout', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ tier: 'free_hack' }),
+      });
+      const badRes = await handler({ request: badReq, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+      assert.equal(badRes.status, 400);
+    }
+  );
+});
+
+test('GET /api/verify-session returns tier, series_slug, episode, and unlock_scope when paid', async () => {
+  const mod = await loadHandlerModule(VERIFY_PATH);
+  const handler = getGetHandler(mod);
+
+  await withMockFetch(
+    async () =>
+      new Response(
+        JSON.stringify({
+          id: 'cs_test_meta001',
+          status: 'complete',
+          payment_status: 'paid',
+          amount_total: 1999,
+          currency: 'usd',
+          metadata: {
+            tier: 'bundle',
+            series_slug: 'all-access',
+            episode: 'series',
+            unlock_scope: 'all_series',
+          },
+        }),
+        { status: 200, headers: { 'content-type': 'application/json' } }
+      ),
+    async () => {
+      const request = new Request(
+        'https://micro-drama-studio.pages.dev/api/verify-session?session_id=cs_test_meta001',
+        { method: 'GET' }
+      );
+      const res = await handler({ request, env: { STRIPE_SECRET_KEY: 'sk_test_dummy_key' } });
+      assert.equal(res.status, 200);
+      const data = await res.json();
+      assert.equal(data.paid, true);
+      assert.equal(data.tier, 'bundle');
+      assert.equal(data.series_slug, 'all-access');
+      assert.equal(data.unlock_scope, 'all_series');
+      assert.equal(data.amount_total, 1999);
+    }
+  );
+});
+
+

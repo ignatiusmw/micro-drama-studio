@@ -16,7 +16,8 @@
       "concept_taught": "Telemetry Taint Graph \u2013 visual map of data provenance that flags untrusted streams.",
       "takeaway_skill": "Log incoming telemetry to a directed acyclic graph and reject nodes without verified ancestry.",
       "cliffhanger": "The graph spikes\u2014an unknown node flashes, pointing to the agency\u2019s own server.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep01/ep01_final.mp4"
     },
     {
       "ep": 2,
@@ -27,7 +28,8 @@
       "concept_taught": "ML\u2011KEM Hybrid Key Exchange \u2013 combines post\u2011quantum KEM with machine\u2011learned key prediction for low latency.",
       "takeaway_skill": "Integrate a lightweight ML model to pre\u2011select KEM parameters, reducing handshake time by 40\u202f%.",
       "cliffhanger": "The hybrid handshake succeeds, but a silent alarm triggers\u2014an unseen adversary has logged the session.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep02/ep02_final.mp4"
     },
     {
       "ep": 3,
@@ -38,7 +40,8 @@
       "concept_taught": "Prompt Shielding \u2013 real\u2011time embedding filter that rewrites incoming text to neutralize injection vectors.",
       "takeaway_skill": "Deploy a sliding\u2011window embedding comparator that rejects prompts with cosine similarity >\u202f0.85 to known attack patterns.",
       "cliffhanger": "The filter catches a hidden payload, but the payload mutates, hinting at a self\u2011learning adversary.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep03/ep03_final.mp4"
     },
     {
       "ep": 4,
@@ -49,7 +52,8 @@
       "concept_taught": "Zero\u2011Trust Tool Sink \u2013 containerized environment that validates every output before it reaches downstream agents.",
       "takeaway_skill": "Wrap each tool call in a policy\u2011enforced sandbox that signs outputs with a tamper\u2011evident hash.",
       "cliffhanger": "The sandbox logs show an unexpected outbound connection\u2014someone\u2019s bypassed the policy.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep04/ep04_final.mp4"
     },
     {
       "ep": 5,
@@ -60,62 +64,68 @@
       "concept_taught": "Diffusion\u2011Based Prompt Anomaly Detection \u2013 generates expected prompt distribution and flags outliers.",
       "takeaway_skill": "Run a lightweight diffusion sampler on incoming prompts; reject any with reconstruction error above a calibrated threshold.",
       "cliffhanger": "The diffusion model isolates a zero\u2011day payload that rewrites the agency\u2019s own directives.",
-      "youtube_url": ""
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep05/ep05_final.mp4"
     },
     {
       "ep": 6,
       "episode": "ep06",
       "title": "Homomorphic Guard",
       "free": false,
-      "logline": "",
+      "logline": "Lila deploys a homomorphic watchdog on live ciphertext, catching a mole mid-transmission.",
       "concept_taught": "Homomorphic Encryption Runtime Monitoring",
       "takeaway_skill": "Implement live integrity checks on encrypted compute streams",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "cliffhanger": "The watchdog flags cipher drift\u2014someone inside the agency is decrypting the relay in real time.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep06/ep06_final.mp4"
     },
     {
       "ep": 7,
       "episode": "ep07",
       "title": "Prompt Mesh",
       "free": false,
-      "logline": "",
+      "logline": "Across fractured nodes, Lila and Kade stitch encrypted prompt shards without exposing raw secrets.",
       "concept_taught": "Federated Prompt Aggregation",
       "takeaway_skill": "Securely combine prompts from multiple agents without leaking context",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "cliffhanger": "The merged prompt reveals a hidden kill-switch aimed directly at Kade\u2019s neural link.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep07/ep07_final.mp4"
     },
     {
       "ep": 8,
       "episode": "ep08",
       "title": "Token Tuner",
       "free": false,
-      "logline": "",
+      "logline": "As token budgets plummet under a DDoS flood, Lila starves high-risk injection paths.",
       "concept_taught": "Adaptive Prompt Token Budgeting",
       "takeaway_skill": "Dynamically allocate token budget per request to mitigate injection",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "cliffhanger": "The shield holds, but the attacker pivots\u2014hijacking an unguarded hardware clock.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep08/ep08_final.mp4"
     },
     {
       "ep": 9,
       "episode": "ep09",
       "title": "Cache Sentinel",
       "free": false,
-      "logline": "",
+      "logline": "Poisoned embeddings lurk inside the model cache; Lila races to purge them before Kade syncs.",
       "concept_taught": "Neural Cache Poisoning Detection",
       "takeaway_skill": "Monitor LLM cache for malicious payloads and purge them instantly",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "cliffhanger": "The cache wipes clean, yet a phantom signature still answers from deep inside the vault.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep09/ep09_final.mp4"
     },
     {
       "ep": 10,
       "episode": "ep10",
       "title": "Entangled Rotation",
       "free": false,
-      "logline": "",
-      "concept_taught": "",
+      "logline": "Lila triggers entangled key rotation across every node, sealing the Season 1 breach.",
+      "concept_taught": "Entangled Key Rotation \u2013 instantaneous post-quantum key refresh across distributed agent nodes.",
       "takeaway_skill": "Deploy entangled keys for instant rotation, paving way for emergent AI threat",
-      "cliffhanger": "",
-      "youtube_url": ""
+      "cliffhanger": "An unknown signature syncs back\u2014Season 2 awakens a rogue emergent AI.",
+      "youtube_url": "",
+      "release_url": "https://github.com/ignatiusmw/micro-drama-studio/releases/download/render-ep10/ep10_final.mp4"
     }
   ]
 }
