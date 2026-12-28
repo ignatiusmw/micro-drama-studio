@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why did the St.\u00a0Louis Arch's construction pause over a mysterious stress?",
+  "concept_taught": "Thermal expansion stress in large steel arches",
+  "takeaway_skill": "Allow for temperature\u2011induced movement in long-span steel structures with expansion joints",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical view of the St.\u00a0Louis Arch under a clear sky, workers on scaffolding, early morning light"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed engineering drawing of the arch showing thermal expansion joints and stress distribution colors"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "the Arch under bright sun, steel ribs glinting, photorealistic 9:16, subtle heat haze",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "During erection, engineers noticed unexpected tension building in the steel ribs as temperatures rose."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The stress threatened to warp the curve, forcing a temporary halt to the build."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of a steel rib with color\u2011coded stress map, photorealistic 9:16, thermal gradient visible",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Thermal expansion caused the steel to lengthen, concentrating forces at the arch's apex."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers added sliding expansion joints, letting the ribs move safely with temperature changes."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "construction engineer adjusting a massive steel expansion joint, photorealistic 9:16, sunrise backdrop",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Modern arches now incorporate built\u2011in expansion gaps, preventing thermal stress from compromising shape."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The lesson: even iconic structures must breathe with the weather to stay standing."
+        }
+      ]
+    }
+  ]
+}

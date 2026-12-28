@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Causes That Weird Tingle When Your Arm Falls Asleep?",
+  "concept_taught": "",
+  "takeaway_skill": "Shift position gently to restore circulation and alleviate tingling quickly",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical image of a person rubbing a numb forearm, soft bedroom lighting, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cross\u2011section diagram of arm showing compressed nerve and reduced blood flow, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "bedroom at night, person wakes, arm draped over head, hand shaking, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever feel that eerie pins\u2011and\u2011needles rush when you shift after a nap?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A cramped nerve and limited blood supply trigger abnormal signals that your brain reads as tingling."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated arm cross\u2011section, nerve fibers firing erratically, blood vessels constricted, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When pressure eases, blood rushes back, restoring normal nerve communication instantly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The sudden surge of oxygenated blood silences the misfiring signals, ending the tingle."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person stretching arm, smiling, relaxed posture, morning sunlight through window, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "If tingling persists, gently massage or change position to boost circulation fast."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Knowing this helps you prevent prolonged discomfort and keep nerves firing correctly."
+        }
+      ]
+    }
+  ]
+}

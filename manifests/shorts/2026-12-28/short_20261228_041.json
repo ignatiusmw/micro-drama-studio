@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can Your Nose Run Faster Than Your Brain Processes Smells?",
+  "concept_taught": "Olfactory receptors send rapid signals to the olfactory bulb, often outpacing conscious perception",
+  "takeaway_skill": "Pay attention to subtle scent cues; they can inform decisions before you realize it",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical shot of a person inhaling deeply, nostrils highlighted, modern kitchen, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "macro view of nasal cavity with illuminated olfactory receptors, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "bright kitchen, person sniffs fresh coffee, subtle smile, steam rising, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a whiff of coffee instantly wake you up before you even think about it?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your nose\u2019s receptors fire within milliseconds, sending signals straight to the brain\u2019s smell center."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated pathway from nasal epithelium to olfactory bulb, neon lines, rapid pulse effect, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "These neural bursts travel faster than the conscious mind can label the aroma."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The brain processes the scent, linking it to memory and emotion before you notice."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person smiling, eyes closing, enjoying aroma, soft focus background, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Notice how quickly a pleasant smell can shift your mood without deliberate thought."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use this fast\u2011track sense to make smarter choices about food, environment, and mood."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Who left the shattered watch on the kitchen floor and why?",
+  "concept_taught": "How a broken watch reveals hidden timelines",
+  "takeaway_skill": "Spot timing clues to deduce suspect motives",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a nervous young woman in a cramped kitchen, vertical 9:16, natural lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic close-up of an antique broken wristwatch with cracked glass on a wooden floor, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "kitchen interior, early morning light, camera pans to shattered watch on floor, dust motes floating, high detail, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A quiet kitchen hides a secret, the broken watch glints like a silent accusation."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Who could have dropped it here, and what does its stopped hands whisper?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "young woman enters kitchen, eyes widen, she bends to pick up watch, tension builds, close-up on trembling fingers, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "She feels the cold metal, sensing a story trapped within its frozen ticks."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A hidden engraving surfaces, revealing a name she never expected to see."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "flashback shows watch belonging to missing brother, trusted neighbor smirks, reveal of revenge motive, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The neighbor smiles, but the watch's secret shows he forged the alibi all along."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now she knows the motive\u2014revenge for a betrayal hidden in family shadows."
+        }
+      ]
+    }
+  ]
+}

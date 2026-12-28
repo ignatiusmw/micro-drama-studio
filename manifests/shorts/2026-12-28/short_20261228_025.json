@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why is the red scarf tangled around the office desk lamp?",
+  "concept_taught": "Using fabric placement to trace unseen movements",
+  "takeaway_skill": "Notice displaced objects to reconstruct a timeline",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic image of a stressed male accountant in a modern office, vertical 9:16, soft window light"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic close-up of a bright red silk scarf tangled around a sleek metal desk lamp, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "open-plan office, morning light, camera focuses on red scarf coiled around lamp, dust particles glint, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A crimson scarf lies caught, hinting at a hurried escape through this sterile space."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "What frantic motion left this vivid trace on an otherwise bland workstation?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "accountant looks up, sweats, reaches for the lamp, close-up on fingers untangling fabric, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "His trembling hands reveal anxiety, each pull exposing a hidden note tucked inside."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The note mentions a transfer, a secret that could topple the firm."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "reveal of coworker watching from doorway, scarf belongs to a missing intern, motive uncovered, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The coworker smirks, realizing the scarf was a planted clue to frame the intern."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now the accountant must decide whether to expose the betrayal or stay silent."
+        }
+      ]
+    }
+  ]
+}

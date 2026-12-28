@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Does Pupil Dilation Reveal Your Hidden Emotions?",
+  "concept_taught": "Autonomic nervous system adjusts pupil size via sympathetic (dilate) and parasympathetic (constrict) signals",
+  "takeaway_skill": "Observe subtle pupil changes to gauge personal or others\u2019 emotional state",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical close\u2011up of a person\u2019s eyes, varying light, neutral background, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "macro diagram of eye anatomy highlighting iris muscles, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "soft studio lighting, subject looking directly at camera, eyes slowly widening, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you know your pupils can betray feelings you try to hide from others?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When you\u2019re excited or scared, the sympathetic system forces the pupils to open wider."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated overlay of iris muscles contracting and expanding, color\u2011coded nerves, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The dilator muscle pulls the iris outward, letting more light in for heightened alertness."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Conversely, relaxation triggers constriction, narrowing the pupil and reducing visual intake."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "subject smiling subtly, eyes steady, ambient daylight, gentle focus shift, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Watch your own eyes during conversations; dilation hints at genuine interest or anxiety."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Learning this cue helps you read social signals and manage your own emotional responses."
+        }
+      ]
+    }
+  ]
+}

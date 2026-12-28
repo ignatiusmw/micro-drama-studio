@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do You Pay More for the Same Product? The Hidden Price Tag Trick",
+  "concept_taught": "Price anchoring with decoy items",
+  "takeaway_skill": "Identify the decoy to compare true value and avoid overpaying",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic portrait of a young adult shopper examining grocery shelves, 9:16 vertical frame"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Three adjacent product price tags, one inflated as a decoy, crisp detail, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "A bright supermarket aisle, camera sweeps past cereal boxes, focus on three price tags, shallow depth, 9:16 vertical",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why the same cereal costs more when a pricey option sits beside it?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That\u2019s price anchoring\u2014retailers plant a decoy to make the middle choice feel like a bargain."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a hand reaching for the middle-priced cereal, background shows the expensive decoy tag blurred, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your brain automatically compares, and the middle feels cheaper than the high\u2011priced rival."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Notice the price gap and ask yourself if the product truly offers extra value."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Checkout counter with a digital display highlighting \u201cBest Value\u201d badge on the middle product, shoppers scanning items, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time, pause and calculate the real price difference before you add to cart."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Spotting the decoy saves money and sharpens your buying instincts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What\u2019s the Secret Beat Behind Supermarket Music? How Tempo Drives Spending",
+  "concept_taught": "Ambient music tempo influencing purchase speed and amount",
+  "takeaway_skill": "Identify fast\u2011tempo zones to limit impulse buys",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic scene of a shopper walking down a grocery aisle with subtle speakers, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Digital waveform overlay showing a 70 BPM track versus 120 BPM track on store speakers, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Supermarket aisle with soft lighting, hidden speakers, subtle music notes floating, 9:16 vertical",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever feel the rhythm of a store pulling you deeper into the aisles?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Retailers tune the tempo\u2014slower beats encourage browsing, faster beats spark quick grabs."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a shopper\u2019s wristwatch as they pause, background shows a fast\u2011paced music visualizer, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the beat spikes to 120 BPM, your brain speeds up, prompting hurried choices."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Notice the tempo shift and give yourself a moment before reaching for the item."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Checkout line with a calm, slow\u2011tempo background, shoppers calmly placing items on conveyor, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time, match your shopping pace to the music\u2014slow beats, thoughtful decisions."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Controlling tempo awareness can cut impulse spending by a noticeable, significant margin."
+        }
+      ]
+    }
+  ]
+}

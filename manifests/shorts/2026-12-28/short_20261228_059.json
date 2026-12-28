@@ -1,0 +1,67 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can Touching a Package Change Its Price Perception? The Tactile Pricing Hack",
+  "concept_taught": "Texture and weight influencing perceived value",
+  "takeaway_skill": "Assess product value independent of packaging heft",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic close-up of hands feeling a premium-looking product box with embossed texture, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Side\u2011by\u2011side comparison of a heavy, textured package and a lightweight, matte package, high detail, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Shelf with two identical products, one in a thick textured box, other in thin matte, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a heavier box feel more expensive even if the item inside is the same?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Retailers add weight and texture to trick your brain into assigning higher value."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of fingers lifting the heavy box, camera emphasizes the weight strain, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your fingertips sense resistance, subconsciously equating mass with quality and durability overall."
+        }
+      ]
+    }
+  ]
+}

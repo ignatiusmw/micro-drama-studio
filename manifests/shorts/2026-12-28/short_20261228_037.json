@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Hiccups Stop When You Hold Your Breath?",
+  "concept_taught": "Hiccups are involuntary diaphragmatic spasms; breath\u2011holding resets the phrenic nerve rhythm",
+  "takeaway_skill": "Use breath\u2011hold technique to quickly interrupt hiccup cycles",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical portrait of a man mid\u2011breath\u2011hold, surprised expression, kitchen setting, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed illustration of diaphragm muscle with electrical spark icons, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "kitchen counter, man sipping water, sudden hiccup, hand to mouth, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why a simple breath\u2011hold can silence those relentless hiccups instantly?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Hiccups are caused by erratic signals to the diaphragm, a tiny muscle beneath your lungs."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of diaphragm area, animated nerve pulses, breath\u2011hold stabilizing rhythm, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Holding your breath raises carbon dioxide, calming the phrenic nerve that controls the diaphragm."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The increased CO\u2082 resets the nerve\u2019s firing pattern, stopping the spasm and the hiccup."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "man smiling, relaxed shoulders, sipping tea calmly, bright kitchen light, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time hiccups strike, pause, inhale deeply, hold, then exhale slowly for relief."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This simple trick leverages your body\u2019s own nervous system to restore normal breathing rhythm."
+        }
+      ]
+    }
+  ]
+}

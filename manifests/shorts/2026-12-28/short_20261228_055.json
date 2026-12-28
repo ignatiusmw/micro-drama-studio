@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can a Store\u2019s Color Make You Spend More? The Science of Shelf Hue",
+  "concept_taught": "Color psychology influencing spending",
+  "takeaway_skill": "Notice warm colors on impulse zones to control impulse buys",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic image of a shopper walking through a boutique with vibrant orange shelving, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a product display bathed in warm orange lighting versus cool blue lighting, side by side, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "A boutique interior, orange accent walls and shelves glowing, camera glides past, 9:16 vertical",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you know that the hue of a shelf can secretly boost your checkout total?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Warm orange tones trigger excitement, nudging you toward impulse purchases without realizing it."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Hand picking a brightly colored accessory from an orange-lit display, background shows cooler sections, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your eyes linger longer on warm\u2011lit items, making them feel more attractive and urgent."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Compare this to the calm blue aisle where you pause and think twice."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Exit view of shopper with a bag full of orange\u2011highlighted items, receipt totals displayed, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next visit, scan the color palette first\u2014if it\u2019s hot, step back and evaluate."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding shelf hues empowers you to shop with a clear, rational mind."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Does the \u201cPhantom Vibration\u201d Trick Your Brain Into Feeling a Phone Buzz?",
+  "concept_taught": "The brain misinterprets sensory noise as a vibration due to conditioned expectation and somatosensory priming",
+  "takeaway_skill": "Pause and check your phone only after a real cue to reduce false alerts",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "young adult looking at empty pocket, slight frown, urban cafe backdrop, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "illustrated hand with invisible vibration waves, neural map of somatosensory cortex, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic shot of a person glancing at their silent phone, hand hovering, coffee shop vibe, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever feel your phone buzz in your pocket, only to find it\u2019s silent?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That phantom vibration is your brain hijacking expectation and creating a false sensation."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of fingertip, neon ripple showing imagined vibration, somatosensory cortex lighting up, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your brain has been conditioned to associate certain cues with incoming alerts."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When those cues appear, it primes the somatosensory area, tricking you into feeling a buzz."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "slow\u2011motion of the person finally checking phone, genuine notification appears, relieved smile, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "To break the habit, pause and verify only after a real notification arrives."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain will recalibrate, and the phantom buzzes will fade away."
+        }
+      ]
+    }
+  ]
+}

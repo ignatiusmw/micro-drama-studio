@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What secret cooling system saved the Fukushima reactors from total melt?",
+  "concept_taught": "Passive heat removal using gravity\u2011driven water tanks",
+  "takeaway_skill": "Design reactors with fail\u2011safe gravity cooling to operate without power",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical shot of a nuclear plant control room at dusk, emergency lights on, tense atmosphere"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "schematic of a passive gravity\u2011driven cooling loop with elevated water reservoir feeding reactor core"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "exterior view of Fukushima plant after tsunami, water flooding, photorealistic 9:16, stormy sky",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the tsunami knocked out power, most cooling systems froze, but a hidden loop stayed active."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Gravity pulled water from elevated tanks, circulating through the cores without any electricity."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cross\u2011section of reactor core with water flowing through passive cooling pipes, photorealistic 9:16, illuminated flow",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The passive system used natural convection, letting heat rise and be expelled through heat exchangers."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without pumps, the design avoided a total melt, buying critical time for emergency crews."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer reviewing a modern reactor model with built\u2011in gravity tanks, photorealistic 9:16, bright lab lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today's reactors embed large elevated reservoirs, guaranteeing cooling even when all power fails."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Passive safety features like this turn a catastrophic risk into a manageable emergency."
+        }
+      ]
+    }
+  ]
+}

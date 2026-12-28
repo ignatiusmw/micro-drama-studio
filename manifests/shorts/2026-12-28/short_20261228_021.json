@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Does \u2018Limited Stock\u2019 Messaging Trick Your Brain Into Buying?",
+  "concept_taught": "Loss aversion \u2013 fear of missing out inflates purchase urgency",
+  "takeaway_skill": "Question the real inventory before committing to a purchase",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 image of a shopper glancing at a \u2018Only 3 Left!\u2019 sign, focused expression, bright aisle lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close\u2011up of a product label reading \u2018Only 3 Left in Stock\u2019, high contrast, crisp text"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up of a bold red label stating \u2018Only 3 Left\u2019, shallow focus, bright backdrop",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a \u2018Only 3 Left\u2019 tag make you grab the item instantly?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It triggers loss aversion, a primal fear of missing out on value"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Medium shot of a shopper\u2019s hand hovering, background shoppers blurred, soft ambient lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your mind equates scarcity with higher worth, even if stock is abundant"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Pause, verify actual inventory, then decide if you truly need it"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide view of the checkout counter, multiple \u2018Limited Stock\u2019 signs visible, customers moving quickly",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers weaponize scarcity to accelerate purchases"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Recognize the tactic, and let rational evaluation guide your cart"
+        }
+      ]
+    }
+  ]
+}

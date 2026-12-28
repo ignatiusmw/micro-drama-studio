@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did the World's Longest Bridge Collapse on Its First Day?",
+  "concept_taught": "Thermal expansion joints can fail if not properly calibrated for temperature swings.",
+  "takeaway_skill": "Check joint clearance and material fatigue before opening new structures.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "A massive suspension bridge spanning a turquoise bay at sunrise, construction cranes present, 9:16."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of an expansion joint with cracked steel plates and rusted bolts, 9:16."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Engineers walking across the bridge, inspecting joints, early morning mist, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "On opening day, a hidden flaw in the expansion joint allowed steel plates to bind."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Temperature rose rapidly, causing the joint to expand beyond its design limits, snapping the cable."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Aerial view of the bridge deck sagging, cables snapping, water below turbulent, dramatic lighting, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Within minutes, the main cable fractured, and the central span plummeted into the sea."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Witnesses on the shoreline saw the collapse, a stark reminder of engineering oversight."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Team of engineers reviewing blueprints, marking joint specifications, sunrise over the bay, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Thorough joint testing and temperature modeling could have identified the expansion risk before construction."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Takeaway: never skip joint stress simulations, even on record-breaking projects, to ensure safety."
+        }
+      ]
+    }
+  ]
+}

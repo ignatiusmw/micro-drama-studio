@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Did a Skyscraper Survive a 7-Second Wind Surge?",
+  "concept_taught": "Aerodynamic vortex shedding can create sudden pressure spikes on tall structures.",
+  "takeaway_skill": "Install tuned mass dampers to counter rapid wind load changes.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "A sleek glass skyscraper piercing clouds during a storm, wind turbines visible, 9:16."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a tuned mass damper inside the building, massive steel weight suspended, 9:16."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Roof deck of skyscraper, engineers monitoring wind sensors as gusts intensify, dark clouds, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Sensors suddenly spiked, indicating a rapid pressure drop that could destabilize the tower's upper floors."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The building\u2019s aerodynamic design redirected airflow, but a brief vortex still threatened structural integrity."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Exterior view of the skyscraper swaying slightly, glass panels shimmering, city skyline behind, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Within seconds, the tower swayed a half meter, a motion barely perceptible to occupants below."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers activated the tuned mass damper, counteracting the vortex and restoring equilibrium instantly."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Maintenance crew inspecting the damper mechanism, adjusting hydraulic pistons, sunrise over the city, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Regular checks of the damper ensure it can respond instantly to unexpected wind gusts."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: integrating active damping systems saves skyscrapers from rare but dangerous wind events."
+        }
+      ]
+    }
+  ]
+}

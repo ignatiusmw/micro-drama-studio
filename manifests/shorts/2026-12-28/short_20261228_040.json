@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Your Heart Skip a Beat After a Scary Surprise?",
+  "concept_taught": "Sudden fear triggers adrenaline surge, causing a brief pause in cardiac rhythm via vagal response",
+  "takeaway_skill": "Recognize the adrenaline spike and practice deep breathing to smooth the rhythm",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical close\u2011up of a startled adult\u2019s face, eyes wide, dark hallway backdrop, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed illustration of heart with electrical waveforms highlighting pause, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dim hallway, person turns a corner, sudden jump scare, eyes flaring, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever feel your heart thud then momentarily miss a beat when startled?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A flash of adrenaline spikes, and the vagus nerve briefly interrupts the cardiac cycle."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated heart model, adrenaline molecules rushing, electrical pause highlighted, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Adrenaline floods the bloodstream, sharpening senses while the nervous system recalibrates."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The vagus nerve sends a quick \u201creset\u201d signal, creating that fleeting skipped beat sensation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person breathing slowly, calm expression, soft light, hallway now empty, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the shock fades, deep breaths restore normal rhythm and calm your nervous system."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Practice steady breathing to smooth out adrenaline spikes during future surprise moments."
+        }
+      ]
+    }
+  ]
+}

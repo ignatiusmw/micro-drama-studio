@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What hidden flaw almost sank the Titanic's sister ship, the Olympic?",
+  "concept_taught": "Hull fatigue from repeated stress cycles in early steel ships",
+  "takeaway_skill": "Inspect riveted hull plates for fatigue cracks after each major voyage",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical view of the RMS Olympic docked at a bustling early\u20111900s pier, foggy morning"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed cutaway of Olympic hull showing riveted plates and a developing fatigue crack near the bow"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "the Olympic at Southampton harbor, early morning mist, photorealistic 9:16, towering smokestacks",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Beneath its elegant decks, a hidden fatigue crack grew in the Olympic's steel hull."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Repeated voyages and rough seas weakened riveted seams, threatening a catastrophic hull breach."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of a riveted hull plate with a thin hairline crack, photorealistic 9:16, metallic sheen",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The crack acted like a stress concentrator, turning ordinary pressure into a fracture starter."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern ultrasonic testing now spots these micro\u2011cracks before they become a ship\u2011sinking danger."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer using a portable ultrasonic flaw detector on a ship's hull, photorealistic 9:16, daylight",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Routine non\u2011destructive testing catches fatigue early, allowing repairs before a single rivet fails."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The Olympic survived, teaching us that hidden metal fatigue can be managed with vigilant inspection."
+        }
+      ]
+    }
+  ]
+}

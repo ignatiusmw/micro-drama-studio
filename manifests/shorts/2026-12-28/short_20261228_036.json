@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Triggers Those Sudden Goosebumps on a Hot Day?",
+  "concept_taught": "Goosebumps arise from sympathetic nervous system response causing tiny muscles at hair roots to contract",
+  "takeaway_skill": "Identify emotional or temperature triggers that cause piloerection for self\u2011awareness",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical close\u2011up of a young woman\u2019s arm skin with visible goosebumps, summer park background, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "macro view of skin with raised hair follicles, subtle lighting, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "sunlit park bench, woman wiping sweat, sudden shiver runs up her arm, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why do tiny bumps appear on skin even when the sun is blazing hot outside?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your body\u2019s fight\u2011or\u2011flight system fires, contracting muscles at each hair follicle in response."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "extreme close\u2011up of skin surface, individual hairs standing, animated subtle pulse, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "These micro\u2011muscles, called arrector pili, pull hair upright, creating the goosebumps effect."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Originally meant to trap heat or make us look larger, they persist as a reflex today."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "woman laughing with friends, relaxed posture, skin smooth, warm atmosphere, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Notice when emotions or sudden temperature changes spark that prickly feeling on you."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding this helps you read your nervous system\u2019s hidden alarm signals in real time."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Your Brain Freeze When You Eat Ice Cream Too Fast?",
+  "concept_taught": "Rapid cooling causes blood vessels in the palate to contract then dilate, triggering a nerve pain signal",
+  "takeaway_skill": "Slow down ice cream consumption to prevent brain freeze",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical portrait of a surprised young adult with a half\u2011eaten ice cream cone, bright kitchen background, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up macro of melting ice cream on a spoon, droplets glistening, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "slow\u2011motion shot of a hand scooping a large spoonful of ice cream, bright kitchen lighting, focus on cold steam, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why a quick ice cream bite sends a sharp pain up your head?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain\u2019s blood vessels constrict, then rapidly expand, creating that icy shock sensation."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of palate interior as cold triggers blood vessel reaction, cinematic lighting, subtle color shift, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The cold hits the roof of your mouth, shocking the trigeminal nerve instantly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When vessels dilate, the sudden pressure surge sends a pain signal to the brain."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "young adult smiling, sipping warm drink, relief expression, soft focus background, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Switch to a warm beverage; the heat relaxes vessels and eases the pain quickly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time, enjoy ice cream slower and let your palate adjust without the freeze."
+        }
+      ]
+    }
+  ]
+}

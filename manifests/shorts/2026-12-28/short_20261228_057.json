@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does \u2018Only 2 Left!\u2019 Make You Buy? The Scarcity Cue Unveiled",
+  "concept_taught": "Limited stock scarcity triggers urgency",
+  "takeaway_skill": "Question scarcity claims before impulse purchase",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic image of a shopper eyeing a shelf with a bright \u2018Only 2 left!\u2019 sticker, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a product tag reading \u2018Only 2 left!\u2019 with bold red font, high detail, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Retail shelf with a red \u2018Only 2 left!\u2019 badge beside a popular gadget, 9:16 vertical",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever sprint to the register because a sign screams only two items remain?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That\u2019s the scarcity cue\u2014your brain equates limited stock with higher value instantly."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Hand reaching for the product, camera focuses on the tiny remaining quantity indicator, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The pressure to act fast spikes dopamine, blurring rational cost\u2011benefit analysis entirely."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Pause, count the actual need, and verify if the scarcity is genuine."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Checkout area with a calm shopper ignoring a scarcity sign, scanning a different item, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next purchase, challenge the urgency\u2014ask if you truly need the item right now."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Resisting false scarcity can protect your wallet from unnecessary impulse buys today."
+        }
+      ]
+    }
+  ]
+}

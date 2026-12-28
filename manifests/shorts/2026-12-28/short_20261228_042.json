@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Do Your Taste Buds Adapt After Eating Something Extremely Spicy?",
+  "concept_taught": "Capsaicin binds to TRPV1 receptors, causing desensitization and temporary taste threshold shift",
+  "takeaway_skill": "Drink dairy or sugar to accelerate receptor recovery after intense heat",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical close\u2011up of a tongue with visible taste buds, fiery background, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "macro illustration of capsaicin molecules interacting with TRPV1 receptors, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dining table, person tasting a bright red chili, eyes widening, hand reaching for water, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does the first bite of super\u2011hot sauce feel like a blaze on your tongue?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Capsaicin hits TRPV1 receptors, tricking your nerves into sensing burning pain."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated close\u2011up of tongue surface, capsaicin molecules binding, receptors dimming over time, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Repeated exposure desensitizes those receptors, raising your personal spice tolerance gradually."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain recalibrates the pain threshold, making subsequent bites feel less intense."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person sipping milk, relaxed expression, bright kitchen light, subtle smile, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "To speed recovery, consume dairy or sugar; they soothe TRPV1 and reset taste buds."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding this helps you manage heat and enjoy spicy foods without lingering burn."
+        }
+      ]
+    }
+  ]
+}

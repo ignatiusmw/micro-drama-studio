@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Triggers That Sudden Hiccup Burst and How Can You Stop It?",
+  "concept_taught": "Diaphragm spasms caused by irritation of the phrenic nerve, often from rapid swallowing or CO\u2082 change",
+  "takeaway_skill": "Use a breath\u2011hold technique to reset the diaphragm rhythm",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "close-up of a laughing adult clutching their chest, kitchen background, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "high\u2011detail diagram of diaphragm and phrenic nerve with animated spark, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic shot of a person sipping water quickly, cheeks puffed, bright kitchen, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever been caught off guard by a rapid series of hiccups that won\u2019t quit?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "They\u2019re sudden diaphragm spasms triggered by irritation of the phrenic nerve."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "macro view of the throat area, neon highlights on diaphragm and nerve pathways, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Fast swallowing, carbonated drinks, or sudden temperature changes can fire those nerve signals."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Each spasm forces a quick inhalation, creating that unmistakable hiccup sound."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "slow\u2011motion of a person holding breath, diaphragm highlighted, calm expression, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "To stop them, hold your breath for a few seconds and gently press your diaphragm."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Resetting the rhythm lets the nerve settle, and the hiccups fade away."
+        }
+      ]
+    }
+  ]
+}

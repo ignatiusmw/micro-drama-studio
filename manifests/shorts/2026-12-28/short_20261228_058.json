@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Do \u2018Best Seller\u2019 Badges Trick Your Brain Into Buying More?",
+  "concept_taught": "Social proof via bestseller labels",
+  "takeaway_skill": "Look beyond badges; check actual reviews and relevance",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic portrait of a shopper glancing at a product with a glowing \u2018Best Seller\u2019 badge, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a product card displaying a gold \u2018Best Seller\u2019 emblem, crisp detail, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Online store interface on a tablet, highlighted \u2018Best Seller\u2019 badge on a gadget, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Do you trust a gold badge to guarantee quality and value for you?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Retailers exploit social proof\u2014\u2018Best Seller\u2019 triggers herd mentality without proof in shopping."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Hand scrolling through reviews, highlighting mixed comments hidden beneath the badge, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your brain assumes popularity equals perfection, yet reviews reveal nuanced experiences for."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Scrutinize the feedback, not just the badge, before committing cash your budget."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Physical store aisle with a \u2018Best Seller\u2019 sign, shopper picking a different, unmarked item confidently, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time, question the hype\u2014does the product truly fit your needs today?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "By ignoring blind popularity, you make smarter, personalized purchases that last longer."
+        }
+      ]
+    }
+  ]
+}

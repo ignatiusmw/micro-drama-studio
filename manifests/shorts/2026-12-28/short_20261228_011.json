@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Almost Crushed a City When a Dam\u2019s Spillway Failed?",
+  "concept_taught": "Spillway hydraulic overload can generate a sudden surge that overtops a dam.",
+  "takeaway_skill": "Inspect spillway gates for debris buildup after heavy rains.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Aerial view of a massive concrete dam with turbulent water spilling over the crest at sunset, 9:16."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a rusted spillway gate mechanism with water pressure gauges, 9:16."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Inside the dam control room, engineers stare at red alarm lights and analog water level gauges, dramatic low-key lighting, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The dam\u2019s spillway was designed for average flow, not the unprecedented storm surge we faced."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the gates jammed, water surged over the crest, threatening the downstream valley within minutes."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Aerial shot of the river breaching the dam, massive wave crashing into a town, dust and chaos, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The overflowing torrent ripped through the spillway, turning the river into a wall of destructive force."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Residents heard the roar, saw water rising, and fled as the floodplain vanished beneath the wave quickly."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Engineers in hard hats racing against time, deploying inflatable barriers and sandbags along the riverbank, sunrise, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Quickly, crews erected temporary barriers, buying precious minutes before the water could swallow the town."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The near-miss taught us that regular spillway maintenance can prevent catastrophic overflows."
+        }
+      ]
+    }
+  ]
+}

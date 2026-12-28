@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What\u2019s Behind That \u201cBrain Fog\u201d Feeling After a Late\u2011Night Netflix Binge?",
+  "concept_taught": "Sleep deprivation reduces glucose metabolism in the prefrontal cortex, impairing executive function and clarity",
+  "takeaway_skill": "Implement a brief 5\u2011minute movement break to boost blood flow and clear fog",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "young adult slumped on couch, laptop glow, empty snack bowls, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "illustrated brain scan highlighting prefrontal cortex dulled activity, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic shot of a person scrolling endlessly on a laptop, dim room, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever finish a marathon binge and feel a thick cloud fogging your thoughts?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That brain fog stems from reduced glucose use in your prefrontal cortex after sleep loss."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of brain model, neon pathways dimming in frontal area, glucose molecules dwindling, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Late\u2011night screen time cuts deep sleep, starving the brain\u2019s decision\u2011making hub."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without enough fuel, focus, memory, and clarity slip into a sluggish haze."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "slow\u2011motion of the person standing, stretching, sunlight streaming in, brain lighting up, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Combat fog with a quick movement break to surge blood and glucose to the brain."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A few minutes of stretch can dissolve the haze and restore mental sharpness."
+        }
+      ]
+    }
+  ]
+}

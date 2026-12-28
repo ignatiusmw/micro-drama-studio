@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why did the 1974 New York skyscraper experience a phantom vibration syndrome?",
+  "concept_taught": "Mechanical resonance caused by HVAC fans interacting with structural frames",
+  "takeaway_skill": "Isolate large mechanical equipment with vibration dampers to avoid building\u2011wide hums",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical interior view of a 1970s office tower lobby, polished marble, faint motion blur"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "schematic of HVAC fan assembly mounted on structural beams, showing resonance frequency overlap"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "the skyscraper's lobby at night, lights flickering slightly, photorealistic 9:16, subtle vibration blur",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Tenants reported a low hum that seemed to travel through every floor of the tower."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Investigators traced the source to massive HVAC fans resonating with the steel frame."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a giant fan blade next to a steel beam, photorealistic 9:16, vibration lines illustrated",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The fan's rotation matched a natural frequency of the building's support columns, amplifying vibrations."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Installing rubber isolation pads broke the resonance, silencing the phantom hum forever."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer fitting a large rubber damper beneath an HVAC unit, photorealistic 9:16, daylight interior",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, designers place vibration isolators on all heavy equipment to avoid structural resonance."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A simple dampening solution turned a mysterious building syndrome into a quiet, stable office."
+        }
+      ]
+    }
+  ]
+}

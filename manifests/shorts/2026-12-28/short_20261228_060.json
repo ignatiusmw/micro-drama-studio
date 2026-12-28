@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Who left the blood\u2011stained key in the hallway?",
+  "concept_taught": "How a single misplaced clue can rewrite a whole identity story",
+  "takeaway_skill": "Notice subtle physical details that hint at hidden motives",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "vertical 9:16 photorealistic portrait of a nervous young woman in a dimly lit hallway, cinematic lighting, shallow depth of field"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "vertical 9:16 close\u2011up of a rusted blood\u2011stained antique key lying on cracked wooden floor, photorealistic, cinematic shadows"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "vertical 9:16 dimly lit hallway at night, rain streaks on windows, a solitary blood\u2011stained key glints on the wet floor, cinematic atmosphere, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A trembling hand drops a blood\u2011stained key onto the cracked floor, echoing in silence."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The camera follows the key, hinting at a secret that someone desperately wants hidden."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "vertical 9:16 perspective from behind a shadowy figure in the hallway, soft backlight reveals dust motes, tension builds as the figure searches, the blood\u2011stained key glimmers nearby, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Footsteps approach, a shadowy figure pauses, eyes scanning the hallway for the missing clue."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A whisper reveals a forgotten promise, linking the key to a vanished sibling's betrayal."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "vertical 9:16 close\u2011up on a mask being pulled off in the hallway, dramatic lighting reveals twin sibling, key clenched in hand, tension peaks, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The narrator gasps as the figure removes a mask, exposing the victim's own twin."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now the motive is clear: the twin stole the heirloom, using the key to frame their sibling."
+        }
+      ]
+    }
+  ]
+}
