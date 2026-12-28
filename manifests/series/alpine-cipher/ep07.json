@@ -1,0 +1,112 @@
+{
+  "series_title": "Alpine Cipher",
+  "episode": "ep07",
+  "episode_title": "Echo Chamber",
+  "aspect": "9:16",
+  "concept_taught": "Contrastive Language\u2011Image Pre\u2011training (CLIP) for Contextual Clue Extraction",
+  "takeaway_skill": "Fine\u2011tune CLIP on domain images to surface hidden textual hints.",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Montclair",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Firelight Scan",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 handheld, tight on @char_a's eyes scanning, warm firelight flickers, @char_b smirks, shallow depth.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "What are you hiding in those shadows?"
+        },
+        {
+          "speaker": "Victor",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Only what you cannot see."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Mural Unveiled",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 crane up, revealing frost\u2011etched mural behind @prop_1, cold blue tones, slow push.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "The locket isn't the only secret here."
+        },
+        {
+          "speaker": "Victor",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "History repeats in stone."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Lineage Shock",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep07_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep07_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 dolly pull back, @char_b steps into frame, mural illuminated, red shadows dance.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "My name bears your blood."
+        },
+        {
+          "speaker": "Elise",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Then the will is a lie."
+        }
+      ]
+    }
+  ]
+}

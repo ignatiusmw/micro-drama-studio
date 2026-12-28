@@ -1,14 +1,18 @@
 [Script Info]
-Title: Quantum Breach - ep06
+Title: Alpine Cipher - ep06
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,3,1,2,60,60,260,1
+Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&HB0000000,1,0,0,0,100,100,0,0,1,4,2,2,64,64,340,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:01.00,0:00:07.00,Default,Dr. Maya Lin,0,0,0,,The TLS exploit is spreading through lattice pathways.
-Dialogue: 0,0:00:08.50,0:00:14.50,Default,Agent Kade,0,0,0,,We've lost containment on sector four.
+Dialogue: 0,0:00:00.00,0:00:04.00,Default,Elise,0,0,0,,{\c&H00FBBF24&}Elise:{\c&H00FFFFFF&} You think a key changes the game?
+Dialogue: 0,0:00:04.00,0:00:08.00,Default,Victor,0,0,0,,{\c&H00FBBF24&}Victor:{\c&H00FFFFFF&} It changes everything.
+Dialogue: 0,0:00:07.50,0:00:11.50,Default,Elise,0,0,0,,{\c&H00FBBF24&}Elise:{\c&H00FFFFFF&} The frost hides more than metal.
+Dialogue: 0,0:00:11.50,0:00:15.50,Default,Victor,0,0,0,,{\c&H00FBBF24&}Victor:{\c&H00FFFFFF&} And the metal hides my advantage.
+Dialogue: 0,0:00:15.00,0:00:19.00,Default,Victor,0,0,0,,{\c&H00FBBF24&}Victor:{\c&H00FFFFFF&} Two keys, two destinies.
+Dialogue: 0,0:00:19.00,0:00:23.00,Default,Elise,0,0,0,,{\c&H00FBBF24&}Elise:{\c&H00FFFFFF&} Then the night ends in blood.

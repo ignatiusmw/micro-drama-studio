@@ -1,0 +1,111 @@
+{
+  "series_title": "Alpine Cipher",
+  "episode": "ep05",
+  "episode_title": "Zero\u2011Trust Blizzard",
+  "aspect": "9:16",
+  "concept_taught": "Zero\u2011Trust Edge Computing for Remote Sensor Integrity \u2013 validating data before trust.",
+  "takeaway_skill": "Implement mutual TLS and attestation on edge nodes to reject spoofed inputs.",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Montclair",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Sensor Alert",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 handheld 24mm, red warning lights flash, @char_a watches a dashboard of sensor logs.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "These readings don\u2019t add up."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Trust the system, Elise."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Edge Verification",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Steadicam 35mm, icy blue glow, @char_a runs zero\u2011trust protocol on @prop_1\u2019s embedded sensor, handshake visuals appear.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Mutual TLS rejects the spoofed packet."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "You\u2019re buying time, not winning."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Foundation Collapse",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep05_char_a_voice.mp4"
+      ],
+      "prompt": "Wide 50mm, tremor shakes the chalet, snow erupts, Victor\u2019s hand grips a detonator, ice cracks.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Now, the will is forever buried."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Not if I can pull us out!"
+        }
+      ]
+    }
+  ]
+}

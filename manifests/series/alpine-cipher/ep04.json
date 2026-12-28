@@ -1,0 +1,111 @@
+{
+  "series_title": "Alpine Cipher",
+  "episode": "ep04",
+  "episode_title": "Ledger of Ice",
+  "aspect": "9:16",
+  "concept_taught": "Distributed Ledger Consensus for Secure Will Transfer \u2013 using multi\u2011node signing to prevent tampering.",
+  "takeaway_skill": "Coordinate three\u2011node quorum signatures to validate a transaction.",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Montclair",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Node Setup",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close\u2011up 24mm, icy tablet displays three node icons, @char_b places @prop_1 atop the central node.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Three signatures, unbreakable."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Until the ice cracks."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Quorum Attack",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Steadicam 35mm, cold white light, @char_a hacks a node, code scrolls, consensus timer ticks.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "I\u2019m forcing a split\u2011brain vote."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "You can\u2019t break the chain!"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Rogue Miner",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep04_char_a_voice.mp4"
+      ],
+      "prompt": "Low angle 50mm, snowstorm outside, a shadowy figure emerges, clutching a mining rig.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Who\u2019s that?"
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Our unexpected ally\u2014or enemy."
+        }
+      ]
+    }
+  ]
+}

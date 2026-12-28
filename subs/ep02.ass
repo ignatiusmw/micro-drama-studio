@@ -1,15 +1,18 @@
 [Script Info]
-Title: Quantum Breach - ep02
+Title: Alpine Cipher - ep02
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,3,1,2,60,60,260,1
+Style: Default,DejaVu Sans,54,&H00FFFFFF,&H000000FF,&H00000000,&HB0000000,1,0,0,0,100,100,0,0,1,4,2,2,64,64,340,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:05.00,Default,Agent Kade,0,0,0,,The deadline looms.
-Dialogue: 0,0:00:07.50,0:00:10.50,Default,Dr. Maya Lin,0,0,0,,This model predates the upgrade.
-Dialogue: 0,0:00:10.50,0:00:14.50,Default,Dr. Maya Lin,0,0,0,,It already cracked TLS.
+Dialogue: 0,0:00:02.00,0:00:04.00,Default,@char_b,0,0,0,,{\c&H00FBBF24&}@char_b:{\c&H00FFFFFF&} The will won’t stay hidden long.
+Dialogue: 0,0:00:05.00,0:00:07.00,Default,@char_a,0,0,0,,{\c&H00FBBF24&}@char_a:{\c&H00FFFFFF&} Your voice sounds... rehearsed.
+Dialogue: 0,0:00:08.50,0:00:10.50,Default,@char_a,0,0,0,,{\c&H00FBBF24&}@char_a:{\c&H00FFFFFF&} AI flags his claim as low‑reward.
+Dialogue: 0,0:00:11.50,0:00:13.50,Default,@char_b,0,0,0,,{\c&H00FBBF24&}@char_b:{\c&H00FFFFFF&} You think code can outsmart me?
+Dialogue: 0,0:00:16.00,0:00:18.00,Default,@char_a,0,0,0,,{\c&H00FBBF24&}@char_a:{\c&H00FFFFFF&} What are you really recording?
+Dialogue: 0,0:00:19.00,0:00:21.00,Default,@char_b,0,0,0,,{\c&H00FBBF24&}@char_b:{\c&H00FFFFFF&} Just a backup plan, Elise.

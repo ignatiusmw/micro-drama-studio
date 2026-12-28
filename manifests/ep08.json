@@ -1,110 +1,110 @@
 {
-  "series_title": "Quantum Quarantine",
+  "series_title": "Alpine Cipher",
   "episode": "ep08",
-  "episode_title": "Token Tuner",
+  "episode_title": "Quantum Ledger",
   "aspect": "9:16",
-  "concept_taught": "Adaptive Prompt Token Budgeting",
-  "takeaway_skill": "Dynamically allocate token budget per request to mitigate injection",
+  "concept_taught": "Quantum Secure Multiparty Computation for Immutable Will Signing",
+  "takeaway_skill": "Implement Q\u2011SMC protocols to achieve zero\u2011knowledge verification of signatures.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Lila Voss",
-      "role": "cryptographer",
+      "name": "Elise Montclair",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
     },
     "@char_b": {
-      "name": "Agent Kade",
-      "role": "field operative",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
     },
     "@prop_1": {
-      "name": "Quantum Relay Module",
-      "role": "key exchange device",
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Budget Scan",
-      "duration_sec": 8,
-      "image_refs": [
-        "@char_a"
-      ],
-      "voice_refs": [],
-      "prompt": "9:16 vertical, 35mm lens, static, low\u2011key teal lighting, @char_a examines token meter on the Relay Module, cyan readout flickers",
-      "dialogue_windows": [
-        {
-          "speaker": "Lila",
-          "start_sec": 0,
-          "end_sec": 4,
-          "line": "Current token budget is dwindling fast."
-        },
-        {
-          "speaker": "Lila",
-          "start_sec": 4,
-          "end_sec": 8,
-          "line": "We need a smarter allocator."
-        }
-      ]
-    },
-    {
-      "id": "s02",
-      "title": "Dynamic Allocation",
-      "duration_sec": 8,
-      "image_refs": [
-        "@char_a",
-        "@char_b",
-        "@prop_1"
-      ],
-      "voice_refs": [
-        "continuity/ep08_char_a_voice.mp4"
-      ],
-      "prompt": "9:16 vertical, 50mm lens, handheld tilt, amber rain\u2011slicked glow, @char_a and @char_b adjust sliders on the module, cyan LEDs pulse with each change",
-      "dialogue_windows": [
-        {
-          "speaker": "Lila",
-          "start_sec": 0,
-          "end_sec": 4,
-          "line": "Adaptive budget engaged, high\u2011risk prompts get fewer tokens."
-        },
-        {
-          "speaker": "Kade",
-          "start_sec": 4,
-          "end_sec": 8,
-          "line": "That should starve injection vectors."
-        }
-      ]
-    },
-    {
-      "id": "s03",
-      "title": "Safe Dispatch",
+      "title": "Quantum Handshake",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@char_b"
       ],
+      "voice_refs": [],
+      "prompt": "9:16 steadycam, side view of @char_a and @char_b exchanging glowing quantum tokens, icy white lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Our signatures will never be forged."
+        },
+        {
+          "speaker": "Elise",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Until I break the protocol."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Ledger Collapse",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
       "voice_refs": [
         "continuity/ep08_char_a_voice.mp4"
       ],
-      "prompt": "9:16 vertical, 24mm lens, rapid zoom, soft cyan wash, @char_a sends a trimmed prompt, @char_b monitors output integrity",
+      "prompt": "9:16 macro, quantum ledger screen flickers, @prop_1 reflects shards of light, cold gray palette.",
       "dialogue_windows": [
         {
-          "speaker": "Lila",
+          "speaker": "Elise",
           "start_sec": 0,
           "end_sec": 4,
-          "line": "Prompt dispatched within safe token limits."
+          "line": "Watch the nodes fracture."
         },
         {
-          "speaker": "Kade",
+          "speaker": "Victor",
           "start_sec": 4,
           "end_sec": 8,
-          "line": "No anomalies detected\u2014shield holds."
+          "line": "You cannot unwrite quantum."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Vault Projection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep08_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 dolly in on holographic map, red lines trace Alpine peaks, @char_b stares, breath visible.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "The vault holds more than gold."
+        },
+        {
+          "speaker": "Elise",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "And the key to my freedom."
         }
       ]
     }

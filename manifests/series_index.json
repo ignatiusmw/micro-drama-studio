@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-27T00:22:37Z",
-  "default_slug": "quantum-quarantine",
+  "updated_at": "2026-12-28T15:47:07Z",
+  "default_slug": "alpine-cipher",
   "series": [
+    {
+      "slug": "alpine-cipher",
+      "series_title": "Alpine Cipher",
+      "premise": "A snowbound heiress uncovers a frost\u2011locked locket that holds a secret will, while a rival plots to seize it before Boxing Day.",
+      "season_theme": "Winter Solstice & Alpine Holiday Mystery",
+      "episode_count": 10,
+      "generated_at": "2026-12-28T15:46:51Z",
+      "catalog_path": "manifests/series/alpine-cipher/series_catalog.json",
+      "base_path": "manifests/series/alpine-cipher",
+      "poster_path": "assets/posters/alpine-cipher.webp",
+      "price_usd": 4.99,
+      "runtime": "10 Episodes \u00b7 ~15 min",
+      "badge": "Winter Solstice & Alpine Holiday Mystery"
+    },
     {
       "slug": "quantum-quarantine",
       "series_title": "Quantum Quarantine",
@@ -11,13 +25,6 @@
       "generated_at": "2026-12-27T00:21:08Z",
       "catalog_path": "manifests/series/quantum-quarantine/series_catalog.json",
       "base_path": "manifests/series/quantum-quarantine",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/3cIeVccm76QY4Tpgdu4sR0W",
-        "poster": "assets/posters/quantum-quarantine.png",
-        "badge": "Q4 2026 \u00b7 Post-Quantum & Prompt Shields",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/quantum-quarantine.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/3cIeVccm76QY4Tpgdu4sR0W",
@@ -33,13 +40,6 @@
       "generated_at": "2026-12-27T00:20:11Z",
       "catalog_path": "manifests/series/triaged-pulse/series_catalog.json",
       "base_path": "manifests/series/triaged-pulse",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/14A00i1Ht6QYadJ8L24sR0V",
-        "poster": "assets/posters/triaged-pulse.png",
-        "badge": "Q4 2026 \u00b7 Beyond-Chat UX",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/triaged-pulse.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/14A00i1Ht6QYadJ8L24sR0V",
@@ -55,13 +55,6 @@
       "generated_at": "2026-12-27T00:18:29Z",
       "catalog_path": "manifests/series/federated-edge/series_catalog.json",
       "base_path": "manifests/series/federated-edge",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/eVq9ASeuf4IQ85B4uM4sR0U",
-        "poster": "assets/posters/federated-edge.png",
-        "badge": "Q4 2026 \u00b7 A2A Federation",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/federated-edge.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/eVq9ASeuf4IQ85B4uM4sR0U",
@@ -77,13 +70,6 @@
       "generated_at": "2026-12-27T00:17:32Z",
       "catalog_path": "manifests/series/silent-signals/series_catalog.json",
       "base_path": "manifests/series/silent-signals",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/eVqdR81Ht5MU85BaTa4sR0T",
-        "poster": "assets/posters/silent-signals.png",
-        "badge": "Q4 2026 \u00b7 Mechanistic Probes",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/silent-signals.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/eVqdR81Ht5MU85BaTa4sR0T",
@@ -99,13 +85,6 @@
       "generated_at": "2026-12-27T00:15:49Z",
       "catalog_path": "manifests/series/sandbox-pulse/series_catalog.json",
       "base_path": "manifests/series/sandbox-pulse",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/aFa8wO71N4IQ0D9d1i4sR0S",
-        "poster": "assets/posters/sandbox-pulse.png",
-        "badge": "Q4 2026 \u00b7 MicroVM Sandboxing",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/sandbox-pulse.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/aFa8wO71N4IQ0D9d1i4sR0S",
@@ -121,13 +100,6 @@
       "generated_at": "2026-12-27T00:15:01Z",
       "catalog_path": "manifests/series/cache-conflict/series_catalog.json",
       "base_path": "manifests/series/cache-conflict",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/bJe7sK99V2AI5Xte5m4sR0R",
-        "poster": "assets/posters/cache-conflict.png",
-        "badge": "Q4 2026 \u00b7 Stateful Reasoning",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/cache-conflict.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/bJe7sK99V2AI5Xte5m4sR0R",
@@ -143,13 +115,6 @@
       "generated_at": "2026-12-27T00:11:55Z",
       "catalog_path": "manifests/series/calibrated-edge/series_catalog.json",
       "base_path": "manifests/series/calibrated-edge",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/14A6oG2Lx8Z671x2mE4sR0Q",
-        "poster": "assets/posters/calibrated-edge.png",
-        "badge": "Q4 2026 \u00b7 Calibrated Decisions",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/calibrated-edge.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/14A6oG2Lx8Z671x2mE4sR0Q",
@@ -165,13 +130,6 @@
       "generated_at": "2026-12-27T00:11:16Z",
       "catalog_path": "manifests/series/swarm-pulse/series_catalog.json",
       "base_path": "manifests/series/swarm-pulse",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/14AaEW71Ngry1Hd1iA4sR0P",
-        "poster": "assets/posters/swarm-pulse.png",
-        "badge": "Q4 2026 \u00b7 Swarm Concurrency",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/swarm-pulse.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/14AaEW71Ngry1Hd1iA4sR0P",
@@ -187,13 +145,6 @@
       "generated_at": "2026-12-27T00:09:10Z",
       "catalog_path": "manifests/series/context-bleed/series_catalog.json",
       "base_path": "manifests/series/context-bleed",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/7sY14mcm71wE71x7GY4sR0N",
-        "poster": "assets/posters/context-bleed.png",
-        "badge": "Q4 2026 \u00b7 Lazy Tool Context",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/context-bleed.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/7sY14mcm71wE71x7GY4sR0N",
@@ -209,13 +160,6 @@
       "generated_at": "2026-12-27T00:08:33Z",
       "catalog_path": "manifests/series/sweep-protocol/series_catalog.json",
       "base_path": "manifests/series/sweep-protocol",
-      "store_meta": {
-        "price_usd": 4.99,
-        "payment_link": "https://buy.stripe.com/5kQ00icm73EMadJ9P64sR0O",
-        "poster": "assets/posters/sweep-protocol.png",
-        "badge": "Q4 2026 \u00b7 MCP Elicitation",
-        "tier": "season_pass"
-      },
       "poster_path": "assets/posters/sweep-protocol.png",
       "price_usd": 4.99,
       "stripe_link": "https://buy.stripe.com/5kQ00icm73EMadJ9P64sR0O",
@@ -542,6 +486,8 @@
     "title": "All-Access Studio Pass (31 Series \u00b7 307 Episodes)",
     "price_usd": 9.99,
     "payment_link": "https://buy.stripe.com/cNi14m1Htgry71xe5m4sR0t",
-    "badge": "BEST VALUE"
+    "badge": "BEST VALUE",
+    "subtitle": "Unlock all 32 vertical series (320 episodes) + upcoming weekly drops",
+    "compare_at_usd": 159.68
   }
 }

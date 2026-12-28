@@ -1,0 +1,113 @@
+{
+  "series_title": "Alpine Cipher",
+  "episode": "ep01",
+  "episode_title": "Frosted Secrets",
+  "aspect": "9:16",
+  "concept_taught": "Few\u2011shot Prompt Injection Detection \u2013 spotting anomalous token patterns in real\u2011time prompts.",
+  "takeaway_skill": "Run a sliding window token scan to flag injection attempts instantly.",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Montclair",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Blizzard Breach",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 handheld 24mm, snow battering windows, harsh blue light, @char_a bursts into the lounge, frost\u2011covered @prop_1 glints on the mantel.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "What the\u2014?"
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Don\u2019t touch that, it\u2019s cursed!"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "AI Scan",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Steady dolly 35mm, warm amber interior, @char_a holds phone over @prop_1, UI overlay shows token anomaly meter.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "The pattern spikes\u2014possible injection."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "You think a locket can hack?"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Betrayal",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep01_char_a_voice.mp4"
+      ],
+      "prompt": "Tight two\u2011shot 50mm, low\u2011key, snowlight through window, @char_b steps forward, locket clicks open, a hidden key drops.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Your grandfather\u2019s secret is mine now."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Not if I can lock it down!"
+        }
+      ]
+    }
+  ]
+}

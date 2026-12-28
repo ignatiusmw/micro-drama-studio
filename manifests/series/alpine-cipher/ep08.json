@@ -1,0 +1,112 @@
+{
+  "series_title": "Alpine Cipher",
+  "episode": "ep08",
+  "episode_title": "Quantum Ledger",
+  "aspect": "9:16",
+  "concept_taught": "Quantum Secure Multiparty Computation for Immutable Will Signing",
+  "takeaway_skill": "Implement Q\u2011SMC protocols to achieve zero\u2011knowledge verification of signatures.",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Montclair",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Quantum Handshake",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 steadycam, side view of @char_a and @char_b exchanging glowing quantum tokens, icy white lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Our signatures will never be forged."
+        },
+        {
+          "speaker": "Elise",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Until I break the protocol."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Ledger Collapse",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 macro, quantum ledger screen flickers, @prop_1 reflects shards of light, cold gray palette.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Watch the nodes fracture."
+        },
+        {
+          "speaker": "Victor",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "You cannot unwrite quantum."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Vault Projection",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep08_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep08_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 dolly in on holographic map, red lines trace Alpine peaks, @char_b stares, breath visible.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "The vault holds more than gold."
+        },
+        {
+          "speaker": "Elise",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "And the key to my freedom."
+        }
+      ]
+    }
+  ]
+}

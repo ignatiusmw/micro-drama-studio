@@ -1,112 +1,110 @@
 {
-  "series_title": "Quantum Quarantine",
+  "series_title": "Alpine Cipher",
   "episode": "ep06",
-  "episode_title": "Homomorphic Guard",
+  "episode_title": "Fractured Trust",
   "aspect": "9:16",
-  "concept_taught": "Homomorphic Encryption Runtime Monitoring",
-  "takeaway_skill": "Implement live integrity checks on encrypted compute streams",
+  "concept_taught": "Federated Learning for Real\u2011Time Anomaly Detection",
+  "takeaway_skill": "Deploy local model updates and aggregate them securely on a central server.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Lila Voss",
-      "role": "cryptographer",
+      "name": "Elise Montclair",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
     },
     "@char_b": {
-      "name": "Agent Kade",
-      "role": "field operative",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
     },
     "@prop_1": {
-      "name": "Quantum Relay Module",
-      "role": "key exchange device",
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Cipher Flow Scan",
+      "title": "Ice\u2011bound Confrontation",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@prop_1"
+        "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "9:16 vertical, 35mm lens, slow push\u2011in, low\u2011key blue lighting, @char_a stands before Quantum Relay Module, reflective visor glints, cyan LEDs pulse on dark workbench",
+      "prompt": "9:16 steadycam, low angle tracking @char_a's clenched fists, icy teal lighting, @char_b shadows across frosted window, focus pull.",
       "dialogue_windows": [
         {
-          "speaker": "Lila",
+          "speaker": "Elise",
           "start_sec": 0,
           "end_sec": 4,
-          "line": "The relay's ciphertext is moving\u2014no leaks visible."
+          "line": "You think a key changes the game?"
         },
         {
-          "speaker": "Lila",
+          "speaker": "Victor",
           "start_sec": 4,
           "end_sec": 8,
-          "line": "I need a watchdog on this homomorphic stream."
+          "line": "It changes everything."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Watchdog Activation",
+      "title": "Locket's Secret",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
-        "@char_b",
         "@prop_1"
       ],
       "voice_refs": [
         "continuity/ep06_char_a_voice.mp4"
       ],
-      "prompt": "9:16 vertical, 50mm lens, handheld tilt, amber street\u2011light glow through rain\u2011slicked window, @char_a and @char_b beside the pulsing module, shadows stretch across the bench",
+      "prompt": "9:16 macro shot, rotating dolly around @prop_1 on mantel, cold amber glow, @char_a reaches, soft focus.",
       "dialogue_windows": [
         {
-          "speaker": "Lila",
+          "speaker": "Elise",
           "start_sec": 0,
           "end_sec": 4,
-          "line": "Running homomorphic watchdog now."
+          "line": "The frost hides more than metal."
         },
         {
-          "speaker": "Kade",
+          "speaker": "Victor",
           "start_sec": 4,
           "end_sec": 8,
-          "line": "If it flags, we cut the feed."
+          "line": "And the metal hides my advantage."
         }
       ]
     },
     {
       "id": "s03",
-      "title": "Alert Shutdown",
+      "title": "Twin Key Reveal",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
         "@char_b",
-        "@prop_1"
+        "continuity/ep06_char_a_kf_001.png"
       ],
       "voice_refs": [
         "continuity/ep06_char_a_voice.mp4"
       ],
-      "prompt": "9:16 vertical, 24mm lens, rapid zoom, cyan backlight from module, @char_a reaches for emergency switch, @char_b watches tense",
+      "prompt": "9:16 close\u2011up, rack focus from @char_b's hand to the twin key, stark white light, tension.",
       "dialogue_windows": [
         {
-          "speaker": "Lila",
+          "speaker": "Victor",
           "start_sec": 0,
           "end_sec": 4,
-          "line": "Alert! Cipher drift detected."
+          "line": "Two keys, two destinies."
         },
         {
-          "speaker": "Kade",
+          "speaker": "Elise",
           "start_sec": 4,
           "end_sec": 8,
-          "line": "Shut it down before it propagates."
+          "line": "Then the night ends in blood."
         }
       ]
     }

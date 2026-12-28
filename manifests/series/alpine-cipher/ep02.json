@@ -1,0 +1,110 @@
+{
+  "series_title": "Alpine Cipher",
+  "episode": "ep02",
+  "episode_title": "Echoes of Deceit",
+  "aspect": "9:16",
+  "concept_taught": "Meta Reinforcement Learning for Adaptive Deception Detection \u2013 agents learn to flag lies on the fly.",
+  "takeaway_skill": "Deploy a reward\u2011shaping loop that penalizes inconsistent statements.",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Montclair",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Whispers in the Hall",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 close\u2011up 24mm, dim corridor, flickering candle, @char_b whispers into the darkness, breath visible.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_b",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "The will won\u2019t stay hidden long."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Your voice sounds... rehearsed."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Learning Loop",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Steadicam 35mm, warm glow from fireplace, @char_a taps tablet, algorithm visualizes reward spikes as Victor lies.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "AI flags his claim as low\u2011reward."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "You think code can outsmart me?"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Hidden Recorder",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep02_char_a_voice.mp4"
+      ],
+      "prompt": "Low angle 50mm, icy window light, @char_a pulls a tiny recorder from Victor\u2019s coat pocket.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "What are you really recording?"
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Just a backup plan, Elise."
+        }
+      ]
+    }
+  ]
+}

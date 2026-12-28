@@ -1,109 +1,109 @@
 {
-  "series_title": "Quantum Quarantine",
+  "series_title": "Alpine Cipher",
   "episode": "ep04",
-  "episode_title": "Zero\u2011Trust Sink",
+  "episode_title": "Ledger of Ice",
   "aspect": "9:16",
-  "concept_taught": "Zero\u2011Trust Tool Sink \u2013 containerized environment that validates every output before it reaches downstream agents.",
-  "takeaway_skill": "Wrap each tool call in a policy\u2011enforced sandbox that signs outputs with a tamper\u2011evident hash.",
+  "concept_taught": "Distributed Ledger Consensus for Secure Will Transfer \u2013 using multi\u2011node signing to prevent tampering.",
+  "takeaway_skill": "Coordinate three\u2011node quorum signatures to validate a transaction.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Lila Voss",
-      "role": "cryptographer",
+      "name": "Elise Montclair",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
     },
     "@char_b": {
-      "name": "Agent Kade",
-      "role": "field operative",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
     },
     "@prop_1": {
-      "name": "Quantum Relay Module",
-      "role": "key exchange device",
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Sandbox Breach",
+      "title": "Node Setup",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b"
+        "@char_b",
+        "@prop_1"
       ],
       "voice_refs": [],
-      "prompt": "Wide 24mm, low angle, @char_b eyes the terminal as green arrows flash unauthorized traffic.",
+      "prompt": "9:16 close\u2011up 24mm, icy tablet displays three node icons, @char_b places @prop_1 atop the central node.",
       "dialogue_windows": [
         {
-          "speaker": "Kade",
-          "start_sec": 0,
-          "end_sec": 2,
-          "line": "The tool sink flagged an outbound call!"
+          "speaker": "@char_b",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Three signatures, unbreakable."
         },
         {
-          "speaker": "Kade",
-          "start_sec": 2,
-          "end_sec": 4,
-          "line": "Who authorized this?"
+          "speaker": "@char_a",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Until the ice cracks."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Policy Enforcement",
+      "title": "Quorum Attack",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@prop_1"
+        "@char_a"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "Static 35mm, cool gray lighting, @char_a configuring @prop_1, holographic policy rules scrolling, close\u2011up on signed hash.",
+      "prompt": "Steadicam 35mm, cold white light, @char_a hacks a node, code scrolls, consensus timer ticks.",
       "dialogue_windows": [
         {
-          "speaker": "Lila",
-          "start_sec": 0,
+          "speaker": "@char_a",
+          "start_sec": 1,
           "end_sec": 3,
-          "line": "Every tool runs in a zero\u2011trust container, outputs signed with SHA\u20113."
+          "line": "I\u2019m forcing a split\u2011brain vote."
         },
         {
-          "speaker": "Lila",
-          "start_sec": 3,
+          "speaker": "@char_b",
+          "start_sec": 4,
           "end_sec": 6,
-          "line": "If the hash mismatches, we discard the data."
+          "line": "You can\u2019t break the chain!"
         }
       ]
     },
     {
       "id": "s03",
-      "title": "Hidden Channel",
+      "title": "Rogue Miner",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b",
-        "continuity/ep04_char_a_kf_001.png"
+        "@char_a",
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep04_char_a_voice.mp4"
       ],
-      "prompt": "Crane 50mm, dim red backlight, @char_b staring at a covert socket blinking, @char_a\u2019s holo\u2011policy flickering.",
+      "prompt": "Low angle 50mm, snowstorm outside, a shadowy figure emerges, clutching a mining rig.",
       "dialogue_windows": [
         {
-          "speaker": "Kade",
-          "start_sec": 0,
+          "speaker": "@char_a",
+          "start_sec": 1,
           "end_sec": 3,
-          "line": "The sandbox logged a covert socket\u2014outside our policy!"
+          "line": "Who\u2019s that?"
         },
         {
-          "speaker": "Lila",
-          "start_sec": 3,
+          "speaker": "@char_b",
+          "start_sec": 4,
           "end_sec": 6,
-          "line": "We\u2019ve been back\u2011doored. The next move is critical."
+          "line": "Our unexpected ally\u2014or enemy."
         }
       ]
     }

@@ -1,109 +1,108 @@
 {
-  "series_title": "Quantum Quarantine",
+  "series_title": "Alpine Cipher",
   "episode": "ep02",
-  "episode_title": "Hybrid Handshake",
+  "episode_title": "Echoes of Deceit",
   "aspect": "9:16",
-  "concept_taught": "ML\u2011KEM Hybrid Key Exchange \u2013 combines post\u2011quantum KEM with machine\u2011learned key prediction for low latency.",
-  "takeaway_skill": "Integrate a lightweight ML model to pre\u2011select KEM parameters, reducing handshake time by 40\u202f%.",
+  "concept_taught": "Meta Reinforcement Learning for Adaptive Deception Detection \u2013 agents learn to flag lies on the fly.",
+  "takeaway_skill": "Deploy a reward\u2011shaping loop that penalizes inconsistent statements.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Lila Voss",
-      "role": "cryptographer",
+      "name": "Elise Montclair",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
     },
     "@char_b": {
-      "name": "Agent Kade",
-      "role": "field operative",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
     },
     "@prop_1": {
-      "name": "Quantum Relay Module",
-      "role": "key exchange device",
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Alarmed Breach",
+      "title": "Whispers in the Hall",
       "duration_sec": 8,
       "image_refs": [
         "@char_b"
       ],
       "voice_refs": [],
-      "prompt": "Wide 24mm, rapid zoom on Kade\u2019s wrist device beeping, rain\u2011slick neon, @char_b eyes widening.",
+      "prompt": "9:16 close\u2011up 24mm, dim corridor, flickering candle, @char_b whispers into the darkness, breath visible.",
       "dialogue_windows": [
         {
-          "speaker": "Kade",
-          "start_sec": 0,
-          "end_sec": 2,
-          "line": "The relay\u2019s pinging\u2014something\u2019s wrong!"
-        },
-        {
-          "speaker": "Kade",
+          "speaker": "@char_b",
           "start_sec": 2,
           "end_sec": 4,
-          "line": "We\u2019re being traced!"
+          "line": "The will won\u2019t stay hidden long."
+        },
+        {
+          "speaker": "@char_a",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Your voice sounds... rehearsed."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Hybrid Activation",
+      "title": "Learning Loop",
       "duration_sec": 8,
       "image_refs": [
-        "@char_a",
-        "@prop_1"
+        "@char_a"
       ],
       "voice_refs": [
         "continuity/ep02_char_a_voice.mp4"
       ],
-      "prompt": "Medium shot 35mm, static, soft teal lighting, @char_a inserting @prop_1, holographic key matrix swirling.",
+      "prompt": "Steadicam 35mm, warm glow from fireplace, @char_a taps tablet, algorithm visualizes reward spikes as Victor lies.",
       "dialogue_windows": [
         {
-          "speaker": "Lila",
-          "start_sec": 0,
+          "speaker": "@char_a",
+          "start_sec": 1,
           "end_sec": 3,
-          "line": "Running ML\u2011KEM hybrid\u2014AI predicts optimal lattice, then quantum\u2011secure KEM locks it."
+          "line": "AI flags his claim as low\u2011reward."
         },
         {
-          "speaker": "Lila",
-          "start_sec": 3,
+          "speaker": "@char_b",
+          "start_sec": 4,
           "end_sec": 6,
-          "line": "Handshake complete in 0.12\u202fs. We\u2019re sealed."
+          "line": "You think code can outsmart me?"
         }
       ]
     },
     {
       "id": "s03",
-      "title": "Silent Sentinel",
+      "title": "Hidden Recorder",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b",
-        "continuity/ep02_char_a_kf_001.png"
+        "@char_a",
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep02_char_a_voice.mp4"
       ],
-      "prompt": "Crane 50mm, low light, @char_b glances at a blinking red dot on the wall, silhouette of Lila\u2019s holo\u2011key in background.",
+      "prompt": "Low angle 50mm, icy window light, @char_a pulls a tiny recorder from Victor\u2019s coat pocket.",
       "dialogue_windows": [
         {
-          "speaker": "Kade",
-          "start_sec": 0,
+          "speaker": "@char_a",
+          "start_sec": 1,
           "end_sec": 3,
-          "line": "The alarm\u2019s off\u2014someone logged our keys!"
+          "line": "What are you really recording?"
         },
         {
-          "speaker": "Lila",
-          "start_sec": 3,
+          "speaker": "@char_b",
+          "start_sec": 4,
           "end_sec": 6,
-          "line": "Our handshake was visible. We need a prompt shield."
+          "line": "Just a backup plan, Elise."
         }
       ]
     }

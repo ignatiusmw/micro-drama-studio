@@ -1,0 +1,112 @@
+{
+  "series_title": "Alpine Cipher",
+  "episode": "ep09",
+  "episode_title": "Zero\u2011Day Blizzard",
+  "aspect": "9:16",
+  "concept_taught": "Adversarial Robustness via Diffusion Models for Sensor Spoofing Defense",
+  "takeaway_skill": "Train diffusion detectors to flag manipulated sensor streams in real time.",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Montclair",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Sensor Audit",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 handheld, close on @char_a's tablet, cold neon overlay, @char_b watches, tension.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Your data is a mirage."
+        },
+        {
+          "speaker": "Victor",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "And yours is frozen."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Diffusion Shield",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 slow push, diffusion model visualized as mist around @prop_1, icy blue glow.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "The sensor breathes truth now."
+        },
+        {
+          "speaker": "Victor",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "You cannot silence the storm."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Phantom Arrival",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep09_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 rack focus from swirling snow to a cloaked silhouette at the door, stark white light.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Someone else answers the call."
+        },
+        {
+          "speaker": "Elise",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Then the game changes."
+        }
+      ]
+    }
+  ]
+}

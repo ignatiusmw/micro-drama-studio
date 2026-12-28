@@ -1,0 +1,111 @@
+{
+  "series_title": "Alpine Cipher",
+  "episode": "ep03",
+  "episode_title": "Symbolic Frost",
+  "aspect": "9:16",
+  "concept_taught": "Neuro\u2011Symbolic Reasoning for Hidden Clause Extraction \u2013 merging neural parsing with logical rules.",
+  "takeaway_skill": "Run a symbolic rule\u2011engine over neural outputs to isolate concealed terms.",
+  "assets": {
+    "@char_a": {
+      "name": "Elise Montclair",
+      "role": "Heiress",
+      "type": "character",
+      "sheet_path": "assets/char_a_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
+    },
+    "@char_b": {
+      "name": "Victor Hale",
+      "role": "Rival Guest",
+      "type": "character",
+      "sheet_path": "assets/char_b_sheet.png",
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
+    },
+    "@prop_1": {
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
+      "type": "prop",
+      "sheet_path": "assets/prop_1.png",
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Power Flicker",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [],
+      "prompt": "9:16 handheld 24mm, chandelier flickers, shadows dance, @char_a watches the lights dim, tension high.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 2,
+          "end_sec": 4,
+          "line": "The lights\u2014no, not now."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Perfect timing for secrets to surface."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Neuro\u2011Symbolic Decode",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Static 35mm, cold blue light from laptop screen, @char_a feeds @prop_1 text into neuro\u2011symbolic AI, symbols glow.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "Logic layer isolates a hidden clause."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "You think a clause can change fate?"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Attic Revelation",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@char_b"
+      ],
+      "voice_refs": [
+        "continuity/ep03_char_a_voice.mp4"
+      ],
+      "prompt": "Dolly 50mm, attic dust motes, @char_a opens a creaking trunk, a portrait of a man appears.",
+      "dialogue_windows": [
+        {
+          "speaker": "@char_a",
+          "start_sec": 1,
+          "end_sec": 3,
+          "line": "It names a second heir\u2014your brother!"
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 4,
+          "end_sec": 6,
+          "line": "Then the game just got deadly."
+        }
+      ]
+    }
+  ]
+}

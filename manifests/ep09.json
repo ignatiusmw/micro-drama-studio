@@ -1,110 +1,110 @@
 {
-  "series_title": "Quantum Quarantine",
+  "series_title": "Alpine Cipher",
   "episode": "ep09",
-  "episode_title": "Cache Sentinel",
+  "episode_title": "Zero\u2011Day Blizzard",
   "aspect": "9:16",
-  "concept_taught": "Neural Cache Poisoning Detection",
-  "takeaway_skill": "Monitor LLM cache for malicious payloads and purge them instantly",
+  "concept_taught": "Adversarial Robustness via Diffusion Models for Sensor Spoofing Defense",
+  "takeaway_skill": "Train diffusion detectors to flag manipulated sensor streams in real time.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Lila Voss",
-      "role": "cryptographer",
+      "name": "Elise Montclair",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
     },
     "@char_b": {
-      "name": "Agent Kade",
-      "role": "field operative",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
     },
     "@prop_1": {
-      "name": "Quantum Relay Module",
-      "role": "key exchange device",
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Cache Scan",
-      "duration_sec": 8,
-      "image_refs": [
-        "@char_a"
-      ],
-      "voice_refs": [],
-      "prompt": "9:16 vertical, 35mm lens, static, low\u2011key magenta lighting, @char_a peers at cache logs on the Relay Module, cyan entries scroll",
-      "dialogue_windows": [
-        {
-          "speaker": "Lila",
-          "start_sec": 0,
-          "end_sec": 4,
-          "line": "Cache shows repeated token patterns."
-        },
-        {
-          "speaker": "Lila",
-          "start_sec": 4,
-          "end_sec": 8,
-          "line": "Potential poisoning in progress."
-        }
-      ]
-    },
-    {
-      "id": "s02",
-      "title": "Poison Flag",
-      "duration_sec": 8,
-      "image_refs": [
-        "@char_a",
-        "@char_b",
-        "@prop_1"
-      ],
-      "voice_refs": [
-        "continuity/ep09_char_a_voice.mp4"
-      ],
-      "prompt": "9:16 vertical, 50mm lens, dolly forward, amber rain\u2011slicked ambience, @char_a and @char_b isolate flagged cache segment, cyan LEDs flare",
-      "dialogue_windows": [
-        {
-          "speaker": "Lila",
-          "start_sec": 0,
-          "end_sec": 4,
-          "line": "Isolation protocol activated on suspect cache slice."
-        },
-        {
-          "speaker": "Kade",
-          "start_sec": 4,
-          "end_sec": 8,
-          "line": "Ready to purge on your command."
-        }
-      ]
-    },
-    {
-      "id": "s03",
-      "title": "Clean Slate",
+      "title": "Sensor Audit",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
         "@char_b"
       ],
+      "voice_refs": [],
+      "prompt": "9:16 handheld, close on @char_a's tablet, cold neon overlay, @char_b watches, tension.",
+      "dialogue_windows": [
+        {
+          "speaker": "Elise",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Your data is a mirage."
+        },
+        {
+          "speaker": "Victor",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "And yours is frozen."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Diffusion Shield",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
       "voice_refs": [
         "continuity/ep09_char_a_voice.mp4"
       ],
-      "prompt": "9:16 vertical, 24mm lens, quick pan, soft cyan wash, @char_a confirms purge, @char_b watches the module reset",
+      "prompt": "9:16 slow push, diffusion model visualized as mist around @prop_1, icy blue glow.",
       "dialogue_windows": [
         {
-          "speaker": "Lila",
+          "speaker": "Elise",
           "start_sec": 0,
           "end_sec": 4,
-          "line": "Cache cleared\u2014no remnants remain."
+          "line": "The sensor breathes truth now."
         },
         {
-          "speaker": "Kade",
+          "speaker": "Victor",
           "start_sec": 4,
           "end_sec": 8,
-          "line": "Shields are back at full strength."
+          "line": "You cannot silence the storm."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Phantom Arrival",
+      "duration_sec": 8,
+      "image_refs": [
+        "@char_b",
+        "continuity/ep09_char_a_kf_001.png"
+      ],
+      "voice_refs": [
+        "continuity/ep09_char_a_voice.mp4"
+      ],
+      "prompt": "9:16 rack focus from swirling snow to a cloaked silhouette at the door, stark white light.",
+      "dialogue_windows": [
+        {
+          "speaker": "Victor",
+          "start_sec": 0,
+          "end_sec": 4,
+          "line": "Someone else answers the call."
+        },
+        {
+          "speaker": "Elise",
+          "start_sec": 4,
+          "end_sec": 8,
+          "line": "Then the game changes."
         }
       ]
     }

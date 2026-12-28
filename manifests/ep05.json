@@ -1,61 +1,61 @@
 {
-  "series_title": "Quantum Quarantine",
+  "series_title": "Alpine Cipher",
   "episode": "ep05",
-  "episode_title": "Diffusion Detect",
+  "episode_title": "Zero\u2011Trust Blizzard",
   "aspect": "9:16",
-  "concept_taught": "Diffusion\u2011Based Prompt Anomaly Detection \u2013 generates expected prompt distribution and flags outliers.",
-  "takeaway_skill": "Run a lightweight diffusion sampler on incoming prompts; reject any with reconstruction error above a calibrated threshold.",
+  "concept_taught": "Zero\u2011Trust Edge Computing for Remote Sensor Integrity \u2013 validating data before trust.",
+  "takeaway_skill": "Implement mutual TLS and attestation on edge nodes to reject spoofed inputs.",
   "assets": {
     "@char_a": {
-      "name": "Dr. Lila Voss",
-      "role": "cryptographer",
+      "name": "Elise Montclair",
+      "role": "Heiress",
       "type": "character",
       "sheet_path": "assets/char_a_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, sleek lab coat, short hair, low\u2011key blue lighting, reflective visor"
+      "prompt": "Nano Banana 3\u2011view: Elise, 28, ivory fur coat, dark hair tucked under wool beret, icy blue eyes, snow\u2011kissed cheeks, soft interior lighting, standing by a cracked fireplace."
     },
     "@char_b": {
-      "name": "Agent Kade",
-      "role": "field operative",
+      "name": "Victor Hale",
+      "role": "Rival Guest",
       "type": "character",
       "sheet_path": "assets/char_b_sheet.png",
-      "prompt": "Nano Banana 3\u2011view turnaround, tactical jacket, buzz cut, amber street\u2011light glow, rain\u2011slicked skin"
+      "prompt": "Nano Banana 3\u2011view: Victor, 32, charcoal turtleneck, leather gloves, trimmed beard, sharp gaze, holding a sleek black briefcase, low\u2011key chandelier glow."
     },
     "@prop_1": {
-      "name": "Quantum Relay Module",
-      "role": "key exchange device",
+      "name": "Frost\u2011locked Brass Locket",
+      "role": "Plot Device",
       "type": "prop",
       "sheet_path": "assets/prop_1.png",
-      "prompt": "Prop prompt: brushed\u2011titanium case, pulsing cyan LEDs, matte finish, backlit on a dark workbench"
+      "prompt": "Close\u2011up prop: heavy brass locket, frost crystals etched across its surface, faint engraving visible, resting on a wooden mantel, soft backlight."
     }
   },
   "scenes": [
     {
       "id": "s01",
-      "title": "Anomaly Spike",
+      "title": "Sensor Alert",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b"
+        "@char_a"
       ],
       "voice_refs": [],
-      "prompt": "Handheld 24mm, rapid tilt up to Kade\u2019s visor displaying a glitchy prompt cascade.",
+      "prompt": "9:16 handheld 24mm, red warning lights flash, @char_a watches a dashboard of sensor logs.",
       "dialogue_windows": [
         {
-          "speaker": "Kade",
-          "start_sec": 0,
-          "end_sec": 2,
-          "line": "Prompt stream is jittering\u2014nothing matches our baseline!"
-        },
-        {
-          "speaker": "Kade",
+          "speaker": "@char_a",
           "start_sec": 2,
           "end_sec": 4,
-          "line": "It feels\u2026 intentional."
+          "line": "These readings don\u2019t add up."
+        },
+        {
+          "speaker": "@char_b",
+          "start_sec": 5,
+          "end_sec": 7,
+          "line": "Trust the system, Elise."
         }
       ]
     },
     {
       "id": "s02",
-      "title": "Diffusion Scan",
+      "title": "Edge Verification",
       "duration_sec": 8,
       "image_refs": [
         "@char_a",
@@ -64,46 +64,46 @@
       "voice_refs": [
         "continuity/ep05_char_a_voice.mp4"
       ],
-      "prompt": "Static 35mm, cool blue wash, @char_a feeding @prop_1 into a diffusion engine, holographic noise patterns swirling.",
+      "prompt": "Steadicam 35mm, icy blue glow, @char_a runs zero\u2011trust protocol on @prop_1\u2019s embedded sensor, handshake visuals appear.",
       "dialogue_windows": [
         {
-          "speaker": "Lila",
-          "start_sec": 0,
+          "speaker": "@char_a",
+          "start_sec": 1,
           "end_sec": 3,
-          "line": "Diffusion model reconstructs expected prompt; high error means anomaly."
+          "line": "Mutual TLS rejects the spoofed packet."
         },
         {
-          "speaker": "Lila",
-          "start_sec": 3,
+          "speaker": "@char_b",
+          "start_sec": 4,
           "end_sec": 6,
-          "line": "Error spikes at 0.92\u2014this is a zero\u2011day injection."
+          "line": "You\u2019re buying time, not winning."
         }
       ]
     },
     {
       "id": "s03",
-      "title": "Directive Corruption",
+      "title": "Foundation Collapse",
       "duration_sec": 8,
       "image_refs": [
-        "@char_b",
-        "continuity/ep05_char_a_kf_001.png"
+        "@char_a",
+        "@char_b"
       ],
       "voice_refs": [
         "continuity/ep05_char_a_voice.mp4"
       ],
-      "prompt": "Crane 50mm, stark contrast, @char_b watching agency directives rewrite in real\u2011time, @char_a\u2019s holo\u2011diffusion overlay pulsing.",
+      "prompt": "Wide 50mm, tremor shakes the chalet, snow erupts, Victor\u2019s hand grips a detonator, ice cracks.",
       "dialogue_windows": [
         {
-          "speaker": "Kade",
-          "start_sec": 0,
+          "speaker": "@char_b",
+          "start_sec": 1,
           "end_sec": 3,
-          "line": "Our own orders are being overwritten!"
+          "line": "Now, the will is forever buried."
         },
         {
-          "speaker": "Lila",
-          "start_sec": 3,
+          "speaker": "@char_a",
+          "start_sec": 4,
           "end_sec": 6,
-          "line": "We must cut the source before it propagates."
+          "line": "Not if I can pull us out!"
         }
       ]
     }
