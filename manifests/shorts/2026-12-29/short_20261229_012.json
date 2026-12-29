@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How did the London Millennium Bridge\u2019s wobble reveal a hidden synchronization effect?",
+  "concept_taught": "Pedestrian\u2011induced lateral resonance and feedback loops",
+  "takeaway_skill": "Design damping systems to break crowd\u2011synchronization patterns",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 view of crowds crossing the Millennium Bridge at night, subtle sway visible"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 diagram showing bridge deck oscillation modes with footfall timing arrows"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Nighttime 9:16 shot of the Millennium Bridge, lights flickering as pedestrians walk",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Within weeks, the bridge began to sway noticeably as crowds marched across."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Each footfall subtly nudged the deck, creating a feedback loop of motion."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated 9:16 overlay of synchronized footfall forces aligning with bridge\u2019s natural frequency",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Pedestrians unintentionally matched the bridge\u2019s lateral mode, amplifying the sway."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The phenomenon showed how human traffic can act like a harmonic driver."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 retrofit scene with tuned mass dampers installed, engineers testing with crowds",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Adding hidden dampers broke the resonance, restoring a steady walk for commuters."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: anticipate crowd\u2011induced forces and embed passive damping early in design."
+        }
+      ]
+    }
+  ]
+}

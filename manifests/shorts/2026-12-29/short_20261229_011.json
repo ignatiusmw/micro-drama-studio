@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What near\u2011miss on the Deepwater Horizon rig exposed a hidden blowout preventer flaw?",
+  "concept_taught": "Shear\u2011pin failure under high\u2011pressure mud surge",
+  "takeaway_skill": "Test blowout preventer components under realistic surge conditions",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 night view of an offshore rig with flames licking the horizon, workers in safety gear"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 exploded view of a blowout preventer showing shear\u2011pin mechanism under stress"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic 9:16 shot of the Deepwater Horizon at dusk, smoke rising, sea churning",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A sudden pressure spike caused the shear\u2011pin to shear, opening the wellbore."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without the pin, the preventer couldn\u2019t seal, and oil erupted into the Gulf."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of the preventer\u2019s shear\u2011pin under high\u2011speed simulation, metal cracking, pressure gauges flashing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Testing had missed the rapid mud surge that overloaded the pin\u2019s capacity."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Real\u2011world surges can exceed lab conditions, exposing hidden mechanical weaknesses."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 lab with engineers performing high\u2011pressure surge tests on new preventer designs",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "New designs now incorporate redundant sealing layers and stronger shear mechanisms."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Takeaway: simulate worst\u2011case pressure spikes to ensure safety valves truly hold."
+        }
+      ]
+    }
+  ]
+}

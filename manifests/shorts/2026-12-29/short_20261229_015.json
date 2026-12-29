@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How did a hidden flaw in the Millennium Bridge\u2019s cables nearly cause a catastrophic collapse?",
+  "concept_taught": "Cable fatigue from cyclic loading and insufficient damping",
+  "takeaway_skill": "Implement regular ultrasonic inspections of high\u2011stress cables",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 close\u2011up of bridge cables under tension, morning mist, workers inspecting with handheld devices"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 diagram of cable cross\u2011section highlighting micro\u2011crack propagation zones"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Early morning 9:16 shot of the bridge\u2019s suspension cables glinting, fog rolling beneath",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Decades of traffic induced tiny cracks that grew invisible to the naked eye."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "These micro\u2011fractures weakened the cables, edging the bridge toward failure."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of cable strands under magnification, crack propagation animation, stress lines highlighted",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Cyclic loads caused fatigue, and without proper damping, vibrations amplified crack growth."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Standard visual checks missed the internal damage that ultrasonic scans revealed."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 inspection crew using ultrasonic devices, data overlay showing defect locations, engineers nodding",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Routine ultrasonic testing now catches fatigue early, allowing timely cable replacement."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key takeaway: high\u2011frequency monitoring prevents hidden fatigue from becoming disaster."
+        }
+      ]
+    }
+  ]
+}

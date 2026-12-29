@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Are Essential Items Always Hidden at the Back?",
+  "concept_taught": "The Destination Product placement strategy forcing maximum retail exposure.",
+  "takeaway_skill": "Map out store layouts to bypass high-margin impulse traps on your way to necessities.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical shot of a shopper pushing an empty cart down a long, brightly lit supermarket aisle, cinematic depth"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 vertical macro shot of a glowing neon store map layout with a winding path leading to the back corner"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic vertical 9:16 shot of a shopper looking frustrated while standing at the front of a massive grocery store looking down aisles",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "You only ran into the store to grab a gallon of milk. So why is it located in Narnia?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Every essential item like milk, eggs, and bread is deliberately banished to the farthest back corner."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up vertical 9:16 shot of snack displays and promotional candy stacked high along the aisles as a cart rolls past",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This forces you to march past thousands of high-margin impulse items just to get your basic necessities."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Supermarkets know that exposure equals purchase intent. The longer you walk, the more you spend."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical 9:16 shot of a checkout conveyor belt loaded with unneeded snacks and drinks, dramatic supermarket lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "That quick milk run suddenly turns into a cart full of chips, cookies, and scented candles."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time, stick to the outer perimeter speedways and refuse to fall for the marathon trap."
+        }
+      ]
+    }
+  ]
+}

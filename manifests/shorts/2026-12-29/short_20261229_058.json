@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Luxury Stores Keep Their Doors Locked or Heavy?",
+  "concept_taught": "Exclusivity friction and the perceived value of physical barriers in retail design.",
+  "takeaway_skill": "Recognize how artificial friction alters your perception of a brand's prestige and quality.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical shot of a stylish shopper standing outside a high-end boutique with sleek glass architecture, reflections"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 vertical macro shot of a polished brass designer door handle with a heavy locking mechanism, luxury reflection"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic vertical 9:16 shot of a doorman opening a heavy glass door for a well-dressed shopper at a luxury fashion store",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you ever noticed how entering a luxury boutique feels strangely intimidating and difficult?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The heavy glass doors, the security guards, the lack of visible pricing on the racks."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up vertical 9:16 shot of a shopper running a hand over a velvet-roped display counter with minimalist jewelry, dramatic lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This is called exclusivity friction. Retailers use physical barriers to signal high status and prestige."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When something is hard to access, your brain automatically assumes it must be exceptionally valuable."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical 9:16 shot of a shopping bag sitting on a marble counter inside a bright, minimalist designer store, luxury aesthetic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Mass market stores remove all friction so you can buy instantly. Luxury stores add friction on purpose."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If anyone can walk in easily, does the brand actually hold any elite value at all?"
+        }
+      ]
+    }
+  ]
+}

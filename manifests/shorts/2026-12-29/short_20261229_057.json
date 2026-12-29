@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Are Expensive Menu Items Placed Top Right?",
+  "concept_taught": "The Golden Triangle eye-tracking path used by restaurants to anchor high prices.",
+  "takeaway_skill": "Scan restaurant menus by looking at the bottom left first to avoid psychological pricing anchors.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical shot of a diner holding an upscale leather-bound menu in a dimly lit gourmet restaurant, warm ambiance"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 vertical top-down view of an open restaurant menu with glowing golden heatmaps highlighting the top right corner"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic vertical 9:16 shot of a customer opening a luxury restaurant menu under warm pendant lighting, shallow focus",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you open a high-end restaurant menu, your eyes do not wander randomly across the page."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "They are magnetically pulled straight to one specific location: the upper right-hand corner."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro vertical 9:16 shot of a menu page showing expensive steak prices printed without currency symbols, elegant typography",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Restaurateurs place their most expensive anchor item right there because it frames everything else as a bargain."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Notice how they also drop the dollar sign? Behavioral studies prove this drastically reduces spending pain."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical 9:16 shot of a waiter placing a gourmet meal on a dark wooden table, cinematic shadows and warm highlights",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "By the time you look at the middle dishes, ninety dollars feels completely reasonable compared to the anchor."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time, start reading from the bottom left corner to break free from their pricing matrix."
+        }
+      ]
+    }
+  ]
+}

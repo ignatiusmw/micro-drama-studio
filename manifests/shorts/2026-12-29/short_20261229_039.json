@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Does Brain Freeze Actually Freeze Your Head? The Quick Ice\u2011Shock",
+  "concept_taught": "Brain freeze occurs when cold triggers rapid blood vessel constriction in the palate, sending pain signals to the brain",
+  "takeaway_skill": "Slowly warm the roof of your mouth to dissolve the pain faster",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical close\u2011up of a person holding an ice cream cone, wince on face, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "macro shot of a palate surface with icy particles, high detail, vertical composition"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a smiling child biting into ice cream, sudden wince, bright kitchen, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When ice touches the palate, blood vessels constrict instantly, sending sharp pain signals."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Those signals travel via the trigeminal nerve, making your head feel frozen."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "medium shot of the child pressing tongue against roof of mouth, slow breath, warm kitchen light, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Relaxing the mouth and warming the area dilates vessels, easing the pain quickly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A simple trick: press your thumb against the palate to transfer warmth faster."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated cross\u2011section of the palate showing blood vessel constriction and trigeminal nerve firing, glowing pathways, dark lab setting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The rapid temperature shift tricks the brain into thinking your skull is freezing."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding this helps you enjoy cold treats without the shocking after\u2011effect."
+        }
+      ]
+    }
+  ]
+}

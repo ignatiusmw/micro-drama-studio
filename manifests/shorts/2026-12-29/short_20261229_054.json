@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How a Submerged Submarine Hull Breach Was Detected by an Unexpected Acoustic Echo?",
+  "concept_taught": "Passive sonar anomaly detection for hull integrity",
+  "takeaway_skill": "Utilize continuous acoustic monitoring to spot micro\u2011leaks before pressure escalation",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "portrait of a naval sonar technician in uniform analyzing waveforms on a console, submarine interior, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up of a small hull fissure with bubbles escaping, metallic sheen, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dimly lit submarine control room, sonar screens flickering, ocean darkness outside portholes, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "During a deep\u2011sea patrol, the sonar picked up a faint, irregular echo that didn\u2019t match any known object."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The pattern resembled a tiny cavity, suggesting a micro\u2011breach in the pressure hull."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "technician zooming into the echo waveform, overlay of hull diagram highlighting breach location, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Acoustic analysis revealed a high\u2011frequency resonance consistent with water escaping through a hairline crack."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The crew sealed the area with an internal patch, halting the leak before pressure rose dangerously."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "future submarine interior with integrated acoustic sensor mesh covering hull, engineers calibrating system, sunrise through periscope, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Now, vessels employ continuous hull\u2011wide sonar arrays that flag any acoustic anomaly instantly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Early detection saves lives and equipment, turning a silent threat into a manageable event."
+        }
+      ]
+    }
+  ]
+}

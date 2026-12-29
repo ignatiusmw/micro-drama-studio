@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Yawning Spread Like a Contagion? The Hidden Brain Signal",
+  "concept_taught": "Yawning is triggered by mirror neurons and brain temperature regulation",
+  "takeaway_skill": "Notice how your own yawns can cue others and reset alertness",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical portrait of a person mid\u2011yawn, soft natural light, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "high\u2011detail 3D rendering of brain thermoregulation pathways, vertical orientation, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a young adult face beginning to yawn, eyes widening, subtle breath fog, muted indoor background, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Our bodies yawn to cool the brain, a secret signal shared across humans."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When you see someone yawn, mirror neurons fire, making you want to yawn too."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "medium shot of a group of friends in a coffee shop, one person yawning, others gradually following, warm lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The contagious effect spreads faster in close social settings, syncing group alertness."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Scientists believe this shared yawning helps coordinate rest cycles among social groups."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated overlay of a brain diagram highlighting hypothalamus and cooling vessels, glowing pathways, dark studio backdrop, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Inside the hypothalamus, tiny vessels dilate to release excess heat during a yawn."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That cooling boost sharpens focus, preparing you for the next mental challenge."
+        }
+      ]
+    }
+  ]
+}

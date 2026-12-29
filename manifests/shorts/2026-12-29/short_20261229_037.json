@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Causes the Sudden Hiccup Spasm? The Body\u2019s Reflex Mystery",
+  "concept_taught": "Hiccups arise from an involuntary diaphragm spasm triggered by the phrenic nerve",
+  "takeaway_skill": "Spot the early signs and try breath\u2011holding tricks to stop them fast",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical close\u2011up of a person mid\u2011hiccup, hand covering mouth, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed 3D illustration of the diaphragm and phrenic nerve pathway, vertical layout, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a young adult\u2019s chest rising rapidly, sudden hiccup motion, soft kitchen lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A hiccup is a sudden involuntary contraction of the diaphragm, jolting your breath."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s triggered when the phrenic nerve gets irritated by temperature or stress."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "medium shot of the same person trying breath\u2011holding, sipping water, focused expression, bright daylight window, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Holding your breath increases carbon dioxide, which can calm the nerve and stop hiccups."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Another trick is drinking cold water quickly to reset the diaphragm rhythm."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated 3D view of diaphragm muscle spasm and phrenic nerve signal, glowing pulses, dark lab backdrop, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The spasm sends a \u201chic\u201d sound as vocal cords close instantly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding this reflex helps you apply simple home remedies with confidence."
+        }
+      ]
+    }
+  ]
+}

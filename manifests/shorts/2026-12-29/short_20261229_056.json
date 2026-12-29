@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Grocery Stores Put Flowers Right at the Front Entrance?",
+  "concept_taught": "The Gruen Transfer and sensory decompression zones designed to lower consumer resistance.",
+  "takeaway_skill": "Notice how entering a store instantly slows your heart rate through color, scent, and natural light.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical shot of a stressed shopper pausing at a brightly lit supermarket entrance, cinematic lighting, ultra-detailed"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 vertical macro shot of vibrant dewy tulips and roses in a rustic wooden bucket, cinematic lighting, sharp focus"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic vertical 9:16 slow-motion shot of a shopper walking past a vibrant display of fresh flowers at a supermarket entrance, shallow depth of field",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why every single grocery store forces you to walk through a flower garden first?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is not just for aesthetics. It is a psychological weapon designed to completely disarm you."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up vertical 9:16 shot of a shopper breathing in the scent of fresh lavender and looking calm, warm golden hour retail lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers call this the decompression zone. The explosion of colors and natural scents instantly lowers your blood pressure."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain shifts from high-stress commuting mode into relaxed, leisurely browsing mode without you ever realizing it."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical 9:16 cinematic overhead shot of shopping cart wheels rolling past the floral section into the main aisles, moody shadows",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Once your mental defense shields are down, you are officially vulnerable to every impulse buy in the store."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time you smell those roses, remember: you are walking straight into a meticulously engineered psychological trap."
+        }
+      ]
+    }
+  ]
+}

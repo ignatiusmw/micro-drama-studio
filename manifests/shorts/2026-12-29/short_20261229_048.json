@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Hidden Vibration Saved a Bridge During a Major Earthquake?",
+  "concept_taught": "Tuned mass dampers and modal vibration analysis",
+  "takeaway_skill": "Integrate tuned mass dampers to counteract resonant frequencies in bridges",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "portrait of a bridge engineer in reflective vest standing on a suspension bridge during twilight, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed view of a tuned mass damper unit attached beneath bridge deck, metallic, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "panoramic view of a long suspension bridge over a river, clouds darkening, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the 7.2 magnitude quake struck, the bridge\u2019s hidden dampers began to sway in perfect harmony."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "These devices absorbed seismic energy, preventing the deck from resonating with the ground\u2019s violent motion."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a massive tuned mass damper sliding within a concrete housing, cables glinting, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Engineers tuned the damper to the bridge\u2019s fundamental frequency, allowing it to counteract oscillations instantly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "During the quake, the damper\u2019s mass moved opposite to the deck, dissipating energy as heat."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "post\u2011quake inspection, engineers climbing the bridge, checking damper mechanisms, sunrise glow, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The near\u2011failure taught designers to embed adaptive dampers in every critical span worldwide."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now, real\u2011time vibration sensors feed data, automatically retuning dampers for any seismic event."
+        }
+      ]
+    }
+  ]
+}

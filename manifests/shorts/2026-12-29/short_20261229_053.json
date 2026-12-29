@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did a Highway Overpass Tilt After a Single Heavy Truck Crossed?",
+  "concept_taught": "Load distribution and dynamic stress on bridge bearings",
+  "takeaway_skill": "Verify bearing capacity for extreme axle loads and dynamic impact factors",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "portrait of a civil engineer in reflective vest standing on a tilted overpass, traffic blurred below, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up of a cracked elastomeric bearing pad with visible deformation, steel plates, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "overpass at dusk, one side visibly lower, traffic halted, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A 40\u2011ton dump truck entered the span at high speed, exceeding the bearing\u2019s design load."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The sudden impact caused the elastomeric bearing to compress unevenly, tilting the entire structure."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer examining the cracked bearing pad with a handheld magnifier, close\u2011up, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The bearing material had aged, losing elasticity, making it vulnerable to high\u2011impact loads."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Immediate reinforcement with steel shims restored alignment, preventing a potential catastrophic collapse."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern bridge design diagram showing multiple redundant bearings and real\u2011time load sensors, sunrise, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Now, designers embed sensor arrays that warn of overload before any deformation occurs."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Regular bearing replacement schedules keep overpasses safe, even under extreme truck traffic."
+        }
+      ]
+    }
+  ]
+}

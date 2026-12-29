@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did a Space\u2011Launch Pad Explode When a Fuel Line Was Mis\u2011routed?",
+  "concept_taught": "Propellant flow safety and redundancy in launch infrastructure",
+  "takeaway_skill": "Implement dual\u2011path verification for all high\u2011pressure fuel lines before launch",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "portrait of a launchpad safety officer in orange jumpsuit inspecting a massive rocket at dawn, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up of a twisted high\u2011pressure fuel line with a faulty connector, metallic sheen, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dawn view of a towering rocket on a launch pad, vapor clouds, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Minutes before liftoff, a mis\u2011routed fuel line sent hypergolic propellant toward the pad\u2019s electrical hub."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The volatile mixture ignited instantly, creating a fireball that threatened to consume the entire launch complex."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer in protective gear tracing the fuel line route with a handheld scanner, close\u2011up, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single routing error bypassed the redundant check valve, allowing pressurized fuel to leak unchecked."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Rapid emergency shutdown isolated the leak, but the blast had already damaged critical avionics."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "post\u2011incident analysis room, engineers reviewing 3D schematics of fuel line network, sunrise through windows, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The disaster prompted a redesign with dual\u2011path routing and automated valve isolation for every line."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now, AI\u2011driven verification flags any deviation before the countdown even begins."
+        }
+      ]
+    }
+  ]
+}

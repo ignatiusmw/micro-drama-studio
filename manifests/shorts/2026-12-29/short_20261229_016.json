@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do luxury stores keep their doors wide open?",
+  "concept_taught": "The 'Threshold Resistance' psychological barrier that kills impulse entry.",
+  "takeaway_skill": "Notice how open entryways eliminate the invisible barrier of touching a closed door.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic shot of a high-end boutique entrance with open glass doors, warm interior glow, photorealistic, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Detailed macro shot of an ornate brass door handle catching soft store lighting, photorealistic, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic overhead shot of shoppers walking past a closed luxury boutique door, hesitating, photorealistic, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you ever wondered why high-end retail stores leave their heavy glass doors wide open?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It isn't just about fresh air. It is a calculated manipulation of your subconscious mind."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a shopper's hand hovering over a closed door handle, expressing minor hesitation, cinematic lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Psychologists call this threshold resistance. Touching a door handle forces a moment of conscious decision."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "By propping doors open, stores remove that micro-friction, tricking your brain into walking straight inside."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide angle inside a brightly lit luxury store looking out toward the open street, cinematic depth of field, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers know that once you cross the threshold without thinking, your wallet is already vulnerable."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time you walk past an open shop, remember you just bypassed your own defense mechanism."
+        }
+      ]
+    }
+  ]
+}

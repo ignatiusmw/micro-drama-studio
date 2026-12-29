@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Actually Triggers Those Annoying Hiccups? The Diaphragm Mystery",
+  "concept_taught": "Hiccups are involuntary contractions of the diaphragm caused by vagus nerve irritation.",
+  "takeaway_skill": "Notice the sudden 'hic' sound and the brief breath pause.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical shot of a person mid-hiccup, hand covering mouth, natural lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "high-detail diagram of diaphragm and vagus nerve interaction during a hiccup"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of a person\u2019s throat as they hiccup, mouth opening, subtle motion blur, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does that sudden 'hic' pop out of nowhere and refuse to stop?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The answer lies in a tiny reflex arc between your brainstem and diaphragm."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated illustration of vagus nerve firing, diaphragm spasm, sound wave visualized, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A misfiring vagus nerve sends a signal that forces the diaphragm to contract sharply."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Each contraction blocks airflow, creating the classic 'hic' sound we all recognize."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "split view of person holding breath, sipping water, with overlay of nerve pathways calming, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Simple tricks like holding your breath temporarily reset the reflex, stopping hiccups fast."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Try sipping cold water slowly to calm the diaphragm and silence the hiccups."
+        }
+      ]
+    }
+  ]
+}

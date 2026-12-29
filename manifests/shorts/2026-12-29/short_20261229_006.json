@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What hidden flaw almost sank the Titanic on its maiden voyage?",
+  "concept_taught": "Rivet fatigue and brittle steel under cold Atlantic waters",
+  "takeaway_skill": "Inspect metal joints for micro\u2011cracks in harsh environments",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 view of a vintage shipyard worker inspecting riveted hull sections under dim lights"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 close\u2011up of corroded Titanic rivets with frost crystals"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 night shot of the Titanic hull being assembled, sparks flying, workers shouting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In 1912, the Titanic\u2019s rivets were forged from iron that turned brittle in icy seas."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Those tiny weaknesses set the stage for a catastrophic chain reaction when the hull was breached."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of rivet seams cracking under simulated iceberg pressure, water seeping in",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Engineers later discovered the rivets fractured, allowing water to flood compartments rapidly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A single compromised joint can turn a hull breach into a sinking disaster within minutes."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 lab scene with engineers analyzing steel samples under microscopes, digital readouts glowing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, non\u2011destructive testing catches micro\u2011cracks before they become fatal failures."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: rigorous material testing is vital to keep massive vessels afloat under extreme conditions."
+        }
+      ]
+    }
+  ]
+}

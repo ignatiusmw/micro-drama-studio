@@ -1,0 +1,42 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Your Pupils Dilate in the Dark? The Eye\u2019s Light\u2011Sensitive Switch",
+  "concept_taught": "Pupil dilation is controlled by the autonomic nervous system responding to low light via the iris sphincter muscle.",
+  "takeaway_skill": "Notice how your eyes widen when entering a dim room.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic close-up of a person's eyes transitioning from bright to dim light"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "diagram of iris muscles showing sphincter and dilator actions under neural control"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of eyes as lights dim, pupils expanding dramatically, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever walked into a dark room and felt your eyes instantly widen?"
+        }
+      ]
+    }
+  ]
+}

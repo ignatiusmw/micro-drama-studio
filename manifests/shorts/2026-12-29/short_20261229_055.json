@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Ingenious Design Stopped a Cargo Ship from Splitting in Rough Seas?",
+  "concept_taught": "Flexible longitudinal bulkhead segmentation to absorb wave stress",
+  "takeaway_skill": "Incorporate modular bulkhead sections that flex with hull curvature under extreme loads",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "portrait of a marine architect in a shipyard office, large ship model on table, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up of a segmented bulkhead with interlocking steel plates, visible flex joints, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "massive cargo vessel battling towering waves at dusk, hull creaking, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A sudden rogue wave slammed the midsection, exerting forces that could have sliced the hull in half."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Traditional rigid bulkheads would have cracked, risking catastrophic flooding and loss of the ship."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer examining a detailed model of the ship\u2019s flexible bulkhead, joints flexing under simulated load, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The vessel\u2019s designers installed segmented bulkheads that slide and twist, dissipating wave energy."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the wave struck, the sections moved like a living spine, preventing structural rupture."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "sunrise over calm sea, ship sailing smoothly, crew inspecting bulkhead joints, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, flexible bulkhead technology is standard on ultra\u2011large carriers, enhancing survivability."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Regular joint inspections ensure the system remains responsive, keeping cargo and crew safe."
+        }
+      ]
+    }
+  ]
+}

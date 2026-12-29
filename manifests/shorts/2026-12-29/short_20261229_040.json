@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Makes Your Pupils Dilate Instantly? The Hidden Light\u2011Control System",
+  "concept_taught": "Pupil dilation is governed by the autonomic nervous system responding to light, emotion, and focus",
+  "takeaway_skill": "Observe how your eyes change in low light to gauge stress levels",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical portrait of a person looking into dim light, eyes enlarged, soft shadows, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "macro close\u2011up of an eye with dilated pupil, high resolution, vertical framing"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a woman's face entering a dark theater, pupils widening dramatically, subtle backlight, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When light drops, the sympathetic system tells the iris muscles to open the pupil."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This lets more photons hit the retina, sharpening vision in darkness."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "medium shot of the same woman reacting to an exciting scene, pupils still large, emotional expression, theater glow, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Strong emotions also trigger dilation via the brain\u2019s reward pathways, preparing for action."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Artists use this cue to gauge audience excitement during live performances."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated diagram of iris sphincter and dilator muscles, neural signals highlighted, dark scientific backdrop, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Two muscles\u2014sphincter and dilator\u2014receive opposing signals to control pupil size precisely."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Notice your own pupils; they reveal how your brain interprets light and feeling."
+        }
+      ]
+    }
+  ]
+}

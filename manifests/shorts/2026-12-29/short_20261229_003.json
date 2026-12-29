@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Goosebumps Appear When You\u2019re Scared? The Evolutionary Alarm",
+  "concept_taught": "Goosebumps are caused by tiny muscles (arrector pili) contracting due to sympathetic nervous system activation.",
+  "takeaway_skill": "Feel the tiny bumps on your arm during a spooky moment.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic close-up of a forearm showing raised goosebumps under dim lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "microscopic illustration of arrector pili muscles pulling hair follicles upward"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of a person\u2019s forearm as goosebumps rise, skin texture emphasized, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever felt tiny bumps rise on your skin when a horror scene hits?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Those are goosebumps, a reflex left over from our distant animal ancestors."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated diagram of sympathetic nerves activating arrector pili muscles, hair standing up, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When fear spikes adrenaline, the sympathetic system tells tiny muscles to contract."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The muscles pull each hair follicle upward, creating the familiar prickly sensation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "visual of a person shivering under a candlelight, overlay of evolutionary tree highlighting mammals, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In fur\u2011covered mammals, this makes them look bigger, deterring predators and conserving heat."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Humans keep the response, but now it\u2019s just a chill down your spine."
+        }
+      ]
+    }
+  ]
+}

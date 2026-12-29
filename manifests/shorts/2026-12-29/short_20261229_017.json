@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do grocery stores put milk in the absolute back?",
+  "concept_taught": "The 'Gruen Transfer' design forcing unplanned exposure to high-margin goods.",
+  "takeaway_skill": "Track your path through a store to identify forced navigation routes.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic wide shot of a brightly lit grocery store aisle stretching into the distance, photorealistic, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a grocery cart wheel rolling smoothly over polished supermarket flooring, photorealistic, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "First-person perspective walking down a long supermarket aisle filled with colorful cereal boxes, cinematic, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why is the milk always forced into the absolute coldest, farthest corner of the grocery store?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is not for refrigeration logistics. It is a psychological trap designed to empty your wallet."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Overhead architectural blueprint style shot of a supermarket layout showing a winding path to the dairy section, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers rely on the Gruen Transfer, a design strategy that turns your quick errand into a maze."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "To get your daily essentials, you must walk past dozens of high-margin impulse items."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of snack displays glowing under warm supermarket spotlights, cinematic macro, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your brain gets overwhelmed by sensory inputs, leading to fatigue and unplanned luxury purchases."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Stick to the outer perimeter, bypass the maze, and protect your hard-earned money today."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Causes the Ice\u2011Cream Brain Freeze? The Rapid Blood Vessel Shock",
+  "concept_taught": "Brain freeze occurs when cold triggers rapid dilation of blood vessels in the palate, sending pain signals to the brain.",
+  "takeaway_skill": "Press your tongue against the roof of your mouth to relieve it.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical shot of a person holding an ice cream cone, eyes wincing"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cross-section diagram of palate showing blood vessels constricting and dilating, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of a person\u2019s face as they bite ice cream, eyes squinting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a quick bite of ice cream turn your head into a painful blast?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That sharp sting is called brain freeze, a sudden reaction of your palate\u2019s nerves."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated view of cold contacting palate, blood vessels constrict then rapidly dilate, pain signal arrows to brain, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The cold causes blood vessels to contract, then they quickly expand, triggering pain."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain interprets this as a headache, even though it\u2019s happening in your mouth."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person pressing tongue to roof of mouth, relief visualized with warm glow spreading, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Pressing your tongue against the roof stops the freeze by warming the palate fast."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Hold the pressure for a few seconds and the pain fades almost instantly."
+        }
+      ]
+    }
+  ]
+}

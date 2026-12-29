@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could a Subway Tunnel Flood in Minutes? The Forgotten Drainage Flaw",
+  "concept_taught": "Passive drainage design and hydrostatic pressure management in underground tunnels",
+  "takeaway_skill": "Incorporate redundant sump pumps and pressure\u2011relief grates in tunnel design",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "portrait of a subway maintenance worker in high\u2011visibility vest inspecting tunnel walls, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up of a clogged drainage grate with water pooling behind it, gritty concrete, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dimly lit subway tunnel during heavy rain, water seeping through cracks, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A sudden storm overwhelmed the old drainage system, allowing water to surge into the tunnel corridor."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Within minutes, the water rose above track level, threatening to halt all commuter traffic."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "maintenance worker using a high\u2011pressure hose to clear a blocked grate, close\u2011up, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The blockage originated from accumulated debris that had blocked the primary pressure\u2011relief grate."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without a secondary sump, the tunnel\u2019s floor acted like a basin, accelerating the flood."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern tunnel cross\u2011section diagram with dual drainage layers highlighted, engineers reviewing plans, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Engineers now install redundant drainage channels and automated pumps to keep water below safe levels."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Continuous monitoring alerts crews before water can accumulate, ensuring uninterrupted subway service."
+        }
+      ]
+    }
+  ]
+}

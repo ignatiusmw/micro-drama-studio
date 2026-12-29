@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Secret Cooling System Prevented a Nuclear Reactor Meltdown in 1999?",
+  "concept_taught": "Passive heat removal via gravity\u2011driven coolant loops",
+  "takeaway_skill": "Design reactors with natural circulation cooling that works without power",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "portrait of a nuclear safety engineer in white coat reviewing reactor core, control room backdrop, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up of a sealed gravity\u2011driven coolant loop pipe network, stainless steel, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "interior of a nuclear plant control room, alarms flashing, reactor core glowing faintly, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the primary pumps failed during a storm, the reactor\u2019s temperature began to climb rapidly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A hidden passive cooling loop kicked in, using gravity to circulate coolant without any electricity."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer pointing at a 3\u2011D model of the gravity\u2011driven coolant system, water flowing visibly, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The loop\u2019s design allowed hot water to rise while cooler water descended, creating natural convection."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This self\u2011sustaining flow removed heat fast enough to keep the core below critical thresholds."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "sunrise over the plant exterior, cooling towers steaming, engineers conducting safety drill, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "After the event, new reactors adopted multiple passive loops as a standard safety feature."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Redundancy without reliance on external power now safeguards reactors against future blackouts."
+        }
+      ]
+    }
+  ]
+}

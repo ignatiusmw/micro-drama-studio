@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Makes Your Skin Goosebumps When You\u2019re Scared? The Fight\u2011or\u2011Flight Link",
+  "concept_taught": "",
+  "takeaway_skill": "Observe goosebumps as a cue that your body is in a heightened alert state",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical portrait of a person in a dark forest, visible goosebumps on forearms, tense expression, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "macro close\u2011up of skin with raised hairs, high detail, vertical orientation, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a woman's forearm, tiny hairs standing up, dim forest background, subtle mist, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When fear spikes, the sympathetic nervous system triggers tiny muscles to pull hairs upright."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "In our ancestors, this created an insulating layer of air, helping retain heat during danger."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "medium shot of the woman looking over her shoulder, eyes wide, breath quickening, moonlit clearing, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The same response also signals the body to ready itself for fight or flight actions."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern goosebumps are a visible reminder that your stress response is active."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated diagram of sympathetic nerves connecting to arrector pili muscles, glowing pathways, dark scientific backdrop, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "These muscles are tiny but powerful, contracting instantly under adrenaline\u2019s command."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Notice them next time you\u2019re scared\u2014they\u2019re your body\u2019s ancient alarm system."
+        }
+      ]
+    }
+  ]
+}

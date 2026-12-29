@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do We Get \u2018Butterflies\u2019 in Our Stomach Before a Speech?",
+  "concept_taught": "The sensation is caused by adrenaline redirecting blood flow from the gut to muscles",
+  "takeaway_skill": "Practice deep breathing to balance circulation and calm the flutter feeling",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic vertical portrait of a nervous speaker clutching a microphone, subtle stomach area highlighted, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up illustration of abdominal blood vessels with highlighted flow changes, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a young adult\u2019s face before stepping onto stage, tight jaw, slight tremor, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Adrenaline spikes before a performance, diverting blood from your digestive tract to muscles."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That sudden shift creates the fluttery feeling we call \u2018butterflies\u2019 in the stomach."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "medium shot of the speaker taking a deep breath, hands steadying, soft stage lights, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Controlled breathing slows the heart rate, returning blood to the gut and easing nerves."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Try inhaling for four counts, holding two, exhaling four\u2014to calm that flutter."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated cross\u2011section of abdomen showing blood vessels retracting from intestines, adrenaline molecules, dark scientific backdrop, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The gut\u2019s nervous network, the enteric system, reacts instantly to stress hormones."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding this helps you use breath work to keep your stomach steady."
+        }
+      ]
+    }
+  ]
+}

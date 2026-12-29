@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What secret does the shattered watch hide that could ruin a family?",
+  "concept_taught": "How a broken timepiece can reveal hidden alibis",
+  "takeaway_skill": "Observe how minute details expose larger truths",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a worried teenage girl in a cluttered attic, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close-up of a cracked antique pocket watch on dusty floorboards, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dim attic, shafts of afternoon light through a small window, teenage girl kneels beside a cracked pocket watch, dust motes swirl, cinematic depth of field, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "She discovers a shattered watch, its hands frozen at midnight, hinting at a hidden moment."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A silent clue that could tie a forgotten secret to her family's past."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of the watch face, gears exposed, the camera pans to a faded photograph behind it, revealing a stern man in a uniform, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The watch's inner mechanism mirrors a hidden code, pointing toward an old police badge."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "She realizes the timepiece belonged to someone who vanished under mysterious circumstances."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "the girl confronts her elderly grandfather in the living room, his eyes widen as he sees the watch, sudden reveal of his true identity, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A shocking twist: the watch belonged to the grandfather, a former undercover agent."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "His hidden motive surfaces, turning a family heirloom into a dangerous confession."
+        }
+      ]
+    }
+  ]
+}

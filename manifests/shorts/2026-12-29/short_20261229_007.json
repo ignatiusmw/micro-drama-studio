@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How did a simple sensor error almost cause the Boeing 737 Max crashes?",
+  "concept_taught": "MCAS software reliance on a single angle\u2011of\u2011attack sensor",
+  "takeaway_skill": "Design redundancy for critical flight data inputs",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 cockpit view of a pilot gripping controls as warning lights flash"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 3D rendering of a faulty angle\u2011of\u2011attack sensor with error spikes"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Intense 9:16 cockpit interior during takeoff, rain streaks on windshield, alarms blinking",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In 2018, a single sensor fed wrong data, pushing the nose down unexpectedly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The MCAS system trusted that reading, overriding pilot input and creating a deadly dive."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated 9:16 diagram showing one sensor\u2019s faulty output versus two\u2011sensor redundancy model",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Relying on one source meant a single point of failure could control the whole aircraft."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Adding a second independent sensor would have flagged the discrepancy before catastrophe."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 test flight simulation room, engineers monitoring dual sensor feeds, safety screens lit",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Redundant sensor designs now protect pilots from erroneous data in new jet models."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key takeaway: never let a single sensor dictate critical control actions alone."
+        }
+      ]
+    }
+  ]
+}

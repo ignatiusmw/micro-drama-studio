@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Price Tags Almost Always End in .99?",
+  "concept_taught": "The Left-Digit Effect and psychological pricing thresholds in consumer behavior.",
+  "takeaway_skill": "Round up all price tags in your head instantly to see the true financial cost.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical shot of a shopper examining a sale tag on a retail clothing rack, close-up focus on the price number"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 vertical macro shot of a bold red retail tag reading $19.99 with dramatic studio backlighting"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic vertical 9:16 shot of a customer looking at a clearance rack with dozens of price tags ending in ninety-nine",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does almost every single price tag on earth end in point ninety-nine or ninety-five?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It feels like a clich\u00e9, but your brain falls for this optical illusion every single time."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up vertical 9:16 macro shot of a price tag transitioning from nineteen dollars to twenty dollars, cinematic blur effect",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This is known as the left-digit effect. Humans read from left to right, processing numbers in a flash."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When you see nineteen ninety-nine, your brain anchors onto the one and classifies it as a ten-dollar item."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical 9:16 shot of a credit card tapping a sleek payment terminal at a modern retail checkout counter, glowing green light",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Rounding up by just one penny shatters that mental illusion and forces you to see the real cost."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Never let retailers trick your brain into thinking a twenty-dollar bill is magically a ten."
+        }
+      ]
+    }
+  ]
+}

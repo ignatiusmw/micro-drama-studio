@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Did a Skyscraper\u2019s Glass Curtain Shatter in Mid\u2011Air Without Warning?",
+  "concept_taught": "Thermal stress and edge support in laminated glass fa\u00e7ades",
+  "takeaway_skill": "Inspect glass edge seals after temperature swings for micro\u2011cracks",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "portrait of a structural engineer in safety helmet inspecting a skyscraper fa\u00e7ade at dusk, city lights, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up of a shattered glass panel with intricate spider\u2011like fracture pattern, reflective shards on steel frame, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "high\u2011rise building at sunset, glass curtain wall glowing, subtle temperature gradient visible, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "On a sweltering summer evening, a thin thermal gradient caused hidden tension to build within the glass panels."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the sun\u2019s heat met the night\u2019s chill, the differential stress exceeded the laminate\u2019s tolerance."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer in safety gear using a handheld thermal camera on the building\u2019s edge, close\u2011up, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The failure originated at a compromised edge seal where moisture seeped and expanded during temperature shifts."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A single micro\u2011crack propagated outward, turning a harmless panel into a dangerous, airborne projectile."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "sunrise after repair, engineers installing reinforced edge gaskets on glass panels, city skyline, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Modern fa\u00e7ades now incorporate flexible edge gaskets and continuous temperature monitoring to prevent hidden stress."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Routine infrared scans catch early thermal anomalies, keeping skyscrapers safe from sudden glass catastrophes."
+        }
+      ]
+    }
+  ]
+}
