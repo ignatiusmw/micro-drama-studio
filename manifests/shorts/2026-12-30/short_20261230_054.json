@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could the Morandi Bridge Collapse Have Been Predicted by Simple Corrosion Signs?",
+  "concept_taught": "Progressive steel cable corrosion weakening load\u2011bearing capacity over decades",
+  "takeaway_skill": "Implement regular non\u2011destructive testing to spot early corrosion on critical members",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic image of an Italian civil engineer in a high\u2011rise office, reviewing bridge inspection reports, vertical frame, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "macro view of rusted steel cables and concrete anchorage on the Morandi bridge, showing flaking, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "rain\u2011soaked Venice afternoon, Morandi bridge looming, close\u2011up of cable bundles with visible rust stains",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Years of salty air and traffic load left rust creeping along the bridge\u2019s main cables."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Those tiny corrosion patches silently reduced tensile strength, setting the stage for sudden failure."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer using ultrasonic testing equipment on a cable, data screen shows diminishing wave reflections, lab lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Non\u2011destructive scans reveal internal voids where corrosion ate away at steel fibers."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If those anomalies had been acted upon, reinforcement or replacement could have averted disaster."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated stress\u2011distribution model of the bridge, red zones highlighting weakened cables, overlay of preventive maintenance schedule",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, predictive analytics flag corrosion hotspots, prompting early interventions before collapse risk spikes."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key takeaway: regular inspection and timely repair are the cheapest insurance against bridge failure."
+        }
+      ]
+    }
+  ]
+}

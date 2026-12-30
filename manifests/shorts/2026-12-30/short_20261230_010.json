@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do You Get \u2018The Chills\u2019 When Listening to a Powerful Song?",
+  "concept_taught": "",
+  "takeaway_skill": "Notice the chills as a sign of deep emotional resonance, enhancing music appreciation",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic close\u2011up of a face with hair standing up, eyes closed, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "High\u2011fidelity headphones resting on a wooden desk, ambient lighting, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide shot of a dimly lit room, person putting on headphones, soft glow, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The chills, or frisson, happen when music activates the brain\u2019s dopamine pathways."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This surge also stimulates the sympathetic nervous system, causing a brief shiver down the spine."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Extreme close\u2011up of hair follicles on forearm rising, animated electrical pulses, vertical orientation",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A sudden emotional peak sends signals to the hypothalamus, which triggers a muscle contraction."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That contraction spreads across the skin, creating the characteristic goose\u2011like sensation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated visualization of the brain\u2019s reward center lighting up in sync with a music waveform, photorealistic style",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you feel the chills, your brain is rewarding you for processing profound auditory patterns."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Embrace those moments\u2014they signal a deep, evolutionary connection to music."
+        }
+      ]
+    }
+  ]
+}

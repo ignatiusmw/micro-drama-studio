@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Is the Leaning Tower of Pisa\u2019s Secret Foundation the Real Reason for Its Tilt?",
+  "concept_taught": "Soft subsoil compression combined with uneven foundation depth causing differential settlement",
+  "takeaway_skill": "Conduct comprehensive geotechnical surveys before building on variable soil layers",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic view of an Italian structural engineer on a balcony overlooking Pisa, holding a soil core sample, vertical frame, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cutaway illustration of Pisa\u2019s foundation showing layered soil, compressible clay, and stone footings, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "early morning light on the Leaning Tower, camera pans down to reveal the uneven stone base and surrounding soil",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Built on soft clay, the tower\u2019s foundations settled unevenly, creating the iconic lean we see today."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The original builders didn\u2019t anticipate the soil\u2019s compressibility, leading to a gradual, persistent tilt."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer using ground\u2011penetrating radar on the plaza, data screen displaying varying density layers beneath the tower",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Modern surveys reveal pockets of denser sand beneath one side, while the opposite rests on compressible clay."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Those contrasting layers cause differential settlement, amplifying the lean with each passing century."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated stabilization plan showing soil injection, counterweights, and tension cables, color\u2011coded stress reduction, sunrise backdrop",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Engineers now reinforce the base with micropiles and soil stabilization to halt further movement."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key lesson: always match foundation design to the true geotechnical profile before construction."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could a Tiny Bolt Have Sank the Deepest Submarine Ever Built?",
+  "concept_taught": "Stress corrosion cracking in high\u2011pressure hulls",
+  "takeaway_skill": "Inspect critical fasteners for micro\u2011fractures after each dive",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 interior of a massive submarine control room, blue lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 exploded view of submarine hull showing a corroded bolt thread"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 view of the submarine descending into abyss, water pressure gauges climbing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Deep beneath the waves, a single bolt faced pressures that could crush steel."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers feared a microscopic crack could become the vessel\u2019s fatal Achilles\u2019 heel."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of a corroded bolt under a microscope, crack propagating along grain boundaries",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Saltwater seeped into the thread, initiating stress corrosion that silently widened the fissure."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "At 1,000 meters, that tiny flaw could let water flood the entire pressure hull."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic 9:16 scene of crew replacing the bolt with a titanium alloy, tools glowing under floodlights",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Replacing the part with a corrosion\u2011resistant alloy halted the crack\u2019s deadly advance."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A simple swap saved the mission, proving vigilance beats catastrophe in the deep."
+        }
+      ]
+    }
+  ]
+}

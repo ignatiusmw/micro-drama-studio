@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do You Get \u2018Butterflies\u2019 in Your Stomach Before a Big Moment?",
+  "concept_taught": "Adrenaline redirects blood flow, stimulating the vagus nerve and gut motility",
+  "takeaway_skill": "Channel nervous energy into focused breathing to calm the gut",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Young athlete gripping a podium, stomach area highlighted, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Diagram of gut showing blood flow shift and vagus nerve activation, glowing, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Stadium backstage, athlete clenches fists, camera pans to abdomen where subtle motion is visible, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does your stomach feel fluttery right before you step into the spotlight?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your adrenal surge reroutes blood, stimulating the vagus nerve and gut muscles."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated cross\u2011section of abdomen, blood vessels brightening, gut nerves firing, cinematic style",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This physiological response prepares you for action, but it can feel unsettling."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The \u2018butterflies\u2019 are simply nerves signaling heightened alertness and energy."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Athlete takes a deep breath, abdomen steadies, confident smile, soft lighting, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Calm the flutter by breathing slowly, directing adrenaline into focused power."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Turn nervous butterflies into a steady drive toward peak performance."
+        }
+      ]
+    }
+  ]
+}

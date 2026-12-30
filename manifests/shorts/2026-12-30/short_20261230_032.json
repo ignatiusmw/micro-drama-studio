@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why is the broken mirror reflecting a stranger's face?",
+  "concept_taught": "Mirror reflections can hide extra\u2011dimensional clues",
+  "takeaway_skill": "Observe anomalies in reflective surfaces",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "An anxious teenage boy standing in a cramped bathroom, vertical 9:16, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Shattered bathroom mirror with one intact pane showing a faint, distorted silhouette, vertical 9:16, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Bathroom with flickering fluorescent light, broken mirror on wall, one pane reflects a ghostly figure, vertical 9:16, cinematic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "He catches the glimpse, the cracked glass shows a stranger where he should be."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A cold breath brushes his neck, urging him to uncover the hidden truth."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "He pulls the mirror frame, revealing a hidden compartment containing a rusted key, low-angle shot, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Inside the frame, a rusted key glints, promising access to something forbidden."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The key's engraving matches a forgotten locker at the old train station nearby."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Abandoned train station locker opens, revealing the boy's own older self, both staring, rain pouring outside, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "He confronts his future self, who warns of a decision that will ruin lives."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The twist: the stranger in the mirror was his future self trying to change fate."
+        }
+      ]
+    }
+  ]
+}

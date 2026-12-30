@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Hidden Ice Threatened the World\u2019s Fastest Train?",
+  "concept_taught": "Thermal expansion causing rail misalignment in sub\u2011zero temps",
+  "takeaway_skill": "Schedule pre\u2011heat cycles for tracks before high\u2011speed runs in cold weather",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 high\u2011speed train gliding through a snow\u2011covered valley at dawn"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 cross\u2011section diagram of rail joint showing ice expansion forces"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 view of the train approaching a curve, frost glistening on the rails",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A thin sheet of ice formed inside the rail joint, expanding as temperatures fell."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That expansion pushed the rails out of alignment, a hidden trap for high speed."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of a rail joint under infrared camera, showing heat distortion where ice is present",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Sensors detected a millimeter shift\u2014enough to cause wheel\u2011rail vibration and potential derailment."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers halted service, fearing the train could jump the track like a stone."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic 9:16 scene of maintenance crews deploying heated rail blankets and de\u2011icing drones along the line",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Heated blankets melt the ice, while drones spray anti\u2011freeze agents on vulnerable joints."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "With the rails restored, the train roared ahead, safe from the invisible frost hazard."
+        }
+      ]
+    }
+  ]
+}

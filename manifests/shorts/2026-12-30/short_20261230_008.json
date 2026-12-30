@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Bright Light Make Some People Suddenly Sneeze?",
+  "concept_taught": "",
+  "takeaway_skill": "If you\u2019re prone, wear sunglasses outdoors to prevent unexpected sneezes",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic close\u2011up of a person squinting under sunlight, eyes wide, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Bright outdoor scene with sun glare, sunglasses lying on a table, high detail, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide shot of a sunny park, a person stepping out without sunglasses, light flaring, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Around 18% of people experience the photic sneeze reflex when bright light hits the eyes."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The sudden flash overstimulates the optic nerve, which can misfire into the sneeze pathway."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Extreme close\u2011up of an eye pupil contracting, light rays entering, animated neural pathways linking to the brainstem, vertical orientation",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Signals travel from the retina to the trigeminal nucleus, mistakenly triggering a sneeze response."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This crossover is inherited, so wearing shades can block the trigger before it reaches the brain."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Diagram of the optic and trigeminal nerves intersecting, glowing lines, dark background, photorealistic style",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Understanding this reflex helps you anticipate and prevent surprise sneezes in bright environments."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time, grab sunglasses and keep the sneeze reflex at bay."
+        }
+      ]
+    }
+  ]
+}

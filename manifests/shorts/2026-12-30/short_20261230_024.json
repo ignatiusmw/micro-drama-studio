@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Do \u201cLimited\u2011Time\u201d Labels Push You to Buy Instantly?",
+  "concept_taught": "Scarcity principle via countdown timers creates urgency and impulsive purchases",
+  "takeaway_skill": "Recognize timer cues and pause to evaluate real need versus perceived scarcity",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 shopper glancing at a digital countdown timer on a shelf, focused expression, bright store lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 digital countdown display showing 00:12:45, sleek design, high contrast"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 retail aisle with a prominent digital timer overlaying a product, vibrant colors, shallow depth",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a flashing timer make you reach for a product you didn\u2019t need?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It taps the scarcity bias\u2014your brain fears missing out, so you act fast."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of a hand hovering over a limited\u2011edition snack, timer ticking down, soft focus background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers set artificial deadlines to create a false sense of limited supply."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the clock runs low, impulse overrides rational cost\u2011benefit analysis."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 checkout counter with a glowing \u201cOnly 5 left!\u201d badge, shoppers smiling, bright lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you see a countdown, pause\u2014ask if the urgency is real."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A moment\u2019s reflection can stop a needless purchase driven by scarcity tricks."
+        }
+      ]
+    }
+  ]
+}

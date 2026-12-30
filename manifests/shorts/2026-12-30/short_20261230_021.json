@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does That $0.99 Price Tag Make You Spend More?",
+  "concept_taught": "The left\u2011digit effect where prices just under a round number feel cheaper",
+  "takeaway_skill": "Notice product placement and price formatting to avoid subconscious overspending",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 close\u2011up of a shopper's hand reaching for a cereal box on a bright supermarket aisle, shallow depth of field, warm lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 price tag displaying $0.99 with a tiny red discount badge, crisp focus"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 supermarket aisle with rows of products, soft ambient light, camera gliding past a shelf highlighting a $0.99 tag",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why a price ending in .99 feels like a bargain, even when it\u2019s almost the same amount?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That\u2019s the left\u2011digit effect\u2014your brain focuses on the first number, making the price seem lower."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of a hand comparing two identical products, one with $4.99, the other $5.00, soft focus on price labels",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers swap a single cent to trick shoppers into thinking they\u2019re saving big bucks."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain reads $4 versus $5 first, ignoring the tiny .99 difference that\u2019s really there."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 shopper at checkout scanning items, price screen flashing $0.99, bright overhead lights, subtle motion blur",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you see .99, pause\u2014ask yourself if the discount is genuine or just perception."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Being aware of the left\u2011digit trick helps you make smarter, truly cheaper choices."
+        }
+      ]
+    }
+  ]
+}

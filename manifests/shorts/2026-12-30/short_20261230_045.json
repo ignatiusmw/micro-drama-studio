@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Triggers the Sudden Hiccup Burst After Laughing Hard?",
+  "concept_taught": "Diaphragmatic spasm caused by rapid air intake and vagus nerve irritation",
+  "takeaway_skill": "Control breathing to stop hiccups quickly",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Woman doubled over laughing, hand over mouth, slight hiccup expression, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Illustration of diaphragm and vagus nerve pathway with animated spasm, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Living room party, group laughing, focus on a woman hiccupping after a joke, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why a burst of laughter can unleash a cascade of hiccups?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s a sudden diaphragm spasm triggered by the vagus nerve getting overexcited."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated cross\u2011section of chest showing diaphragm jerking, air rush, nerve signals, cinematic lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Rapid inhalation and pressure changes irritate the vagus, sending hiccup signals."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your body\u2019s reflex tries to reset breathing rhythm, resulting in those quirky pops."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Woman sipping water, breathing slowly, hiccups fade, soft warm light, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "To stop hiccups, hold your breath or sip water to calm the diaphragm."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next laugh\u2011induced hiccup, try the simple breath trick and enjoy the giggles."
+        }
+      ]
+    }
+  ]
+}

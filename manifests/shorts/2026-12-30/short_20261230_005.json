@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Your Pupils Dilate Instantly in a Dark Room?",
+  "concept_taught": "Low light triggers the autonomic release of norepinephrine, widening the iris to let in more photons",
+  "takeaway_skill": "Recognize pupil dilation as the eye\u2019s rapid adaptation to darkness for better vision",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic close\u2011up of an eye adjusting, iris expanding, low\u2011key lighting, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Dimly lit hallway with soft shadows, focus on a person\u2019s face entering, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide shot of a dark theater aisle, a person stepping in, ambient blue light, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When light drops, the brain signals the iris muscles to relax, widening the pupil."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This lets more light hit the retina, boosting visual sensitivity in near\u2011total darkness."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Extreme macro of an iris expanding, fibers pulling outward, slow motion, vertical orientation",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The sympathetic nervous system releases norepinephrine, which relaxes the sphincter pupillae muscle."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The result is a rapid, almost reflexive dilation that can occur within a fraction of a second."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated cross\u2011section of the eye showing light entering, photoreceptor activation, photorealistic shading, dark background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your eyes adapt instantly, allowing you to navigate dark spaces without stumbling."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Notice this change next time you enter a dim room\u2014it\u2019s your body\u2019s night\u2011vision mode."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Causes That Sudden Brain Freeze When You Eat Ice Cream?",
+  "concept_taught": "Rapid cooling of the palate triggers trigeminal nerve pain signals to the brain",
+  "takeaway_skill": "Pause eating to let the palate warm, avoiding the sharp sting",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Teenager holding a spoonful of ice cream, eyes widening in surprise, photorealistic vertical frame"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Cross\u2011section illustration of mouth showing cold ice contacting palate and trigeminal nerve, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Bright kitchen, teen takes a big bite of ice cream, close\u2011up on teeth and frozen treat, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does that icy bite instantly turn your head into a painful flash of cold?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s your trigeminal nerve misreading the sudden temperature drop as a headache signal."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro view of the palate as icy particles melt, nerves lighting up, cinematic lighting, vertical orientation",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The cold triggers blood vessels to constrict, sending rapid pain messages to the brain."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain interprets this as a \u2018brain freeze,\u2019 a protective response to extreme cold."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Teen presses tongue against roof of mouth, warm breath visible, nerves calming, photorealistic, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Warm your palate quickly by pressing your tongue or sipping warm water to end it."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next ice\u2011cream binge, remember the simple trick to dodge the dreaded freeze."
+        }
+      ]
+    }
+  ]
+}

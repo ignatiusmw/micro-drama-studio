@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Did a Tiny Crack Almost Sink a Mega\u2011Cargo Ship?",
+  "concept_taught": "Fatigue cracking in welded hull plates under cyclic loading",
+  "takeaway_skill": "Schedule ultrasonic hull scans after each heavy cargo load",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 side view of a colossal cargo ship cutting through turquoise water at sunrise"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 schematic of ship hull showing a hairline weld crack expanding under stress"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 shot of the vessel\u2019s bow striking a rogue wave, hull flexing dramatically",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Repeated wave impacts caused a minuscule fatigue crack to sprout in a main weld."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Left unchecked, that crack could have propagated, breaching the hull and sinking the ship."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of an ultrasonic probe scanning the weld, a bright echo marking the crack\u2019s tip",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Technicians spotted a bright echo, indicating a half\u2011centimeter fracture growing with each voyage."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "They halted loading, fearing the stress concentration could rip the hull apart under weight."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic 9:16 scene of welders applying a multi\u2011layer reinforcement patch over the compromised area",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A reinforced patch with high\u2011strength alloy restored structural integrity, sealing the crack permanently."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now the ship sails confidently, proof that early detection averts maritime catastrophe."
+        }
+      ]
+    }
+  ]
+}

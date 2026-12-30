@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What secret does the blood\u2011stained glove hold?",
+  "concept_taught": "Forensic clues can rewrite a suspect's story",
+  "takeaway_skill": "Identify trace evidence in unexpected places",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "A determined female detective in a rain\u2011soaked alley, vertical 9:16, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "A single leather glove stained with fresh blood lying on wet cobblestones, vertical 9:16, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Rainy alley at night, neon signs reflected on puddles, blood\u2011stained glove glistens on the ground, vertical 9:16, cinematic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "She spots the glove, crimson seeping through the leather, a clue left in haste."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A faint fingerprint pattern emerges, hinting the wearer isn\u2019t the usual suspect."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up of the glove interior, revealing a hidden micro\u2011chip sewn into the cuff, dramatic lighting, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Inside the cuff, a tiny micro\u2011chip pulses, storing encrypted surveillance footage."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The chip belongs to the city\u2019s mayor, linking power to the crime scene."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Detective confronts the mayor in a dim office, the mayor removes his own glove, revealing a scar, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "He admits the glove was a decoy, his scar tells a darker story."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The twist: the real murderer is his trusted aide, who stole the glove to frame him."
+        }
+      ]
+    }
+  ]
+}

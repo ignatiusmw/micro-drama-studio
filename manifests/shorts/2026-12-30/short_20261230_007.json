@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do You Feel Pins\u2011and\u2011Needles After Your Leg Falls Asleep?",
+  "concept_taught": "Transient nerve compression reduces blood flow, causing a temporary loss of sensation that rebounds with tingling",
+  "takeaway_skill": "Shift position slowly to restore circulation and avoid the uncomfortable tingling",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic side view of a person lifting a leg, foot tingling expression, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close\u2011up of a leg crossed over a chair, skin texture highlighted, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide shot of a living room, person sitting with leg crossed, eyes closing, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When a limb falls asleep, pressure on nerves limits blood flow and signal transmission."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The brain interprets the sudden return of signals as a prickling, pins\u2011and\u2011needles sensation."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro view of a nerve fiber under compression, animated electrical impulse stalling, vertical orientation",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Compressed nerves fire erratically as they regain oxygen, creating that tingling buzz."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Gradual movement restores normal flow, calming the nerve activity and easing discomfort."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated cross\u2011section of a leg showing blood vessels reopening, warm colors spreading, photorealistic style",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The tingling is a sign your circulation is re\u2011establishing, not a sign of damage."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time, shift position slowly to let blood and nerves recover smoothly."
+        }
+      ]
+    }
+  ]
+}

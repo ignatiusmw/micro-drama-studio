@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Secret Vibration Nearly Crashed a Mega\u2011Wind Turbine?",
+  "concept_taught": "Blade\u2011tip vortex induced flutter at critical wind speeds",
+  "takeaway_skill": "Implement blade\u2011tip vibration sensors for early detection",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 massive offshore wind turbine rotating against a stormy sky"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 cutaway illustration of turbine blade showing vortex formation at the tip"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 view of the turbine blades trembling as gusts hit the rotor hub",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "At 25\u202fm/s wind, a hidden vortex formed at the blade tip, sparking flutter."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That oscillation could amplify, leading the blade to peel off in a catastrophic snap."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of a high\u2011speed camera capturing blade tip motion, waveform overlay showing increasing amplitude",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Sensors logged vibration spikes beyond safe thresholds, warning engineers of impending structural fatigue."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A rapid pitch\u2011control adjustment reduced rotor speed, quelling the dangerous resonance."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic 9:16 scene of maintenance crew installing aerodynamic vortex generators on the blade tips",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Vortex generators disrupt tip flow, breaking the feedback loop that caused flutter."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now the turbine spins safely, harnessing wind power without the hidden vibration threat."
+        }
+      ]
+    }
+  ]
+}

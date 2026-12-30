@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Does a Store\u2019s Aroma Make You Spend More?",
+  "concept_taught": "Ambient scent marketing triggers pleasure centers, increasing dwell time and purchase intent",
+  "takeaway_skill": "Identify subtle fragrances and question whether they\u2019re influencing your buying mood",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 shopper inhaling a faint vanilla scent near a bakery section, soft natural light, content expression"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 discreet scent diffuser emitting a gentle mist, sleek design, illuminated indicator"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 bakery aisle bathed in warm light, faint visible vapor indicating scent diffusion, pastries glistening",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you know a subtle bakery aroma can nudge you toward buying treats you didn\u2019t plan?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Scent activates reward pathways, making you linger longer and increase impulse buys."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of a discreet scent diffuser tucked behind a cereal display, soft glow, shoppers passing by",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers use vanilla, cinnamon, or fresh\u2011cut\u2011grass scents to create a pleasant backdrop."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The pleasant aroma lowers defenses, making you more receptive to promotions."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 checkout line with a faint mist visible, customers smiling, bright overhead lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you feel oddly happy in a store, sniff out the hidden fragrance."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Being aware of scent cues lets you separate true desire from sensory persuasion."
+        }
+      ]
+    }
+  ]
+}

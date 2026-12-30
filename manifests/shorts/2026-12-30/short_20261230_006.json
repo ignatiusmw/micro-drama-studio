@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Causes the Sudden Brain Fog After a Long Night of Sleep?",
+  "concept_taught": "Sleep inertia results from incomplete clearance of adenosine and reduced cerebral blood flow upon awakening",
+  "takeaway_skill": "Engage in light movement and hydration to accelerate clearance of brain fog",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic portrait of a groggy adult rubbing eyes, soft morning light, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Morning coffee mug steaming on a bedside table, high detail, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide shot of a bedroom at dawn, alarm clock flashing, person sitting up, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Brain fog after sleep is called sleep inertia, a lingering state of low alertness."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It happens because adenosine, a sleep\u2011promoting chemical, hasn\u2019t fully cleared from the brain."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up of blood vessels in the brain, animated flow slowing, photorealistic texture, vertical orientation",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Reduced cerebral blood flow upon waking slows nutrient delivery, deepening that hazy feeling."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A quick stretch and a glass of water jump\u2011start circulation and clear the fog."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Diagram of adenosine receptors being blocked by caffeine, glowing effect, dark background, photorealistic style",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Caffeine temporarily blocks adenosine, giving you a fast boost out of sleep inertia."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use light activity and hydration first; caffeine is a helpful secondary aid."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can a Faulty Sensor Trigger a Spacecraft\u2019s Fatal Re\u2011entry?",
+  "concept_taught": "Sensor fusion errors causing wrong attitude control commands",
+  "takeaway_skill": "Cross\u2011verify critical telemetry with redundant sensors before burn",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 view of a spacecraft silhouetted against Earth\u2019s night side, thrusters firing"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 diagram of attitude control system highlighting a malfunctioning gyroscope"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 interior of the capsule, displays flashing red as a gyroscope spikes erratically",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "During re\u2011entry, one gyroscope reported a rapid roll that never actually occurred."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The autopilot trusted the bad data, preparing a corrective thrust that could destabilize the vehicle."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of the redundant sensor array, software highlighting conflicting attitude readings",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Cross\u2011check revealed the star tracker saw a steady horizon, contradicting the faulty gyro."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Mission control intervened, commanding the system to ignore the rogue sensor and stay on course."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic 9:16 view of the capsule\u2019s heat shield ablating smoothly as it follows the corrected trajectory",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "With the glitch bypassed, the spacecraft glided through plasma, following a safe re\u2011entry corridor."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The incident taught engineers to always fuse data before trusting a single point of failure."
+        }
+      ]
+    }
+  ]
+}

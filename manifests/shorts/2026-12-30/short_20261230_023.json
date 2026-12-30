@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Secret Color Scheme Makes You Stay Longer in a Store?",
+  "concept_taught": "Warm color palettes (reds, oranges) create a sense of comfort and extended dwell time",
+  "takeaway_skill": "Identify warm hues in store decor to understand dwell\u2011time manipulation",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 shopper seated on a plush orange couch in a retail lounge, natural window light, relaxed pose"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 wall paint swatch featuring gradient of warm reds and oranges, high resolution, no text"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 wide\u2011angle view of a department store interior bathed in soft orange lighting, gentle shadows",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever feel cozy in a store that seems to stretch time, making you linger?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Retail designers use warm colors like reds and oranges to trigger comfort and prolong visits."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of a product display with a red backdrop, subtle spotlight, shoppers reaching out",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Those rich hues stimulate your brain\u2019s reward centers, subtly urging you to explore more."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Even a simple orange accent wall can make you feel the store is more inviting."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 checkout area with warm lighting, soft golden glow on the floor, customers calmly waiting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Spot the warm palette, and you\u2019ll know the store\u2019s purpose: keep you inside longer."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Being aware lets you decide whether to stay or move on with intention."
+        }
+      ]
+    }
+  ]
+}

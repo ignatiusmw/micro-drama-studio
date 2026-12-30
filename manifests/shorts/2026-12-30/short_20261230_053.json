@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Hidden Design Flaw Nearly Sank the Titanic's Watertight Bulkheads?",
+  "concept_taught": "Insufficient height of watertight doors allowing water to spill over between compartments",
+  "takeaway_skill": "Design bulkheads to exceed expected water ingress levels for added safety",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of an early 20th\u2011century ship engineer in a steel\u2011clad bridge, holding blueprints, vertical orientation, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cross\u2011section illustration of Titanic's hull showing bulkhead doors short of deck level, water sloshing over, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cold night Atlantic, Titanic's bow striking an iceberg, water flooding forward compartments, crew scrambling",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The iceberg tore a hole, flooding the first two compartments faster than the crew anticipated."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Because the watertight doors didn\u2019t reach the main deck, water spilled over like a tide."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer in a dimly lit shipyard examining a scale model, highlighting bulkhead heights with a laser pointer",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Designers assumed that partial bulkheads would suffice, underestimating the pressure of a massive breach."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "In reality, the water rose higher than the doors, rendering them ineffective instantly."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern 3D simulation of a ship hull, water levels rising, bulkheads extending full deck height, stopping spread, bright safety overlay",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Current maritime standards require full\u2011height, watertight compartments to contain flooding at any level."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson learned: never compromise on bulkhead height when lives depend on compartmentalization."
+        }
+      ]
+    }
+  ]
+}

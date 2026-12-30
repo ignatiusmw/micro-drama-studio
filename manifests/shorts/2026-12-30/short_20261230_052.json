@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Did a Tiny Rubber Seal Really Cause the Challenger Disaster?",
+  "concept_taught": "Cold\u2011temperature brittleness of O\u2011ring material leading to catastrophic seal failure",
+  "takeaway_skill": "Verify material performance under worst\u2011case temperatures before launch",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic view of a 1986 NASA launch control engineer, tense expression, consoles glowing, vertical frame, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close\u2011up macro of a rubber O\u2011ring on a solid rocket booster joint, showing micro\u2011cracks and compression, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "launch pad at dawn, Challenger on the pad, vapor rising, camera pans to the booster joint where O\u2011rings sit",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "On a cold January morning, a thin rubber O\u2011ring faced temperatures far below its design range."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That brittle seal allowed hot gases to leak, igniting a chain reaction that ended in tragedy."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineers in a conference room reviewing data sheets, frost forming on a metal table, O\u2011ring sample under a microscope",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Tests showed the O\u2011ring lost elasticity, creating gaps that rapidly expanded under pressure."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the solid rocket ignited, those gaps became a conduit for flame to breach the booster."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern high\u2011definition animation of O\u2011ring compression, temperature gradients visualized, highlighting failure point, overlay of safety protocols",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, rigorous cold\u2011temperature testing and redundant sealing designs prevent a repeat of that loss."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key takeaway: never launch when critical components operate outside verified thermal limits."
+        }
+      ]
+    }
+  ]
+}

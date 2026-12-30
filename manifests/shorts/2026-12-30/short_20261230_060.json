@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could a Simple Overload Have Prevented the 2018 Genoa Bridge Collapse?",
+  "concept_taught": "Excessive traffic load exceeding design capacity caused catastrophic cable failure",
+  "takeaway_skill": "Enforce strict load limits and real\u2011time traffic monitoring on aging bridges",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of an Italian bridge inspector on the Genoa Ponte Morandi, clipboard in hand, vertical frame, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cross\u2011section of a cable\u2011stayed bridge showing frayed steel cable, overloaded traffic lanes, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dawn over Genoa, heavy trucks line the Morandi bridge, camera glides along the deck, tension visible in cables",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "On that fateful day, the bridge carried far more weight than its original design allowed."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The overloaded traffic amplified stress on aging cables, pushing them past their breaking point."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer using a laser scanner on a cable bundle, data points flashing red where strain exceeds limits, lab lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Structural scans later showed micro\u2011fractures and corrosion that had weakened the steel strands."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If load sensors had flagged the excess weight, traffic could have been diverted before catastrophe."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern bridge management dashboard with live load metrics, automated alerts, animated reinforcement of cables, sunrise over a secure span",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Current bridges employ smart sensors that instantly warn of overloads and structural fatigue."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key takeaway: continuous monitoring and strict load enforcement can save lives on aging infrastructure."
+        }
+      ]
+    }
+  ]
+}

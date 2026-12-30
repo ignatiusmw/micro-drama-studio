@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can a Simple Yawn Really Contagiously Spread Through a Crowd?",
+  "concept_taught": "Yawning is linked to mirror\u2011neuron activity that synchronizes group alertness",
+  "takeaway_skill": "Observe others' yawns to gauge collective fatigue and adjust engagement",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic close\u2011up of a mid\u2011yawn adult, eyes half\u2011closed, soft natural light, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Group of diverse people in a conference room, some yawning, high detail, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide view of a modern office meeting, several people seated, one person beginning to yawn, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Yawning spreads because our brains mirror others, triggering the same physiological response."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Scientists call this contagious yawning a social glue that aligns group alertness levels."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up of a person\u2019s mouth opening wide, detailed teeth and tongue, slow motion, vertical orientation",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you see a yawn, mirror neurons fire, preparing your body for increased oxygen."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The brain then releases cooling blood to the brain, helping maintain optimal performance."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated graphic of mirror\u2011neuron networks lighting up across multiple heads, stylized yet photorealistic, dark background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This neural syncing explains why yawns ripple through classrooms, flights, and stadiums alike."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Spotting a yawn can signal collective fatigue\u2014adjust the environment to boost focus."
+        }
+      ]
+    }
+  ]
+}

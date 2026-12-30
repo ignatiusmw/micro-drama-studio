@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How a Miscalculated Soil Pressure Crushed the Millau Viaduct\u2019s Pylon?",
+  "concept_taught": "Underestimation of lateral earth pressure leading to pylon base shear failure",
+  "takeaway_skill": "Apply accurate earth\u2011pressure models and factor in dynamic loads for tall pylons",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a French structural engineer atop the Millau Viaduct, wind gusts, vertical frame, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cross\u2011section of a Millau Viaduct pylon base showing soil layers, pressure arrows, and cracked concrete, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "sweeping aerial view of the Millau Viaduct, camera zooms to a massive pylon, clouds swirling, subtle cracks appear",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "During construction, engineers miscalculated the lateral earth pressure exerted on the pylon\u2019s foundation."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The excess pressure caused shear cracks that propagated, threatening the entire super\u2011structure."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer with a tablet reviewing finite\u2011element analysis, visualizing stress vectors on the pylon, lab lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Advanced modeling later showed that wind\u2011induced vibrations amplified the already overstressed soil forces."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When combined, those forces exceeded the concrete\u2019s shear capacity, prompting immediate reinforcement."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern reinforcement plan animation: deep piles, ground anchors, and damping systems, overlay of reduced stress clouds, sunrise over the valley",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, engineers embed deep piles and ground anchors to redistribute soil pressure safely."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: precise soil\u2011pressure calculations are non\u2011negotiable for any towering structure."
+        }
+      ]
+    }
+  ]
+}

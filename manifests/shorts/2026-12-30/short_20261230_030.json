@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Does \u201cFree Shipping\u201d Trick You Into Buying More?",
+  "concept_taught": "Threshold framing where free shipping lowers perceived cost, prompting higher cart values",
+  "takeaway_skill": "Set a personal cart limit before adding items to avoid hidden shipping incentives",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 shopper adding items to an online cart on a laptop, soft indoor lighting, focused expression"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 website banner reading \u201cFree Shipping Over $50\u201d, sleek UI design, high detail"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 e\u2011commerce product page with a bright \u201cFree Shipping Over $50\u201d banner, items scrolling",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why do you suddenly add extra items when a site promises free shipping?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The shipping threshold frames the cost, making higher spend feel cost\u2011neutral."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of a shopping cart total ticking up, free\u2011shipping badge glowing, shopper\u2019s hand hovering over \u201cAdd to Cart\u201d button",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers set the free\u2011shipping line just above average basket size to boost orders."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "You end up buying items you don\u2019t need just to avoid a shipping fee."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 checkout screen showing $0 shipping cost, bright green checkmark, shopper smiling, ambient home lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time, decide your true need before chasing the free\u2011shipping promise."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A personal limit protects you from overspending just to hit a shipping threshold."
+        }
+      ]
+    }
+  ]
+}

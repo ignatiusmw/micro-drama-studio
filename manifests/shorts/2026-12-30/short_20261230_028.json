@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What\u2019s the Psychology Behind \u201cBuy One, Get One Free\u201d?",
+  "concept_taught": "Perceived value boost through loss aversion and the \u201cfree\u201d effect",
+  "takeaway_skill": "Calculate real unit cost before assuming a deal is a win",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 shopper holding two identical items, one with a bright \u201cFREE\u201d tag, bright store lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 BOGO signage with bold colors, clear \u201cBuy One, Get One Free\u201d text, high detail"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 retail display featuring a BOGO sign, products arranged in pairs, vibrant lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a \u201cBuy One, Get One Free\u201d feel like a steal, even when you don\u2019t need two?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The free element triggers loss aversion\u2014your brain fears missing out on extra value."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of price tags showing original price and BOGO total, calculator overlay, shoppers analyzing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers hide the true per\u2011unit cost, making the deal appear more generous."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Do the math: divide the combined price by two to see if it\u2019s truly cheaper."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 checkout area with a BOGO receipt line highlighted, shopper smiling, soft ambient light",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next BOGO, pause\u2014evaluate if the second item adds real value to you."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Being rational about \u201cfree\u201d prevents overspending on unnecessary extras."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Does Your Pupil Dilate Instantly When You Spot Danger?",
+  "concept_taught": "Autonomic nervous system releases norepinephrine, relaxing iris sphincter muscles for rapid dilation",
+  "takeaway_skill": "Recognize pupil changes as an unconscious alert signal",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close\u2011up of a man's eye mid\u2011dilation, sharp contrast, photorealistic portrait"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Annotated illustration of eye showing iris muscles, sympathetic nerves, and neurotransmitter flow, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Urban street, sudden car honk, camera zooms to man's eye widening, 9:16 vertical",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why do your pupils explode outward the instant danger flashes nearby?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your sympathetic nervous system floods the eye with norepinephrine, opening the iris wide."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Detailed cross\u2011section of eye, iris muscles relaxing, light entering, photorealistic, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The dilated pupil lets in more light, sharpening vision for fast reaction."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Evolution wired this response to give you a split\u2011second advantage in survival."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Man's eye returns to normal as threat passes, city background softens, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Notice your pupil\u2019s dance; it\u2019s your body\u2019s hidden early\u2011warning system."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use this awareness to stay calmer when stress spikes, knowing it\u2019s automatic."
+        }
+      ]
+    }
+  ]
+}

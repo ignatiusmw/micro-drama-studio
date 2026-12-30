@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Did Fukushima\u2019s Reactor Design Ignore the Tsunami\u2019s True Power?",
+  "concept_taught": "Underestimation of wave height and inundation zone leading to loss of backup cooling",
+  "takeaway_skill": "Design safety systems beyond historical maximums, incorporating worst\u2011case natural events",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic view of a Japanese nuclear safety engineer in a control room, screens showing wave data, vertical frame, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cross\u2011section of Fukushima Daiichi plant showing seawall, flooded generators, and broken coolant pumps, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "morning before March 11, 2011, calm sea, plant silhouette, sudden massive wave cresting toward the facility",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Designers based the seawall on historic wave heights, not accounting for a possible megatsunami."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the 15\u2011meter wave slammed the plant, critical backup generators were instantly submerged."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer in a flooded control room, water rising, emergency lights flickering, hands reaching for switches",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Loss of power crippled the cooling systems, causing reactor cores to overheat within minutes."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without active cooling, fuel rods melted, leading to the catastrophic releases we witnessed."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "future\u2011proof design visualization: elevated platforms, watertight compartments, redundant offshore power, bright sunrise over a resilient plant",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Modern reactors now incorporate elevated critical equipment and multiple off\u2011site power sources."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key lesson: always design for events beyond the historical record to safeguard lives."
+        }
+      ]
+    }
+  ]
+}

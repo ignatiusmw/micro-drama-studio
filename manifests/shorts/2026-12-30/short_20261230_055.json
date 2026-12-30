@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did the Boston \u2018Big Dig\u2019 Tunnel Flood After Just One Rainstorm?",
+  "concept_taught": "Inadequate waterproofing membrane allowing groundwater infiltration under pressure",
+  "takeaway_skill": "Design redundant drainage and waterproof layers for subterranean infrastructure",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a Boston civil engineer in a dim tunnel control room, monitors glowing, vertical orientation, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cross\u2011section of the Big Dig tunnel showing failed waterproof membrane and water seeping into roadway, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "heavy rain over Boston, water pooling on highway, tunnel entrance flooding, water rushing into underground passage",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A sudden downpour forced rainwater into the tunnel\u2019s lower sections faster than the pumps could handle."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The aging waterproof membrane cracked, letting groundwater surge in and overwhelm drainage systems."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer in a bright orange safety vest inspecting a damaged membrane, flashlight revealing gaps, water dripping",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Inspection showed that the original sealant had deteriorated, losing its ability to repel moisture."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without a secondary barrier, water found the path of least resistance straight into the tunnel."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern 3D model of a tunnel cross\u2011section with dual waterproof layers, active pumps, animated water flow diverted safely",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Current designs employ redundant waterproofing and high\u2011capacity pumps to manage unexpected influxes."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: never rely on a single seal; redundancy protects critical underground arteries."
+        }
+      ]
+    }
+  ]
+}

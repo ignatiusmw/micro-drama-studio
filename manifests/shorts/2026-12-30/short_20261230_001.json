@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Your Brain Freeze When You Eat Ice Cream Too Fast?",
+  "concept_taught": "Rapid cooling of the palate triggers the trigeminal nerve, causing a sudden headache",
+  "takeaway_skill": "Notice the cold shock and pause eating to avoid the painful freeze",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic portrait of a surprised young adult, head slightly tilted, soft studio lighting, vertical 9:16 frame"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro close\u2011up of a dripping ice\u2011cream scoop melting on a tongue, vivid detail, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide shot of a bustling ice\u2011cream shop, colorful decor, focus on a person licking a cone, vertical framing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your brain freezes because cold hits the roof of your mouth, shocking a nerve pathway."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Pause, let the ice melt, and the painful shock will fade within seconds."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Extreme close\u2011up of the tongue touching ice cream, visible frost crystals, slow\u2011motion droplets, vertical view",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The cold activates TRPA1 receptors, sending rapid signals to the brain\u2019s pain centers."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the signal reaches the forehead, you feel a sharp, brief headache called brain freeze."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated diagram of the trigeminal nerve pathways lighting up across a dark head silhouette, photorealistic style",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The trigeminal nerve links the palate to the forehead, explaining the ice\u2011cream headache."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding this reflex helps you control eating speed and avoid the uncomfortable freeze."
+        }
+      ]
+    }
+  ]
+}

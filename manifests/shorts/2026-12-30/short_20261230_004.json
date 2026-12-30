@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Triggers Goosebumps When You Hear a Powerful Song?",
+  "concept_taught": "Emotional arousal activates the sympathetic nervous system, causing tiny muscles at hair follicles to contract",
+  "takeaway_skill": "Notice goosebumps as a cue of deep emotional engagement with music",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic close\u2011up of a young adult\u2019s neck and arms, skin rippling with goosebumps, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Vintage vinyl record player with needle dropping, warm lighting, detailed texture, vertical orientation"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide shot of a dimly lit living room, person sitting on couch, record player spinning, vertical frame",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Goosebumps appear when the brain releases adrenaline during intense emotional moments."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That surge triggers tiny muscles at each hair follicle to contract, lifting the hairs."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Extreme close\u2011up of skin on forearm, individual goosebumps rising, macro focus, vertical orientation",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The sympathetic nervous system controls this response, the same system that prepares us for fight or flight."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Music that resonates triggers the same primal circuitry, making your skin literally react."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated visualization of the limbic system lighting up, linking to sympathetic nerves, photorealistic style, dark background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Seeing goosebumps means you\u2019re deeply connected to the emotional core of the song."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use this feeling to gauge which tracks truly move you on a subconscious level."
+        }
+      ]
+    }
+  ]
+}

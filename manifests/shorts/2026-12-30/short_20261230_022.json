@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can a Store\u2019s Music Really Make You Buy More?",
+  "concept_taught": "Ambient music tempo influences shopper pacing and impulse purchases",
+  "takeaway_skill": "Observe store soundtrack tempo to gauge how it\u2019s nudging your buying speed",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 shopper strolling through a boutique with headphones on, soft natural light, slight motion blur"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 vintage speaker playing soft jazz, glowing LED display showing BPM, high detail"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 upscale clothing store interior, subtle background music notes visualized as floating particles, warm tones",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you know the tempo of a store\u2019s music can silently steer how fast you shop?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Faster beats speed up foot traffic, while slow melodies encourage lingering and more impulse buys."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of a speaker cone vibrating, BPM counter overlay, soft lighting, shopper glancing at shelves",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers pick 60\u201180 BPM for relaxed browsing, then crank up to 120 BPM during sales."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the beat picks up, you\u2019re more likely to grab items without thinking."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 checkout line with a digital display showing music tempo, customers smiling, bright fluorescent lights",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next visit, notice the rhythm\u2014if it feels upbeat, you might be primed to spend."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Adjust your pace, stay mindful, and resist the hidden soundtrack\u2019s buying push."
+        }
+      ]
+    }
+  ]
+}

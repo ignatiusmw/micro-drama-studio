@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could the Tacoma Narrows Bridge Have Survived If Engineers Heard the Whistle?",
+  "concept_taught": "Aerodynamic flutter causing catastrophic oscillations in slender suspension bridges",
+  "takeaway_skill": "Always conduct wind\u2011tunnel testing to detect resonance before construction",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a 1940s civil engineer in a wind tunnel laboratory, vertical orientation, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed cross\u2011section view of the Tacoma Narrows suspension bridge deck and cables trembling in gusty wind, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "stormy evening over the Tacoma Narrows, dark clouds swirling, the bridge deck visibly shaking, camera sweeps low across the trembling cables",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In 1940, a slender bridge became the world\u2019s most dramatic lesson in wind\u2011induced failure."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers missed a simple flutter warning, letting the structure dance itself to destruction."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of suspension cables vibrating, motion blur accentuates rapid oscillation, engineers in control room monitor gauges and waveforms",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The deck began to twist, feeding energy back into the cables with every gust."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That feedback loop, called aerodynamic flutter, turned harmless wind into a lethal hammer."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern computer simulation of the bridge, fluid\u2011dynamic overlay visualizing vortex shedding and stress hotspots, color\u2011coded warnings flashing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, CFD models predict flutter before steel ever leaves the factory, saving countless lives."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The lesson? Test for resonance, never trust intuition alone in high\u2011speed airflow."
+        }
+      ]
+    }
+  ]
+}

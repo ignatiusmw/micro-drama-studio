@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Stores Hide the Most Expensive Items?",
+  "concept_taught": "Shelf\u2011height placement: premium goods at eye level vs. lower shelves to downplay cost",
+  "takeaway_skill": "Scan vertical shelf zones to spot high\u2011margin products you might miss",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 shopper looking up at a top\u2011shelf display of luxury chocolates, bright store ambience"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 luxury chocolate box placed at mid\u2011eye level on a sleek shelf, high contrast"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 supermarket aisle with eye\u2011level shelves highlighted, premium items subtly placed higher, soft lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why the most expensive brands sit just out of your immediate sight?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Retailers position high\u2011margin goods at eye level to attract attention, then hide them lower to reduce impulse."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of a hand reaching for a mid\u2011shelf product while a premium item sits above, blurred background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The eye\u2011level zone is prime real estate; lower shelves feel less urgent."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Marketers hide costly items lower to make you think they\u2019re less important."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 checkout lane with a bright sign pointing to \u201cPremium Selections\u201d on a higher shelf, shoppers glancing up",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next visit, scan the vertical layout\u2014high\u2011priced goods often sit out of view."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Knowing the placement trick helps you compare prices before you commit."
+        }
+      ]
+    }
+  ]
+}

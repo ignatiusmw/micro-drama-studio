@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Do \u201cAnchor Prices\u201d Steal Your Wallet Every Time?",
+  "concept_taught": "Reference pricing where a high\u2011priced item makes the next cheaper one seem like a bargain",
+  "takeaway_skill": "Spot the high\u2011priced anchor and compare actual value before buying the \u201cdeal\u201d",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 shopper comparing a premium smartwatch next to a mid\u2011range model, bright lighting, thoughtful expression"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 price tags showing $999 beside $299, stark contrast, high resolution"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 electronics aisle with a sleek high\u2011end TV displayed alongside a modest model, spotlight on the expensive one",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a $2,000 TV make the $800 model feel like a massive discount?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That\u2019s anchoring\u2014retailers set a high reference price to shift perception of value."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close\u2011up of two price tags side by side, one bold red $2,000, the other green $799, shoppers\u2019 eyes drawn to the red",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The brain uses the first number as a benchmark, making the lower price look irresistible."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Even if the cheaper item isn\u2019t a great deal, it feels like a win."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 checkout counter with a receipt showing the discounted item, bright lighting, shopper reviewing purchase thoughtfully",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you see a steep discount, check the original anchor price first."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding anchoring helps you decide if the deal truly saves money."
+        }
+      ]
+    }
+  ]
+}
