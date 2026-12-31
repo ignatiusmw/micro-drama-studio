@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why did the pianist's sheet music have needle holes in every C-sharp?",
+  "concept_taught": "Invisible Braille-style pinprick steganography used for silent message passing.",
+  "takeaway_skill": "Run fingers across paper margins to detect tactile code punctured by fine needles.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of a focused male concert pianist examining old paper sheets under a desk lamp, moody dramatic shadows."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close-up of vintage sheet music paper with tiny pinpricks forming geometric constellations around musical notes."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of vintage sheet music resting on a grand piano music stand, warm lamplight highlighting tiny puncture marks on the paper.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Every sheet of classical music in his folio was punctured with tiny holes."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Always positioned precisely over the C-sharp notes on the treble clef."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical mid-shot of the pianist running his thumb across the back of the paper, tracing raised bumps forming a coded tactical message.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The pinpricks weren't random errors from an aggressive performance."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "They spelled out coordinates for dead drops across the concert hall."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical dramatic close-up of the orchestra conductor closing his leather briefcase backstage, shadows concealing half his expression.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The musician wasn't playing melodies to entertain the wealthy elite."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "He was broadcasting espionage updates to foreign agents in the balcony."
+        }
+      ]
+    }
+  ]
+}

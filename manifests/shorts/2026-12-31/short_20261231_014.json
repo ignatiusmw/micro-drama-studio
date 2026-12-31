@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Did a Tiny Ice Crystal Cause the Worst Nuclear Near-Miss?",
+  "concept_taught": "Cryogenic phase separation and liquid oxygen thermal contraction.",
+  "takeaway_skill": "Design purge valves to prevent moisture accumulation in ultra-cold systems.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "A focused aerospace technician inspecting a frosty rocket fuel line with a flashlight, cold blue tones, photorealistic 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "A cutaway of a cryogenic fuel valve clogged with microscopic ice crystals, technical studio lighting, photorealistic 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "A massive rocket sitting on a launch pad under heavy frost and morning fog, high-tension cinematic framing, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single microscopic drop of water nearly destroyed an entire multi-billion-dollar rocket program."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Fuel lines chilled to minus three hundred degrees created an unexpected invisible trap."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up macro shot of liquid oxygen rushing through a titanium valve while frost crystals rapidly form, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ambient moisture inside the assembly froze instantly into hard rock-like ice crystals."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This blockage prevented emergency valves from closing when pressure spiked dangerously high."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "A high-speed diagnostic control panel flashing red warning lights in a dimly lit launch bunker, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Engineers scrambled to purge the lines with dry helium gas seconds before ignition."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now, strict thermal purging is mandatory on every cryogenic fuel system built."
+        }
+      ]
+    }
+  ]
+}

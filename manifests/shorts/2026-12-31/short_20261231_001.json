@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Your Brain Freeze When You Eat Ice Cream Too Fast?",
+  "concept_taught": "Rapid cooling of the palate makes blood vessels constrict, triggering a sudden headache.",
+  "takeaway_skill": "Pause between bites to let mouth temperature stabilize.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close-up portrait of a surprised young adult tasting ice cream, vertical 9:16, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro shot of a melting ice cream cone with visible cold vapor, vertical 9:16, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Young adult holding a bright ice cream cone, eyes widening, kitchen backdrop, cinematic lighting, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever felt a sharp headache after a quick lick of ice cream?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That\u2019s your brain freezing in action, caused by sudden palate cooling."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Extreme close-up of ice cream touching tongue, frost forming, blood vessels visualized as glowing lines, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Cold hits the roof of your mouth, forcing arteries to contract sharply."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The brain interprets this rapid change as pain, creating that freeze sensation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person smiling, taking slower bites, warm steam rising, relaxed expression, vertical 9:16, soft lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Simple hack: pause between bites, let your mouth warm up naturally."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Enjoy your treat without the brain freeze and keep the fun going."
+        }
+      ]
+    }
+  ]
+}

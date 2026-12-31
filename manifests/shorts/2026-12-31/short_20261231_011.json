@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did This Million-Ton Bridge Snap in Half During a Gentle Breeze?",
+  "concept_taught": "Aeroelastic flutter and resonance phenomena in suspension bridges.",
+  "takeaway_skill": "Always account for aerodynamic stability, not just static weight limits.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "A close-up cinematic portrait of a distressed 1940s bridge engineer looking up in horror, dramatic lighting, photorealistic 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "A hyper-detailed miniature model of a suspension bridge twisting violently under wind forces, studio lighting, photorealistic 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic shot of a massive suspension bridge deck twisting like a ribbon in a violent gale, black and white archival tone, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In November nineteen forty, a gentle forty mile per hour wind completely destroyed a billion-dollar bridge."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers had built it strong, but they completely forgot one invisible force of nature."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro slow-motion visualization of air vortices slamming rhythmically against a solid steel I-beam, glowing blue aerodynamics lines, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The solid steel deck acted like an airplane wing, generating alternating upward and downward lift."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Each gust fed energy into the structure faster than the metal could possibly dissipate it."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic slow-motion shot of massive steel suspension cables snapping and sending concrete crashing into the river below, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This catastrophic resonance created a self-feeding loop known to science as aeroelastic flutter."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Today, every modern bridge design uses open trusses so wind passes right through safely."
+        }
+      ]
+    }
+  ]
+}

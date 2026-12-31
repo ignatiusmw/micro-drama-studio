@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do We Yawn When Others Do \u2013 Is It a Social Virus?",
+  "concept_taught": "Mirror\u2011neuron activation in the brain syncs yawning behavior, reinforcing group vigilance.",
+  "takeaway_skill": "Observe a yawn to gauge group alertness levels.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Group of friends in a coffee shop, one person yawning, vertical 9:16, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Illustration of brain mirror neuron network lighting up, vertical 9:16, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Friend in a cozy caf\u00e9 yawns wide, nearby friends glance, warm lighting, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Caught a yawn from someone nearby and felt it spread like a silent contagion?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain\u2019s mirror neurons are primed to copy that sleepy signal."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "3\u2011D brain model highlighting mirror\u2011neuron clusters lighting up during yawning, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When one person yawns, mirror neurons fire in observers, priming a shared response."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This ancient mechanism helped early groups stay synchronized and alert."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Friends laughing, eyes bright, no yawns, high energy atmosphere, vertical 9:16, natural light",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you yawn, notice the room\u2019s energy\u2014it mirrors collective alertness."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use this cue to gauge if a group needs a break or a boost of focus."
+        }
+      ]
+    }
+  ]
+}

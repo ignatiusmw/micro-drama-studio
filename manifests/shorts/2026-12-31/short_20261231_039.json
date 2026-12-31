@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why was the vintage typewriter missing the letter 'W'?",
+  "concept_taught": "Typebar alignment misalignment mapping used to identify document origin.",
+  "takeaway_skill": "Compare character baseline alignment anomalies to pinpoint specific typewriters.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of an antique store owner with suspicious expression, warm vintage lamp lighting, moody atmosphere."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 extreme close-up of a vintage typewriter keyboard with a missing key stem exposing dusty internal linkages."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of an old black mechanical typewriter on a wooden desk, the key for the letter 'W' snapped clean off its metal arm.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The confession letter was written on a vintage mechanical typewriter."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Yet every single 'W' in the document was hand-drawn with ink."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical mid-shot of the investigator comparing the typebar hammers under a magnifying glass, revealing bent metal teeth on adjacent keys.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The missing typebar was intentionally ripped out to prevent forensic matches."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "But the strike imprint on the ribbon spool still bore its unique angle."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical dramatic close-up of the store owner closing a cash register drawer sharply, neon sign casting long red shadows across his face.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The author of the letter wasn't the fugitive hiding in the city."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It was the antique dealer trying to pin a cold murder on a dead man."
+        }
+      ]
+    }
+  ]
+}

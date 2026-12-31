@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why did the antique compass point south inside a locked study?",
+  "concept_taught": "Local magnetic anomalies caused by concealed iron rebar structural alterations.",
+  "takeaway_skill": "Test directional compasses across room corners to detect hidden wall cavities.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of a gritty male architectural historian holding a brass instrument, dramatic lighting, dark study background."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close-up of a brass compass needle spinning frantically away from true north on a dark mahogany desk."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of a brass pocket compass spinning wildly inside a dark wood-paneled library, evening shadows stretching across books.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Every magnetic instrument inside the study pointed violently toward the back wall."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Even though true north was located in the exact opposite direction."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical mid-shot of the historian scanning the bookshelf with a handheld metal detector, green indicator lights flashing rapidly.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A heavy electromagnetic field was warping the compass needle's balance."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Concealed iron plating lined the back of the mahogany bookshelf."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical dramatic close-up of a hidden wall safe opening to reveal empty velvet slots, cool blue light washing over the historian's face.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The vault wasn't installed when the mansion was originally built."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The butler built it last week to hide the stolen estate deeds."
+        }
+      ]
+    }
+  ]
+}

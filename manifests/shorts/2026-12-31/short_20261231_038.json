@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How did a drop of printer ink expose a forged ransom note?",
+  "concept_taught": "Microscopic nozzle deviation streaks unique to individual inkjet printheads.",
+  "takeaway_skill": "Examine text margins under magnification to match printer head defects to documents.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of a meticulous document examiner with glasses reflecting glowing monitor data, dark forensics lab."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close-up of printed text characters showing jagged microscopic ink spatter unique to a damaged printhead nozzle."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of a typed ransom note resting on a stainless steel exam table, stark white light casting sharp shadows.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The ransom letter was printed from a public library computer terminal."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Leaving no fingerprints or DNA for investigators to track down."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical medium close-up of the examiner looking at a computer screen showing high-resolution nozzle alignment tests and jagged ink streaks.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Every inkjet printer leaves a unique microscopic defect on the paper."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A clogged cyan nozzle left a signature streak on every single letter 'e'."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical dramatic shot of the victim's business partner sitting calmly in a leather armchair, a private printer glowing on his desk.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The note wasn't typed by a kidnapper holding her for ransom."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Her partner printed it from his office to seize control of the company."
+        }
+      ]
+    }
+  ]
+}

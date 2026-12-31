@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How did a drop of honey on a windowsill break an airtight alibi?",
+  "concept_taught": "Inertial pollen distribution and insect flight path vector tracking.",
+  "takeaway_skill": "Check sticky residue on outdoor sills to trace micro-pollen transfer from distant flora.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of a sharp female wildlife forensic scientist examining a glass slide, intense focus, laboratory setting."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of a golden honey drop on a white windowsill, trapping iridescent insect wings and yellow pollen grains."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of a golden drop of honey on a rustic wooden windowsill, afternoon sunlight catching trapped pollen grains inside the amber liquid.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The suspect claimed he never left his mountain cabin all weekend."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Until a single drop of sticky honey on his windowsill told a different story."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical medium close-up of the scientist looking at a microscope display showing rare alpine orchid pollen grains suspended in the sample.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The pollen trapped in the honey only grows in a remote valley fifty miles away."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Bees couldn't have carried it across the jagged mountain ridge."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical dramatic shot of the local beekeeper leaning against his truck in the rain, staring blankly toward the dark forest edge.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "He didn't use the honey to bake bread in his mountain cabin."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "He smeared it on the victim's window to mask the scent of forced entry."
+        }
+      ]
+    }
+  ]
+}

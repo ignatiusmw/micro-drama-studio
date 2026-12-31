@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did This Concrete Dam Start Crumbling from the Inside Out?",
+  "concept_taught": "Internal alkali-silica reaction (concrete cancer) and moisture expansion.",
+  "takeaway_skill": "Test aggregate mineral composition to avoid internal chemical degradation.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "A geologist holding a cracked core sample of grey concrete under bright field lighting, photorealistic 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Microscopic view of reactive silica minerals expanding inside hardened cement paste, vivid colors, photorealistic 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "A massive concrete dam holding back a vast turquoise reservoir, sun glinting off wet walls, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A sprawling hydro-electric dam began tearing itself apart from the inside out."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "No external forces caused the damage; the concrete was committing slow suicide."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro animation of alkaline fluid reacting with aggregate stone inside concrete to form expanding white gel, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The local aggregate rock contained reactive silica that reacted with alkaline cement."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When exposed to moisture, this chemical reaction formed an expanding gel that cracked stone."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of deep spiderweb fractures across a massive grey concrete retaining wall, cinematic lighting, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Known as concrete cancer, this internal swelling generated millions of pounds of pressure."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern builders now use fly ash additives to prevent this destructive chemical reaction."
+        }
+      ]
+    }
+  ]
+}

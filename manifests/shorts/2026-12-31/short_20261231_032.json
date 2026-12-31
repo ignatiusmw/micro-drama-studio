@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How did a drop of vintage red wine crack an unbreakable alibi?",
+  "concept_taught": "The crystallization patterns of aged tannins when exposed to rapid temperature drops.",
+  "takeaway_skill": "Identify liquid residue aging signatures to disprove chronological timelines.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of a sharp male wine sommelier turned amateur investigator, intense expression, moody atmospheric bar background."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close-up of a shattered crystal wine glass stem on dark hardwood, with a drying ruby-red droplet catching sharp light."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of a shattered crystal wine glass on a polished mahogany table, a single dark red stain forming a precise crystal lattice.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The suspect swore he hadn't touched the vintage Bordeaux all evening."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Yet a single droplet on the floor shattered his entire timeline."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical medium close-up of the investigator shining an ultraviolet flashlight over the wooden floorboards, revealing hidden splash patterns.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Aged tannins crystallize in distinct patterns only under extreme cold."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This wine was poured three hours before the supposed arrival time."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic wide shot of a security guard staring blankly into a rain-slicked parking lot through heavy glass doors, cinematic realism.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The guard wasn't an innocent witness caught in the wrong room."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "He staged the break-in to cover his own embezzlement of the cellar."
+        }
+      ]
+    }
+  ]
+}

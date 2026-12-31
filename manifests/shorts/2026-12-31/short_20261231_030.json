@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do shopping carts double in physical size every single decade?",
+  "concept_taught": "The Shopping Cart Expansion Effect: Scaling basket capacity to inflate order volume.",
+  "takeaway_skill": "Notice how large carts trick your brain into buying unnecessary bulk items.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical shot of an oversized empty shopping cart parked in a wide supermarket aisle, dramatic lighting, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up macro shot of a shiny chrome shopping cart wire mesh basket grid, clean studio lighting, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Slow push-in on a massive modern shopping cart gleaming under bright warehouse lights, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you noticed how massive shopping carts have become over the last few decades?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Invented in nineteen thirty-seven, carts have steadily doubled in physical volume to manipulate your spending."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Medium shot of a shopper looking down into a half-empty oversized cart with a puzzled look, retail aisle background, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When your cart looks half empty, your brain sends an urgent subconscious signal to buy more."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Studies show that doubling cart size increases total customer expenditure by up to forty percent."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a shopper grabbing a small handbasket instead of a large cart, warm store lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Retailers scale the container to match your expanding wallet ambitions."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Grab a handheld basket for quick trips and watch your spontaneous spending vanish instantly."
+        }
+      ]
+    }
+  ]
+}

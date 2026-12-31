@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why was her wedding ring found inside a dead man's safety deposit box?",
+  "concept_taught": "The forensic significance of micro-scratches on precious metals matching specific tool faults.",
+  "takeaway_skill": "Examine metal jewelry for unique wear patterns that link objects across crime scenes.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of a focused female forensic investigator with dirt on her cheek, under harsh fluorescent lighting, cinematic depth, photorealistic, 8k resolution."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close-up of a silver wedding ring resting on a metal tray, showing deep microscopic scratches under a blue magnifying light, high detail."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic vertical macro shot of a worn silver wedding ring resting inside an open steel safety deposit box, harsh overhead lighting casting long shadows.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "She never knew her missing husband owned a secret bank vault downtown."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Until police recovered her stolen wedding ring from inside the empty box."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical mid-shot of the detective examining the ring under a jeweler's loupe in a dimly lit precinct, tension in her posture, dramatic lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The metal showed unique filing marks matching a specific locksmith tool."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A tool registered exclusively to the precinct's chief of internal affairs."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical dramatic close-up of the chief's empty desk in a dark office, a single badge reflecting red emergency lights from outside the window.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "He didn't steal the ring to frame her for a petty crime."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "He wore it to mimic the husband's signature during the fake execution."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Causes the Tingle When You Touch Something Cold \u2013 Nerve Shock?",
+  "concept_taught": "Cold receptors fire rapidly, sending a burst of action potentials through A\u2011delta fibers to the brain.",
+  "takeaway_skill": "Test temperature sensitivity by lightly touching a chilled surface and noting the instant tingle.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close-up of a hand brushing a frosted glass surface, vertical 9:16, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Diagram of skin layers highlighting cold receptors and A\u2011delta fibers, vertical 9:16, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Hand lightly touching a frosted window pane, subtle shiver, soft indoor lighting, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a brief touch of cold send a sharp, electric tingle up your arm?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your skin\u2019s cold receptors fire a rapid signal straight to the brain."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Microscopic view of A\u2011delta nerve fibers lighting up as cold receptors activate, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Cold receptors trigger A\u2011delta fibers, sending high\u2011speed action potentials."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The brain interprets this burst as a quick, prickling sensation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person smiling after the test, hand relaxed, warm light, vertical 9:16, gentle focus",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Try it yourself\u2014lightly touch a cold surface and feel the instant nerve flash."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Understanding this helps you gauge your own temperature sensitivity."
+        }
+      ]
+    }
+  ]
+}

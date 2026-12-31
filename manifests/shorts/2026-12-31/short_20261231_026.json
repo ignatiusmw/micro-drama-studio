@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do supermarkets play slow classical music during peak rush hours?",
+  "concept_taught": "Tempo Congruence and Audio pacing influencing consumer dwell time and spending.",
+  "takeaway_skill": "Notice how background music tempo alters your walking speed and cart volume.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical portrait of a relaxed shopper listening to music with earbuds while browsing wine bottles, warm lighting, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up macro shot of vintage vinyl record grooves spinning under a warm desk lamp, hyper-detailed, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Slow motion shot of a crowded grocery checkout line moving at a sluggish pace, warm overhead lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever notice how calm and relaxed you feel walking down the aisles when the store is packed?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That is because superintendents are deliberately piping in slow classical or ambient music."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Medium shot of a shopper moving slowly past a wine display, rhythmic camera movement, warm interior lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Studies prove that slow tempo music forces shoppers to move at a more leisurely pace."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When you linger longer in the store, your cart fills up with thirty percent more items."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a digital grocery receipt printing out long items list, high contrast studio lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Audio pacing is a subtle behavioral lever turning your shopping trip into an extended browse."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Put on your own fast-paced playlist if you want to escape the store on time."
+        }
+      ]
+    }
+  ]
+}

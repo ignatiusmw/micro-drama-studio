@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Did a Simple Design Flaw Melt a Nuclear Reactor Core?",
+  "concept_taught": "Positive void coefficient and reactor instability during low power.",
+  "takeaway_skill": "Design automated shutdown systems that override manual operator inputs.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "A nuclear plant operator frantically adjusting control rod levers in a glowing green control room, photorealistic 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "A 3D cross-section schematic of nuclear fuel assemblies generating steam bubbles, glowing blue light, photorealistic 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "A massive industrial concrete containment building looming under a dramatic twilight sky, cinematic, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "During a routine safety test, a nuclear reactor surged out of control in seconds."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Operators tried to shut it down, but their action made the reaction infinitely worse."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro animation of water turning to steam bubbles inside a nuclear core, decreasing neutron absorption, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Water inside the reactor acted as both a coolant and a neutron moderator."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When boiling water formed steam voids, fewer neutrons were absorbed, causing power to spike."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic glowing core mockup with graphite control rods descending into fiery chambers, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This dangerous positive void coefficient turned the safety shutdown into a trigger."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It proved that physics will always override human intentions in complex systems."
+        }
+      ]
+    }
+  ]
+}

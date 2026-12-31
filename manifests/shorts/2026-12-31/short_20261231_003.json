@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can Hiccups Reveal How Your Diaphragm Talks to Your Brain?",
+  "concept_taught": "Sudden diaphragm spasm triggers the vagus nerve, sending rapid signals that cause hiccup sounds.",
+  "takeaway_skill": "Control breathing depth to reduce hiccups quickly.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close-up of a young adult clutching their throat, surprised expression, vertical 9:16, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Diagram of diaphragm and vagus nerve pathway, vertical 9:16, photorealistic illustration"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Adult sipping soda, sudden hiccup, hand to chest, kitchen counter, vertical 9:16, bright lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wondered why a tiny hiccup feels like your diaphragm is shouting?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s a rapid spasm that sends a shockwave straight to your brain."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated cross\u2011section of chest showing diaphragm twitch, vagus nerve firing, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the diaphragm contracts suddenly, the vagus nerve fires an instant signal."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That signal forces the vocal cords to close, creating the classic hiccup sound."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person calmly breathing in slowly, hand over diaphragm, serene expression, vertical 9:16, soft focus",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "To stop hiccups, take a deep, slow breath and hold it for a few seconds."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This resets the diaphragm\u2011vagus loop and often silences the hiccups."
+        }
+      ]
+    }
+  ]
+}

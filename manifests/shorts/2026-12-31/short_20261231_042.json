@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Causes Sudden Brain Freeze During Cold Treats?",
+  "concept_taught": "Sphenopalatine ganglion neuralgia occurs when rapid palate cooling causes sudden anterior cerebral artery constriction followed by over-dilation.",
+  "takeaway_skill": "Press your warm thumb against the roof of your mouth to rapidly neutralize a sudden brain freeze.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical portrait of a person wincing in sudden pain while holding an ice cream cone, dramatic shadows, photorealistic details"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro photorealistic 9:16 vertical medical cross-section showing blood vessels rapidly expanding near the roof of the mouth, glowing red and blue"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up shot of someone taking a huge bite of ice cream, eyes widening in sudden sharp forehead pain, dramatic cinematic lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "That blinding stab of pain from eating ice cream too fast has a very violent biological cause."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is not actually your brain freezing. It is your blood vessels panicking in real time."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 3D medical animation inside the skull, showing rapid constriction and sudden pulsing dilation of cranial blood vessels, dark background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When freezing food touches the roof of your mouth, nearby arteries spasm and instantly slam shut."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "They then overcompensate by pumping a massive surge of warm blood upward, creating intense pressure."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a person pressing their warm thumb flat against the roof of their mouth, relieved expression, soft cinematic light",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your pain receptors mistake this sudden vascular rush for a catastrophic injury to your head."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time, press your warm thumb against your palate to instantly reverse the vessel spasm."
+        }
+      ]
+    }
+  ]
+}

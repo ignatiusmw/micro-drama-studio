@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Almost Cracked the International Space Station? The Micrometeoroid Impact",
+  "concept_taught": "Hypervelocity impact dynamics and multi\u2011layer shielding",
+  "takeaway_skill": "Inspect external panels for micro\u2011pits after each orbital pass",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 portrait of an astronaut in a white EVA suit, floating beside the ISS, Earth below"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 cross\u2011section of ISS Whipple shield showing impact crater and layered protection"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 view of the ISS against a starry backdrop, a streak of light hits a solar panel, tiny crater forms",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A micrometeoroid traveling at 20 km/s punched a micro\u2011crater in the station\u2019s outer skin."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If the impact had breached the pressure barrier, the crew would face rapid decompression."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 close\u2011up of the Whipple shield layers, high\u2011speed particles shattering, protective debris cloud absorbing energy",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The multi\u2011layer Whipple shield disperses kinetic energy, preventing penetration of the inner wall."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Post\u2011impact imaging reveals micro\u2011pits, prompting scheduled panel replacement."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 astronaut in EVA suit repairing a solar panel, Earth illuminated below, sunrise cresting the horizon",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Astronauts replace damaged panels, restoring power and reinforcing the shield with new composites."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That swift repair keeps the station safe and operational for years to come."
+        }
+      ]
+    }
+  ]
+}

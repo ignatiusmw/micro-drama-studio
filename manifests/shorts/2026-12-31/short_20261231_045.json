@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do You Suddenly Jerk Awake As You Fall Asleep?",
+  "concept_taught": "A hypnic jerk occurs when the sleeping brain misinterprets rapid muscle relaxation as falling, triggering a reflexive motor reset.",
+  "takeaway_skill": "Recognize that feeling like you are tumbling off a cliff is just your motor cortex testing your reflexes.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical portrait of a person jolting awake in bed with a startled expression, dark bedroom setting, dramatic moonlight"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro photorealistic 9:16 vertical render of motor neurons in the spinal cord firing a sudden electrical burst of energy, dark background"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up shot of someone lying in bed, suddenly twitching and jolting upright with wide eyes, cinematic moonlight shadows",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you ever been drifting off to sleep when suddenly your entire body violently jolts awake?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It feels exactly like you just tripped off a cliff or fell down a massive flight of stairs."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Fascinating 3D medical animation showing the transition from slow brain wave activity to a sudden explosive burst of motor signals, dark moody aesthetic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "As your muscles rapidly relax into sleep, your heart rate and breathing drop to resting levels."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your primitive brainstem panics, misinterpreting your sudden limpness as a sign that you are falling."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Calm cinematic close-up of a person resting their head back down on a soft pillow, breathing slowly, warm ambient glow",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "It fires an emergency electrical impulse through your spine to catch you before impact."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your own nervous system is literally tripping you out to save your life while you snooze."
+        }
+      ]
+    }
+  ]
+}

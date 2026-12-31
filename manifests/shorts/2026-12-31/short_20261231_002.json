@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Triggers Those Sudden Goosebumps When You Hear a Shiver?",
+  "concept_taught": "Arousal of the sympathetic nervous system releases adrenaline, contracting tiny muscles at hair follicles.",
+  "takeaway_skill": "Notice your skin\u2019s reaction to music to gauge emotional intensity.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Portrait of a teen listening to headphones, hair standing on end, vertical 9:16, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a skin patch showing raised hairs, vertical 9:16, photorealistic diagram"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Teen with headphones, eyes closed, hair subtly lifted, dark room with soft glow, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a haunting chord send tiny hairs standing up on your skin?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That\u2019s your body\u2019s ancient alarm system kicking into high alert."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Microscopic view of arrector pili muscles contracting, adrenaline particles illustrated, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your sympathetic nervous system releases adrenaline, pulling tiny muscles at each follicle."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The hairs rise, creating the classic goosebump pattern we all recognize."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Teen smiling, music fades, skin smooth again, warm lighting, vertical 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you feel that chill, note the song\u2014it\u2019s a direct emotional gauge."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use goosebumps as a shortcut to measure how deeply music moves you."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do menu prices in fancy restaurants never include dollar signs?",
+  "concept_taught": "Menu Psychology and Pain of Paying reduction through currency symbol omission.",
+  "takeaway_skill": "Spot how removing currency signs numbs your psychological pain of spending money.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical portrait of a patron reading a sleek leather-bound menu in a dim, upscale restaurant, warm candlelight, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up macro shot of minimalist typography on a textured paper menu showing clean numbers without dollar signs, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Slow push-in on an elegant restaurant menu resting on a white tablecloth, warm romantic candlelight, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Take a close look at the menu next time you dine at an upscale restaurant."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Notice how every single dollar sign has completely vanished from the pricing numbers."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Medium shot of a diner pointing excitedly at a menu selection while smiling across a table, warm ambient glow, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Restaurants drop dollar signs because currency symbols trigger an immediate pain-of-paying response."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without that symbol reminding you of hard cash, numbers look like abstract points rather than costs."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a gourmet steak being served on a hot ceramic plate, steam rising, elegant dark background, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Culinary psychology turns dining out into an immersive sensory experience."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Always multiply your order by your local currency before falling for the minimalist trick."
+        }
+      ]
+    }
+  ]
+}

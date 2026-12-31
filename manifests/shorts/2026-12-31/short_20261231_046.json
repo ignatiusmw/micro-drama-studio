@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Your Stomach Suddenly Drop on a Roller Coaster?",
+  "concept_taught": "Visceral shifting occurs when sudden g-force changes cause abdominal organs to pull against supportive peritoneal ligaments.",
+  "takeaway_skill": "Notice how gravity shifts your internal organ weight during sudden drops or elevator rides.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical portrait of a person screaming with joy on a fast ride, wind blowing hair, high-speed motion blur background"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro photorealistic 9:16 medical cutaway showing internal stomach and liver shifting slightly inside the abdominal cavity, glowing bioluminescent textures"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a person on a fast-moving ride, eyes wide with adrenaline, dynamic wind effects, cinematic lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "That terrifying sensation of your stomach dropping into your boots on a coaster has a physical cause."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is not actually your stomach floating around inside your torso like a loose balloon."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Fascinating 3D anatomical render showing internal organs suspended by elastic ligaments inside the abdomen, dark medical background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your abdominal organs are securely tethered in place by tough connective tissue called ligaments."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When you plummet downward, your skeletal frame drops faster than your heavy internal organs."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up shot of someone taking a deep breath of relief after a thrilling experience, smiling, warm cinematic lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This brief moment of weightlessness pulls sharply on the dense bundle of nerves lining your gut."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your enteric nervous system translates that mechanical tension into pure visceral panic."
+        }
+      ]
+    }
+  ]
+}

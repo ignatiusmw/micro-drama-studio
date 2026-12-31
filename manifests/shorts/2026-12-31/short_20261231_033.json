@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why does a 1920s pocket watch stop ticking at exactly 4:14 AM?",
+  "concept_taught": "Thermal expansion coefficients of brass gears under sudden localized heat sources.",
+  "takeaway_skill": "Check metal expansion points to determine exact times of forced interference.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of an elderly watchmaker with intense analytical eyes, wearing a jeweler's visor, moody workshop lighting."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 extreme macro shot of antique brass watch gears jammed with a microscopic carbon flake, highly detailed."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical macro shot of an antique gold pocket watch case popping open, gears frozen in place while dust motes dance in a single shaft of light.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Every heirloom in the estate worked perfectly except this golden watch."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It consistently seized up every single night at precisely four fourteen."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical mid-shot of the watchmaker peering through a glowing microscope, hands steady with precision tweezers adjusting tiny mechanisms.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Inside the escapement wheel, a microscopic carbon flake blocked the gear."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It only expanded and jammed when exposed to a hidden heat lamp."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of a young heir standing nervously by a grand fireplace, shadows framing his face in cold contrast.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The heat source wasn't an accident from the old stone fireplace."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "His nephew rigged the clock to silence the alarm before the theft."
+        }
+      ]
+    }
+  ]
+}

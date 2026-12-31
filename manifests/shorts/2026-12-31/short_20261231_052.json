@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Almost Sank the Titanic? The Unseen Rivet Failure Mystery",
+  "concept_taught": "Rivet shear failure and load redistribution in steel hulls",
+  "takeaway_skill": "Check rivet head condition to spot early shear risk",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 close\u2011up of a vintage shipyard inspector in a wool coat, rain-soaked, holding a magnifying glass"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 exploded view of a ship hull plate with rivets, arrows showing shear forces"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 stormy sea at night, ghostly silhouette of the Titanic, lightning illuminating a single loose rivet",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A tiny rivet gave way, letting water seep into the hull faster than anyone imagined."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The failure set off a chain reaction, overloading neighboring rivets and accelerating the disaster."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 interior of a historic shipyard, workers hammering rivets, close\u2011up on a stressed rivet head glowing red",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Rivet shear strength drops dramatically when the head cracks under cyclic stress from waves."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern engineers use ultrasonic scans to detect those micro\u2011cracks before they propagate."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 modern dry\u2011dock, robotic arm replacing old rivets with high\u2011strength bolts, reflective steel walls",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Swapping rivets for advanced bolts restores structural integrity and prevents shear overload."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That simple upgrade could have turned the Titanic\u2019s fate into a survivable voyage."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do supermarkets always place milk and eggs at the absolute back of the store?",
+  "concept_taught": "The Destination Goods Layout Strategy forcing high-exposure traversal.",
+  "takeaway_skill": "Recognize how essential grocery items are used as bait to maximize store walkthrough time.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical shot of a shopper walking past towering shelves filled with colorful cereal boxes, motion blur, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up macro shot of condensation on a refrigerated dairy glass door with glowing white LED lights inside, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide tracking shot walking down a long, fully stocked grocery aisle with bright fluorescent lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "You only ran in for a gallon of milk, so why do you have to hike a mile to find it?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Essential staples like dairy and eggs are deliberately placed in the farthest back corner."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Medium shot of a shopper pausing to look at display endcaps stacked with promotional chips and candy, cinematic lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Supermarkets force you to walk past thousands of impulse products just to get your daily essentials."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Every extra foot you travel increases the statistical likelihood of an unplanned purchase."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of hands pulling a carton of milk from a grocery shelf, crisp refrigerator lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The store layout is a silent salesperson engineering your path through temptation."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Stick to the perimeter perimeter channels and refuse to take the scenic route for milk."
+        }
+      ]
+    }
+  ]
+}

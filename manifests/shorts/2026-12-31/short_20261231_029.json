@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do supermarkets spray fresh water on vegetables that actually rot faster from it?",
+  "concept_taught": "Visual Illusions of Freshness: Water misting triggers primitive agricultural cues.",
+  "takeaway_skill": "Distinguish genuine crop freshness from artificial cosmetic hydration tricks.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical shot of vibrant green lettuce heads glistening with water droplets under crisp LED lighting, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up macro shot of crystal clear water droplets clinging to a purple cabbage leaf, hyper-detailed, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Slow motion shot of a fine automated water mist spraying over a display of bright green broccoli and kale, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Look at those glistening water droplets sparkling on the grocery store vegetables."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It looks farm-fresh, but that artificial mist is actually accelerating rot and bacterial decay."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Medium shot of a shopper selecting a glistening carrot from a wet display bin, warm lighting, shallow focus, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Supermarkets mist produce because shiny, wet surfaces trigger an instinctive hunter-gatherer desire."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Water also adds hidden weight to vegetables, making you pay more for absorbed moisture at checkout."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of hands shaking excess water off a bunch of leafy greens into a metal bin, cinematic lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Cosmetic hydration tricks turn ordinary greens into high-converting visual spectacles."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Inspect the produce closely for sogginess before adding it to your weekly cart."
+        }
+      ]
+    }
+  ]
+}

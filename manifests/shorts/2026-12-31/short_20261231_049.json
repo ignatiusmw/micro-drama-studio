@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Your Body Twitch Right As You Drift to Sleep?",
+  "concept_taught": "Hypnic myoclonia is a sudden muscle contraction triggered by the nervous system misinterpreting deep relaxation as physical failure.",
+  "takeaway_skill": "Notice how your limbs suddenly snap into tension just as your consciousness fades into darkness.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical portrait of a person resting in a cozy bed, soft warm lamp light, peaceful expression turning into a sudden twitch"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro photorealistic 9:16 vertical medical render of a neuromuscular junction firing a bright flash of electrical current, dark background"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a hand resting on a bed sheet, suddenly twitching and clutching the fabric in a brief reflex, moody night lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you ever felt your hand or leg violently twitch right as you drift off to sleep?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is one of the weirdest glitches in the human operating system."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Fascinating 3D animation showing electrical impulses racing down the spinal cord into muscle fibers, dark scientific aesthetic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "As your heart rate slows down, your brain misinterprets your limp muscles as a loss of posture control."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It fires a sudden burst of electrical current to check if you are still awake and responsive."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Peaceful close-up of a person resting their eyes in a comfortable bed, warm ambient glow, cinematic depth",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This harmless motor spasm is just your nervous system running an automated system diagnostic."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your body is simply making sure you are safe before you slip into total unconsciousness."
+        }
+      ]
+    }
+  ]
+}

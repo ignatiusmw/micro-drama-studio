@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could a Misaligned Gear Have Crashed the LHC? The Hidden Cryogenic Slip",
+  "concept_taught": "Cryogenic bearing alignment and magnetic coupling tolerances",
+  "takeaway_skill": "Verify gear alignment with laser interferometry before cooldown",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 portrait of a particle\u2011physics engineer in a white lab coat, standing beside a massive superconducting magnet"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 diagram of a cryogenic gear assembly with blue temperature gradients and alignment arrows"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 interior of the Large Hadron Collider tunnel, a gear assembly shivers as liquid helium flows, a misalignment flickers on a monitor",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A microscopic gear offset can cause a slip, sending vibrations through the superconducting magnets."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If unchecked, that vibration could quench the magnets, halting experiments for months."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 close\u2011up of the gear teeth, laser interferometer beams tracing nanometer deviations, blue cryogenic mist swirling",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Laser interferometry measures alignment to within a few nanometers, catching errors before cooldown."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Adjustments are made with micro\u2011actuators, ensuring perfect gear meshing under extreme cold."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 control room, engineers watching a steady readout, the tunnel glowing with stable magnetic fields, sunrise outside",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Precise alignment keeps the superconducting circuit stable, allowing collisions at near\u2011light speed."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That attention to detail preserves years of research and billions of dollars in equipment."
+        }
+      ]
+    }
+  ]
+}

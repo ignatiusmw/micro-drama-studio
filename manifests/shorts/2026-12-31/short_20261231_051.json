@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could This Bridge Collapse in Seconds? The Hidden Stress Crack Revealed",
+  "concept_taught": "Stress concentration factor and how tiny cracks amplify forces",
+  "takeaway_skill": "Inspect welds for early fatigue signs before they grow",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 portrait of a focused structural engineer in a high\u2011rise control room, dramatic side lighting, subtle sweat"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 close\u2011up diagram of a suspension bridge cable cross\u2011section with red stress heat\u2011map overlay"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 view of a massive steel bridge at dusk, clouds swirling, camera slowly zooms to a tiny rust spot on a cable",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single rust speck can become a ticking time bomb when traffic pounds the steel daily."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers calculate stress concentration to predict if that speck will trigger a catastrophic failure."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 interior of a monitoring hub, screens flashing data, a hand points at a red line on a digital bridge model",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Advanced sensors track minute vibrations, revealing hidden strain patterns invisible to the naked eye."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the pattern spikes, engineers intervene, reinforcing the structure before disaster strikes."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 night shot of workers installing steel plates over a bridge cable, sparks flying, dramatic backlight",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Rapid reinforcement can halve the stress concentration, buying years of safe service for the bridge."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That simple fix turns a potential collapse into a story of engineering triumph."
+        }
+      ]
+    }
+  ]
+}

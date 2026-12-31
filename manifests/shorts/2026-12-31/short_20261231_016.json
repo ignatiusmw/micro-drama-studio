@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Did a Single Bolt Nearly Crash a Commercial Airliner?",
+  "concept_taught": "Metal fatigue and cyclical stress concentration in fastener threads.",
+  "takeaway_skill": "Inspect high-load fasteners with non-destructive eddy current testing.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "An aircraft mechanic inspecting an exposed jet engine turbine mounting bracket with a magnifying glass, photorealistic 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "A macro shot of a titanium bolt snapped cleanly across its threads with visible fatigue beach marks, photorealistic 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "A commercial jet flying high above a layer of fluffy white clouds at sunset, cinematic lighting, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Midway across the Atlantic, an airliner experienced sudden, terrifying engine vibrations."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A core structural bolt had snapped in half during cruising altitude."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro animation of microscopic micro-cracks spreading across stressed metal threads under cyclic vibration, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Every takeoff and landing applied thousands of pounds of fluctuating stress."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A tiny microscopic scratch on the thread acted as a stress concentration point."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "An engineer analyzing a metal fracture surface under an electron microscope displaying crystalline grain structures, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Over years of service, metal fatigue silently grew the crack until ninety percent failed."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This failure revolutionized how airlines mandate scheduled bolt replacements."
+        }
+      ]
+    }
+  ]
+}

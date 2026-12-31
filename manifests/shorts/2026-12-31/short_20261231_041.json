@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Yawning Actually Spread Like Wildfire?",
+  "concept_taught": "Contagious yawning is linked to mirror neuron activation in the prefrontal cortex, driving primitive social empathy and group alertness.",
+  "takeaway_skill": "Notice how your own jaw tightens the moment you spot someone else taking a deep, long yawn.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical portrait of a person yawning in a dimly lit office, hyper-realistic, 8k resolution, photorealistic human skin texture, volumetric lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro photorealistic 9:16 vertical render of glowing blue mirror neurons firing inside a transparent human brain model, dark background"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Extreme close-up of a human face stretching open in a slow-motion yawn, soft cinematic studio lighting, photorealistic skin pores and fine hairs",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you know that just watching this video might already be forcing your jaw to open?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is not just tiredness. Your brain is caught in an ancient evolutionary empathy loop."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Fascinating macro visual of glowing neural pathways lighting up across the cerebral cortex, dark moody atmosphere, volumetric blue and purple light",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Specialized mirror neurons in your frontal lobe instantly fire when witnessing another person's fatigue."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This primal reflex once kept entire ancestral tribes alert and sleeping at the exact same time."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up cinematic shot of a person trying to suppress a yawn in a meeting, realistic expression, subtle lighting, shallow depth of field",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "So next time you catch yourself yawning in a crowd, thank your ancient social survival wiring."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Go ahead, check right now. Did my voice just make you yawn too?"
+        }
+      ]
+    }
+  ]
+}

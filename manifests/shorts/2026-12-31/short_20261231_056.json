@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Almost Crushed the Hoover Dam? The Secret Spillway Fracture",
+  "concept_taught": "Concrete tensile cracking and spillway load distribution",
+  "takeaway_skill": "Monitor crack propagation with fiber\u2011optic strain gauges",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 image of a dam safety engineer in a hard hat, standing on a spillway, wind whipping"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 schematic of Hoover Dam spillway showing stress vectors and a tiny crack"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 aerial shot of Hoover Dam at dawn, water surging over spillway, a faint crack appearing in concrete",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A microscopic concrete fracture opened as water pressure spiked during a record flood."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If it had widened, the spillway could have failed, sending torrents downstream."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 close\u2011up of the crack, fiber\u2011optic sensors glowing, water flow visualized with dynamic ribbons of blue",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Fiber\u2011optic strain gauges detect minute movements, alerting engineers to growing tension."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Early detection allows crews to inject epoxy, sealing the fracture before it spreads."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 night scene of repair crews applying high\u2011strength polymer under floodlights, water calmly flowing behind",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Polymer injection restores concrete integrity, redistributing load across the spillway."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That swift fix kept the dam safe and the river below unharmed."
+        }
+      ]
+    }
+  ]
+}

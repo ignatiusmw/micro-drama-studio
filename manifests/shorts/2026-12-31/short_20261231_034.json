@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What secret message is hidden in the torn hem of a designer coat?",
+  "concept_taught": "Steganographic fiber color-coding used in high-end counterfeit supply chains.",
+  "takeaway_skill": "Inspect inner garment stitching for irregular thread color sequences that signal origin.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of a fashionable female textile archivist under neon-lit workshop, sharp focus, dramatic fashion thriller vibe."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close-up of a dark wool coat hem ripped open, revealing multicolored neon synthetic threads woven into the cotton core."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of an expensive cashmere coat hanging on a metal rack, a torn hem showing erratic neon pink stitching.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The luxury coat looked authentic down to every single branded button."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Until a loose thread in the inner hem exposed a terrifying truth."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical medium shot of the archivist unraveling the thread under a digital microscope displaying color spectrum graphs on a screen.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The core fibers contained a binary color sequence of synthetic dye."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A smuggling code used exclusively by an international artifact ring."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical dramatic shot of a boutique owner freezing mid-smile behind a glass counter, blue neon store sign reflecting in her sunglasses.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The designer didn't leave the coat behind as a random fashion choice."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "She wore it as a delivery drop for stolen museum blueprints."
+        }
+      ]
+    }
+  ]
+}

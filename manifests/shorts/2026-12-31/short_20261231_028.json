@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why are expensive electronics always placed right at eye level on store shelves?",
+  "concept_taught": "Product Placement Hierarchies: Eye Level is Buy Level in retail architecture.",
+  "takeaway_skill": "Look up and down to find discounted alternatives hidden on top or bottom shelves.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical shot of a shopper browsing a glowing electronics store shelf filled with smartphones, futuristic lighting, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up macro shot of premium wireless headphones resting on a sleek retail display stand, sharp reflections, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Slow pan across a brightly lit electronics store display shelf, focusing on premium gadgets at exact eye height, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you walk down an electronics aisle, your eyes naturally land on the most expensive products."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That is not a coincidence. Retailers call this premium real estate 'eye-level is buy-level'."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Medium shot of a shopper reaching out to pick up a sleek smartphone from a middle shelf, clean modern interior, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Brands pay massive slotting fees to secure this prime horizontal zone for their flagship items."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Meanwhile, budget-friendly and generic alternatives are tucked away down on the bottom dust shelves."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a shopper bending down to examine a lower shelf product with a flashlight, moody store lighting, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Never assume the first product you see is the best value for your hard-earned money."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Always scan the top and bottom shelves to uncover hidden savings waiting below."
+        }
+      ]
+    }
+  ]
+}

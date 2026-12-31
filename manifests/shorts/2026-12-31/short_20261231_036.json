@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How did a burned matchstick solve a locked-room art heist?",
+  "concept_taught": "Sulfur residue transfer patterns left on friction-sensitive security triggers.",
+  "takeaway_skill": "Scan painted door frames for invisible chemical residues left by bypassed alarms.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 vertical portrait of a sharp female art crimes investigator holding a small evidence bag, serious expression, gallery background."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 extreme macro shot of a burnt wooden match tip resting on a dark velvet cloth, gray sulfur dust flaking off."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical cinematic shot of an empty art gallery wall where a priceless painting was cut from its frame, a single burnt matchstick on the floor.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The gallery alarm system was never tripped during the midnight robbery."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Yet investigators found a single burnt matchstick directly beneath the frame."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical medium close-up of the investigator spraying a chemical reagent on the gallery door latch, revealing glowing green sulfur tracks.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The match head's sulfur residue bypassed the thermal sensor circuit."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Fooling the automated system into reading a stable room temperature."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Vertical dramatic shot of the museum curator sweating under interrogation lights, hands clasped tightly on a metal interrogation table.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The thief didn't need blueprints or insider security codes."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The curator staged the heist to collect the insurance payout."
+        }
+      ]
+    }
+  ]
+}

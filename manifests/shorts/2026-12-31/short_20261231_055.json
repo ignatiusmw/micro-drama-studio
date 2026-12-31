@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Did a Faulty Valve Almost Flood the Panama Canal? The Hidden Pressure Spike",
+  "concept_taught": "Hydraulic pressure surge and valve fail\u2011safe design",
+  "takeaway_skill": "Regularly test valve seat seals for pressure leakage",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 portrait of a canal lock operator in a bright orange safety vest, focused expression"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 cross\u2011section of a lock gate valve with fluid dynamics arrows showing surge"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 panoramic view of Panama Canal locks, water rushing, a valve suddenly jerks open, water surge visible",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single valve malfunction sent a massive pressure wave racing through the lock chamber."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If unchecked, the surge could have breached the lock walls, flooding nearby communities."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 close\u2011up of the valve interior, rusted seat, water jet tracing a chaotic path, infrared overlay showing pressure spikes",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Corroded seals let high\u2011pressure water bypass the valve, creating a dangerous surge."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers now employ pressure\u2011relief bypasses that automatically vent excess flow."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 maintenance crew inspecting valves with ultrasonic devices, sunrise reflecting off calm canal water",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Routine ultrasonic testing catches seal wear before a surge can develop."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That preventive step keeps the canal flowing safely, protecting millions of dollars in cargo."
+        }
+      ]
+    }
+  ]
+}

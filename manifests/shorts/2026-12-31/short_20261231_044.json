@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Your Pupils Dilate When You Look at Something You Love?",
+  "concept_taught": "The autonomic nervous system controls pupil dilation via the sympathetic pathway, driven by intense focus, arousal, or emotional interest.",
+  "takeaway_skill": "Notice subtle changes in eye reflection when someone is deeply engaged in a fascinating conversation.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Extreme close-up macro portrait of a human eye with expanding iris and crystal-clear reflection, cinematic lighting, photorealistic detail"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro photorealistic 9:16 vertical cross-section of the iris sphincter and dilator muscles working inside the human eye, glowing sci-fi aesthetic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Extreme macro close-up of a human eye as the black pupil suddenly widens and expands in size, studio lighting, hyper-detailed",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your eyes are absolute traitors that constantly reveal your deepest hidden desires and thoughts."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without your conscious permission, your pupils instantly balloon in size when you spot something you love."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic animation of the autonomic nervous system sending rapid electrical impulses from the brain straight to the iris muscles, dark moody tone",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This is controlled entirely by your sympathetic nervous system, the engine of fight, flight, and focus."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "By opening your aperture wide, your visual system lets in more light to process high-stakes details."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up portrait of two people looking at each other in a warm caf\u00e9 setting, intimate atmosphere, shallow depth of field",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "It is an involuntary biological signal that has evolved to communicate instant engagement and trust."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time you talk to someone special, look closely at their eyes to spot the widening shift."
+        }
+      ]
+    }
+  ]
+}

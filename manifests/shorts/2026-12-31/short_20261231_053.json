@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did the Space Shuttle Almost Explode? The Hidden Foam Leak",
+  "concept_taught": "Thermal protection tile insulation and foam shedding dynamics",
+  "takeaway_skill": "Inspect foam bonds for delamination after each launch",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 astronaut in a white suit standing beside a shuttle, sunrise lighting, intense expression"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 high\u2011resolution cutaway of shuttle external tank showing foam layers and stress lines"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 launch pad at dusk, shuttle igniting, a plume of foam detaches and drifts toward the wing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A rogue foam chunk punched a hole in the wing, exposing the shuttle to scorching plasma."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That tiny breach could have turned the mission into a fiery catastrophe within minutes."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 close\u2011up of shuttle\u2019s external tank, foam panels peeling, thermal imaging overlay showing heat spikes",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Foam adheres through a polymer bond that weakens under vibration and temperature extremes."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers now laser\u2011scan each panel to catch delamination before it becomes dangerous."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 ground crew applying new reinforced foam strips to shuttle, sunrise reflecting off polished metal",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Reinforced foam with embedded carbon fibers resists shear, keeping the thermal shield intact."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That upgrade ensures the shuttle can survive re\u2011entry without a single burn through."
+        }
+      ]
+    }
+  ]
+}

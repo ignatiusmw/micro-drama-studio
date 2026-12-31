@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Did a Tiny Sensor Fault Almost Sink the Deep\u2011Sea Sub? The Pressure Leak",
+  "concept_taught": "Hull pressure sensor redundancy and fail\u2011safe valve operation",
+  "takeaway_skill": "Implement dual\u2011sensor verification for critical pressure thresholds",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 image of a submarine pilot in a compact cockpit, focused eyes, ocean darkness outside"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 cutaway of a submersible hull showing pressure sensors, valves, and water ingress paths"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 deep\u2011sea sub descending, a warning light flashes as a pressure sensor reads low, water begins seeping through a seam",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A faulty sensor failed to trigger the emergency valve, allowing water to invade the pressure hull."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without immediate action, the sub could have flooded, endangering the crew at 3,000 meters."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 interior of the hull, dual pressure sensors glowing, one flickering, automatic valve actuating, water flow visualized in slow motion",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Redundant sensors cross\u2011check readings; when they disagree, the system defaults to safe mode."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The emergency valve seals instantly, cutting off water ingress and stabilizing internal pressure."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 surface ship retrieving the sub, crew inspecting sealed hull, sunrise breaking through deep water, calm sea",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Post\u2011mission checks verify sensor calibration and valve response for future dives."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That rigorous protocol turns a near\u2011disaster into a lesson for safer ocean exploration."
+        }
+      ]
+    }
+  ]
+}

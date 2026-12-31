@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Will a Tiny Bolt Stop the Next Super\u2011Tanker? The Hidden Hull Gap",
+  "concept_taught": "Fatigue cracking around bolted hull plates and stress rip\u2011stop design",
+  "takeaway_skill": "Use non\u2011destructive testing on hull bolt circles after each voyage",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic 9:16 image of a shipyard inspector in a bright orange jacket, leaning over a massive steel hull"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic 9:16 detailed view of a bolted hull plate junction with red stress lines and a micro\u2011crack"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 view of a massive super\u2011tanker at sea, a sudden hull vibration reveals a tiny bolt loosening",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single loosened bolt created a gap, concentrating stress on the surrounding steel."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That stress could have grown into a crack, threatening the vessel\u2019s structural integrity."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 close\u2011up of the bolt circle, ultrasonic probe scanning, animated stress ripples spreading outward",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Non\u2011destructive ultrasonic testing maps hidden fatigue cracks before they become visible."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers replace compromised bolts and add rip\u2011stop plates to diffuse future loads."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "cinematic 9:16 dockside crew tightening bolts with torque wrenches, sunrise reflecting off polished steel hull",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Proper torque and rip\u2011stop reinforcement keep stress evenly distributed across the hull."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That routine maintenance prevents a tiny gap from becoming a catastrophic breach."
+        }
+      ]
+    }
+  ]
+}

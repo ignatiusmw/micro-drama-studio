@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do coffee shops pump fake bakery smells right onto the public sidewalk?",
+  "concept_taught": "Olfactory Marketing and Sensory Cues triggering primal dopamine responses.",
+  "takeaway_skill": "Recognize environmental scent triggers designed to manufacture artificial hunger.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical shot of a commuter walking past a cozy coffee shop window with warm steam rising, golden hour lighting, photorealistic"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro shot of fresh warm cinnamon rolls dusted with sugar glaze inside a glass bakery display case, steam rising, photorealistic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of golden pastry crumbs falling onto a wooden counter with soft morning sunlight streaming through a cafe window, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "That irresistible smell of fresh vanilla and roasted coffee hitting the sidewalk is rarely accidental."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Many modern cafes use concealed HVAC atomizers to project artificial baking aromas straight outdoors."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Medium shot of a pedestrian stopping in their tracks, turning their head toward a cafe entrance with a curious expression, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Olfactory marketing bypasses your logical brain and directly hits the limbic system and memory centers."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Before your stomach even growls, your subconscious has already decided you need a pastry."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of hands holding a warm ceramic coffee cup with intricate latte art, cozy cafe interior background, photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your sense of smell is the ultimate invisible sales representative in the retail world."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time a scent stops you in your tracks, ask yourself if you were actually hungry."
+        }
+      ]
+    }
+  ]
+}
