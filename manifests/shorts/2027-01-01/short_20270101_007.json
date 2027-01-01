@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do You Shiver When a Song Hits Your Soul?",
+  "concept_taught": "",
+  "takeaway_skill": "Notice the chill as a marker of deep emotional resonance with music",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic portrait of a person with eyes closed, subtle goosebumps, headphones on, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Graphic of brain reward centers lighting up, dopamine wave flowing to spinal cord, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Living room, person puts on headphones, first notes of a powerful song play, camera captures subtle skin ripples, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does a favorite melody sometimes send a sudden shiver down your spine?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That chill is your brain\u2019s reward system lighting up, flooding you with dopamine."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated brain view showing nucleus accumbens and ventral tegmental area activating, dopamine particles traveling to spinal cord, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When music aligns with expectation, dopamine spikes, triggering the autonomic nervous system."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The surge causes tiny muscles at the skin to contract, creating the classic goosebumps."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person smiles, eyes glisten, subtle goosebumps fade, soft lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Use those chills as feedback \u2013 they show you\u2019ve reached a peak emotional moment."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Seek more music that triggers them; it\u2019s a natural boost to mood and motivation."
+        }
+      ]
+    }
+  ]
+}

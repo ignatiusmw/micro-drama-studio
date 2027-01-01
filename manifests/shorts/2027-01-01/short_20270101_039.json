@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do We Get Stomach Butterflies When Nervous?",
+  "concept_taught": "The enteric nervous system redirects blood away from the gut during a fight-or-flight stress response.",
+  "takeaway_skill": "Breathe deeply into your abdomen to calm enteric nervous system panic signals.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a nervous speaker backstage holding their stomach, moody cinematic lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 anatomical render of the vagus nerve connecting the brain directly to the digestive tract, glowing gold"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic close-up of a person's hands resting on their abdomen, deep breathing in dim lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "What creates that surreal fluttering sensation in your stomach before public speaking?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Those famous butterflies are a direct result of your body preparing for physical combat."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "3D medical visualization of blood rushing away from the digestive tract toward major muscle groups, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your brain triggers a massive stress response, flooding your system with adrenaline and cortisol."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Blood is instantly diverted away from your stomach and redirected toward your leg and arm muscles."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up portrait of a confident person smiling calmly in professional lighting, 9:16 photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your second brain, the gut nervous system, reacts violently to this sudden lack of blood flow."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Slow diaphragmatic breathing tricks your vagus nerve into turning off the emergency alarm."
+        }
+      ]
+    }
+  ]
+}

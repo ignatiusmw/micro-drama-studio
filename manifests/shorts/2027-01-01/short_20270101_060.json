@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do fashion stores never have clocks or windows anywhere?",
+  "concept_taught": "Temporal disorientation and time-blindness design used to prolong browsing duration.",
+  "takeaway_skill": "Keep your watch accessible when shopping to protect yourself from time-warp retail architecture.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical shot of a modern clothing store interior with warm accent lighting and no windows, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro shot of a sleek modern clothing rack under recessed track spotlights, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide cinematic shot of a bustling upscale clothing store interior, glowing racks, zero windows, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you ever walked into a clothing store for ten minutes and emerged two hours later?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Take a close look around. There is not a single clock or window anywhere in sight."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up cinematic tracking shot passing clothing hangers and mirrors, smooth camera motion, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This is known as the Gruen effect, a deliberate architectural trick inducing time-blindness."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "By cutting off all natural daylight and clock references, they trap you in an eternal present."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic shot of a person looking at their smartphone screen for the time inside a retail store, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Without external anchors, your brain loses track of pacing and impulse control weakens."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Always keep your phone handy to check the time and break the store's invisible spell."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why does the blood\u2011stained key point to the gardener, not the butler?",
+  "concept_taught": "Using forensic blood pattern to reassign suspect roles",
+  "takeaway_skill": "Analyze spatter direction for hidden identities",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic image of a stoic gardener holding a rusted key, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of an iron key drenched in dark blood on garden soil, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Overgrown garden at dusk, gardener kneels beside a blood\u2011stained key half\u2011buried in mud, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "He pulls the key from the earth, crimson droplets glistening under the fading light."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Why would a simple garden tool be the missing link to a murder mystery?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of the key, blood spatter arcs upward, forensic overlay highlights splash pattern, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The spatter arcs backward, indicating the victim fell onto the key, not the reverse."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This reversal flips suspicion, suggesting the gardener was framed by a clever accomplice."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Gardener confronts the butler in a dim hallway, shadows reveal a hidden pocket watch, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The butler's pocket watch ticks loudly, its hands aligned with the key's engraved date."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A motive emerges: the butler coveted the garden's secret vault, using the gardener as a pawn."
+        }
+      ]
+    }
+  ]
+}

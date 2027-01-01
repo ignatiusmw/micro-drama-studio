@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Your Arms Get Goosebumps in the Cold?",
+  "concept_taught": "Piloerection causes tiny arrector pili muscles to contract, trapping an insulating layer of warm air.",
+  "takeaway_skill": "Recognize how your body retains vestigial evolutionary reflexes from our furry ancestors.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 macro shot of skin on a forearm showing prominent goosebumps, cool blue cinematic lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 microscopic cross-section of a hair follicle and the tiny arrector pili muscle pulling it upright"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic macro shot of skin hairs standing upright on an arm during a cold breeze, 9:16 photorealistic depth of field",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does your skin break into sudden goosebumps the second a chilly breeze hits?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "You are witnessing a completely useless survival relic left over from your hairy ancestors."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Microscopic animation showing tiny muscle fibers contracting beneath the skin surface, 9:16 high-contrast visualization",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Tiny microscopic muscles called arrector pili pull every single hair follicle upright simultaneously."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "In furry mammals, this reaction traps a thick insulating layer of warm air against the skin."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up portrait of a person looking thoughtful outdoors under soft overcast sky, 9:16 cinematic framing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Because humans lost our thick fur coats, this reflex now just creates bumpy skin."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your DNA still remembers when looking terrifying and fluffy was the ultimate thermal defense."
+        }
+      ]
+    }
+  ]
+}

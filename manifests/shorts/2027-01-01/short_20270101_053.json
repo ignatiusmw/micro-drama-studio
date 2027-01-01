@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why are luxury price tags never printed with dollar signs?",
+  "concept_taught": "Pain of paying reduction through numerical stripping and minimalist typography on price labels.",
+  "takeaway_skill": "Identify how upscale stores remove currency symbols to disconnect the number from actual money.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close-up of an elegant shopper touching a luxury silk garment in a moody boutique, cinematic 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro photograph of a minimalist white price tag displaying clean black numbers without a dollar sign, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic shot of a luxury clothing rack in a high-end boutique, moody warm spotlighting, elegant atmosphere, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you ever looked at a price tag in an expensive boutique and noticed something missing?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "There is never a dollar sign. Just bare numbers floating in white space, looking completely harmless."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro view of a minimalist price tag on a designer jacket, shallow depth of field, dramatic shadows, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Behavioral economists call this the pain of paying. Currency symbols trigger a direct mental loss."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Strip away the symbol, and your brain processes the figure as an abstract score rather than cash."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Overhead cinematic shot of a credit card tapping a sleek payment terminal in a boutique, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "It is a masterclass in psychological sleight of hand designed to keep you swiping effortlessly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Always mentally add the currency back in before you let luxury design fool your bank account."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do supermarket floors suddenly make you walk slower?",
+  "concept_taught": "Decompression zones and flooring texture shifts that force shoppers to decelerate and browse.",
+  "takeaway_skill": "Notice how floor materials change right past the sliding doors to reset your walking speed.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic vertical portrait of a focused shopper standing on textured supermarket entrance tiles, cinematic lighting, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro shot of polished concrete transitioning into high-friction entryway floor tiles, retail store, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic wide shot of a modern supermarket entrance, polished tile flooring shifting to patterned mats, dramatic lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you ever noticed how your shopping cart suddenly rolls way slower the second you walk inside?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That is not an accident. Retailers deliberately engineer the entryway floor to shatter your outside momentum."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up cinematic tracking shot of cart wheels rolling over a textured transition strip, subtle store background blur, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "It is called the decompression zone, a psychological buffer designed to force a reset in your brain."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "By changing the floor texture and lighting, they force you to subconsciously drop your guard and look around."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic macro shot of a shopping cart wheel stopping near promotional displays, high contrast lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you step inside, watch your feet and spot the exact moment your speed drops."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Knowing the trap is the only way to keep your wallet safely zipped inside your pocket."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Yawning Actually Spread Like Wildfire?",
+  "concept_taught": "Contagious yawning is linked to mirror neuron activation and primitive social empathy networks in the brain.",
+  "takeaway_skill": "Notice how your brain unconsciously mirrors physical stress cues from people around you.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a young man in a dim room suddenly yawning, cinematic lighting, micro-expression detail"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro cross-section of the human brain highlighting the prefrontal cortex and mirror neuron clusters, glowing bioluminescent blue"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic close-up of a person yawning in slow motion, soft warm rim lighting, highly detailed skin texture, photorealistic 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you just feel an uncontrollable urge to yawn right after reading this title?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That bizarre reaction isn't just tiredness; it is your deep primitive empathy firing instantly."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Macro neurological visualization showing electric pulses traveling between neurons in the frontal lobe, 9:16 vertical photorealistic view",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your brain contains specialized mirror neurons that automatically simulate actions you see others perform."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When someone yawns, your nervous system rehearses the exact same muscle movements before you realize it."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a person smiling in a sunlit room, calm atmosphere, sharp focus, 9:16 cinematic aesthetic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ancient humans used this silent synchronization to keep tribal groups alert and resting together."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time you catch a yawn, remember your ancient social network is still running underneath."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do supermarket floors suddenly make your shopping cart slow down?",
+  "concept_taught": "The Gruen Effect: Deliberate disorientation and tactile floor textures force a speed reduction, causing shoppers to look around and buy more impulse items.",
+  "takeaway_skill": "Notice how flooring changes near premium displays to trap your attention.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic 9:16 vertical close-up of a shopper pushing a grocery cart over a transition from smooth tile to bumpy linoleum flooring, moody supermarket lighting, photorealistic."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 top-down graphic overlay showing a maze-like retail floor plan with tactical bottlenecks and slowing zones highlighted in glowing red."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical shot of a grocery store aisle floor transition, wheels rattling over rough tiles, dramatic low angle, highly detailed.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why your shopping cart suddenly feels heavy and loud in the middle aisle?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is not an accident. Retailers use textured flooring to force you to slow down."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 vertical medium shot of a customer looking confused at shelves after their cart slowed down, cinematic lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This psychological trap is called the Gruen Transfer, inducing deliberate disorientation."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When your walking speed drops by half, your eyes scan lateral shelves for comfort."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up 9:16 vertical shot of high-margin impulse items glowing on a supermarket shelf at exact eye level, cinematic bokeh.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "That is precisely where they place high-margin luxury snacks you never planned to buy."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time your wheels rumble, speed up and break their psychological trap."
+        }
+      ]
+    }
+  ]
+}

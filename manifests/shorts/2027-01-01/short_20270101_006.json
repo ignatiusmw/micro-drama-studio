@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do You Get \u2018Butterflies\u2019 in Your Stomach Before a Big Moment?",
+  "concept_taught": "",
+  "takeaway_skill": "Channel the adrenaline by deep breathing to keep gut comfort while staying energized",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic portrait of a young adult on stage, hand on heart, subtle nervous expression, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Illustrated gut cross\u2011section showing reduced blood flow and adrenaline symbols, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Backstage area, person steps onto spotlight, camera captures trembling hands, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "What\u2019s the science behind that fluttery feeling in your belly before a performance?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s not imagination \u2013 adrenaline reroutes blood to muscles, leaving your gut feeling light."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated view of bloodstream, adrenaline molecules, vessels constricting in intestines, muscles receiving extra flow, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When stress hits, the sympathetic nervous system spikes adrenaline, prioritizing muscles for action."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The digestive tract gets less blood, creating that fluttery, \u2018butterfly\u2019 sensation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person takes a slow breath, posture steadies, subtle glow on abdomen, confident smile, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Combat the nerves by breathing deeply, which balances blood flow and calms the gut."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Controlled breathing lets adrenaline fuel performance without the uneasy stomach flutter."
+        }
+      ]
+    }
+  ]
+}

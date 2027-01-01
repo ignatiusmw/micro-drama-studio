@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Bright Light Make Some People Suddenly Sneeze?",
+  "concept_taught": "",
+  "takeaway_skill": "If you\u2019re prone, wear sunglasses outdoors to reduce unexpected sneezes",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic portrait of a person squinting under sunlight, mid\u2011sneeze, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Diagram of optic nerve crossing with trigeminal pathway, highlighted reflex loop, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Sunny park, person steps into bright sunlight, eyes widen, sudden sneeze erupts, cinematic focus, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever been caught off guard by a sneeze the moment you step into sunshine?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That\u2019s the photic sneeze reflex, a quirky cross\u2011talk between eye and nose nerves."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated neural pathways showing optic nerve stimulation feeding into trigeminal nerve, triggering sneeze center, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Bright light overstimulates retinal cells, sending signals that spill over to the trigeminal nerve."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The brain misinterprets the signal as irritation, firing the sneeze reflex automatically."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person puts on polarized sunglasses, smiles, no sneeze, soft focus on relaxed eyes, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "If you\u2019re prone, shield your eyes with sunglasses to block the triggering light."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Reducing glare keeps the optic\u2011trigeminal cross\u2011talk quiet, and the sneezes stay at bay."
+        }
+      ]
+    }
+  ]
+}

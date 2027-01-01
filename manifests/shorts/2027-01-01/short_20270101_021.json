@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do luxury watch stores always have dark interiors and single spotlights?",
+  "concept_taught": "The Museum Lighting Effect: Dark ambient environments paired with intense pinpoint spotlighting elevate mundane commodities to priceless artifacts.",
+  "takeaway_skill": "Spot how high-contrast lighting artificially inflates perceived product prestige.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic 9:16 vertical close-up of a luxury watch glowing brilliantly under a single harsh spotlight inside a dark store, photorealistic."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of light diffraction off a sapphire watch crystal against a pitch-black velvet background."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical wide shot of an upscale watch boutique with dark charcoal walls and dramatic overhead pinpoint lighting.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why do high-end watch and jewelry stores look like gloomy art museums inside?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Bright, even lighting feels common. Darkness combined with spotlights creates awe."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 vertical close-up of a gleaming gold watch case catching a sharp ray of light, deep shadows surrounding it.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This is known as the museum lighting effect, borrowing authority from fine art galleries."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "By eliminating distractions, the single spotlight makes the product feel sacred and rare."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical medium shot of a customer gazing intently at a glowing watch display case with wide eyes.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your brain translates high visual contrast into exceptional craftsmanship and value."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Do not let dramatic lighting trick you into paying for atmosphere over quality."
+        }
+      ]
+    }
+  ]
+}

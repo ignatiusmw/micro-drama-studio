@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can Yawning Really Be Contagious? The Science Behind the Chain Reaction",
+  "concept_taught": "Yawning triggers mirror neurons and brain temperature regulation, creating a social contagion effect",
+  "takeaway_skill": "Observe a yawn and use it to reset your own alertness level",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic portrait of a diverse group of friends in a coffee shop, one mid\u2011yawn, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a brain scan highlighting mirror\u2011neuron activity during a yawn, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cozy coffee shop, camera follows a hand reaching for coffee, then a friend yawns widely, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does seeing someone yawn make you feel the urge to yawn yourself?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Scientists say it\u2019s linked to mirror neurons syncing our brain\u2019s temperature control."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated brain overlay showing mirror\u2011neuron clusters lighting up as a yawn spreads across faces, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When one person yawns, mirror neurons fire in observers, priming their own yawn circuitry."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The brain uses yawning to cool down, helping groups stay mentally sharp together."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Group laughing, one person deliberately yawns to reset focus, warm lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you feel a yawn coming, let it happen \u2013 it resets your brain temperature."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A quick yawn can boost alertness and improve group productivity in minutes."
+        }
+      ]
+    }
+  ]
+}

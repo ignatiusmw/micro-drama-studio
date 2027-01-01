@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do coffee shops play fast tempo music during morning rush hour?",
+  "concept_taught": "Tempo-Driven Behavioral Pace: Fast tempo background music accelerates human heart rates and walking speeds, increasing table turnover rates.",
+  "takeaway_skill": "Listen to background music tempos to gauge if an environment is rushing your decisions.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic 9:16 vertical shot of a bustling coffee shop queue during morning rush hour, espresso machines hissing, photorealistic."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 graphic visual of audio soundwaves speeding up alongside a metronome ticking at 120 beats per minute."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical shot of baristas moving at lightning speed behind an espresso counter, cups clinking rapidly.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever notice how fast-paced the music feels when you grab your morning coffee?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is scientifically engineered to alter your internal biological metronome."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 vertical close-up of a customer tapping their foot nervously to a fast beat while waiting in line.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Music above 120 beats per minute subconsciously forces your body to match the tempo."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "You walk faster, chew faster, and exit the cafe twice as quickly."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical wide shot of crowded cafe tables turning over rapidly as patrons finish and leave.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This maximizes table turnover during peak hours without making you feel kicked out."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time the beat is pumping, remember your pacing is being remotely controlled."
+        }
+      ]
+    }
+  ]
+}

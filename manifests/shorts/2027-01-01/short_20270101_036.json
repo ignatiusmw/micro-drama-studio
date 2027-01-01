@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Your Eyes Dilate When You See Something You Love?",
+  "concept_taught": "The sympathetic nervous system dilates pupils to maximize light intake and visual data processing during high interest.",
+  "takeaway_skill": "Observe pupil expansion to accurately gauge genuine interest or emotional arousal in conversation.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Extreme photorealistic 9:16 macro shot of a human eye with expanding iris and dark pupil, cinematic studio lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 neurological diagram showing the autonomic nervous system connecting the brain to the iris sphincter muscles"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic macro shot of an eye reacting to sudden light changes, crystal clear iris detail, 9:16 photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you know your eyes betray your deepest emotional secrets every single second?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When you look at something you adore, your pupils expand to massive proportions."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "3D visualization of the autonomic nervous system sending rapid signals from the brain to the eye muscles, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your sympathetic nervous system floods your ocular muscles when processing high emotional value."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It acts like camera lenses opening wider to gather maximum visual data from the stimulus."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up portrait of two people smiling and talking in a warm cozy cafe, cinematic depth of field, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Mastering this subtle biological cue lets you read genuine human interest effortlessly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your eyes are living windows broadcasting your internal state to the entire world."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did This Submarine Dive Straight Into the Ocean Floor?",
+  "concept_taught": "Loss of buoyancy control through downflooding and rapid ballast tank compression at depth.",
+  "takeaway_skill": "Incorporate redundant automated vent closures and positive buoyancy reserves in deep-sea submersible designs.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical 9:16 portrait of a naval marine architect reviewing submarine blueprints in a dim control room lit by green sonars"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of a heavy brass sea-chest valve submerged in dark blue ocean water with swirling pressure eddies"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic shot of a massive experimental submarine sinking rapidly into the murky, deep blue abyss of the ocean",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "During a routine descent, this advanced research submarine plunged past its maximum depth and kept right on going."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The crew desperately blew their ballast tanks, but the vessel felt heavier with every single fathom they dropped."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close-up of high-pressure seawater jetting through a tiny jammed valve seal inside a dark mechanical bilge compartment",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single O-ring seal failed on an intake valve, allowing high-pressure seawater to spray into the forward ballast tanks."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "As the sub descended, the crushing ambient water pressure compressed the trapped air inside the tanks to nothing."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic shot of automated dual-actuation titanium shut-off valves glowing with status diagnostic lights",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The incoming water replaced the buoyant air, turning the ballast system into a death trap pulling them downward."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern deep submersibles now use dual-actuation titanium shut-off valves to prevent catastrophic downflooding."
+        }
+      ]
+    }
+  ]
+}

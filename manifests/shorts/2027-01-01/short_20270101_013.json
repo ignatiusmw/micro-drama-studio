@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do luxury clothing stores always keep their front doors wide open?",
+  "concept_taught": "Invisible Threshold Friction: Open doors eliminate physical barriers and perceived commitment, subconsciously inviting hesitant pedestrians inside.",
+  "takeaway_skill": "Identify how spatial architecture removes psychological friction to invite entry.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic 9:16 vertical shot of a stylish pedestrian walking casually past an open luxury boutique entrance without breaking stride, photorealistic."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 graphic breakdown of airflow and thermal curtains creating an invisible climate barrier at an open storefront."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical shot looking out from inside a high-end boutique through a massive open glass doorway onto a busy sidewalk.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why do expensive designer stores keep their doors wide open even in chilly weather?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Closing a door creates an invisible psychological barrier of commitment and intimidation."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 vertical close-up of an invisible air curtain blowing downwards, with floating dust particles caught in the thermal stream.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Hidden overhead air curtains maintain climate control while keeping the threshold completely transparent."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain registers zero physical friction, making stepping inside feel entirely effortless."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical medium shot of a shopper browsing racks just inside the open entrance, warm interior lighting reflecting on glass.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Once you cross that threshold unhindered, social pressure and sunk cost take over."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Air conditioning and open air are weapons of retail conversion. Stay aware."
+        }
+      ]
+    }
+  ]
+}

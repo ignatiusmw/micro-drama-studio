@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do coffee shops blast upbeat music during morning rush hour?",
+  "concept_taught": "Tempo-driven behavioral pacing and sensory manipulation designed to accelerate customer turnover.",
+  "takeaway_skill": "Notice how ambient audio tempos shift throughout the day to speed you up or slow you down.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic portrait of a barista working behind an espresso machine, steam rising, warm morning light, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro shot of an espresso tamper resting on a marble counter next to a steaming ceramic cup, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide cinematic shot of a bustling coffee shop during morning rush, busy customers and barista silhouettes, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever feel a sudden urge to drink your morning coffee at lightning speed and rush right out?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That high-energy playlist thumping through the speakers is subtly rewiring your internal heartbeat."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up cinematic shot of espresso pouring into a paper cup, rhythmic mechanical motion, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Cafes pump up fast tempos during peak hours to synchronize your walking and chewing speed to the beat."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Faster turnover means more paying customers packed into the exact same square footage every hour."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Moody cinematic shot of an empty cafe table in the quiet afternoon with soft acoustic lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Come back at three PM, and notice how the tempo drops to slow jazz to make you linger."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Sound is their secret metronome. Recognize the beat and take back control of your time."
+        }
+      ]
+    }
+  ]
+}

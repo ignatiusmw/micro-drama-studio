@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Did a Tiny Air Bubble Sink a Multi-Million Dollar Dam?",
+  "concept_taught": "Cavitation erosion caused by vapor bubbles collapsing violently against spillway concrete surfaces under high-velocity water flow.",
+  "takeaway_skill": "Design smooth boundary transitions to prevent localized pressure drops that trigger destructive cavitation.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical 9:16 portrait of a hydraulic engineer inspecting a severely pitted concrete spillway tunnel, holding a flashlight, moody atmospheric lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of microscopic vapor bubbles collapsing on a metallic surface, creating intense shockwave micro-jets"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic view of millions of gallons of rushing white water roaring down a massive concrete spillway chute at dusk",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Water moving at extreme speeds carved through solid reinforced concrete like it was made of soft butter."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Inspectors found massive craters deep inside the spillway tunnel capable of swallowing an entire transport truck."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close-up of high-speed fluid dynamics simulation showing violent pressure drops and bubble formation in water flow over a step",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The destruction wasn't caused by friction, but by a microscopic physics phenomenon known as cavitation."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Local pressure drops caused water to boil instantly at room temperature, creating millions of fragile vapor pockets."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic macro view of an aeration slot injecting fine air streams into roaring water to cushion shockwaves",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When those bubbles slammed into high-pressure zones, they imploded with shockwaves reaching over one hundred thousand pounds of force."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers solved it by drilling aeration slots that cushion the blow with a protective blanket of compressed air."
+        }
+      ]
+    }
+  ]
+}

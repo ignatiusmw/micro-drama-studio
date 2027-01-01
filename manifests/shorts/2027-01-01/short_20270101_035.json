@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do We Get Hiccups and How Do They Stop?",
+  "concept_taught": "Hiccups are involuntary diaphragmatic spasms linked to an evolutionary remnant of ancient fish gill respiration.",
+  "takeaway_skill": "Take a controlled double inhalation to reset an erratic diaphragmatic spasm rhythm.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a man looking surprised mid-hiccup in a modern kitchen, cinematic lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 anatomical render of the human diaphragm muscle underneath the lungs, glowing translucent red"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic close-up of a person's chest wall jerking unexpectedly in slow motion, 9:16 photorealistic render",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "What actually happens inside your body when you fall victim to annoying hiccups?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your diaphragm suddenly spasms downward, forcing your vocal cords to slam shut instantly."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Scientific 3D cross-section showing air rushing past the glottis and vocal cords during a spasm, 9:16 vertical view",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Evolutionary biologists believe this bizarre reflex is inherited straight from ancient water-dwelling fish."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Water passing over gills required a special valve to prevent liquid from entering the lungs."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a person taking a deep, calm breath in a serene natural setting, warm sunlight, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "To reset this erratic nerve loop, take a double breath without exhaling in between."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "You override the ancient fish reflex and calm your spasming breathing muscle instantly."
+        }
+      ]
+    }
+  ]
+}

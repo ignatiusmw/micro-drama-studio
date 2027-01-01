@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did This Massive Oil Tank Implode Like a Soda Can?",
+  "concept_taught": "Vacuum collapse caused by rapid fluid outflow exceeding atmospheric air vent intake capacity.",
+  "takeaway_skill": "Always size atmospheric breather valves to match or exceed maximum possible liquid extraction rates.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical 9:16 portrait of an industrial facility manager looking up at a crumpled steel oil storage tank in disbelief"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of an aluminum beverage can collapsing inward as air is sucked out rapidly"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic view of a massive industrial petroleum storage tank violently crumpling inward like paper at sunrise",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Without any external impact or explosion, this towering hundred-foot steel oil tank imploded inward in seconds."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The heavy steel walls folded like origami, spilling valuable crude oil across the reinforced secondary containment basin."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close-up of a clogged mechanical breather vent valve covered in heavy industrial frost and debris",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Workers had opened the high-flow drainage valves at the bottom to empty the tank into an offshore tanker ship."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "However, the air intake breather valve at the top was frozen shut with heavy overnight frost and condensation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic shot of large dual-redundant mechanical pressure-vacuum relief valves mounted on top of a modern storage tank",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "As oil rushed out, a near-total vacuum formed inside, pitting fourteen tons of atmospheric air pressure against empty air."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern facilities now install dual-redundant mechanical breather valves with heated elements to prevent vacuum disasters."
+        }
+      ]
+    }
+  ]
+}

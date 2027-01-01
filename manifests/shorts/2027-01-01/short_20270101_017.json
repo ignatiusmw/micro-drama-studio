@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do supermarkets place milk and eggs at the absolute back of the store?",
+  "concept_taught": "Destination Traffic Routing: Essential high-frequency items are placed as far away as possible to force maximum exposure to profitable impulse displays.",
+  "takeaway_skill": "Map store layouts before entering to bypass high-temptation obstacle courses.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic 9:16 vertical shot of a shopper pushing a cart down a long, fully stocked supermarket aisle toward distant dairy coolers, photorealistic."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 top-down tactical blueprint of a grocery store with the dairy section highlighted at the furthest rear corner."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical shot looking down a seemingly endless grocery aisle filled with colorful cereal boxes and snacks.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why do you have to walk past fifty aisles of junk food just to buy milk?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It is the oldest and most effective traffic routing trick in retail history."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 vertical medium shot of a customer grabbing a carton of milk from a bright glass refrigerated case at the back wall.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Milk, eggs, and bread are destination items with non-negotiable household demand."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "By burying them at the back, stores force you to traverse their entire inventory."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical close-up of a grocery cart with random impulse items tossed in alongside the essential milk carton.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Every extra foot walked increases your exposure to high-margin impulse displays."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Never go in for essentials without a strict list, or your cart will overflow."
+        }
+      ]
+    }
+  ]
+}

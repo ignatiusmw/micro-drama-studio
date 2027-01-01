@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did This Bridge Rip Itself Apart in Zero Wind?",
+  "concept_taught": "Resonance and harmonic feedback loops matching the natural frequency of a suspension bridge structure.",
+  "takeaway_skill": "Calculate structural harmonics rigorously to prevent destructive constructive interference from repetitive loads.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical 9:16 portrait of a nineteenth-century bridge engineer staring in disbelief at a twisting suspension deck, dramatic historical lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of a metallic tuning fork vibrating intensely, shedding golden sound wave ripples in dark space"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic shot of a massive suspension bridge deck twisting like a rubber ribbon under calm weather conditions",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "On a perfectly calm day with zero wind, this heavy suspension bridge began twisting itself into total ruin."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Eyewitnesses watched in horror as the steel roadway buckled and snapped like dry twigs under invisible forces."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close-up of soldiers marching in rhythmic cadence across a suspension bridge, causing the deck to visibly flex and wave",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The destructive energy wasn't born from a storm, but from hundreds of marching feet stepping in precise unison."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Each footstep delivered a tiny pulse of kinetic energy that matched the bridge's exact natural resonance frequency."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic shot of modern hydraulic dampening pistons installed beneath a massive bridge roadway, glowing with subtle telemetry lights",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Instead of canceling out, the waves amplified each other in a terrifying feedback loop of mechanical resonance."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Today, structural engineers use heavy-duty hydraulic shock absorbers to break these harmonic waves before they start."
+        }
+      ]
+    }
+  ]
+}

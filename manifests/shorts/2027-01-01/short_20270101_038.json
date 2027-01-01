@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Skin Wrinkle After Long Soaks in Water?",
+  "concept_taught": "Pruney fingers are an autonomic nervous system response engineered to improve grip on wet objects.",
+  "takeaway_skill": "Appreciate your autonomic nervous system's active evolutionary design for wet environments.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 macro shot of pruned fingertips after swimming, dramatic side lighting highlighting skin folds"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 microscopic render of nerve endings constricting blood vessels beneath pruned skin ridges"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic close-up of fingers submerged in crystal clear water, skin slowly wrinkling, 9:16 photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why do your fingers turn into wrinkled prunes after spending too much time in the bath?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "For years, scientists assumed water simply absorbed into the outer layer of dead skin cells."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Scientific 3D animation of nerve fibers signaling blood vessels to constrict inside a fingertip, 9:16 vertical view",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "It turns out this is an active neurological reflex controlled directly by your nervous system."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Water triggers nerve signals that shrink blood vessels underneath, pulling the skin into drainage channels."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of hands gripping a wet smooth rock in a rushing river stream, natural daylight, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "These precise channels act like tire treads to maximize grip on wet, slippery surfaces."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your body actively engineers a wet-weather upgrade whenever it detects prolonged moisture."
+        }
+      ]
+    }
+  ]
+}

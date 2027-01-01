@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did Opening This Vault Door Trigger a City-Wide blackout?",
+  "concept_taught": "Inrush current and inductive kickback from high-voltage electromagnetic shielding discharge during transformer switching.",
+  "takeaway_skill": "Implement soft-start pre-charge circuits to safely manage sudden inductive load spikes.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical 9:16 portrait of an electrical grid engineer frantically staring at sparking control panels in a dark substation control room"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of a massive copper high-voltage circuit breaker arcing with brilliant blue plasma electricity"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic view of a sprawling metropolitan city skyline plunging into pitch black darkness in a split second",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When operators unlocked this massive industrial vault door, an entire major metropolitan city instantly lost all power."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Traffic lights died, subways stopped in tunnels, and millions of residents were left stranded in total confusion."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close-up of heavy electromagnetic coils inside a subterranean utility vault glowing with intense magnetic field lines",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The door wasn't just physical security; it served as the heavy metallic shield for a massive subterranean transformer vault."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Opening it changed the enclosure's magnetic permeability, altering the reluctance of the stray high-voltage magnetic fields."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic shot of glowing resistor banks and modern digital surge protection relays in a clean substation cabinet",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "That tiny shift induced a massive voltage spike that tripped every primary substation breaker across three counties."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers now use smart pre-charge relays to safely bleed off inductive surges before any heavy enclosure is unlatched."
+        }
+      ]
+    }
+  ]
+}

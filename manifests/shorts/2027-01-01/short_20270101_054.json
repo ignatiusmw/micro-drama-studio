@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do grocery stores hide milk in the furthest back corner?",
+  "concept_taught": "Destination item placement designed to maximize exposure to impulse-buy merchandise along the path.",
+  "takeaway_skill": "Track your mandatory walking route to spot high-margin traps placed between you and essentials.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical shot of a shopper pushing a cart down a long grocery store aisle, warm overhead lighting, 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro photograph of a refrigerated dairy glass door filled with milk cartons, glowing commercial light, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Wide cinematic shot looking down a massive grocery aisle toward the rear dairy coolers, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why is the milk always forced into the absolute farthest corner of every single supermarket?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "You just ran in for a quick gallon, yet you somehow end up navigating a labyrinth of snacks."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up cinematic tracking shot of snack displays flashing colorful packaging past a passing shopping cart, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Milk is a destination item. Retailers use it as bait to drag you past thousands of high-margin items."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Every snack, candy bar, and display you pass is strategically engineered to trigger impulse cravings."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic shot of a checkout conveyor belt loaded with impulse items and a grocery basket, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "You paid a heavy tax in steps and temptation just to grab a simple breakfast essential."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time, map out a strict perimeter route and refuse to wander through the retail minefield."
+        }
+      ]
+    }
+  ]
+}

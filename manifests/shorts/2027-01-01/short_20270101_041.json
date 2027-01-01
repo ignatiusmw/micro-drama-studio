@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Crying Make Your Nose Run Instantly?",
+  "concept_taught": "Excess tear production overflows into the nasolacrimal ducts, flooding the nasal cavity with saline liquid.",
+  "takeaway_skill": "Recognize the exact anatomical drainage link connecting your eyes directly to your sinuses.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 emotional portrait of a woman with a single tear on her cheek, cinematic soft lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 anatomical render of tear ducts, lacrimal glands, and nasal passage channels glowing neon blue"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic close-up of a tear rolling down a cheek in slow motion, photorealistic skin texture, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why does an emotional outburst instantly trigger an annoying runny nose?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your eyes and nose are connected by a hidden internal plumbing system inside your skull."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "3D medical visualization of tears draining through tiny puncta into the nasolacrimal duct system, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you cry, your lacrimal glands produce far more liquid than your eyes can hold."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The overflow drains directly into tiny channels called tear ducts that empty straight into your nose."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a person taking a deep breath and smiling warmly in natural sunlight, 9:16 photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "All those salty tears mix directly with your nasal mucus, causing immediate congestion."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Next time you weep, remember your facial plumbing is simply working overtime."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Almost Crushed the Tacoma Narrows Bridge in 1940?",
+  "concept_taught": "Aerodynamic flutter causing catastrophic oscillations",
+  "takeaway_skill": "Monitor wind\u2011induced vibration frequencies on flexible structures",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 view of a 1940s suspension bridge silhouetted against stormy sky, dramatic lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Close-up of a steel cable cross\u2011section with visible strain marks, rendered photorealistically"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Aerial shot of the Tacoma Narrows Bridge swaying under gusty winds, clouds swirling, cinematic lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In 1940, a gentle breeze turned the bridge into a deadly giant violin."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers never imagined wind could sing such a destructive song across steel."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of the bridge deck vibrating, planks trembling, water below rippling, tension visible",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The bridge began twisting, each oscillation amplifying like a feedback loop in real time."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Soon the structure resembled a hummingbird caught in an invisible storm of wind."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic collapse sequence, bridge snapping, cables snapping, debris falling into Puget Sound, slow motion",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "At 12:30 a.m., the bridge finally gave way, shattering into the water."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The tragedy taught engineers to respect aerodynamic forces on slender designs forever."
+        }
+      ]
+    }
+  ]
+}

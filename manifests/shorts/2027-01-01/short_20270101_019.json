@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do supermarkets use polished, ultra-shiny floor tiles near checkout?",
+  "concept_taught": "Visual Cleanliness & Quality Signaling: High-gloss reflective floors create a subconscious perception of pristine hygiene and premium product quality.",
+  "takeaway_skill": "Distinguish between actual product quality and environmental gloss signaling.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic 9:16 vertical shot looking down at highly reflective, mirror-like grocery store floor tiles mirroring overhead lights, photorealistic."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of light reflections bouncing off clean ceramic tile glaze, sharp focus."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical close-up of shopping cart wheels rolling smoothly over a mirror-polished floor reflecting bright store lights.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Have you noticed how blindingly shiny supermarket floors always look near checkout?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That immaculate shine is not just about cleanliness. It is a psychological cue."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 vertical medium shot of a customer waiting in a checkout lane, looking around at sparkling displays.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "High-gloss reflective surfaces trigger an innate human association with purity and safety."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "When the floor sparkles, your brain assumes the entire store's inventory is premium."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 vertical close-up of candy bars and magazines sitting right at the checkout counter under warm accent lights.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "This halo effect makes you more tolerant of inflated prices while waiting in line."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Do not let a shiny floor blind you to overpriced everyday goods."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did This Cargo Ship Snap in Half in Calm Waters?",
+  "concept_taught": "Bending moment superposition and hogging/sagging shear stress in long flexible hull structures.",
+  "takeaway_skill": "Distribute cargo evenly across longitudinal ballast zones to minimize dangerous hull bending moments.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Cinematic vertical 9:16 portrait of a marine salvage engineer looking at the rusted jagged fracture line of a broken cargo ship hull"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro shot of a heavy steel I-beam bending under asymmetric loads in a physical testing lab"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic view of a massive container ship cleanly breaking into two separate floating pieces on calm ocean waters",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Cruising across flat, calm seas, a massive container ship suddenly snapped straight down the middle with a deafening roar."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Thousands of steel shipping boxes slid into the ocean as the bow and stern drifted apart in disbelief."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close-up of a finite element analysis stress model showing glowing red areas of extreme shear tension across a ship hull",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The crew had loaded heavy steel machinery into both ends of the vessel while leaving the middle compartments completely empty."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This created an extreme structural phenomenon known as hogging, where buoyant water pushes up hard in the center."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 cinematic shot of digital load sensors and automated hull stress telemetry displays on a modern ship bridge",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The combined bending moment exceeded the ultimate tensile strength of the ship's high-grade steel backbone."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern cargo vessels use real-time hull stress sensors to prevent asymmetric loading disasters before leaving port."
+        }
+      ]
+    }
+  ]
+}

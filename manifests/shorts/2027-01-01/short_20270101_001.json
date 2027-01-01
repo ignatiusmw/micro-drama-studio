@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Does Your Brain Freeze When You Eat Ice Cream Too Fast?",
+  "concept_taught": "Rapid cooling of palate blood vessels triggers the trigeminal nerve, sending pain to the head",
+  "takeaway_skill": "Pause before swallowing to let the ice melt and keep palate temperature steady",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic close-up of a young adult holding a pink ice cream cone, smiling, 9:16 portrait"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro shot of a tongue with visible cold vapor and anatomical overlay of palate nerves, 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Bright kitchen, camera pans to hand scooping pink ice cream, focus on dripping melt, cinematic lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wondered why that sharp pain hits your head when you gulp ice cream too fast?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s not magic \u2013 it\u2019s your brain reacting to a sudden chill in the palate."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up interior of mouth, animated overlay showing cold hitting palate, blood vessels constrict, trigeminal nerve lighting up, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The cold rapidly cools the palate\u2019s blood, causing vessels to shrink dramatically."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That sudden constriction triggers the trigeminal nerve, sending pain signals straight to your brain."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person smiles again, slowly enjoying ice cream, graphic of breathing technique overlay, soft ambient light, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "To dodge a brain freeze, let the ice melt a bit before you swallow."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Breathe through your nose while chewing \u2013 it keeps the palate temperature steady."
+        }
+      ]
+    }
+  ]
+}

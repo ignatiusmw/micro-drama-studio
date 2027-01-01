@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Joints Crack and Is It Actually Bad for You?",
+  "concept_taught": "Joint cracking creates a microscopic nitrogen gas bubble bursting inside the synovial fluid capsule.",
+  "takeaway_skill": "Understand that harmless joint cavitation does not cause long-term arthritis damage.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 close-up of hands interlocking knuckles, dramatic lighting, sharp focus on skin texture"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 anatomical render of a knuckle joint capsule filled with glowing blue synovial fluid and nitrogen bubbles"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic macro shot of knuckles cracking in slow motion, particles and light glinting off skin, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "What creates that loud satisfying pop every time you crack your knuckles?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "For decades, people warned it would cause arthritis, but science tells a different story."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Detailed 3D scientific animation of synovial fluid separating and a gas bubble collapsing under tension, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your joints are lubricated by a specialized fluid packed with dissolved nitrogen gas."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Pulling the bones apart drops pressure instantly, causing the gas to collapse into a microscopic bubble."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a person stretching their hands and fingers happily in bright daylight, 9:16 photorealistic",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "That acoustic snap is simply a vacuum bubble bursting inside the joint capsule."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Crack away guilt-free; research proves your joints remain completely safe and healthy."
+        }
+      ]
+    }
+  ]
+}
