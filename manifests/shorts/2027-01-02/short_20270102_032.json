@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why is the torn photograph pointing to a hidden ally?",
+  "concept_taught": "Reading edge details on torn photos to uncover secret connections",
+  "takeaway_skill": "Examine torn edges for fingerprints or hidden marks",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 close-up of a middle\u2011aged man in a rain\u2011slick office, eyes narrowed"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 torn black\u2011and\u2011white photograph half\u2011lying on a glass tabletop"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 scene of a dim office desk, the torn photograph illuminated by a streetlight through the window",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A ripped picture shows a smiling couple, but a corner is missing, hinting at a secret."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "What does the missing edge conceal that could shift the investigation?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 macro view of the torn edge, a faint fingerprint and a tiny ink blot visible",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The fingerprint matches the suspect\u2019s known alias, linking him to the scene."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The ink blot forms a symbol, the emblem of a covert ally."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 reveal of a hidden figure stepping from the shadows, holding the missing photo piece",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The ally emerges, offering the final fragment that changes everything."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Twist: the ally is the victim\u2019s estranged sibling, not a foe."
+        }
+      ]
+    }
+  ]
+}

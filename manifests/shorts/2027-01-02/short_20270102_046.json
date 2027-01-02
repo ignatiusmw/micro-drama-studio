@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why does your stomach growl when you\u2019re nervous, not just hungry?",
+  "concept_taught": "The vagus nerve stimulates gastrointestinal motility during stress, causing audible peristaltic waves.",
+  "takeaway_skill": "Take slow breaths to calm the vagus response and quiet rumbling.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close-up of a woman's abdomen, slight tension, soft indoor lighting, 9:16."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Illustrated diagram of vagus nerve connecting brain to stomach, photorealistic, 9:16."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Office meeting, person fidgeting, subtle sound wave graphic overlay from abdomen, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever get a growl from your gut during a presentation and think it\u2019s hunger?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s actually stress talking to your stomach through the vagus nerve."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated view of brain to stomach pathway, vagus nerve lighting up, stomach muscles contracting rhythmically, realistic, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you\u2019re anxious, the brain sends signals that speed up intestinal movement."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Those peristaltic waves create the audible rumble you hear even without food."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person breathing slowly, hand on abdomen, calm expression, soft focus, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Calm the vagus response by inhaling deeply and exhaling slowly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your stomach will settle, and you\u2019ll stay focused without the embarrassing growl."
+        }
+      ]
+    }
+  ]
+}

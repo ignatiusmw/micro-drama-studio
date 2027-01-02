@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can a Simple Scented Sticker Make You Forget Your Budget?",
+  "concept_taught": "Micro\u2011olfactory cues lower self\u2011control by evoking comfort associations.",
+  "takeaway_skill": "Identify scented stickers and consciously reset your spending intention.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 image of a shopper noticing a small scented sticker on a product, curious expression."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close\u2011up of a tiny pastel sticker emitting a faint fragrance on a retail shelf."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 shot of a checkout aisle, a pastel sticker glows faintly, mist rising.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you see that tiny scented sticker on the snack pack?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s designed to spark comfort, making you overlook your budget."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 macro view of the sticker releasing a subtle aroma, shopper\u2019s nose slightly flaring.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Micro\u2011scents bypass rational thought, triggering the brain\u2019s reward pathways."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Result? You feel justified adding the item without calculating cost."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 scene of the shopper stepping back, taking a deep breath, and putting the item back.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Spot the scent, pause, and remind yourself of your spending limit."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A quick reset can keep the hidden impulse from draining your wallet."
+        }
+      ]
+    }
+  ]
+}

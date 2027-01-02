@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How does the blood\u2011stained glove betray the killer\u2019s identity?",
+  "concept_taught": "Using blood pattern analysis on gloves to pinpoint the assailant",
+  "takeaway_skill": "Identify blood spatter direction to trace movement",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a hardened detective in a forensic lab, gloves on table"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 leather glove with dark red stains on the palm, placed on a white tile floor"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 scene of a sterile lab bench, the blood\u2011stained glove under a bright lamp, shadows stark",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single glove lies soaked, its stains forming a distinct arc across the palm."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "What story does the blood\u2019s shape tell about the attacker\u2019s grip?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 close-up of forensic expert tracing blood droplets with a laser, revealing a directional pattern",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The droplets angle backward, indicating the victim was struck from behind."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The pattern matches the suspect\u2019s known height and dominant hand."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 reveal of a hidden camera footage showing the suspect wearing an identical glove",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Footage confirms the glove\u2019s unique stitching, linking it to the perpetrator."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Twist: the suspect is the detective\u2019s partner, hiding in plain sight."
+        }
+      ]
+    }
+  ]
+}

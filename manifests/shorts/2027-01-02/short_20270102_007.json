@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Triggers the \u2018Feeling of Falling\u2019 When You Close Your Eyes? The Vestibular Mystery",
+  "concept_taught": "The sensation arises from the brain\u2019s prediction error between expected and actual vestibular signals when visual input stops",
+  "takeaway_skill": "Practice controlled eye\u2011closure drills to calm the brain\u2019s prediction system",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic shot of a person with eyes closed, head slightly tilted, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic diagram of inner ear vestibular canals and brain prediction circuitry, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a face with eyes shut, subtle head bobbing, soft light, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you close your eyes, the brain loses visual confirmation of balance."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A mismatch between expected motion and vestibular input creates a fleeting falling feeling."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated cross\u2011section of inner ear canals sending signals to the brain, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The cerebellum predicts movement, and without sight, its forecast can briefly misfire."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That error spikes activity, interpreted as a brief sensation of dropping."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person slowly opening eyes, breathing steadily, calm environment, natural daylight, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ground yourself by focusing on breath; the brain recalibrates its balance predictions."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Practice this to reduce the falling sensation during meditation or eye\u2011closure."
+        }
+      ]
+    }
+  ]
+}

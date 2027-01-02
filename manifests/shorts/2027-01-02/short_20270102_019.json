@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What hidden resonance almost toppled the Shanghai Tower during a typhoon?",
+  "concept_taught": "",
+  "takeaway_skill": "Tune mass dampers to match predicted vortex shedding frequencies",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a Chinese structural engineer in a sleek suit, gazing up at the soaring tower"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 image of a massive tuned mass damper suspended near the tower\u2019s apex, glowing softly"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Sweeping 9:16 night view of Shanghai Tower illuminated, clouds swirling as a typhoon approaches",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Typhoon Hagupit in 2018 threatened to sync wind gusts with the tower\u2019s sway frequency."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If resonance had peaked, the skyscraper could have experienced dangerous lateral motion."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of the tower\u2019s exterior, wind vortices visualized as blue spirals, the tuned mass damper gently oscillating",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Engineers installed a 1,000\u2011ton damper tuned to counteract the exact vortex frequency."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The damper\u2019s opposite motion absorbed energy, keeping the tower\u2019s sway within safe limits."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "High\u2011tech 9:16 monitoring hub, real\u2011time graphs of building sway, engineers adjusting damper parameters on tablets",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Continuous monitoring now ensures any unexpected resonance is neutralized instantly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Takeaway: matching damper frequencies to wind patterns safeguards the world\u2019s tallest towers."
+        }
+      ]
+    }
+  ]
+}

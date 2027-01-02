@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How does yawning help cool your brain?",
+  "concept_taught": "Yawning increases blood flow and draws cool air into the sinus cavities, reducing cortical temperature.",
+  "takeaway_skill": "Take a deep yawn when feeling foggy to refresh mental clarity.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Portrait of a tired student mid\u2011yawn, soft morning light through window, 9:16."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Illustration of brain with heat map cooling during a yawn, photorealistic, 9:16."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Morning bedroom, sunlight spilling, person stretching then yawning widely, gentle camera pan, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Why do we yawn when we\u2019re sleepy, and does it actually cool our brain?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Science says that big breaths bring cool air right where it\u2019s needed most."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated cross\u2011section of skull, showing airflow through sinuses and heat dissipation, realistic shading, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you yawn, your jaw opens, pulling air through the nasal passages."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That cool air lowers the temperature of blood vessels around the brain, boosting alertness."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of a hand on forehead, eyes brightening after a yawn, bright office background, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Feeling foggy? Take a purposeful yawn and let the cool air reboot your mind."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s a free, natural brain\u2011cooling hack you can use anytime."
+        }
+      ]
+    }
+  ]
+}

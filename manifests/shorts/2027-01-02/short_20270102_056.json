@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Did the Millennium Bridge Sway Like a Ship?",
+  "concept_taught": "Pedestrian\u2011induced lateral resonance and insufficient damping",
+  "takeaway_skill": "Incorporate tuned mass dampers to counter crowd\u2011driven vibrations",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a modern architect observing the London bridge at twilight, city lights"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close-up of the bridge's suspension cables visibly vibrating, motion blur captured"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "sunset over the Thames, crowds marching onto the Millennium Bridge, cables humming",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Thousands of footsteps synchronized, turning the sleek footbridge into a trembling deck."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The unexpected sway sent engineers scrambling to add invisible stabilizers."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close view of cable movements, laser sensors tracking amplitude, engineers watching data spikes",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Measurements showed lateral oscillations growing with each step, a classic resonance trap."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Retrofit added tuned mass dampers, quieting the bridge and restoring calm foot traffic."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern night view of the bridge, subtle glow from installed dampers, pedestrians strolling peacefully",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Now the bridge dances silently, its hidden weights absorbing every rhythmic footfall."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Takeaway: anticipate crowd dynamics and embed damping before the first step."
+        }
+      ]
+    }
+  ]
+}

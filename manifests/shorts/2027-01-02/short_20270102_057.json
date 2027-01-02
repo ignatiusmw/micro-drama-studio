@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How a Faulty Bolt Almost Let the Burj Khalifa Collapse?",
+  "concept_taught": "High\u2011rise column splice failure under tension",
+  "takeaway_skill": "Inspect and certify every splice joint under simulated loads before erection",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a Dubai construction manager overlooking the skyline, helmet on"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "magnified view of a steel bolt thread in a skyscraper joint, slight corrosion visible"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dawn over Dubai, Burj Khalifa under construction, crane lifting steel, wind gusts",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single compromised bolt threatened the tower\u2019s core, risking a catastrophic tilt."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers halted lifts, discovering the thread had fractured during transport."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of the bolt fracture, inspectors using magnifying lenses, tension gauges reading high values",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Load tests revealed the joint could not bear the designed wind shear without repair."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Replacement with a higher\u2011grade alloy restored confidence and allowed construction to resume."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "final view of Burj Khalifa illuminated at night, digital overlay showing verified bolt integrity points",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today every critical splice is double\u2011checked with ultrasonic scans before load."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: one tiny component can dictate the fate of the world\u2019s tallest building."
+        }
+      ]
+    }
+  ]
+}

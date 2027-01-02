@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What does the misplaced ticket stub reveal about the escape route?",
+  "concept_taught": "Tracing event tickets to map suspect movements",
+  "takeaway_skill": "Cross\u2011reference timestamps to pinpoint locations",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a weary security guard holding a torn ticket stub"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 faded movie ticket stub with a half\u2011cut barcode, lying on a hallway floor"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 scene of a dim hallway, a ticket stub glows under a flickering light",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A lone ticket stub lies discarded, its barcode half\u2011erased, time stamped 22:13."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Could this tiny piece map the suspect\u2019s final escape route?"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 macro view of the barcode, a hidden QR code overlay pointing to a subway map",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Scanning reveals a subway line ending at the abandoned depot near the docks."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The timestamp aligns perfectly with the night of the heist."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Photorealistic 9:16 reveal of the depot\u2019s loading bay, a hidden van waiting with the stolen goods inside",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The depot doors swing open, unveiling a van packed with the missing loot."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Twist: the driver is the guard\u2019s own brother, orchestrating the whole plan."
+        }
+      ]
+    }
+  ]
+}

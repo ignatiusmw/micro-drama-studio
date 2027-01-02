@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How close did the Millau Viaduct come to a catastrophic sway?",
+  "concept_taught": "Wind\u2011induced vortex shedding on tall bridge pylons",
+  "takeaway_skill": "Implement tuned mass dampers to counteract vortex forces",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a French civil engineer in a sleek suit, gazing at the towering pylons"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 image of a massive tuned\u2011mass damper pendulum inside a concrete shaft"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Sweeping 9:16 drone view of the Millau Viaduct spanning a deep gorge, clouds racing past the pylons",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Rising 343 meters, the viaduct faces winds that can make its pillars sing like a violin."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers feared vortex shedding could set the entire span into dangerous oscillation."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of a pylon surface, air flowing, visible swirling patterns, laser sensors tracking vibration amplitudes",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When wind separates around the slender columns, alternating low\u2011pressure zones form, pushing the bridge side to side."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without mitigation, those forces could amplify, leading to structural fatigue or collapse."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Nighttime 9:16 shot of the viaduct with illuminated dampers moving gently, engineers monitoring screens in a control room",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Tuned\u2011mass dampers now sway opposite to the wind, absorbing energy before damage occurs."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson learned: counter\u2011oscillators are essential for any ultra\u2011tall, wind\u2011exposed structure."
+        }
+      ]
+    }
+  ]
+}

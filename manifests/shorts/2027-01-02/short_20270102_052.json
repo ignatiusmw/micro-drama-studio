@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Did a Miswired Switch Almost Collapse the Chernobyl Reactor?",
+  "concept_taught": "Control system interlocks and fail\u2011safe logic",
+  "takeaway_skill": "Verify redundant safety logic before commissioning critical systems",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a Soviet nuclear engineer in a control room, neon monitors and cables"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close-up of a red emergency shutdown button with worn lettering, illuminated by low light"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dimly lit Chernobyl control room, panels flickering, engineers monitoring gauges",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single miswired switch could have sent the reactor into uncontrolled surge, endangering millions."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The near\u2011miss taught the world to embed hard\u2011wired interlocks that never rely on software alone."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close view of a relay panel with a loose wire sparking, alarms blaring, tension rising",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the faulty switch was pressed, coolant pumps stalled and core temperature spiked dangerously."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now engineers perform exhaustive walk\u2011throughs, confirming every safety line is physically isolated."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern digital twin of a reactor control system, engineers reviewing fail\u2011safe simulations",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Virtual simulations now catch wiring errors before a single cable is installed on site."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key lesson: double\u2011check every interlock, because a single mistake can rewrite history."
+        }
+      ]
+    }
+  ]
+}

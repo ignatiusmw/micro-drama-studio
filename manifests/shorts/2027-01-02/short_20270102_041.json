@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why does your brain freeze when you eat ice cream too fast?",
+  "concept_taught": "Rapid cooling causes blood vessels in the palate to constrict then dilate, triggering pain signals in the trigeminal nerve.",
+  "takeaway_skill": "Pause between bites to avoid brain freeze.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close-up portrait of a young adult mid-scream, eyes widened, teeth clenched, soft natural lighting, 9:16."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro shot of a frozen ice cream scoop melting on a tongue, with highlighted blood vessels overlay, photorealistic, 9:16."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic slow-motion of a spoon scooping bright pink ice cream, bright kitchen background, shallow depth of field, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever wonder why that sharp pain hits your head when ice cream hits your palate?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s a nerve trick called brain freeze, and you can stop it with a simple pause."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Animated cross-section of the human head showing the palate, blood vessels constricting, bright red flow, realistic texture, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Cold hits the roof of your mouth, vessels shrink, then rapidly expand, sending pain to the brain."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The trigeminal nerve misinterprets the signal as a skull injury, causing that instant sting."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person sipping warm water, smiling, close-up on relaxed face, soft background, natural light, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time, slow down, let each bite melt a bit, and the freeze disappears."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Enjoy your dessert without the brain\u2011freeze surprise\u2014simple, tasty, pain\u2011free."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could a Single Misaligned Gear Have Stopped the Panama Canal Locks?",
+  "concept_taught": "Gear train synchronization critical for lock gate movement",
+  "takeaway_skill": "Implement precise alignment checks and real\u2011time monitoring for massive gear systems",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a canal engineer in uniform, massive lock machinery behind"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed view of massive lock gate gear teeth interlocking, one tooth visibly out of line"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "sunrise over Panama Canal, lock gates poised, massive gear wheels turning slowly",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A tiny misalignment in a gear could have jammed the lock, halting global shipping."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Ships would have been stranded for weeks, costing billions and sparking diplomatic crises."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of gear teeth, one tooth bent, technicians using laser alignment tools, tension high",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Inspection revealed a single tooth out of sync, threatening a catastrophic gear lockup."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Replacement and real\u2011time torque sensors now guarantee flawless gear choreography."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern control room with 3D gear simulation, alarms green, water flowing smoothly through locks",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Now digital twins predict gear wear, alerting crews before any misalignment occurs."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key takeaway: precision in massive mechanics prevents worldwide bottlenecks."
+        }
+      ]
+    }
+  ]
+}

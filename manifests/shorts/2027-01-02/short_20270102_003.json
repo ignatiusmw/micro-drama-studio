@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do Goosebumps Appear? The Evolutionary Shock\u2011Response Revealed",
+  "concept_taught": "Goosebumps are caused by tiny muscles contracting to trap air, an ancient animal response to cold or fear",
+  "takeaway_skill": "Notice goosebumps as a signal that your nervous system is primed for alertness",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic close\u2011up of a forearm showing raised goosebumps, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic macro illustration of arrector pili muscles beneath skin, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "extreme close\u2011up of skin on a wrist, goosebumps rising, soft focus, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you feel cold or fear, tiny muscles pull hair follicles upright, forming goosebumps."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This reaction once made animals look larger, deterring predators in harsh environments."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated diagram of arrector pili muscles contracting and trapping air, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The trapped air creates a thin insulating layer, helping to preserve body heat briefly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern humans keep the reflex, even though we no longer need the visual intimidation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person listening to a moving orchestral piece, goosebumps appearing on arms, cinematic lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Feel that chill? Your nervous system is signaling heightened emotional arousal right now."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use goosebumps as a cue to savor powerful moments and stay present."
+        }
+      ]
+    }
+  ]
+}

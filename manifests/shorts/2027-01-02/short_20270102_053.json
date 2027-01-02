@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How a Rogue Wave Threatened the Golden Gate Bridge Construction?",
+  "concept_taught": "Extreme wave loading on suspension tower foundations",
+  "takeaway_skill": "Design foundations for rare but massive wave impacts in coastal projects",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a 1930s construction foreman on a steel girder, foggy bay backdrop"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic massive wave cresting against a bridge tower, spray and turbulence captured"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dawn over San Francisco Bay, partially built Golden Gate towers, sea calm turning turbulent",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A sudden rogue wave slammed the unfinished tower, shaking steel members like a toy house."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers realized they must calculate wave forces far beyond normal tides for safety."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of water surging over a concrete footing, workers scrambling, equipment rattling",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The wave lifted the footing, exposing reinforcement and threatening a catastrophic collapse."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern designs now embed deep\u2011water breakwaters and surge monitors to warn crews early."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer reviewing 3D wave simulation on a holographic table, data streams highlighting pressure peaks",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today we simulate every possible sea monster, ensuring foundations survive the unimaginable."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: always design for the worst wave, because nature rarely apologizes."
+        }
+      ]
+    }
+  ]
+}

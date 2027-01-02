@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why Do You Get Chills When Listening to Music? The Body\u2019s Sonic Shockwave",
+  "concept_taught": "Music\u2011induced chills are caused by dopamine release and activation of the brain\u2019s reward circuitry via the ventral striatum",
+  "takeaway_skill": "Notice the exact musical moment that triggers a chill to better understand personal motivators",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a young adult with eyes closed, shivering slightly, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic visual of brain reward pathways lighting up during music, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close\u2011up of a listener\u2019s face, goosebumps rising as a crescendo hits, studio lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When a powerful chord hits, dopamine floods the brain, sparking a physical shiver."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The ventral striatum lights up, linking pleasure to that exact musical moment."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated brain map highlighting reward centers lighting up in sync with a sound wave, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Scientists call this response \u2018frisson,\u2019 a burst of emotional arousal triggered by sound."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "It\u2019s a primal signal that something important is happening, urging us to pay attention."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person replaying the same song, eyes widening as chills return, warm indoor lighting, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Notice the exact bar that gives you chills; it reveals your hidden preferences."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use this insight to curate playlists that consistently boost your mood."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What hidden flaw almost sank the Titanic\u2019s watertight doors?",
+  "concept_taught": "Compartmentalization limits when bulkheads aren't fully sealed",
+  "takeaway_skill": "Check for continuous sealing in multi\u2011compartment vessels",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a stern\u2011looking maritime engineer in a vintage navy uniform, standing on a ship deck at dusk"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close\u2011up of a brass watertight door with a slight gap, illuminated by lantern light"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Panoramic 9:16 view of the Titanic\u2019s grand staircase, icy Atlantic waves crashing against the hull, moonlit sky",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "April 1912, the unsinkable ship struck an iceberg, but the real danger hid below decks."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Its watertight doors were designed to seal, yet gaps allowed water to creep forward."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Interior 9:16 shot of a flooded lower deck, water sloshing past a partially closed bulkhead, flickering emergency lights",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Engineers assumed a few inches of water wouldn\u2019t breach, but pressure forced water through every opening."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The compromised seal turned a single breach into a cascading flood across compartments."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 shipyard scene, engineers testing a fully sealed watertight door with high\u2011pressure water jets, sunrise background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Current vessels use automated doors and redundancy checks to guarantee airtight seals under stress."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: never trust a half\u2011closed barrier when lives depend on complete isolation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Do Your Pupils Dilate? The Secret Light\u2011Control Switch Inside Your Eyes",
+  "concept_taught": "Pupil dilation is regulated by the autonomic nervous system balancing light intake via the iris sphincter and dilator muscles",
+  "takeaway_skill": "Notice rapid dilation as a cue that you\u2019re mentally aroused or in low\u2011light conditions",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic close\u2011up of an eye with a dramatically dilated pupil, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic diagram of iris muscles and neural pathways controlling dilation, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "macro shot of a human eye, pupil expanding dramatically, soft bokeh background, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When light drops, the dilator muscle pulls the iris open, letting more light in."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your brain sends signals through the sympathetic nervous system to control this reflex."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated cross\u2011section showing neural signals traveling from the brain to iris muscles, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Stress or attraction can also trigger dilation, revealing hidden emotional states instantly."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "This involuntary response is why eyes are called windows to the soul."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person entering a dim room, eyes widening, ambient lighting, cinematic tone, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Observe your own pupils; rapid widening signals alertness and heightened focus."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use this cue to gauge when you\u2019re truly engaged or emotionally charged."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Can a 3\u2011Second Color Flash Double Your Checkout Value?",
+  "concept_taught": "Rapid color cues trigger loss\u2011aversion, pushing shoppers to add items quickly.",
+  "takeaway_skill": "Notice sudden bright flashes and question why you feel rushed to buy.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 image of a focused young adult at a checkout counter, bright LED lights reflecting."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 shot of a neon\u2011blue promotional tag flashing for three seconds on a product shelf."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 scene of a checkout lane, a sudden blue flash on a promotional sign catches eyes.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Did you see that three\u2011second blue flash? It\u2019s not just eye candy."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Retailers use it to spark loss aversion, making you add that item fast."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 close\u2011up of the flashing tag, neon glow reflecting on a shopper\u2019s face, creating urgency.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The brain interprets the flash as a limited\u2011time offer you can\u2019t miss."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That instant pressure can double the average basket value in seconds."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Cinematic 9:16 shot of the shopper placing an extra product into the basket, the flash fading behind.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When you feel the rush, pause and ask if you really need it."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A simple pause can protect you from impulsive, costly add\u2011ons."
+        }
+      ]
+    }
+  ]
+}

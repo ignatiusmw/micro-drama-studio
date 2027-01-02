@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How Does Ear Popping Work? The Hidden Pressure Balancing Act Inside Your Head",
+  "concept_taught": "Ear popping equalizes middle\u2011ear pressure via the Eustachian tube opening, driven by swallowing or yawning",
+  "takeaway_skill": "Use a gentle Valsalva maneuver to safely equalize pressure during flights",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic close\u2011up of a person\u2019s ear with a subtle pop effect, vertical 9:16"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "photorealistic cross\u2011section of ear showing eustachian tube and pressure chambers, vertical 9:16"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "tight shot of a face mid\u2011yawn, ears subtly highlighted, soft studio light, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When altitude changes, pressure builds behind the eardrum, causing discomfort."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Yawning or swallowing opens the Eustachian tube, letting air equalize the pressure."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "animated diagram of sound waves and pressure moving through the eustachian tube, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The tube acts like a tiny valve, balancing inner\u2011ear pressure with the outside world."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "If it stays closed, you feel that painful \u2018blocked ear\u2019 sensation."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "person performing gentle Valsalva maneuver, smiling as ears pop, natural daylight, 9:16",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "To pop safely, pinch your nose, close mouth, and exhale softly to force air through."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use this technique on planes to keep comfort and protect your hearing."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What makes your pupils dilate when you stare at a bright screen?",
+  "concept_taught": "Retinal photoreceptors signal the midbrain\u2019s Edinger\u2011Westphal nucleus to adjust iris sphincter muscles, controlling light entry.",
+  "takeaway_skill": "Blink and look away periodically to reduce eye strain.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close-up of a young adult\u2019s eyes reflecting a smartphone glow, shallow depth, 9:16."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro illustration of iris muscle fibers expanding, photorealistic, 9:16."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dim room, bright phone screen illuminated, person\u2019s face lit by blue light, slow zoom on eyes, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever notice your eyes widen on a screen and wonder why the light hurts?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your pupils are reacting to protect the retina from excess brightness."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "3D render of eye cross\u2011section, showing iris muscles contracting and relaxing, light rays entering, realistic texture, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Photoreceptors send a signal to the brain, which tells the iris to shrink or expand."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "In bright light, the sphincter muscle relaxes, making the pupil smaller to limit glare."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person looking away from screen, blinking deliberately, soft natural light, relaxed posture, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Give your eyes a break: blink often and follow the 20\u201120\u201120 rule."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Your pupils will thank you, and you\u2019ll keep your vision sharp."
+        }
+      ]
+    }
+  ]
+}

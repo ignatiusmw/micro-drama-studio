@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why did a tiny miscalculation cause the 2013 Kansas City roof collapse?",
+  "concept_taught": "Snow load underestimation on flat commercial roofs",
+  "takeaway_skill": "Design roofs for worst\u2011case snow accumulation and uniform distribution",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of an American structural engineer in a hard hat, inspecting a warehouse roof under gray sky"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close\u2011up of packed snow layers on a metal roof, showing uneven thickness"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Overcast 9:16 view of a Kansas City warehouse, heavy snow blanketing the flat roof, wind gusts swirling",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "February 2013, a sudden snowstorm added 30 inches of weight to a modest commercial roof."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Design calculations had only accounted for half that load, leaving the structure vulnerable."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Interior 9:16 of the roof structure, steel beams flexing, snow sliding into a weak joint, cracks forming",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Uneven snow distribution created point loads that exceeded beam capacity, causing a rapid collapse."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The failure ripped through the roof, damaging equipment and injuring workers below."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 design studio, engineers using BIM software to simulate snow load scenarios, adding extra bracing in the model",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, codes require designers to model worst\u2011case snow accumulation and add safety factors."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: never underestimate nature\u2019s weight\u2014design for the heaviest possible snowpack."
+        }
+      ]
+    }
+  ]
+}

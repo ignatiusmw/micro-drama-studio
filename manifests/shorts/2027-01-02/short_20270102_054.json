@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "What Tiny Sensor Failure Nearly Sank the Deepwater Horizon?",
+  "concept_taught": "Pressure sensor drift leading to undetected blowout risk",
+  "takeaway_skill": "Implement redundant, calibrated sensors for critical pressure monitoring",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of an offshore rig drill operator at night, instrument panels glowing"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close-up of a corroded pressure sensor attached to a pipe, condensation and rust visible"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "dark offshore platform deck, waves crashing, crew monitoring gauges under harsh lights",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A single sensor drifted low, masking rising pressure and almost triggering a deadly blowout."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The incident forced the industry to demand multiple independent pressure readouts on every well."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close view of a faulty pressure sensor flashing amber, crew arguing, tension high",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the sensor misread, the crew ignored alarms, believing the well was stable."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now automated cross\u2011checks flag any discrepancy, stopping drilling before catastrophe strikes."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer in control room reviewing live sensor data overlayed on 3D well model, alerts blinking",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Advanced analytics now compare sensor streams instantly, catching drift before it becomes danger."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key takeaway: never trust a single sensor when lives and oil are at stake."
+        }
+      ]
+    }
+  ]
+}

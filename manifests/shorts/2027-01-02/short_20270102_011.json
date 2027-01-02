@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could a single bolt have prevented the Tacoma Narrows Bridge disaster?",
+  "concept_taught": "Aeroelastic flutter causing catastrophic oscillations",
+  "takeaway_skill": "Inspect tension members for wind\u2011induced vibration signs",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a focused civil engineer in a yellow hard hat, wind whipping his coat, standing on a slender suspension bridge"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close\u2011up of a massive rusted steel bolt suspended against a cloudy sky"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Aerial 9:16 view of the 1940 Tacoma Narrows Bridge swaying dramatically over the Puget Sound, storm clouds gathering, cinematic lighting",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In 1940, a slender bridge turned into a giant wave, dancing with the wind\u2019s fury."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers later discovered a single missing bolt could have altered the whole flutter pattern."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of the bridge\u2019s deck panels vibrating, each panel trembling like a drum skin, high\u2011speed camera blur",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When wind hits, the bridge\u2019s own shape amplified the motion, creating a self\u2011sustaining howl."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The phenomenon, called aeroelastic flutter, can turn any slender structure into a deadly oscillator."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic 9:16 night scene of a modern suspension bridge with LED lights, engineers monitoring sensors on a control console",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, we embed dampers and real\u2011time monitors to catch flutter before it escalates."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The lesson: tiny design tweaks can stop a whole bridge from becoming a wave."
+        }
+      ]
+    }
+  ]
+}

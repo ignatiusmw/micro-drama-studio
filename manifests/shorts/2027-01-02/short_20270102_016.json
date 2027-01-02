@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could the 2018 Genoa bridge collapse have been stopped with one sensor?",
+  "concept_taught": "Real\u2011time strain monitoring on cable\u2011stayed bridges",
+  "takeaway_skill": "Install distributed fiber\u2011optic strain sensors on critical members",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of an Italian structural engineer in a reflective vest, examining bridge cables"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close\u2011up of a fiber\u2011optic cable sensor wrapped around a steel cable"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dramatic 9:16 sunrise over the Morandi Bridge, cables glinting, traffic flowing, ominous clouds gathering",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "August 2018, a massive cable\u2011stayed bridge in Genoa suddenly gave way, killing 43."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Investigators found hidden fatigue cracks that grew unchecked for years before the collapse."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of a single cable strand fraying, micro\u2011cracks visible, a fiber\u2011optic sensor lighting up red on a monitor",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "If a strain sensor had flagged abnormal deformation, engineers could have evacuated the bridge."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The sensor would have sent real\u2011time alerts, prompting immediate inspection and closure."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 control room with holographic bridge model, live data streams from fiber\u2011optic sensors, engineers discussing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Now, smart bridges embed hundreds of sensors, turning structures into living, breathing entities."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: a single data point can save thousands when integrated into a continuous monitoring system."
+        }
+      ]
+    }
+  ]
+}

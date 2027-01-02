@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why do goosebumps appear when you hear a spooky soundtrack?",
+  "concept_taught": "The sympathetic nervous system triggers tiny muscles at hair follicles, a vestigial response linked to fight\u2011or\u2011flight.",
+  "takeaway_skill": "Notice the skin response to gauge emotional intensity.",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Close-up of a woman\u2019s neck, hair standing, eyes wide, dim candlelight, 9:16."
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Macro view of a hair follicle with arrector pili muscles highlighted, photorealistic, 9:16."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Dark theater with a lone figure watching a horror scene, red screen glow, atmospheric dust, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Ever felt your skin crawl during a chilling melody and wondered why?"
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Those tiny bumps are ancient armor, activated by your nervous system."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close-up of skin surface with animated arrector pili muscles contracting, subtle glow, realistic skin texture, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Your sympathetic nerves fire, pulling up hairs to make you look bigger to predators."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "In humans, the muscles still contract, giving you those iconic goosebumps."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Person listening to a violin crescendo, relaxed posture, subtle skin ripples visible, warm lighting, 9:16.",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Next time you feel the shiver, notice it\u2014your body\u2019s instant emotional meter."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Use it to gauge moments that truly move you, in music or storytelling."
+        }
+      ]
+    }
+  ]
+}

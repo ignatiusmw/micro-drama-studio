@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could a Miscalculated Load Have Crushed the Eiffel Tower?",
+  "concept_taught": "Wind load misestimation on iron lattice structures",
+  "takeaway_skill": "Apply generous safety factors and wind tunnel testing for tall iron frames",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a 19th\u2011century French engineer with a compass, Paris skyline behind"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "detailed illustration of iron lattice with highlighted stress lines in red, sunrise glow"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Paris sky at dusk, Eiffel Tower under construction, workers on scaffolding, wind gusts visible",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Early calculations underestimated wind, risking the tower\u2019s slender legs buckling under pressure."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Gusts could have turned the iconic silhouette into a twisted wreckage without correction."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of iron beams flexing under simulated wind, engineers measuring strain gauges",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Wind tunnel tests later revealed hidden forces, prompting reinforcement of key joints."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern practice adds aerodynamic caps and continuous monitoring to keep towers safe."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "present\u2011day view of Eiffel Tower with digital overlay showing wind flow patterns, sensors glowing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today sensors whisper real\u2011time wind data, ensuring the tower stands for centuries."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson learned: always design with the wind in mind, especially for slender giants."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Did a Hidden Ice Bridge Almost Freeze the Channel Tunnel?",
+  "concept_taught": "Thermal expansion and ice formation in long underground passages",
+  "takeaway_skill": "Monitor temperature gradients and install heating elements in critical sections",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a tunnel engineer with headlamp, dark tunnel walls behind"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "cross\u2011section of tunnel showing icy buildup on tracks and frozen ventilation ducts"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "winter night, Channel Tunnel interior, steam rising, workers inspecting frost on rails",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "A hidden ice bridge formed deep within the tunnel, threatening to halt trains forever."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The freeze could have shattered rails, causing a massive service disruption across Europe."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close view of icy buildup on a rail, thermal camera overlay showing temperature drop, engineers applying heat blankets",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Thermal sensors missed the cold pocket, allowing ice to thicken unnoticed for hours."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Now active heating cables and real\u2011time monitoring keep the tunnel\u2019s arteries clear."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "modern control room with live tunnel temperature map, alerts green, trains gliding smoothly",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Continuous data now predicts frost before it forms, ensuring uninterrupted travel."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key insight: track thermal behavior as closely as you track train schedules."
+        }
+      ]
+    }
+  ]
+}

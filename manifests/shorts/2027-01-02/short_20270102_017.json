@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Why did the 1971 West Gate Bridge nearly become a death trap?",
+  "concept_taught": "Steel box girder fatigue under repeated traffic loads",
+  "takeaway_skill": "Schedule regular ultrasonic inspections of high\u2011stress girders",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of an Australian bridge inspector in a bright orange jacket, holding a handheld scanner"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 image of an ultrasonic flaw detector probe against a steel girder"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Golden\u2011hour 9:16 view of Melbourne\u2019s West Gate Bridge, traffic snarling, sun glinting off steel arches",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In 1970, a segment of the bridge collapsed during construction, killing eight workers."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The tragedy traced back to hidden fatigue cracks in the steel box girders."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Inside 9:16 of a steel box girder, ultrasonic waves pulsing, cracks illuminated in false color on a screen",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Repeated heavy loads cause microscopic stress, which coalesces into critical cracks over time."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Without early detection, those cracks can propagate, leading to sudden catastrophic failure."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Contemporary 9:16 scene of a drone scanning bridge girders, data overlay showing stress hotspots, engineers reviewing on tablets",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, drones and ultrasonic tools map fatigue, letting us intervene before disaster strikes."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Takeaway: proactive inspection beats reactive repairs on any high\u2011traffic bridge."
+        }
+      ]
+    }
+  ]
+}

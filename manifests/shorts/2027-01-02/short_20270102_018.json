@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "How did a miswired valve almost flood the Hoover Dam\u2019s power plant?",
+  "concept_taught": "Hydraulic control logic errors causing uncontrolled water flow",
+  "takeaway_skill": "Implement redundant fail\u2011safe interlocks in hydraulic systems",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a dam operations engineer in a navy blue uniform, monitoring gauges"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 close\u2011up of a large industrial valve lever set to neutral, with a subtle wiring error visible"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Majestic 9:16 sunrise over Hoover Dam, water spilling over the spillway, turbines humming in the background",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In 2015, a routine maintenance crew rewired a valve controlling turbine flow."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "A single swapped wire left the valve stuck open, threatening a massive water surge."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Control room 9:16 view, alarms flashing, engineers pulling emergency levers, water pressure gauges climbing rapidly",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The valve\u2019s failure would have flooded the generator hall, destroying equipment and power output."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Quick manual shutdown averted disaster, but the incident exposed a critical design gap."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 schematic overlay of a valve system with redundant electronic interlocks, engineers testing simulations on a large screen",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Now every critical valve includes dual\u2011redundant sensors and automatic lockouts."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Lesson: fail\u2011safe layers protect massive infrastructure from a single human mistake."
+        }
+      ]
+    }
+  ]
+}

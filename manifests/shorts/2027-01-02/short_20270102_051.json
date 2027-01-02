@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Could a Tiny Bolt Have Sank the Tacoma Narrows Bridge?",
+  "concept_taught": "Aerodynamic flutter causing catastrophic resonance",
+  "takeaway_skill": "Check resonance frequencies early and add dampers to prevent vibration",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "photorealistic portrait of a 1940s engineer in a steel bridge control room, dramatic lighting"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "close-up of a rusted steel bolt with microcracks, suspended against a dark background"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "aerial view of the Tacoma Narrows Bridge at sunset, clouds swirling, tension in cables",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "In 1940 a whisper of wind turned a marvel into a nightmare, all because of a hidden vibration."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Engineers later learned that even a single bolt can trigger catastrophic flutter if not damped properly."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "close-up of the bridge deck shaking, planks bending, water below, dramatic slow motion",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "The bridge began to twist, its own rhythm amplifying each gust, a deadly feedback loop."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Modern designs now add tuned mass dampers to silence these invisible forces before disaster strikes."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "engineer in modern lab testing scale model in wind tunnel, instrumentation glowing",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today we simulate wind on computers, catching flutter before the first bolt is forged."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Remember: check resonance frequencies early, and a simple spoiler can save entire bridges."
+        }
+      ]
+    }
+  ]
+}

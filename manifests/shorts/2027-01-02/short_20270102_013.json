@@ -1,0 +1,99 @@
+{
+  "aspect": "9:16",
+  "series_title": "Flow Arc Shorts",
+  "episode_title": "Did a miscalculated pressure valve almost explode the Challenger?",
+  "concept_taught": "Solid\u2011rocket booster O\u2011ring failure under cold temperatures",
+  "takeaway_skill": "Verify material performance across extreme temperature ranges",
+  "assets": {
+    "@char_a": {
+      "name": "Narrator",
+      "role": "Host",
+      "sheet_path": "assets/series/flow-arc-shorts/char_a_sheet.png",
+      "prompt": "Photorealistic 9:16 portrait of a NASA flight director in a crisp white shirt, eyes fixed on a launch console"
+    },
+    "@prop_1": {
+      "name": "Key Visual",
+      "role": "Evidence Prop",
+      "sheet_path": "assets/series/flow-arc-shorts/prop_1.png",
+      "prompt": "Photorealistic 9:16 macro view of a rubber O\u2011ring with frost crystals on its surface"
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "duration_sec": 14,
+      "image_refs": [
+        "@char_a"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "9:16 sunrise over Cape Canaveral launch pad, Challenger poised, vapor clouds swirling, tension palpable",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "January 1986, a cold morning set the stage for a tragedy that shocked the world."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "The solid\u2011rocket boosters harbored O\u2011rings that hardened, losing elasticity at low temps."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "duration_sec": 16,
+      "image_refs": [
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Close\u2011up 9:16 of a booster joint, frost\u2011covered O\u2011rings, camera zooming into microscopic cracks as hot gases ignite",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "When the engines roared, the brittle O\u2011rings failed, letting flame seep into the fuel tank."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "That tiny seal breach turned a launch into an explosive inferno within seconds."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "duration_sec": 15,
+      "image_refs": [
+        "@char_a",
+        "@prop_1"
+      ],
+      "voice_refs": [
+        "@char_a"
+      ],
+      "prompt": "Modern 9:16 lab, engineers testing O\u2011ring materials in a cryogenic chamber, data screens displaying stress curves",
+      "dialogue_windows": [
+        {
+          "speaker": "Narrator",
+          "start_sec": 0.3,
+          "end_sec": 6.9,
+          "line": "Today, we stress\u2011test every seal at extremes, ensuring no hidden brittleness remains."
+        },
+        {
+          "speaker": "Narrator",
+          "start_sec": 7.2,
+          "end_sec": 14.0,
+          "line": "Key takeaway: material choice must survive the coldest expected launch conditions."
+        }
+      ]
+    }
+  ]
+}
